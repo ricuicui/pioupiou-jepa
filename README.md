@@ -2,7 +2,7 @@
 
 *English below.*
 
-## Ce que c'est
+## Modele IA Locale
 
 Pioupiou JEPA est le modèle de langage maison de Ricuicui. C'est un **JEPA** : il prédit le *sens*
 d'une demande, pas le mot suivant. Il tourne **sur le processeur seul**, sans carte graphique et
