@@ -1,0 +1,630 @@
+# © 2026 Tony dev web. Licence PolyForm Noncommercial 1.0.0 (voir LICENSE).
+# Famille « independants » : Temps passé, URSSAF, portfolio, business plan, pitch, statuts, levée, document unique, accidents.
+# Format : voir taches/LISEZMOI.txt. « disponible: non » = reconnue mais pas encore faisable.
+
+groupe: Indépendants, start-up, prévention
+
+tache: freelance.temps_passe
+disponible: non
+prevu: long
+fr: Combien d'heures j'ai passé sur {client} ce mois-ci ?
+fr: Montre-moi le temps passé par client ce mois.
+fr: Temps passé par projet.
+fr: Heures travaillées pour {client}.
+fr: Fais le récap de mes heures du mois, client par client.
+fr: Tu peux me dire combien de temps j'ai consacré au projet de {client} ?
+fr: Peux-tu additionner mes heures sur le projet {sujet} ?
+fr: J'aimerais voir la répartition de mon temps entre mes clients.
+fr: Relevé d'heures du mois.
+fr: Je ne sais plus combien d'heures j'ai bossé pour {client} en octobre.
+fr: J'ai un point avec {client} demain, il me faut le total de mes heures sur sa mission.
+fr: Sors-moi le cumul des heures par mission depuis le début du mois.
+fr: Où passe mon temps ? Fais-moi un bilan par client.
+fr: Quel client m'a pris le plus de temps cette semaine ?
+fr: Calcule le temps total que j'ai passé sur chaque projet.
+fr: Combien de jours ai-je travaillé pour {client} depuis {date} ?
+fr: Mon temps de travail du mois, ventilé par client.
+fr: Je voudrais connaître le nombre d'heures facturables de ce mois.
+fr: Vous pourriez me présenter le décompte de mes heures par projet ?
+fr: Donne-moi le détail des heures pointées sur la mission {sujet}.
+fr: Faut que je sache combien de temps j'ai filé à {client}, j'ai l'impression d'avoir trop donné.
+fr: Bilan de mes heures en freelance pour {jour}.
+fr: Fais la somme de mes sessions de travail sur le projet de {client}.
+fr: Tableau des heures par client et par projet.
+fr: J'ai noté mes heures un peu partout, regroupe-les par client.
+fr: Combien d'heures il me reste avant d'atteindre le forfait de {client} ?
+fr: Liste mes feuilles de temps du mois par projet.
+fr: Est-ce que j'ai dépassé le temps prévu sur le projet {sujet} ?
+fr: Résume mon temps passé en mission ce trimestre.
+fr: Totalise mes heures de la semaine pour chaque client.
+test fr: Ce mois-ci, j'ai bossé combien de temps au total pour chacun de mes clients ?
+en: How many hours have I spent on {client} this month?
+en: Show me my time per client for this month.
+en: Hours logged per project.
+en: Could you total up my hours on the {sujet} project?
+en: I'd like a breakdown of my time across clients.
+en: Timesheet summary for the month.
+en: I've no idea how many hours I've put in for {client} lately.
+en: I have a call with {client} tomorrow and need the total hours on their job.
+en: Which client took up most of my time this week?
+en: Add up the time I've spent on each project.
+en: My billable hours so far this month, please.
+en: Can you tally my hours by client and by project?
+en: How much time did I sink into {client}'s project since {date}?
+en: Have I gone over the time budget on the {sujet} project?
+en: Group my logged hours by client.
+en: Time tracking report, broken down by engagement.
+en: Give me the hours I've clocked on each job this quarter.
+test en: What's my total working time per customer so far this month?
+
+tache: freelance.facturer_temps
+disponible: non
+prevu: long
+fr: Facture {client} au temps passé.
+fr: Fais une facture à l'heure pour {client}.
+fr: Facture mes heures du mois à {client}.
+fr: Tu peux facturer à {client} les heures que j'ai passées sur son projet ?
+fr: Peux-tu transformer mes heures de ce mois en facture pour {client} ?
+fr: J'aimerais facturer {client} au taux horaire de {montant}.
+fr: Facturation au temps passé.
+fr: Facture aux heures pour {client}.
+fr: J'ai fait {duree} pour {client}, il faut lui facturer ça.
+fr: Le mois est fini, je dois facturer toutes les heures pointées pour {client}.
+fr: Établis la facture de {client} à partir de mes feuilles de temps.
+fr: Multiplie mes heures par mon taux horaire et prépare la facture de {client}.
+fr: Facture les jours de mission à {client} au TJM de {montant}.
+fr: Fais la note d'honoraires de {client} selon le temps passé.
+fr: Je voudrais une facture basée sur mon relevé d'heures pour {client}.
+fr: Vous pourriez générer la facture des heures de régie pour {client} ?
+fr: Combien je dois facturer à {client} pour les heures de ce mois ?
+fr: Mes heures sur le projet {sujet} sont à facturer.
+fr: Faut facturer le temps passé chez {client}, on a dit {montant} de l'heure.
+fr: Facture de régie à préparer pour {client}.
+fr: Reprends le décompte d'heures de {client} et mets-le en facture.
+fr: Convertis mes heures non facturées en facture.
+fr: Facture le dépassement d'heures à {client}, on avait prévu moins.
+fr: Facture à {client} les {quantite} heures de développement.
+fr: J'ai jamais facturé mes heures d'octobre à {client}, rattrape ça.
+fr: Prépare une facture détaillée heure par heure pour {client}.
+fr: Facturer le temps de la mission {sujet} au tarif horaire.
+fr: Ajoute mes heures de la semaine sur la facture de {client}.
+fr: Je facture au réel, fais la facture de {client} avec mes heures.
+test fr: Calcule ce que me doit {client} pour toutes les heures passées et sors la facture correspondante.
+en: Bill {client} for the hours I've worked.
+en: Invoice {client} by the hour.
+en: Could you turn this month's hours into an invoice for {client}?
+en: I'd like to bill {client} at {montant} an hour.
+en: Hourly invoice for {client}.
+en: Time-and-materials invoice for {client}.
+en: I did {duree} of work for {client}, I need to charge them for it.
+en: Create an invoice from my timesheet for {client}.
+en: Multiply my hours by my hourly rate and draft the invoice for {client}.
+en: Charge {client} for {quantite} hours of consulting.
+en: Can you bill out my unbilled hours?
+en: Invoice {client} for the days on site at my day rate of {montant}.
+en: My hours on the {sujet} project need invoicing.
+en: Put my logged time on an invoice for {client}, itemised by hour.
+en: Bill the overtime to {client}, we went over the estimate.
+en: Raise an invoice for {client} based on time spent.
+en: I never invoiced {client} for October's hours, sort that out.
+test en: Work out what {client} owes me for all the hours I put in and send them a bill.
+
+tache: freelance.urssaf
+disponible: non
+prevu: long
+fr: Rappelle-moi de faire ma déclaration URSSAF.
+fr: Aide-moi à déclarer mon chiffre d'affaires à l'URSSAF.
+fr: Déclaration URSSAF du trimestre.
+fr: Cotisations auto-entrepreneur.
+fr: Tu peux calculer mes cotisations URSSAF sur {montant} de chiffre d'affaires ?
+fr: Peux-tu me rappeler la date limite de déclaration URSSAF ?
+fr: J'aimerais savoir combien je vais payer de cotisations ce trimestre.
+fr: Quand est-ce que je dois déclarer mon CA de micro-entrepreneur ?
+fr: J'ai oublié ma déclaration URSSAF le mois dernier, qu'est-ce que je fais ?
+fr: Je suis auto-entrepreneur et je ne comprends rien à ma déclaration de cotisations.
+fr: Mets un rappel pour la déclaration URSSAF de fin de mois.
+fr: Combien je dois mettre de côté pour l'URSSAF ?
+fr: Prépare le montant à déclarer à l'URSSAF à partir de mes encaissements.
+fr: Quel est le taux de cotisation pour une micro-entreprise de services ?
+fr: Aide pour remplir ma déclaration sur autoentrepreneur.urssaf.fr.
+fr: Je voudrais estimer mes charges sociales de micro-entrepreneur.
+fr: Vous pourriez m'aider à déclarer mes recettes du trimestre ?
+fr: Il faut que je déclare mon chiffre d'affaires de {date}, tu m'aides ?
+fr: Mon échéance URSSAF approche, prépare-moi les chiffres.
+fr: Total de mes encaissements à déclarer pour les cotisations.
+fr: C'est quand la prochaine déclaration de cotisations sociales ?
+fr: J'ai encaissé {montant} ce mois, combien ça fait de cotisations ?
+fr: Fais-moi penser à payer l'URSSAF avant le {jour}.
+fr: Déclaration mensuelle de micro-entreprise à faire.
+fr: Faut déclarer à l'URSSAF, j'ai la flemme, tu me mâches le travail ?
+fr: Explique-moi le versement libératoire de l'impôt sur le revenu en auto-entrepreneur.
+fr: Est-ce que je dépasse le plafond de chiffre d'affaires de la micro-entreprise ?
+fr: Récapitule ce que j'ai déclaré à l'URSSAF cette année.
+fr: J'ai reçu un courrier de l'URSSAF, aide-moi à comprendre ce qu'ils me réclament.
+test fr: Le trimestre se termine, il faut que je fasse ma déclaration de micro-entrepreneur, on s'y met ?
+en: Remind me to file my URSSAF return.
+en: Help me declare my turnover to URSSAF.
+en: Quarterly URSSAF declaration.
+en: Could you work out my social contributions on {montant} of revenue?
+en: When's the deadline for my micro-entrepreneur declaration?
+en: I'd like to know how much I'll owe in contributions this quarter.
+en: I forgot to file with URSSAF last month, what should I do?
+en: I'm self-employed in France and my contributions confuse me.
+en: How much should I set aside for URSSAF?
+en: Set a reminder for the monthly URSSAF filing.
+en: What's the contribution rate for a service micro-business?
+en: Self-employed social security contributions.
+en: I took in {montant} this month, what does that mean for my contributions?
+en: Am I over the turnover ceiling for the micro-enterprise scheme?
+en: I got a letter from URSSAF, help me understand what they want.
+en: Prepare the figures for my auto-entrepreneur declaration.
+en: Remind me to pay URSSAF before {jour}.
+test en: The quarter's nearly over, can you help me get my micro-business filing done?
+
+tache: freelance.portfolio
+disponible: non
+prevu: long
+fr: Mets à jour mon portfolio.
+fr: Ajoute mon dernier projet à mon portfolio.
+fr: Portfolio à actualiser.
+fr: Mon book en ligne.
+fr: Tu peux ajouter la mission pour {client} dans mon portfolio ?
+fr: Peux-tu rafraîchir mon portfolio avec mes derniers travaux ?
+fr: J'aimerais refaire la page portfolio de mon site.
+fr: Mon portfolio date de deux ans, il faut le remettre au goût du jour.
+fr: J'ai un rendez-vous avec un prospect lundi, mon portfolio n'est pas à jour.
+fr: Rajoute {image} dans la galerie de mon portfolio.
+fr: Écris une description du projet {sujet} pour mon portfolio.
+fr: Retire les vieux projets de mon portfolio.
+fr: Mets en avant mes réalisations récentes dans mon book.
+fr: Je voudrais présenter mon travail pour {client} dans mes références.
+fr: Vous pourriez réorganiser mon portfolio par type de projet ?
+fr: Ajoute une étude de cas sur la refonte faite pour {client}.
+fr: Mon portfolio sur Behance a besoin d'un coup de neuf.
+fr: Change la photo de couverture de mon portfolio.
+fr: Mes dernières créations ne sont pas dans mon portfolio.
+fr: Faut que je mette mes nouveaux boulots dans mon book, tu m'aides ?
+fr: Rédige le texte de présentation de mon portfolio de freelance.
+fr: Publie mon nouveau projet sur ma page de réalisations.
+fr: Choisis les meilleurs projets à montrer dans mon portfolio.
+fr: Actualise ma vitrine de projets en ligne.
+fr: Ajoute le témoignage de {client} sur la page de mon portfolio.
+fr: Refonte de mon portfolio.
+fr: Je veux un portfolio plus pro pour décrocher des missions.
+fr: Remplace les captures d'écran du projet {sujet} dans mon portfolio.
+fr: Mets mon portfolio en anglais aussi.
+test fr: Les projets que je montre aux prospects sont vieillots, il faudrait y mettre mes travaux de cette année.
+en: Update my portfolio.
+en: Add my latest project to my portfolio.
+en: Portfolio needs refreshing.
+en: Could you add the {client} job to my portfolio?
+en: I'd like to redo the portfolio page on my website.
+en: My portfolio is two years old, it needs bringing up to date.
+en: I'm meeting a prospect on Monday and my portfolio is out of date.
+en: Write a project description for {sujet} for my portfolio.
+en: Remove the old work from my portfolio.
+en: Add a case study about the redesign I did for {client}.
+en: Put {image} in my portfolio gallery.
+en: My Behance portfolio could do with a refresh.
+en: Pick the best pieces to showcase in my portfolio.
+en: Revamp my portfolio site.
+en: Add {client}'s testimonial to my portfolio.
+en: My recent work isn't on my portfolio yet.
+en: Reorganise my portfolio by type of project.
+test en: The work in my portfolio is ancient, can you swap in this year's projects?
+
+tache: startup.business_plan
+disponible: non
+prevu: long
+fr: Fais-moi une trame de business plan.
+fr: Aide-moi à rédiger mon business plan.
+fr: Business plan.
+fr: Plan d'affaires pour ma start-up.
+fr: Tu peux me préparer le squelette d'un business plan ?
+fr: Peux-tu structurer le business plan de mon projet {sujet} ?
+fr: J'aimerais un modèle de business plan pour une start-up.
+fr: Je lance ma boîte et la banque me demande un business plan.
+fr: J'ai rendez-vous avec la BPI dans deux semaines, il me faut un business plan solide.
+fr: Écris la partie étude de marché de mon business plan.
+fr: Prévisionnel financier sur trois ans pour ma start-up.
+fr: Quelles sont les rubriques d'un bon business plan ?
+fr: Rédige le résumé exécutif de mon business plan.
+fr: Je voudrais construire le plan de financement de mon projet de création d'entreprise.
+fr: Vous pourriez relire mon business plan et me dire ce qui manque ?
+fr: Fais l'analyse de la concurrence pour mon business plan.
+fr: Il me faut un BP pour mon idée de {sujet}.
+fr: Complète le compte de résultat prévisionnel de mon BP.
+fr: Faut que je ponde un business plan pour la semaine prochaine, tu m'aides ?
+fr: Modèle économique et business plan de ma jeune pousse.
+fr: Décris le business model de ma start-up dans le plan.
+fr: Mets à jour le business plan avec les nouveaux chiffres : {chiffres}
+fr: Ajoute une partie stratégie commerciale à mon business plan.
+fr: Je n'ai jamais fait de business plan, par où je commence ?
+fr: Prépare un plan d'affaires pour le concours de création d'entreprise.
+fr: Calcule le seuil de rentabilité pour mon business plan.
+fr: Business plan sur une page, version courte.
+fr: Rédige un dossier de création d'entreprise avec business plan.
+fr: Ma start-up a besoin d'un business plan pour le prêt d'honneur.
+test fr: Pour décrocher le prêt bancaire de ma future société, j'ai besoin d'un plan d'affaires complet, tu me guides ?
+en: Give me a business plan outline.
+en: Help me write my business plan.
+en: Business plan for my startup.
+en: Could you put together a business plan template?
+en: I'd like to structure the business plan for my {sujet} idea.
+en: I'm starting a company and the bank wants a business plan.
+en: Write the market analysis section of my business plan.
+en: Three-year financial projections for my startup.
+en: What goes into a good business plan?
+en: Draft the executive summary for my business plan.
+en: Can you review my business plan and tell me what's missing?
+en: Do the competitor analysis for my business plan.
+en: One-page business plan, please.
+en: Work out the break-even point for my business plan.
+en: I've never written a business plan, where do I start?
+en: Update the business plan with the new numbers: {chiffres}
+en: Add a go-to-market section to my business plan.
+test en: My new venture needs a proper business plan to show lenders, could you walk me through building one?
+
+tache: startup.pitch
+disponible: non
+prevu: long
+fr: Prépare un pitch pour les investisseurs.
+fr: Fais-moi un deck de levée de fonds.
+fr: Pitch deck.
+fr: Pitch pour investisseurs.
+fr: Tu peux m'écrire un pitch de trois minutes pour ma start-up ?
+fr: Peux-tu préparer les slides de mon pitch pour la levée ?
+fr: J'aimerais un pitch percutant pour convaincre des business angels.
+fr: Je passe devant un fonds d'investissement jeudi, aide-moi à préparer mon pitch.
+fr: J'ai un concours de start-ups demain, il me faut un pitch de deux minutes.
+fr: Rédige mon elevator pitch.
+fr: Améliore mon pitch deck avant le rendez-vous avec les VC.
+fr: Quelles slides mettre dans un deck d'investisseurs ?
+fr: Écris la slide marché de mon pitch.
+fr: Je voudrais répéter mon pitch, joue un investisseur et pose-moi des questions.
+fr: Vous pourriez revoir la structure de ma présentation aux investisseurs ?
+fr: Prépare le pitch de {sujet} pour le Demo Day.
+fr: Deck de seed pour ma start-up.
+fr: Mon pitch est trop long, raccourcis-le.
+fr: Faut que je pitche devant des business angels, tu me fais un truc qui claque ?
+fr: Ajoute une slide sur l'équipe fondatrice dans le pitch.
+fr: Fais un pitch en une phrase pour mon projet.
+fr: Résume ma start-up en un pitch de 30 secondes.
+fr: Mets à jour le deck investisseurs avec nos derniers chiffres : {chiffres}
+fr: Écris le script oral de mon pitch.
+fr: Prépare les réponses aux questions que les investisseurs vont me poser après mon pitch.
+fr: Présentation pour convaincre un fonds de nous financer.
+fr: Traduis mon pitch deck en {langue} pour des investisseurs étrangers.
+fr: Rends mon pitch plus convaincant sur la partie traction.
+fr: Il me faut un support de présentation pour ma série A.
+test fr: Des business angels veulent m'entendre la semaine prochaine, il me faut une présentation qui donne envie d'investir.
+en: Prepare a pitch for investors.
+en: Make me a fundraising deck.
+en: Investor pitch deck.
+en: Could you write a three-minute pitch for my startup?
+en: I'd like a punchy pitch to win over angel investors.
+en: I'm pitching to a VC fund on Thursday, help me get ready.
+en: Write my elevator pitch.
+en: Polish my pitch deck before the VC meeting.
+en: Which slides go in an investor deck?
+en: Play an investor and grill me on my pitch.
+en: Seed round deck for my startup.
+en: My pitch is too long, tighten it up.
+en: Add a founding team slide to the pitch.
+en: Update the investor deck with our latest numbers: {chiffres}
+en: Prep answers to the questions investors will ask after my pitch.
+en: Can you sharpen the traction part of my pitch?
+en: Get my Series A deck ready.
+test en: Some angels want to hear from me next week, I need something that makes them want to put money in.
+
+tache: startup.statuts
+disponible: non
+prevu: long
+fr: Aide-moi à rédiger les statuts de ma société.
+fr: Statuts de SAS.
+fr: Statuts de SARL.
+fr: Statuts de la société.
+fr: Tu peux me préparer un modèle de statuts pour une SAS ?
+fr: Peux-tu m'expliquer la différence entre SAS et SARL pour mes statuts ?
+fr: J'aimerais créer une SASU, il me faut des statuts.
+fr: Je monte ma boîte avec {personne}, on doit écrire les statuts.
+fr: On crée notre société le mois prochain et les statuts ne sont pas prêts.
+fr: Quelles clauses mettre dans les statuts d'une start-up ?
+fr: Rédige la clause d'agrément de nos statuts.
+fr: Ajoute une clause de sortie dans les statuts de la SAS.
+fr: Je voudrais choisir la forme juridique de ma société.
+fr: Vous pourriez relire nos statuts avant le dépôt au greffe ?
+fr: Il me faut les statuts pour l'immatriculation de l'entreprise.
+fr: Fixe le capital social et la répartition des actions dans les statuts.
+fr: Faut qu'on ponde les statuts de la boîte, tu nous aides ?
+fr: Modifie les statuts pour changer le siège social à {ville}.
+fr: Statuts d'EURL, c'est quoi la différence avec la SARL ?
+fr: Prépare les statuts avec deux associés à parts égales.
+fr: Rédige l'objet social de la société pour les statuts.
+fr: Explique-moi ce qu'on met dans les statuts sur la gouvernance.
+fr: Mets à jour les statuts après l'entrée d'un nouvel associé.
+fr: Je veux transformer ma SARL en SAS, quels statuts ?
+fr: Forme juridique et statuts pour ma future entreprise.
+fr: Ajoute un président et un directeur général dans les statuts.
+fr: Rédiger les statuts constitutifs de notre société par actions simplifiée.
+fr: Aide pour les statuts, on hésite entre SAS et SARL.
+fr: Prépare le pacte d'associés en plus des statuts.
+test fr: Avec mon associé on immatricule l'entreprise bientôt, il faut écrire le document fondateur de la SAS.
+en: Help me draft my company's articles of association.
+en: Articles of association for a SAS.
+en: Company bylaws for my startup.
+en: Could you prepare a template for French SAS statutes?
+en: What's the difference between a SAS and a SARL for my company?
+en: I'm setting up a company with {personne} and we need to write the articles.
+en: We're incorporating next month and the articles aren't ready.
+en: Which clauses should go in a startup's bylaws?
+en: Add a drag-along clause to the articles.
+en: I'd like help choosing the legal structure for my business.
+en: Can you check our articles before we file them?
+en: Set the share capital and the share split in the articles.
+en: Change the registered office to {ville} in the articles.
+en: Draft the corporate purpose clause for the bylaws.
+en: Update the articles now that a new partner has joined.
+en: I want to convert my SARL into a SAS, what changes in the articles?
+en: Incorporation documents for my new company.
+test en: My co-founder and I are registering the business soon, we need the founding legal document for the SAS.
+
+tache: startup.levee_fonds
+disponible: non
+prevu: long
+fr: Suivi de la levée de fonds.
+fr: Liste des investisseurs contactés.
+fr: Où en est notre levée de fonds ?
+fr: Montre-moi le pipeline investisseurs.
+fr: Tu peux noter que j'ai relancé {personne} du fonds ?
+fr: Peux-tu mettre à jour le tableau de suivi de la levée ?
+fr: J'aimerais voir quels investisseurs n'ont pas encore répondu.
+fr: Combien on a levé pour l'instant sur l'objectif de {montant} ?
+fr: J'ai vu trois business angels cette semaine, ajoute-les au suivi de la levée.
+fr: Le fonds {client} a dit non, mets-le à jour dans la liste.
+fr: Quels investisseurs je dois relancer cette semaine ?
+fr: Ajoute {personne} à la liste des investisseurs à contacter.
+fr: Je voudrais un état des lieux de notre tour de table.
+fr: Vous pourriez récapituler les engagements des investisseurs ?
+fr: Tableau de bord de la levée de seed.
+fr: Qui a reçu notre deck et qui a demandé un deuxième rendez-vous ?
+fr: Note que {personne} veut mettre {montant} dans notre tour.
+fr: Faut que je sache où on en est avec les VC, fais-moi le point.
+fr: Classe les investisseurs par étape : premier contact, rendez-vous, term sheet.
+fr: Combien il nous manque pour boucler la levée ?
+fr: On a reçu une term sheet, ajoute-la au suivi.
+fr: Prochaines étapes de la levée de fonds.
+fr: Liste des fonds qu'on n'a pas encore approchés.
+fr: Mets le statut de chaque investisseur dans le CRM de levée.
+fr: Je perds le fil de mes échanges avec les investisseurs, organise tout ça.
+fr: Suivi des tickets promis par les business angels.
+fr: Rappelle-moi de relancer les investisseurs silencieux dans {duree}.
+fr: Quelle part de la série A est déjà souscrite ?
+fr: Fais le bilan de la levée pour le conseil d'administration.
+test fr: On cherche à boucler notre tour de financement, dis-moi quels fonds sont chauds et lesquels on a perdus.
+en: Track our fundraising round.
+en: List of investors we've contacted.
+en: Where are we with the raise?
+en: Show me the investor pipeline.
+en: Could you log that I followed up with {personne} at the fund?
+en: I'd like to see which investors haven't replied yet.
+en: How much have we raised so far against the {montant} target?
+en: I met three angels this week, add them to the fundraising tracker.
+en: {client} passed, update their status in the list.
+en: Which investors should I chase this week?
+en: Note that {personne} is committing {montant} to the round.
+en: How far are we from closing the round?
+en: We've got a term sheet, add it to the tracker.
+en: Sort the investors by stage: intro, meeting, term sheet.
+en: I'm losing track of my investor conversations, sort it out.
+en: How much of the Series A is already committed?
+en: Fundraising status update for the board.
+test en: We're trying to close our funding round, tell me which VCs are warm and which ones we've lost.
+
+tache: prevention.document_unique
+disponible: non
+prevu: long
+fr: Mets à jour le document unique.
+fr: Aide-moi à rédiger le DUERP.
+fr: Document unique d'évaluation des risques.
+fr: DUERP de l'entreprise.
+fr: Tu peux préparer le document unique pour mon atelier ?
+fr: Peux-tu lister les risques professionnels pour le document unique ?
+fr: J'aimerais faire l'évaluation des risques de mes salariés.
+fr: L'inspection du travail passe le mois prochain et mon DUERP n'est pas à jour.
+fr: Je viens d'embaucher mon premier salarié, il me faut un document unique.
+fr: Évalue les risques du poste de {personne} pour le DUERP.
+fr: Quels risques mettre dans le document unique d'un bureau ?
+fr: Ajoute le risque de chute de hauteur dans le document unique.
+fr: Je voudrais mettre à jour l'évaluation des risques professionnels de l'année.
+fr: Vous pourriez m'aider à coter les risques par gravité et fréquence ?
+fr: Fais le plan d'actions de prévention du DUERP.
+fr: Risques psychosociaux à intégrer au document unique.
+fr: Faut refaire le document unique, il date de 2022.
+fr: Liste les unités de travail pour l'évaluation des risques.
+fr: Modèle de DUERP pour un restaurant.
+fr: Ajoute le travail sur écran dans le document unique.
+fr: Le document unique est obligatoire chez nous ?
+fr: Évaluation annuelle des risques au travail à faire.
+fr: Mets les mesures de prévention en face de chaque risque du DUERP.
+fr: Recense les dangers dans l'entrepôt pour le document unique.
+fr: Le nouveau local de {ville} doit être ajouté au document unique.
+fr: Prépare le DUERP avec le risque chimique et le bruit.
+fr: J'ai pas de document unique, je risque quoi ?
+fr: Intègre les remarques du CSE dans le document unique.
+fr: Inventaire des risques professionnels par poste.
+test fr: Avec l'arrivée des nouveaux employés, il faut revoir l'inventaire des dangers et la cotation de chaque poste.
+en: Update our workplace risk assessment.
+en: Help me write the DUERP.
+en: Workplace risk assessment document.
+en: Could you prepare a risk assessment for my workshop?
+en: List the occupational hazards for our risk assessment.
+en: I'd like to assess the risks my employees face at work.
+en: The labour inspector is coming next month and our risk assessment is out of date.
+en: I've just hired my first employee, so I need a risk assessment.
+en: Assess the hazards of {personne}'s job for the DUERP.
+en: Which risks go in an office risk assessment?
+en: Add the risk of falls from height to the assessment.
+en: Score each hazard by severity and likelihood.
+en: Draw up the prevention action plan for the risk assessment.
+en: Add psychosocial risks to the risk assessment document.
+en: Our risk assessment dates from 2022, it needs redoing.
+en: Is a written risk assessment mandatory for us?
+en: Add the new {ville} premises to the risk assessment.
+test en: Now that new staff have joined, we have to review our risk assessment and rate the hazards of every job again.
+
+tache: prevention.accidents
+disponible: non
+prevu: long
+fr: Ouvre le registre des accidents du travail.
+fr: Note un accident du travail dans le registre.
+fr: Registre des accidents bénins.
+fr: Accident du travail à déclarer.
+fr: Tu peux enregistrer l'accident de {personne} survenu ce matin ?
+fr: Peux-tu ajouter une ligne au registre des accidents du travail ?
+fr: J'aimerais consulter les accidents du travail de l'année.
+fr: {personne} s'est coupé à l'atelier, il faut le noter au registre.
+fr: Un salarié a glissé dans l'escalier hier, qu'est-ce que je dois faire ?
+fr: Combien d'accidents du travail on a eus cette année ?
+fr: Prépare la déclaration d'accident du travail pour la CPAM.
+fr: Remplis le registre avec la blessure de {personne} : {texte}
+fr: Je voudrais la liste des arrêts de travail suite à un accident.
+fr: Vous pourriez me rappeler le délai pour déclarer un accident du travail ?
+fr: Accident de trajet de {personne}, il faut le déclarer.
+fr: Faut noter le petit accident de ce matin dans le cahier.
+fr: Statistiques des accidents du travail par service.
+fr: Montre-moi le registre des soins et accidents bénins.
+fr: Note l'accident survenu le {jour} au dépôt.
+fr: Qui a eu un accident de travail ce trimestre ?
+fr: Analyse les causes de l'accident de {personne}.
+fr: Taux de fréquence des accidents du travail.
+fr: Ajoute le témoignage du collègue à la fiche d'accident.
+fr: Un intérimaire s'est blessé, comment on le déclare ?
+fr: Enregistre une chute sur le chantier de {ville}.
+fr: Le registre d'accidents doit être signé, prépare-le.
+fr: Combien de jours sans accident depuis le dernier ?
+fr: Fais un bilan des accidents du travail pour le CSE.
+fr: Note que {personne} s'est fait mal au dos en portant une charge.
+test fr: Un employé s'est blessé à la main sur la machine, consigne l'incident et prépare ce qu'il faut envoyer à la Sécu.
+en: Open the workplace accident register.
+en: Log a work accident in the register.
+en: Minor injuries book.
+en: Could you record {personne}'s accident from this morning?
+en: I'd like to see this year's workplace accidents.
+en: {personne} cut himself in the workshop, it needs logging.
+en: An employee slipped on the stairs yesterday, what do I need to do?
+en: How many work accidents have we had this year?
+en: Prepare the accident report for the health insurance office.
+en: What's the deadline for reporting an accident at work?
+en: Commuting accident for {personne}, it has to be reported.
+en: Accident statistics by department.
+en: Who had an accident at work this quarter?
+en: Look into the causes of {personne}'s accident.
+en: A temp worker got hurt, how do we report it?
+en: Record a fall on the {ville} building site.
+en: How many days since our last accident?
+test en: One of our staff hurt his hand on the machine, record this workplace accident and get the paperwork ready for the insurer.
+
+tache: prevention.evacuation
+disponible: non
+prevu: long
+fr: Prépare le plan d'évacuation.
+fr: Organise un exercice incendie.
+fr: Plan d'évacuation des locaux.
+fr: Exercice d'évacuation.
+fr: Tu peux planifier le prochain exercice incendie ?
+fr: Peux-tu dessiner le plan d'évacuation du bureau ?
+fr: J'aimerais organiser une simulation d'évacuation le {jour}.
+fr: On n'a pas fait d'exercice incendie depuis un an, il faudrait en caler un.
+fr: On a déménagé à {ville}, il faut refaire le plan d'évacuation.
+fr: Désigne les guides-files et serre-files pour l'évacuation.
+fr: Où est le point de rassemblement en cas d'incendie ?
+fr: Rédige les consignes d'évacuation à afficher.
+fr: Je voudrais le compte rendu du dernier exercice incendie.
+fr: Vous pourriez prévenir le personnel de l'exercice d'évacuation de jeudi ?
+fr: Combien de temps a duré l'évacuation lors de l'exercice ?
+fr: Faut faire l'exercice incendie obligatoire, tu t'en occupes ?
+fr: Vérifie que les issues de secours sont sur le plan.
+fr: Ajoute les extincteurs sur le plan d'évacuation.
+fr: Plan d'évacuation du deuxième étage.
+fr: Liste des chargés d'évacuation par étage.
+fr: Quand doit avoir lieu le prochain exercice incendie ?
+fr: Prépare la check-list de l'exercice d'évacuation.
+fr: Consignes en cas d'alarme incendie.
+fr: Mets à jour le plan d'évacuation avec les nouveaux bureaux.
+fr: Organise l'évacuation des personnes à mobilité réduite.
+fr: Simulation d'alerte incendie à prévoir ce trimestre.
+fr: Bilan de l'exercice d'évacuation de ce matin.
+fr: Combien de fois par an faut-il faire un exercice incendie ?
+fr: Rappelle à tout le monde le chemin vers la sortie de secours.
+test fr: Les pompiers recommandent un entraînement à la sortie des locaux en cas de feu, cale-nous ça pour le mois prochain.
+en: Prepare the evacuation plan.
+en: Organise a fire drill.
+en: Building evacuation plan.
+en: Could you schedule the next fire drill?
+en: I'd like to run an evacuation drill on {jour}.
+en: We haven't had a fire drill in a year, let's book one.
+en: We've moved to {ville}, the evacuation plan needs redoing.
+en: Appoint fire wardens for each floor.
+en: Where's the assembly point if there's a fire?
+en: Write the evacuation instructions to put on the wall.
+en: Can you let staff know about Thursday's fire drill?
+en: How long did the evacuation take during the drill?
+en: Mark the fire exits and extinguishers on the plan.
+en: Checklist for the evacuation drill.
+en: How often do we have to hold a fire drill?
+en: Plan how to evacuate people with reduced mobility.
+en: Write up the report on this morning's fire drill.
+test en: The fire brigade wants us to practise getting everyone out, can you set up an evacuation drill for next month?
+
+tache: prevention.formations
+disponible: non
+prevu: long
+fr: Suivi des formations sécurité.
+fr: Qui doit recycler son SST ?
+fr: Liste des habilitations électriques à renouveler.
+fr: CACES de l'équipe.
+fr: Tu peux me dire quels CACES arrivent à expiration ?
+fr: Peux-tu inscrire {personne} à la formation sauveteur secouriste du travail ?
+fr: J'aimerais un tableau des formations sécurité de chaque salarié.
+fr: L'habilitation électrique de {personne} expire le mois prochain, il faut la renouveler.
+fr: On a embauché deux caristes, ils n'ont pas encore leur CACES.
+fr: Combien de sauveteurs secouristes on a dans l'entreprise ?
+fr: Planifie le recyclage SST de l'équipe.
+fr: Quelles formations sécurité sont obligatoires pour mes salariés ?
+fr: Je voudrais savoir qui est formé à la manipulation des extincteurs.
+fr: Vous pourriez m'alerter avant l'échéance des habilitations ?
+fr: Formations sécurité à prévoir cette année.
+fr: Faut que je vérifie les CACES de tout le monde avant l'audit.
+fr: Note que {personne} a obtenu son CACES R489.
+fr: Ajoute la formation gestes et postures au planning.
+fr: Il nous manque des secouristes au deuxième étage.
+fr: Liste des salariés sans formation incendie.
+fr: Renouvellement des habilitations électriques B1V.
+fr: Mets à jour le registre des formations sécurité.
+fr: Trouve un organisme pour la formation SST.
+fr: Rappelle-moi de renouveler les CACES en {date}.
+fr: Équipiers de première intervention à former.
+fr: Quels certificats de sécurité expirent ce trimestre ?
+fr: Mets la date de recyclage SST de {personne}.
+fr: Je n'ai plus de trace des formations sécurité de l'équipe de nuit.
+fr: Combien coûte la formation habilitation électrique pour {quantite} personnes ?
+test fr: Avant le contrôle, vérifie que les conducteurs de chariot et les secouristes ont des attestations encore valides.
+en: Safety training tracker.
+en: Who needs a first aid refresher?
+en: Electrical authorisations due for renewal.
+en: Could you tell me which forklift licences are about to expire?
+en: I'd like a table of every employee's safety training.
+en: {personne}'s electrical clearance expires next month, it needs renewing.
+en: We hired two forklift drivers who aren't certified yet.
+en: How many trained first aiders do we have?
+en: Book the first aid at work refresher for the team.
+en: Which safety training is mandatory for my staff?
+en: Warn me before any safety certification lapses.
+en: Note that {personne} passed his forklift certification.
+en: Add manual handling training to the schedule.
+en: List staff with no fire safety training.
+en: Update the safety training register.
+en: Which safety certificates expire this quarter?
+en: Find a provider for first aid training.
+test en: Before the inspection, check that our forklift operators and first aiders still hold valid certificates.

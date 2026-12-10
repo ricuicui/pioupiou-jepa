@@ -1,0 +1,843 @@
+# © 2026 Tony dev web. Licence PolyForm Noncommercial 1.0.0 (voir LICENSE).
+# Famille « organiser » : Agenda, rappels, minuteur, heure et date.
+# Format : voir taches/LISEZMOI.txt. « test » = phrase réservée au test (jamais vue à l'entraînement).
+
+groupe: Organiser
+
+tache: agenda.rdv
+fr: Ajoute un rendez-vous avec {personne} {jour} à {heure}.
+fr: Mets dans l'agenda : {personne}, {jour}, {heure}.
+fr: Cale un rdv avec {personne} {jour} à {heure}.
+fr: Rdv avec {personne} {jour} à {heure}, mets-le dans l'agenda.
+fr: Programme un rendez-vous avec {personne} {jour} à {heure}.
+fr: Bloque {jour} à {heure} pour un rdv avec {personne}.
+fr: Inscris un rendez-vous avec {personne} {jour} à {heure}.
+fr: Planifie un rdv {jour} à {heure} avec {personne}.
+fr: Note un rendez-vous avec {personne} {jour} à {heure}.
+fr: Note dans l'agenda un rdv avec {personne} {jour} à {heure}.
+fr: Fixe un rendez-vous avec {personne} pour {jour} {heure}.
+fr: Je dois voir {personne} {jour} vers {heure}, inscris-le.
+fr: Organise une réunion avec {personne} {jour} {heure}.
+fr: Une réunion avec {personne} {jour} à {heure}, ajoute-la à l'agenda.
+fr: Réserve {jour} {heure} pour voir {personne}.
+fr: J'ai rendez-vous chez {personne} {jour} à {heure}.
+fr: Rendez-vous chez {personne} {jour} {heure}, mets-le au calendrier.
+fr: Prévois un rdv chez {personne} pour {jour} à {heure}.
+fr: Prendre rendez-vous avec {personne} pour {jour}, {heure}.
+fr: Calendrier : réunion {personne} {jour} {heure}.
+fr: J'ai un rdv chez {personne} demain à {heure}, enregistre-le.
+fr: Demain {heure}, rendez-vous avec {personne} : garde-le dans l'agenda.
+fr: Rendez-vous chez le médecin {jour} à {heure}, enregistre-le.
+fr: Prends un rendez-vous chez {personne} pour {jour}.
+fr: Ajoute à mon agenda : rendez-vous chez {personne} demain.
+test fr: Note un rdv {jour} à {heure} avec {personne}.
+en: Add a meeting with {personne} on {jour} at {heure}.
+en: Book a meeting with {personne} on {jour} at {heure}.
+en: Schedule an appointment with {personne}, {jour}, {heure}.
+en: Set up a meeting with {personne} on {jour} at {heure}.
+en: Plan an appointment with {personne} on {jour} at {heure}.
+en: Add {personne} to my calendar on {jour} at {heure}.
+en: Put a meeting with {personne} in my diary for {jour} at {heure}.
+en: Arrange a meeting with {personne} for {jour} at {heure}.
+en: I'm seeing {personne} {jour} at {heure}, put it in the calendar.
+en: Get a meeting in with {personne} on {jour} around {heure}.
+en: Calendar: {personne}, {jour}, {heure}.
+en: Block {jour} at {heure} for a call with {personne}.
+en: I have an appointment at {personne} on {jour} at {heure}.
+en: Set up a call with {personne} tomorrow at {heure}.
+en: Arrange an appointment with {personne} next week.
+en: Organise a call with {personne} on {jour} at {heure}.
+en: I've got a meeting with {personne} tomorrow, add it to my calendar.
+en: Fix a meeting with {personne} for {jour}.
+test en: Put {personne} in my calendar for {jour} at {heure}.
+
+tache: rappel.creer
+fr: Rappelle-moi de {tache} {jour}.
+fr: Crée un rappel : {tache}, {jour} à {heure}.
+fr: Fais-moi penser à {tache} {jour}.
+fr: N'oublie pas de me rappeler de {tache} {jour}.
+fr: Mets un rappel pour {tache} {jour} à {heure}.
+fr: Rappel : {tache}, {jour}.
+fr: Programme un rappel {jour} à {heure} : {tache}.
+fr: Ajoute un rappel pour {tache} {jour}.
+fr: Fais-moi penser à téléphoner à {personne} {jour}.
+fr: Mets-moi un rappel pour contacter {personne} {jour}.
+fr: Il faut que je rappelle {personne} {jour}, préviens-moi.
+fr: Rappel {jour} {heure} : joindre {personne}.
+fr: Préviens-moi {jour} d'écrire à {personne}.
+fr: Pense à me rappeler de {tache} {jour} à {heure}.
+fr: Je ne dois pas oublier de {tache} {jour}, fais-moi un rappel.
+fr: Rappelle-moi de {tache} demain.
+fr: Demain, rappelle-moi de {tache}.
+fr: Rappelle-moi ce soir de {tache}.
+fr: Rappelle-moi d'envoyer le devis à {personne} {jour}, merci.
+fr: Bonjour, crée un rappel pour transmettre le contrat à {personne} {jour}.
+fr: Mets un rappel {jour} : envoyer la facture à {personne}. Merci beaucoup !
+fr: Peux-tu me rappeler d'expédier le rapport à {personne} {jour} ? Merci d'avance.
+fr: Rappel {jour} à {heure} : faire parvenir le bon de commande à {personne}.
+test fr: Pense à me dire de {tache} {jour}.
+en: Remind me to {tache} on {jour}.
+en: Create a reminder to {tache} on {jour} at {heure}.
+en: Add a reminder: {tache}, {jour} at {heure}.
+en: Remind me {jour} to {tache}.
+en: Don't let me forget to {tache} on {jour}.
+en: Remind me {jour} to phone {personne}.
+en: Set a reminder to get back to {personne} on {jour}.
+en: Ping me on {jour} at {heure} to {tache}.
+en: Make sure I remember to contact {personne} on {jour}.
+en: Reminder for {jour}: text {personne}.
+en: Remind me tomorrow to {tache}.
+en: Remind me tonight to {tache}.
+en: Remind me to send the quote to {personne} on {jour}, thank you.
+en: Hello, could you set a reminder to mail the contract to {personne} on {jour}?
+en: Please add a reminder for {jour}: email the report to {personne}. Thanks!
+en: Reminder on {jour} at {heure}: forward the purchase order to {personne}. Cheers.
+en: Can you remind me to post the documents to {personne} on {jour}? Many thanks.
+test en: Set a reminder to {tache} on {jour} at {heure}.
+
+tache: agenda.programme
+fr: Qu'est-ce que j'ai aujourd'hui ?
+fr: Donne-moi le programme du jour.
+fr: Qu'est-ce que j'ai de prévu aujourd'hui ?
+fr: Mon programme du jour ?
+fr: Récap de ma journée.
+fr: J'ai quoi au planning ?
+fr: Montre-moi mes rendez-vous du jour.
+test fr: C'est quoi mon planning de la journée ?
+en: What's on my schedule today?
+en: What do I have today?
+en: Show me my appointments for today.
+test en: Give me today's agenda.
+
+tache: minuteur
+fr: Lance un minuteur de {duree}.
+fr: Mets un minuteur sur {duree}.
+fr: Minuteur de {duree}.
+fr: Compte {duree} pour moi.
+fr: Démarre un compte à rebours de {duree}.
+fr: Sonne dans {duree}.
+fr: Chrono {duree} stp.
+fr: Sonne quand {duree} seront passées.
+fr: Compte à rebours de {duree}.
+fr: Avertis-moi dans {duree}.
+fr: Mets une alarme dans {duree}.
+fr: Préviens-moi quand {duree} seront écoulées.
+fr: Préviens-moi au bout de {duree}.
+fr: Dans {duree}, préviens-moi.
+test fr: Préviens-moi dans {duree}.
+en: Start a {duree} timer.
+en: Countdown {duree}.
+en: Start a {duree} countdown.
+en: Alarm in a {duree} time.
+en: Alert me in {duree}.
+en: Ring in {duree}.
+en: Remind me when {duree} are up.
+en: Set a {duree} timer please.
+en: Timer for {duree}.
+test en: Set a timer for {duree}.
+
+tache: heure
+fr: Quelle heure est-il ?
+fr: Il est quelle heure ?
+fr: Donne l'heure.
+fr: Donne-moi l'heure.
+fr: Quelle heure il est ?
+fr: Il est quelle heure là ?
+fr: L'heure stp.
+fr: Dis-moi l'heure.
+test fr: Tu as l'heure ?
+en: What time is it?
+en: Tell me the time.
+en: What time is it now?
+test en: What's the time?
+
+tache: date
+fr: On est quel jour ?
+fr: Quelle est la date d'aujourd'hui ?
+fr: Donne la date.
+fr: Donne-moi la date du jour.
+fr: Quel jour on est ?
+fr: On est le combien ?
+fr: Dis-moi la date.
+fr: C'est quel jour aujourd'hui ?
+fr: Donne-moi la date.
+fr: Quelle date sommes-nous ?
+fr: Nous sommes quel jour ?
+fr: La date du jour stp.
+fr: Quel jour sommes-nous ?
+fr: On est quel jour de la semaine ?
+fr: Combien de jours entre aujourd'hui et le {date} ?
+fr: Combien de jours jusqu'au {date} ?
+fr: Il reste combien de jours avant le {date} ?
+fr: Ça fait combien de jours d'ici le {date} ?
+fr: Dans combien de jours on sera le {date} ?
+fr: Compte les jours jusqu'au {date}.
+fr: Quel jour de la semaine tombe le {jour} ?
+fr: Quel jour de la semaine sera le {jour} ?
+fr: C'était quel jour de la semaine, le {jour} ?
+fr: Le {jour}, c'est quel jour de la semaine ?
+fr: Quel jour de la semaine était le {date_annee} ?
+fr: Le {date_annee} tombe quel jour de la semaine ?
+fr: Le {date_annee}, c'était un lundi ou un mardi ?
+fr: Dis-moi quel jour de la semaine sera le {date_annee}.
+fr: Quel jour de la semaine correspond au {date_annee} ?
+fr: Je suis né le {date_annee}, c'était quel jour de la semaine ?
+fr: En quel jour de la semaine tombe le {date_annee} ?
+test fr: C'est le combien aujourd'hui ?
+en: What's the date today?
+en: Tell me the date.
+en: What is today's date?
+en: Which day is it today?
+en: Give me today's date.
+en: What day are we today?
+en: What day of the week is it?
+en: How many days between today and {date}?
+en: How many days until {date}?
+en: How many days are left before {date}?
+en: Count the days until {date}.
+en: What day of the week is {jour}?
+en: Which weekday will {jour} be?
+en: What day of the week was {jour}?
+en: What day of the week is {date_annee}?
+en: What day of the week was {date_annee}?
+en: Which day of the week does {date_annee} fall on?
+en: On what weekday is {date_annee}?
+en: Tell me the day of the week for {date_annee}.
+en: I was born on {date_annee}. What day of the week was that?
+en: Was {date_annee} a Monday or a Tuesday?
+test en: What day is it?
+
+tache: rappel.liste
+fr: Montre mes rappels.
+fr: Quels sont mes rappels ?
+fr: Liste mes rappels.
+fr: Affiche les rappels en cours.
+fr: J'ai quels rappels ?
+fr: Donne-moi la liste de mes rappels.
+fr: Qu'est-ce que je t'ai demandé de me rappeler ?
+fr: Mes rappels stp.
+fr: Affiche tous mes rappels.
+fr: Fais le point sur mes rappels.
+fr: Tu peux afficher mes rappels ?
+fr: Peux-tu lister mes rappels ?
+test fr: Tu peux me montrer les rappels que j'ai ?
+en: Show my reminders.
+en: What are my reminders?
+en: List my reminders.
+en: Display the current reminders.
+en: What did I ask you to remind me about?
+en: Give me my reminder list.
+en: Show all my reminders.
+en: Can you list my reminders?
+en: Could you display my reminders?
+test en: Can you show me the reminders I have?
+
+tache: agenda.annuler
+fr: Annule le rendez-vous avec {personne} {jour}.
+fr: Supprime le rdv avec {personne}.
+fr: Annule mon rendez-vous de {jour} à {heure}.
+fr: Enlève le rendez-vous avec {personne} de l'agenda.
+fr: Le rdv avec {personne} {jour} n'a plus lieu, retire-le.
+fr: Annule le rdv de {heure} {jour}.
+fr: Déprogramme le rendez-vous avec {personne}.
+fr: Raye le rendez-vous avec {personne} {jour}.
+fr: Efface de l'agenda le rdv avec {personne}.
+fr: Annule la réunion avec {personne} {jour}.
+fr: Tu peux supprimer le rdv avec {personne} {jour} ?
+fr: Peux-tu annuler la réunion avec {personne} ?
+test fr: Tu peux annuler mon rendez-vous avec {personne} ?
+en: Cancel the meeting with {personne} on {jour}.
+en: Delete my appointment with {personne}.
+en: Cancel my appointment on {jour} at {heure}.
+en: Remove the meeting with {personne} from my calendar.
+en: The meeting with {personne} is off, take it out.
+en: Call off my meeting with {personne} on {jour}.
+en: Clear the {heure} appointment on {jour}.
+en: Can you cancel the meeting with {personne} on {jour}?
+en: Could you delete my appointment with {personne}?
+en: Delete the meeting with {personne} on {jour}.
+test en: Could you cancel my appointment with {personne}?
+
+tache: agenda.deplacer
+fr: Décale le rendez-vous avec {personne} à {jour} {heure}.
+fr: Déplace mon rdv avec {personne} à {jour}.
+fr: Repousse le rendez-vous avec {personne} à {jour} à {heure}.
+fr: Avance le rdv avec {personne} à {heure}.
+fr: Change l'heure du rendez-vous avec {personne} : {heure}.
+fr: Reporte la réunion avec {personne} à {jour}.
+fr: Mets le rendez-vous avec {personne} plutôt {jour} à {heure}.
+fr: Décale mon rdv de {jour} à {heure}.
+fr: Bouge le rendez-vous avec {personne} à {jour}.
+fr: Reprogramme le rdv avec {personne} {jour} à {heure}.
+fr: Tu peux décaler le rdv avec {personne} à {heure} ?
+fr: Peux-tu repousser la réunion avec {personne} à {jour} ?
+fr: Déplace le rendez-vous avec {personne} à {jour}.
+fr: Tu peux bouger mon rdv avec {personne} à {jour} ?
+test fr: Tu peux déplacer mon rendez-vous avec {personne} à {jour} ?
+en: Move the meeting with {personne} to {jour} at {heure}.
+en: Reschedule my appointment with {personne} to {jour}.
+en: Push the meeting with {personne} back to {jour} at {heure}.
+en: Bring the meeting with {personne} forward to {heure}.
+en: Postpone the meeting with {personne} to {jour}.
+en: Change the time of my meeting with {personne} to {heure}.
+en: Shift my appointment with {personne} to {jour}.
+en: Can you reschedule the meeting with {personne} to {jour}?
+en: Could you push my appointment with {personne} back to {heure}?
+en: Move my appointment with {personne} to {jour}.
+en: Can you move the meeting with {personne} to {jour}?
+en: Move my meeting with {personne} to {jour} at {heure}.
+test en: Could you move my appointment with {personne} to {jour}?
+
+tache: minuteur.arreter
+fr: Arrête le minuteur.
+fr: Coupe le minuteur.
+fr: Stoppe le compte à rebours.
+fr: Annule le minuteur.
+fr: Arrête le chrono.
+fr: Supprime le minuteur en cours.
+fr: Plus besoin du minuteur, arrête-le.
+fr: Éteins l'alarme.
+fr: Stoppe le minuteur.
+fr: Annule le compte à rebours.
+fr: Tu peux couper le minuteur ?
+fr: Peux-tu stopper le compte à rebours ?
+test fr: Tu peux arrêter le minuteur ?
+en: Stop the timer.
+en: Cancel the timer.
+en: Stop the countdown.
+en: Turn off the timer.
+en: Kill the timer.
+en: Switch off the alarm.
+en: I don't need the timer anymore, stop it.
+en: Can you stop the timer?
+en: Could you turn off the timer?
+test en: Could you cancel the countdown?
+
+tache: alarme.reveil
+fr: Réveille-moi à {heure}.
+fr: Mets un réveil à {heure}.
+fr: Programme une alarme à {heure}.
+fr: Règle le réveil sur {heure}.
+fr: Réveil à {heure} stp.
+fr: Mets une sonnerie à {heure}.
+fr: Fais sonner le réveil à {heure} {jour}.
+fr: Je dois me lever à {heure}, mets le réveil.
+fr: Alarme à {heure}.
+fr: Réveille-moi {jour} à {heure}.
+fr: Tu peux mettre un réveil à {heure} ?
+fr: Peux-tu programmer une alarme à {heure} ?
+test fr: Tu peux me réveiller à {heure} ?
+en: Wake me up at {heure}.
+en: Set an alarm for {heure}.
+en: Alarm at {heure} please.
+en: Set the alarm clock to {heure}.
+en: I need to get up at {heure}, set an alarm.
+en: Wake me {jour} at {heure}.
+en: Set a wake-up alarm for {heure}.
+en: Can you set an alarm for {heure}?
+en: Could you set the alarm clock to {heure}?
+test en: Could you wake me up at {heure}?
+
+tache: tache.ajouter
+fr: Ajoute « {tache} » à ma liste de tâches.
+fr: Mets {tache} dans ma liste de choses à faire.
+fr: Nouvelle tâche : {tache}.
+fr: Ajoute une tâche : {tache}.
+fr: Note dans mes tâches : {tache}.
+fr: À faire : {tache}.
+fr: Inscris {tache} sur ma liste.
+fr: Ajoute {tache} à ma todo.
+fr: Mets {tache} dans mes tâches.
+fr: Rajoute {tache} à la liste des choses à faire.
+fr: Tu peux mettre {tache} dans ma liste de tâches ?
+fr: Peux-tu noter {tache} dans mes choses à faire ?
+test fr: Tu peux ajouter {tache} à mes tâches ?
+en: Add {tache} to my to-do list.
+en: New task: {tache}.
+en: Put {tache} on my task list.
+en: To do: {tache}.
+en: Add a task: {tache}.
+en: Write {tache} on my list.
+en: Add {tache} to my tasks.
+en: Can you put {tache} on my task list?
+en: Could you add a task: {tache}?
+test en: Could you add {tache} to my to-do list?
+
+tache: taches.liste
+fr: Qu'est-ce qu'il me reste à faire ?
+fr: Montre ma liste de tâches.
+fr: Affiche mes tâches.
+fr: Quelles sont mes tâches en cours ?
+fr: Ma liste de choses à faire stp.
+fr: Liste mes tâches.
+fr: Qu'est-ce que j'ai à faire ?
+fr: Affiche ma todo.
+fr: Montre les tâches pas encore faites.
+fr: Fais le point sur ma liste de tâches.
+fr: Tu peux afficher ma liste de tâches ?
+fr: Peux-tu lister ce que j'ai à faire ?
+fr: Montre-moi mes choses à faire.
+fr: Affiche ce qui reste sur ma liste.
+test fr: Tu peux me montrer ce qu'il me reste à faire ?
+en: What's left on my to-do list?
+en: Show my task list.
+en: List my tasks.
+en: What are my open tasks?
+en: What do I still have to do?
+en: Display my to-do list.
+en: Show the tasks I haven't done yet.
+en: Can you list my tasks?
+en: Could you display my to-do list?
+en: Show me my to-do items.
+en: Show me what's left on my list.
+en: List what's on my plate.
+test en: Can you show me what I still need to do?
+
+tache: agenda.semaine
+disponible: non
+prevu: court
+fr: Qu'est-ce que j'ai cette semaine ?
+fr: Donne-moi mon programme de la semaine.
+fr: Mon planning de la semaine.
+fr: Agenda de la semaine.
+fr: Qu'est-ce qui m'attend cette semaine ?
+fr: Montre-moi mes rendez-vous des sept prochains jours.
+fr: Tu peux me résumer ma semaine ?
+fr: Peux-tu afficher l'agenda de toute la semaine ?
+fr: J'aimerais voir ce que j'ai de prévu d'ici dimanche.
+fr: Je veux le récap de ma semaine, jour par jour.
+fr: Ma semaine, ça donne quoi ?
+fr: C'est chargé, cette semaine ?
+fr: Liste mes rendez-vous de lundi à vendredi.
+fr: Vue de la semaine, s'il te plaît.
+fr: Quels sont mes engagements pour les 7 prochains jours ?
+fr: Fais-moi un point sur ma semaine à venir.
+fr: J'ai quoi de prévu la semaine prochaine ?
+fr: Programme hebdo.
+fr: Est-ce que j'ai des rendez-vous cette semaine avec {personne} ?
+fr: Avant de partir en vacances, montre-moi tout ce que j'ai sur la semaine.
+fr: Dis-moi ce qui m'attend d'ici dimanche.
+fr: Lundi approche, est-ce que ma semaine est remplie ?
+fr: Je dois caser un déplacement, montre-moi ce que j'ai jusqu'à vendredi.
+fr: Il me reste des journées libres cette semaine ?
+fr: Comment se présente ma semaine côté agenda ?
+fr: Déroule-moi les prochains jours, un par un.
+fr: Avant la reprise de lundi, à quoi ressemble la semaine qui arrive ?
+fr: Je suis débordé ? Regarde mes journées jusqu'à la fin de la semaine.
+fr: Mon emploi du temps hebdomadaire, s'il te plaît.
+fr: Tout ce que j'ai entre lundi et dimanche.
+fr: Quelles journées sont les plus chargées dans les jours à venir ?
+test fr: Qu'est-ce que j'ai au planning sur les sept jours qui viennent ?
+en: What's on my calendar this week?
+en: Show me my schedule for the week.
+en: My week at a glance.
+en: Weekly agenda.
+en: What do I have coming up over the next seven days?
+en: Can you give me a rundown of my week?
+en: Could you list my appointments from Monday to Friday?
+en: I need to see everything I've got this week.
+en: How busy am I this week?
+en: What's planned for next week?
+en: Do I have anything with {personne} this week?
+en: Walk me through the week ahead, day by day.
+en: Tell me what's on between now and Sunday.
+en: I'd like to see the next seven days on my calendar.
+en: How's my week shaping up?
+en: I've got to fit in a trip, what's my diary like until Friday?
+en: Any free days left this week?
+en: Please run through my schedule for the coming days.
+en: Which days are the busiest this week?
+test en: What does my week look like?
+
+tache: tache.terminer
+disponible: non
+prevu: court
+fr: {tache}, c'est fait.
+fr: Marque {tache} comme faite.
+fr: Coche {tache}.
+fr: C'est bon, j'ai fini de {tache}.
+fr: Tâche terminée : {tache}.
+fr: Tu peux cocher {tache} dans ma liste ?
+fr: Peux-tu marquer cette tâche comme terminée ?
+fr: J'ai terminé {tache}, raye-la.
+fr: Raye {tache} de mes choses à faire.
+fr: Fait !
+fr: Je veux marquer {tache} comme accomplie.
+fr: Considère {tache} comme réglée.
+fr: Valide la tâche « {tache} ».
+fr: Ça y est, {tache}, c'est réglé.
+fr: Passe {tache} en terminé.
+fr: Tâche accomplie.
+fr: J'aimerais cocher la première tâche de la liste, elle est faite.
+fr: Bon, {tache} c'est plié, tu peux la cocher.
+fr: Mets {tache} dans les tâches faites.
+fr: Indique que j'ai fini {tache}.
+fr: Dis-moi que c'est noté : j'ai bouclé {tache}.
+fr: J'ai réglé {tache} ce matin, tu peux l'enlever des choses à faire.
+fr: {tache} ? C'est derrière moi.
+fr: Bonne nouvelle, {tache} est terminé.
+fr: Je viens d'achever {tache}.
+fr: Clôture la tâche {tache}.
+fr: Plus besoin de penser à {tache}, c'est fait.
+fr: Ça, c'est réglé, coche-le.
+fr: J'ai envoyé le dossier, donc {tache} est bouclé.
+fr: Mission accomplie pour {tache}.
+fr: Tu peux considérer la tâche comme close.
+fr: Marque-la comme faite, s'il te plaît.
+test fr: J'ai réglé {tache}, coche-la s'il te plaît.
+en: {tache} is done.
+en: Mark {tache} as done.
+en: Tick off {tache}.
+en: I've finished {tache}.
+en: Can you check off {tache} on my to-do list?
+en: Could you mark that task as complete?
+en: Cross {tache} off my list.
+en: Done with {tache}.
+en: Task complete.
+en: I need to mark {tache} as finished.
+en: That one's done, tick it off.
+en: Set {tache} to completed.
+en: Tell me it's logged: {tache} is finished.
+en: I sorted out {tache} this morning, you can take it off my list.
+en: Just wrapped up {tache}.
+en: Close the task {tache}.
+en: Please mark it as done.
+en: Good news, {tache} is out of the way.
+en: {tache}? Nailed it, check it off.
+test en: I've sorted out {tache}, you can cross it off.
+
+tache: chronometre
+disponible: non
+prevu: court
+fr: Lance le chronomètre.
+fr: Démarre un chrono.
+fr: Arrête le chronomètre, j'ai fini mon tour.
+fr: Stoppe le chronomètre.
+fr: Chrono !
+fr: Tu peux chronométrer combien de temps je mets ?
+fr: Peux-tu lancer un chronomètre maintenant ?
+fr: Je veux mesurer le temps que je passe sur ce dossier.
+fr: J'aimerais savoir combien de temps dure ma réunion, chronomètre-la.
+fr: Combien de temps s'est écoulé depuis que j'ai lancé le chrono ?
+fr: Mets le chrono en pause.
+fr: Relance le chronomètre.
+fr: Remets le chrono à zéro.
+fr: Chronomètre-moi.
+fr: Compte le temps à partir de maintenant.
+fr: Top départ, chronomètre !
+fr: Enregistre un tour sur le chrono.
+fr: Où en est le chrono ?
+fr: Déclenche le chronomètre, je commence à courir.
+fr: Ça fait combien de temps au chrono ?
+fr: Je pars courir, compte combien de temps je fais.
+fr: Dis-moi combien de temps j'ai mis depuis le départ.
+fr: J'aimerais savoir en combien de temps je fais ce trajet.
+fr: Mesure la durée de mon exposé pendant que je répète.
+fr: Ma présentation est vendredi, chronomètre ma répétition.
+fr: Tour suivant, note le temps intermédiaire.
+fr: Temps écoulé ?
+fr: Prends mon temps sur ce tour.
+fr: Je commence l'exercice, chrono en route.
+fr: Enclenche le chronomètre.
+fr: Fige le chrono.
+test fr: Démarre le chronomètre, je veux voir combien de temps je mets à faire ça.
+en: Start the stopwatch.
+en: Stop the stopwatch.
+en: Start timing me.
+en: Can you time how long this takes?
+en: Could you start a stopwatch now?
+en: Pause the stopwatch.
+en: Reset the stopwatch.
+en: Stopwatch, please.
+en: How much time has passed on the stopwatch?
+en: I need to track how long I spend on this.
+en: Record a lap.
+en: Start counting the time from now.
+en: I'm going for a run, time me.
+en: Tell me how long it's been since I started.
+en: My talk is on Friday, time my rehearsal.
+en: How long have I been going?
+en: Split time, please.
+en: Kick off the stopwatch.
+en: Freeze the stopwatch.
+test en: Begin timing, I'm starting my run.
+
+tache: anniversaires
+disponible: non
+prevu: court
+fr: Quels sont les prochains anniversaires ?
+fr: C'est quand l'anniversaire de {personne} ?
+fr: Rappelle-moi l'anniversaire de {personne}.
+fr: Anniversaires à venir.
+fr: Qui fête son anniversaire ce mois-ci ?
+fr: Tu peux me dire quand est l'anniversaire de {personne} ?
+fr: Peux-tu me prévenir avant l'anniversaire de {personne} ?
+fr: Je veux la liste des anniversaires des prochaines semaines.
+fr: J'aimerais ne plus oublier l'anniversaire de {personne}.
+fr: Il y a un anniversaire bientôt ?
+fr: Des anniversaires cette semaine ?
+fr: Ajoute l'anniversaire de {personne} le {date}.
+fr: Note que {personne} est né le {date}.
+fr: Préviens-moi la veille des anniversaires.
+fr: Anniversaire de {personne} ?
+fr: Montre-moi le calendrier des anniversaires.
+fr: Quel âge va avoir {personne} à son anniversaire ?
+fr: J'oublie toujours les anniversaires, dis-moi lesquels arrivent.
+fr: Qui a son anniversaire aujourd'hui ?
+fr: Liste des anniversaires de la famille.
+fr: Dis-moi quel anniversaire je ne dois pas rater ce mois-ci.
+fr: J'ai peur d'oublier l'anniversaire de ma sœur, c'est quand déjà ?
+fr: Ma mère a quel âge cette année, et c'est quand son anniversaire ?
+fr: Qui souffle ses bougies la semaine prochaine ?
+fr: {personne} est né quand ?
+fr: Enregistre la date de naissance de {personne} : le {date}.
+fr: Je n'ai oublié l'anniversaire de personne, j'espère ?
+fr: Des bougies à souffler bientôt dans la famille ?
+fr: J'aimerais recevoir une alerte pour chaque anniversaire.
+fr: Prochain anniversaire ?
+fr: Ça tombe quand, l'anniversaire de {personne} ?
+test fr: Est-ce que quelqu'un a son anniversaire dans les jours qui viennent ?
+en: Any birthdays coming up?
+en: When is {personne}'s birthday?
+en: Remind me of {personne}'s birthday.
+en: Upcoming birthdays.
+en: Whose birthday is it this month?
+en: Can you tell me when {personne}'s birthday is?
+en: Could you warn me a day before {personne}'s birthday?
+en: I need a list of upcoming birthdays.
+en: Save {personne}'s birthday as {date}.
+en: Is it anyone's birthday today?
+en: Show me the birthday calendar.
+en: I keep forgetting birthdays, which ones are next?
+en: Tell me whose birthday I mustn't miss this month.
+en: Who's turning a year older next week?
+en: When was {personne} born?
+en: Did I miss anybody's birthday?
+en: I'd like a heads-up for every birthday.
+en: Next birthday?
+en: When does {personne}'s birthday fall this year?
+test en: Who has a birthday in the next few weeks?
+
+tache: courses.ajouter
+disponible: non
+prevu: court
+fr: Ajoute du lait à la liste de courses.
+fr: Mets des œufs sur la liste des courses.
+fr: Il faut acheter du pain, note-le dans les courses.
+fr: Liste de courses.
+fr: Montre-moi ma liste de courses.
+fr: Tu peux ajouter {quantite} {produit} à mes courses ?
+fr: Peux-tu mettre du café sur la liste de courses ?
+fr: Je veux ajouter de la lessive à ma liste de courses.
+fr: J'aimerais voir ce qu'il y a sur la liste des courses.
+fr: On n'a plus de beurre, rajoute-le aux courses.
+fr: Qu'est-ce qu'il me reste à acheter ?
+fr: Courses : {produit}.
+fr: Rajoute {produit} sur ma liste d'achats.
+fr: Il me faut quoi au supermarché ?
+fr: Note du papier toilette pour les courses.
+fr: Ajoute des tomates, des pâtes et du fromage à la liste.
+fr: Retire le lait de la liste de courses.
+fr: Lis-moi ma liste de courses.
+fr: Pense à mettre des piles dans les courses.
+fr: Ma liste pour le supermarché ?
+fr: Le frigo est vide, ajoute {produit} pour les commissions.
+fr: Plus de café à la maison, rajoute-le aux commissions.
+fr: Dis-moi ce que je dois prendre au supermarché.
+fr: Je passe au supermarché ce soir, qu'est-ce qu'il y a sur la liste ?
+fr: Pense au liquide vaisselle pour les courses.
+fr: J'aimerais rajouter du shampoing à la liste des commissions.
+fr: Note {quantite} {produit} sur ma liste d'achats.
+fr: On a fini le sucre.
+fr: Raye les œufs de la liste de courses, je les ai.
+fr: Il manque de la farine, inscris-la sur la liste.
+fr: Qu'est-ce qu'on doit racheter ?
+test fr: Rajoute du jus d'orange dans ma liste pour le supermarché.
+en: Add milk to the shopping list.
+en: Put eggs on my grocery list.
+en: Shopping list.
+en: Show me my shopping list.
+en: Can you add {quantite} {produit} to my groceries?
+en: Could you put coffee on the shopping list?
+en: We're out of butter, add it to the list.
+en: I need to add washing-up liquid to my shopping list.
+en: What's left to buy?
+en: Read me my grocery list.
+en: Take bread off the shopping list.
+en: Add pasta, tomatoes and cheese to the groceries.
+en: We've run out of sugar.
+en: Tell me what I need to pick up at the supermarket.
+en: I'm going to the shops tonight, what's on the list?
+en: Pop some washing powder on the shopping list.
+en: Jot down {quantite} {produit} for the groceries.
+en: I'd like to add shampoo to the grocery list.
+en: What do we need to buy?
+test en: Stick some orange juice on the grocery list.
+
+tache: agenda.creneau_commun
+disponible: non
+prevu: long
+fr: Trouve un créneau commun avec {personne}.
+fr: Quand est-ce que {personne} et moi sommes libres en même temps ?
+fr: Cherche un moment où on est tous disponibles cette semaine.
+fr: Créneau commun avec {personne} ?
+fr: Tu peux trouver une heure qui convient à toute l'équipe ?
+fr: Peux-tu croiser mon agenda avec celui de {personne} ?
+fr: Je veux caler une réunion avec {personne} et {client}, trouve un moment libre pour tous.
+fr: J'aimerais organiser un point avec trois collègues, quand sommes-nous tous dispos ?
+fr: Compare nos disponibilités, à {personne} et à moi.
+fr: Dispos communes avec {personne}.
+fr: Propose-moi trois créneaux libres pour {personne} et moi.
+fr: On est libres quand, {personne} et moi ?
+fr: Trouve une plage horaire libre pour tout le monde {jour}.
+fr: Il faut qu'on se voie avec {personne}, regarde nos deux agendas.
+fr: Cherche une demi-heure où on est tous les deux disponibles.
+fr: Quel est le premier moment libre en commun avec {personne} ?
+fr: Aide-moi à trouver une date qui arrange tout le monde pour la réunion.
+fr: Regarde quand {personne} est dispo en même temps que moi.
+fr: Trouve un horaire qui convient à {personne} et à {client}.
+fr: Organise un sondage de disponibilités pour l'équipe.
+fr: Dis-moi quand {personne} et moi pouvons nous croiser cette semaine.
+fr: J'ai besoin de voir {personne} une heure, quand ça arrangerait nos deux agendas ?
+fr: On doit absolument faire un point avec {personne}, trouve un trou dans nos plannings.
+fr: Quel jour on pourrait se caler avec {personne} ?
+fr: J'aimerais une date qui convienne aux quatre participants.
+fr: Moment libre pour tous ?
+fr: Tout le monde est pris, trouve-nous une fenêtre commune.
+fr: Recoupe les agendas de l'équipe pour la réunion de rentrée.
+fr: Où est-ce qu'on a tous un trou en même temps ?
+fr: Quelle est la meilleure plage pour réunir {personne}, {client} et moi ?
+fr: Avec {personne}, on est dispo ensemble quand ?
+test fr: Regarde nos agendas et dis-moi quand on peut se retrouver avec {personne}.
+en: Find a time that works for me and {personne}.
+en: When are {personne} and I both free?
+en: Can you find a slot when the whole team is available?
+en: Could you compare my calendar with {personne}'s?
+en: Mutual availability with {personne}.
+en: I need to set up a meeting with {personne} and {client}, find a time that suits everyone.
+en: Suggest three free slots for {personne} and me.
+en: Look for half an hour when we're both free {jour}.
+en: What's the earliest time {personne} and I are both available?
+en: Help me find a date that suits everyone for the meeting.
+en: Check our calendars and find a common gap.
+en: Find an overlap in our schedules this week.
+en: Tell me when {personne} and I can catch up this week.
+en: I need an hour with {personne}, when do our diaries line up?
+en: Find us a window when everyone's around.
+en: Which day could {personne}, {client} and I all make?
+en: I'd like a date that suits all four of us.
+en: Cross-check the team's calendars for the kickoff meeting.
+en: When do we all have a gap at the same time?
+test en: Look at both our diaries and tell me when {personne} and I can meet.
+
+tache: voyage.preparer
+disponible: non
+prevu: long
+fr: Prépare mon voyage à {ville}.
+fr: Organise-moi un séjour à {ville}.
+fr: Je pars à {ville} {jour}, aide-moi à tout préparer.
+fr: Voyage à {ville}.
+fr: Tu peux t'occuper des billets et de l'hôtel pour {ville} ?
+fr: Peux-tu planifier mon déplacement à {ville} du {date} au {date} ?
+fr: Je veux organiser un week-end à {ville} : train, hôtel et programme.
+fr: J'aimerais préparer un voyage d'affaires à {ville}.
+fr: Trouve-moi un train et un hôtel pour {ville}.
+fr: Fais-moi un planning jour par jour pour mon séjour à {ville}.
+fr: Déplacement à {ville} la semaine prochaine, prépare tout.
+fr: Organise le voyage : billets, hébergement et visites à {ville}.
+fr: On part en vacances à {ville}, aide-moi à préparer le séjour.
+fr: Prépare l'itinéraire de mon voyage à {ville}.
+fr: Quels billets et quel hôtel pour aller à {ville} ?
+fr: J'ai un salon à {ville} en mars, organise mon déplacement.
+fr: Prépare une liste de choses à emporter pour {ville}.
+fr: Planifie mon séjour.
+fr: Monte-moi un programme de voyage pour trois jours à {ville}.
+fr: Réserve-moi le transport et le logement pour {ville}.
+fr: Je dois aller à {ville} pour le boulot, occupe-toi de l'organisation.
+fr: Dis-moi comment préparer mon séjour à {ville}.
+fr: On a envie de partir quelques jours à {ville}, organise-nous ça.
+fr: Mon congrès à {ville} commence le {date}, il faut tout caler : transport, nuitées.
+fr: J'aimerais un circuit de cinq jours à {ville} avec les hôtels.
+fr: Escapade à {ville}, à préparer.
+fr: Logement et billets pour {ville} {jour}, tu gères ?
+fr: Prépare ma mission à {ville} : aller-retour et hôtel près du client.
+fr: Qu'est-ce que je dois prévoir pour partir à {ville} ?
+fr: Concocte-nous des vacances à {ville}.
+fr: Je suis invité à un mariage à {ville}, organise le déplacement.
+test fr: Je dois aller à {ville} pour le travail, tu peux organiser les billets et l'hébergement ?
+en: Plan my trip to {ville}.
+en: Organise a stay in {ville} for me.
+en: I'm going to {ville} {jour}, help me get everything ready.
+en: Trip to {ville}.
+en: Can you sort out tickets and a hotel for {ville}?
+en: Could you plan my business trip to {ville} from {date} to {date}?
+en: I need a train, a hotel and an itinerary for {ville}.
+en: Put together a day-by-day plan for my stay in {ville}.
+en: We're going on holiday to {ville}, help me prepare.
+en: Book my travel and accommodation for {ville}.
+en: Make me a packing list for {ville}.
+en: Plan a three-day trip to {ville} with sightseeing.
+en: I've got to go to {ville} for work, sort out the arrangements.
+en: Tell me how to get my trip to {ville} ready.
+en: My conference in {ville} starts on {date}, arrange travel and a hotel.
+en: I'd like a five-day tour of {ville} with hotels.
+en: Getaway to {ville}, please plan it.
+en: I'm invited to a wedding in {ville}, organize the trip.
+en: What do I need to arrange for a trip to {ville}?
+test en: I have to travel to {ville} for work, could you arrange the tickets and somewhere to stay?
+
+tache: routine.creer
+disponible: non
+prevu: long
+fr: Chaque lundi à {heure}, prépare-moi le résumé de mes mails.
+fr: Tous les matins, lis-moi la météo et mon agenda.
+fr: Crée une routine du matin.
+fr: Tous les vendredis, envoie le rapport à {personne}.
+fr: Toutes les semaines, fais-moi le point sur mes factures.
+fr: Tu peux créer une routine qui se répète chaque soir ?
+fr: Peux-tu programmer une tâche récurrente tous les jours à {heure} ?
+fr: Je veux une routine : chaque dimanche soir, prépare ma semaine.
+fr: J'aimerais que tous les soirs à {heure} tu éteignes les notifications.
+fr: Nouvelle routine.
+fr: Routine quotidienne.
+fr: Chaque premier du mois, sauvegarde mes documents.
+fr: Mets en place une action automatique tous les mardis.
+fr: Tous les jours ouvrés à {heure}, donne-moi les nouvelles.
+fr: Crée une routine du soir qui range mon bureau et me lit le programme de demain.
+fr: Répète ça chaque semaine.
+fr: Une fois par mois, fais-moi un bilan de mes dépenses.
+fr: Chaque matin en arrivant, ouvre mes mails et mon agenda.
+fr: Automatise ça tous les lundis matin.
+fr: Toutes les deux semaines, rappelle à l'équipe de remplir le tableau.
+fr: Tous les mercredis à {heure}, prépare-moi une revue de presse.
+fr: À heure fixe, chaque jour, j'aimerais que tu me donnes la météo.
+fr: Chaque soir avant de dormir, coupe les notifications et dis-moi le programme du lendemain.
+fr: Je commence le travail tous les jours à {heure} : à ce moment-là, ouvre toujours mes outils habituels.
+fr: Fais ça de façon régulière, tous les quinze jours.
+fr: J'en ai assez de te demander la même chose chaque matin, automatise-le.
+fr: Chaque année au {date}, lance la sauvegarde complète de mes documents.
+fr: Programme un enchaînement d'actions qui se déclenche tous les midis.
+fr: Dis-moi comment créer une routine qui tourne chaque semaine.
+fr: Le mardi et le jeudi à {heure}, ouvre ma messagerie et lis-moi les titres.
+fr: Une routine récurrente pour chaque fin de journée, s'il te plaît.
+fr: Tous les samedis matin à {heure}, mets la musique et donne-moi la météo du week-end.
+test fr: Tous les mercredis à {heure}, prépare-moi la liste des choses à faire de la semaine.
+en: Every Monday at {heure}, summarise my emails.
+en: Every morning, read me the weather and my calendar.
+en: Create a morning routine.
+en: Every Friday, send the report to {personne}.
+en: Can you set up a routine that runs every evening?
+en: Could you schedule a recurring task every day at {heure}?
+en: I need a weekly routine: every Sunday night, plan my week.
+en: New routine.
+en: Daily routine.
+en: On the first of every month, back up my documents.
+en: Repeat this every week.
+en: Once a month, give me a summary of my spending.
+en: At a set time each day, read me the news.
+en: I'm tired of asking for the same thing every morning, automate it.
+en: Each weekday at {heure}, open my usual apps.
+en: Please set up something that runs every other week.
+en: Tell me how to make a routine that repeats each night.
+en: On Tuesdays and Thursdays at {heure}, read out my inbox headlines.
+test en: Every Wednesday at {heure}, put together my to-do list for the week.

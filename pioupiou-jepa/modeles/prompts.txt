@@ -1,0 +1,614 @@
+# © 2026 Tony dev web. Licence PolyForm Noncommercial 1.0.0 (voir LICENSE).
+# Modèles de prompts (consignes pour une IA).
+
+=== prompt.image
+titre: Prompt pour générer une image | Image generation prompt
+fr: Écris-moi un prompt pour une image de {sujet}
+fr: Fais-moi un prompt pour générer une image de {sujet}
+fr: Rédige un prompt pour une photo de {sujet}
+fr: J'ai besoin d'un prompt pour une illustration de {sujet}
+fr: Génère un prompt Midjourney pour une image de {sujet}
+fr: Donne-moi un prompt pour dessiner {sujet}
+fr: prompt pour une image de {sujet}
+fr: Un prompt pour créer un logo pour {sujet}
+fr: Écris un prompt DALL-E pour une illustration de {sujet}
+fr: Prépare-moi un prompt Stable Diffusion pour une image de {sujet}
+fr: Tu peux m'écrire un prompt pour un dessin de {sujet}
+fr: Je veux un prompt pour générer une photo réaliste de {sujet}
+fr: Propose un prompt pour une affiche avec {sujet}
+fr: prompt Midjourney : image de {sujet}
+fr: Rédige-moi un prompt d'image représentant {sujet}
+fr: Aide-moi à écrire un prompt pour une image de {sujet}
+fr: Il me faut un prompt pour un fond d'écran de {sujet}
+fr: Crée un prompt pour une illustration en aquarelle de {sujet}
+fr: Fais un prompt pour un logo de {sujet}
+fr: Compose une consigne pour qu'une IA dessine une image montrant {sujet}
+en: Write me a prompt for an image of {sujet}
+en: Give me a Midjourney prompt for a picture of {sujet}
+en: Help me write a prompt to generate an image of {sujet}
+en: I need a prompt for an illustration of {sujet}
+en: prompt for an image of {sujet}
+en: Create a DALL-E prompt for a photo of {sujet}
+en: Make me a Stable Diffusion prompt for a drawing of {sujet}
+en: Write a prompt for a logo for {sujet}
+en: Can you write an image prompt showing {sujet}
+en: Generate a prompt for a realistic photo of {sujet}
+en: Draft a prompt for a poster featuring {sujet}
+en: Come up with instructions for an AI to paint a visual depicting {sujet}
+--- fr
+Crée une image : {sujet}.
+Style : [style, ex. aquarelle, photo réaliste, dessin animé]
+Cadrage : [cadrage, ex. gros plan, plan large]
+Lumière et ambiance : [lumière, ex. coucher de soleil, néon]
+Couleurs dominantes : [couleurs]
+Arrière-plan : [décor]
+Format : [format, ex. carré, paysage]
+À éviter : [éléments à exclure, ex. texte, flou]
+--- en
+Create an image: {sujet}.
+Style: [style, e.g. watercolour, photorealistic, cartoon]
+Framing: [framing, e.g. close-up, wide shot]
+Lighting and mood: [lighting, e.g. sunset, neon]
+Main colours: [colours]
+Background: [setting]
+Format: [format, e.g. square, landscape]
+Avoid: [elements to exclude, e.g. text, blur]
+
+=== prompt.texte
+titre: Prompt pour rédiger un article | Article writing prompt
+fr: Écris-moi un prompt pour un article sur {sujet}
+fr: Fais-moi un prompt pour rédiger un article de blog sur {sujet}
+fr: J'ai besoin d'un prompt pour une rédaction sur {sujet}
+fr: prompt pour un article sur {sujet}
+fr: Donne-moi un prompt ChatGPT pour écrire un texte sur {sujet}
+fr: Génère un prompt pour un billet de blog à propos de {sujet}
+fr: Rédige un prompt pour un article de fond sur {sujet}
+fr: Prépare un prompt pour écrire une dissertation sur {sujet}
+fr: Un prompt pour faire rédiger un texte sur {sujet}
+fr: Écris un prompt pour qu'une IA rédige un article au sujet de {sujet}
+fr: Tu peux me faire un prompt pour un article SEO sur {sujet}
+fr: Il me faut un prompt pour un texte argumentatif sur {sujet}
+fr: Propose-moi un prompt pour un article de presse sur {sujet}
+fr: Crée un prompt de rédaction sur {sujet}
+fr: Aide-moi à écrire un prompt pour un article de blog sur {sujet}
+fr: prompt ChatGPT article de blog sur {sujet}
+fr: Je voudrais un prompt pour une nouvelle sur {sujet}
+fr: Fais un prompt pour un texte de présentation sur {sujet}
+fr: Écris un prompt pour un article de magazine sur {sujet}
+fr: Trouve-moi une consigne pour qu'une IA produise un long texte traitant de {sujet}
+en: Write me a prompt for an article about {sujet}
+en: Give me a ChatGPT prompt for a blog post about {sujet}
+en: Help me write a prompt to draft an essay on {sujet}
+en: prompt for an article on {sujet}
+en: I need a prompt for a blog article about {sujet}
+en: Create a prompt for an SEO article on {sujet}
+en: Make me a prompt to write a text about {sujet}
+en: Draft a prompt for a magazine article on {sujet}
+en: Can you write a prompt for an opinion piece on {sujet}
+en: Generate a prompt for a long-form article about {sujet}
+en: Write a prompt so an AI writes a story about {sujet}
+en: Put together instructions for an AI to produce a written piece covering {sujet}
+--- fr
+Rédige un article sur ce sujet : {sujet}.
+Public : [public visé, ex. débutants, professionnels]
+Ton : [ton, ex. informatif, engageant]
+Longueur : [longueur, ex. court, détaillé]
+Structure : un titre accrocheur, une introduction, des intertitres et une conclusion.
+Mots-clés à inclure : [mots-clés]
+Format de sortie : [format, ex. Markdown, texte brut]
+--- en
+Write an article on this topic: {sujet}.
+Audience: [target audience, e.g. beginners, professionals]
+Tone: [tone, e.g. informative, engaging]
+Length: [length, e.g. short, in-depth]
+Structure: a catchy title, an introduction, subheadings and a conclusion.
+Keywords to include: [keywords]
+Output format: [format, e.g. Markdown, plain text]
+
+=== prompt.resume
+titre: Prompt pour résumer un document | Summarization prompt
+fr: Écris-moi un prompt pour résumer {sujet}
+fr: Fais-moi un prompt pour faire un résumé de {sujet}
+fr: prompt pour résumer {sujet}
+fr: J'ai besoin d'un prompt pour synthétiser {sujet}
+fr: Donne-moi un prompt ChatGPT pour résumer {sujet}
+fr: Rédige un prompt pour une synthèse de {sujet}
+fr: Génère un prompt pour résumer en quelques points {sujet}
+fr: Un prompt pour faire résumer par l'IA {sujet}
+fr: Prépare un prompt pour un résumé de {sujet}
+fr: Tu peux m'écrire un prompt pour résumer ce document : {sujet}
+fr: Il me faut un prompt pour condenser {sujet}
+fr: Propose un prompt pour résumer le livre {sujet}
+fr: Crée un prompt de résumé pour {sujet}
+fr: Aide-moi à écrire un prompt pour résumer le rapport {sujet}
+fr: Je veux un prompt de résumé des points clés de {sujet}
+fr: Écris un prompt pour résumer l'article {sujet}
+fr: prompt de synthèse pour {sujet}
+fr: Fais un prompt pour un résumé court de {sujet}
+fr: Écris un prompt pour résumer le PDF {sujet}
+fr: Trouve une consigne pour qu'une IA ramène à l'essentiel {sujet}
+en: Write me a prompt to summarize {sujet}
+en: Give me a ChatGPT prompt to summarise {sujet}
+en: Help me write a prompt to summarize {sujet}
+en: prompt to summarize {sujet}
+en: I need a prompt for a summary of {sujet}
+en: Create a prompt to condense {sujet}
+en: Make me a prompt for a short summary of {sujet}
+en: Draft a prompt to summarize the report {sujet}
+en: Can you write a prompt to summarize the book {sujet}
+en: Generate a summary prompt for {sujet}
+en: Write a prompt for a bullet-point summary of {sujet}
+en: Put together instructions so an AI boils down {sujet}
+--- fr
+Résume le document suivant : {sujet}.
+Longueur du résumé : [longueur, ex. un paragraphe, quelques puces]
+Public : [public visé]
+Points à garder : [idées principales, chiffres clés, conclusions]
+Ton : [ton, ex. neutre, professionnel]
+Format de sortie : [format, ex. liste à puces, paragraphe]
+N'ajoute rien qui ne figure pas dans le document.
+--- en
+Summarize the following document: {sujet}.
+Summary length: [length, e.g. one paragraph, a few bullet points]
+Audience: [target audience]
+Points to keep: [main ideas, key figures, conclusions]
+Tone: [tone, e.g. neutral, professional]
+Output format: [format, e.g. bullet list, paragraph]
+Do not add anything that is not in the document.
+
+=== prompt.traduction
+titre: Prompt pour traduire un texte | Translation prompt
+fr: Écris-moi un prompt pour traduire {sujet}
+fr: Fais-moi un prompt pour une traduction de {sujet}
+fr: prompt pour traduire {sujet}
+fr: J'ai besoin d'un prompt pour traduire en anglais {sujet}
+fr: Donne-moi un prompt ChatGPT pour traduire {sujet}
+fr: Rédige un prompt de traduction pour {sujet}
+fr: Génère un prompt pour traduire ce texte : {sujet}
+fr: Un prompt pour faire traduire par l'IA {sujet}
+fr: Prépare un prompt pour traduire en espagnol {sujet}
+fr: Tu peux m'écrire un prompt pour une traduction fidèle de {sujet}
+fr: Il me faut un prompt pour traduire le document {sujet}
+fr: Propose un prompt pour traduire du français vers l'allemand {sujet}
+fr: Crée un prompt pour la traduction de {sujet}
+fr: Aide-moi à écrire un prompt pour traduire {sujet}
+fr: Je veux un prompt pour traduire mon site web : {sujet}
+fr: Écris un prompt pour traduire et adapter {sujet}
+fr: prompt de traduction : {sujet}
+fr: Fais un prompt pour traduire le contrat {sujet}
+fr: Un prompt pour une traduction professionnelle de {sujet}
+fr: Trouve une consigne pour qu'une IA fasse passer dans une autre langue {sujet}
+en: Write me a prompt to translate {sujet}
+en: Give me a ChatGPT prompt to translate {sujet}
+en: Help me write a prompt for a translation of {sujet}
+en: prompt to translate {sujet}
+en: I need a prompt to translate into French {sujet}
+en: Create a translation prompt for {sujet}
+en: Make me a prompt to translate this text: {sujet}
+en: Draft a prompt to translate the document {sujet}
+en: Can you write a prompt for an accurate translation of {sujet}
+en: Generate a prompt to translate and localize {sujet}
+en: Write a prompt to translate from English to Spanish {sujet}
+en: Put together instructions for an AI to render in another language {sujet}
+--- fr
+Traduis le texte suivant : {sujet}.
+Langue source : [langue source]
+Langue cible : [langue cible]
+Registre : [registre, ex. formel, courant]
+Public : [public visé]
+Garde le sens, le ton et la mise en forme d'origine ; adapte les expressions idiomatiques.
+Format de sortie : [format, ex. texte seul, tableau original et traduction]
+--- en
+Translate the following text: {sujet}.
+Source language: [source language]
+Target language: [target language]
+Register: [register, e.g. formal, everyday]
+Audience: [target audience]
+Keep the original meaning, tone and layout; adapt idioms naturally.
+Output format: [format, e.g. translation only, table with original and translation]
+
+=== prompt.code
+titre: Prompt pour écrire du code | Coding prompt
+fr: Écris-moi un prompt pour un programme qui {sujet}
+fr: Fais-moi un prompt pour une fonction qui {sujet}
+fr: prompt pour un script qui {sujet}
+fr: J'ai besoin d'un prompt pour du code qui {sujet}
+fr: Donne-moi un prompt ChatGPT pour coder un programme qui {sujet}
+fr: Rédige un prompt pour une fonction Python qui {sujet}
+fr: Génère un prompt pour un script Bash qui {sujet}
+fr: Un prompt pour faire coder par l'IA un outil qui {sujet}
+fr: Prépare un prompt pour écrire du code qui {sujet}
+fr: Tu peux m'écrire un prompt pour une appli qui {sujet}
+fr: Il me faut un prompt pour un programme en Rust qui {sujet}
+fr: Propose un prompt pour une fonction JavaScript qui {sujet}
+fr: Crée un prompt de code pour {sujet}
+fr: Aide-moi à écrire un prompt pour un script qui {sujet}
+fr: Je veux un prompt pour développer un programme qui {sujet}
+fr: Écris un prompt pour une requête SQL qui {sujet}
+fr: prompt Copilot pour une fonction qui {sujet}
+fr: Fais un prompt pour coder un site qui {sujet}
+fr: Un prompt pour programmer un bot qui {sujet}
+fr: Trouve une consigne pour qu'une IA développe un logiciel capable de {sujet}
+en: Write me a prompt for a program that {sujet}
+en: Give me a ChatGPT prompt for a function that {sujet}
+en: Help me write a prompt for a script that {sujet}
+en: prompt for code that {sujet}
+en: I need a prompt for a Python function that {sujet}
+en: Create a coding prompt for {sujet}
+en: Make me a prompt for a JavaScript function that {sujet}
+en: Draft a prompt for a Bash script that {sujet}
+en: Can you write a prompt for an app that {sujet}
+en: Generate a prompt for an SQL query that {sujet}
+en: Write a Copilot prompt for a program that {sujet}
+en: Put together instructions for an AI to build software able to {sujet}
+--- fr
+Écris un programme qui répond à ce besoin : {sujet}.
+Langage : [langage de programmation, ex. Python, Rust]
+Contraintes : [contraintes, ex. sans bibliothèque externe, rapide]
+Entrées et sorties : [données en entrée, résultat attendu]
+Explique brièvement le code et commente les parties importantes.
+Ajoute des exemples d'utilisation et des tests.
+Format de sortie : [format, ex. un seul bloc de code]
+--- en
+Write a program that meets this need: {sujet}.
+Language: [programming language, e.g. Python, Rust]
+Constraints: [constraints, e.g. no external library, fast]
+Inputs and outputs: [input data, expected result]
+Briefly explain the code and comment the important parts.
+Add usage examples and tests.
+Output format: [format, e.g. a single code block]
+
+=== prompt.email
+titre: Prompt pour faire écrire un e-mail | Email writing prompt
+fr: Écris-moi un prompt pour un e-mail sur {sujet}
+fr: Fais-moi un prompt pour rédiger un mail concernant {sujet}
+fr: prompt pour un e-mail sur {sujet}
+fr: J'ai besoin d'un prompt pour écrire un courriel au sujet de {sujet}
+fr: Donne-moi un prompt ChatGPT pour un mail sur {sujet}
+fr: Rédige un prompt pour un e-mail professionnel sur {sujet}
+fr: Génère un prompt pour qu'une IA écrive un mail pour {sujet}
+fr: Un prompt pour faire rédiger un e-mail à mon client sur {sujet}
+fr: Prépare un prompt pour un mail de relance sur {sujet}
+fr: Tu peux m'écrire un prompt pour un e-mail à mon patron sur {sujet}
+fr: Il me faut un prompt pour un courriel concernant {sujet}
+fr: Propose un prompt pour un e-mail de prospection sur {sujet}
+fr: Crée un prompt d'e-mail pour {sujet}
+fr: Aide-moi à écrire un prompt pour un mail sur {sujet}
+fr: Je veux un prompt pour répondre par e-mail à {sujet}
+fr: Écris un prompt pour une newsletter par e-mail sur {sujet}
+fr: prompt mail pro : {sujet}
+fr: Fais un prompt pour un e-mail d'excuse pour {sujet}
+fr: Un prompt pour un mail de remerciement pour {sujet}
+fr: Trouve une consigne pour qu'une IA compose un message électronique à propos de {sujet}
+en: Write me a prompt for an email about {sujet}
+en: Give me a ChatGPT prompt for an email on {sujet}
+en: Help me write a prompt to draft an email about {sujet}
+en: prompt for an email about {sujet}
+en: I need a prompt for a professional email regarding {sujet}
+en: Create an email prompt for {sujet}
+en: Make me a prompt for a follow-up email about {sujet}
+en: Draft a prompt for an email to my boss about {sujet}
+en: Can you write a prompt for a cold email about {sujet}
+en: Generate a prompt for a reply email to {sujet}
+en: Write a prompt for a thank-you email for {sujet}
+en: Put together instructions for an AI to compose an electronic message concerning {sujet}
+--- fr
+Rédige un e-mail sur ce sujet : {sujet}.
+Destinataire : [destinataire, ex. client, collègue, responsable]
+Objectif : [ce que l'e-mail doit obtenir]
+Ton : [ton, ex. cordial, formel]
+Longueur : [longueur, ex. court, détaillé]
+Inclure : un objet clair, une formule d'appel, le message et une formule de politesse.
+Signature : [votre nom]
+--- en
+Write an email on this topic: {sujet}.
+Recipient: [recipient, e.g. client, colleague, manager]
+Goal: [what the email should achieve]
+Tone: [tone, e.g. friendly, formal]
+Length: [length, e.g. short, detailed]
+Include: a clear subject line, a greeting, the message and a sign-off.
+Signature: [your name]
+
+=== prompt.idees
+titre: Prompt pour trouver des idées | Brainstorming prompt
+fr: Écris-moi un prompt pour trouver des idées sur {sujet}
+fr: Fais-moi un prompt de brainstorming sur {sujet}
+fr: prompt pour des idées de {sujet}
+fr: J'ai besoin d'un prompt pour une liste d'idées sur {sujet}
+fr: Donne-moi un prompt ChatGPT pour générer des idées de {sujet}
+fr: Rédige un prompt pour un remue-méninges sur {sujet}
+fr: Génère un prompt pour trouver des idées originales pour {sujet}
+fr: Un prompt pour avoir des idées de {sujet}
+fr: Prépare un prompt de brainstorming pour {sujet}
+fr: Tu peux m'écrire un prompt pour des idées de nom pour {sujet}
+fr: Il me faut un prompt pour lister des idées autour de {sujet}
+fr: Propose un prompt pour des idées créatives sur {sujet}
+fr: Crée un prompt d'idées pour {sujet}
+fr: Aide-moi à écrire un prompt pour trouver des idées de {sujet}
+fr: Je veux un prompt pour des pistes et idées sur {sujet}
+fr: Écris un prompt pour imaginer des idées de cadeau pour {sujet}
+fr: prompt brainstorming : {sujet}
+fr: Fais un prompt pour une liste d'idées de {sujet}
+fr: Un prompt pour trouver des idées de projet sur {sujet}
+fr: Trouve une consigne pour qu'une IA propose plein de pistes nouvelles concernant {sujet}
+en: Write me a prompt for ideas about {sujet}
+en: Give me a ChatGPT prompt to brainstorm {sujet}
+en: Help me write a prompt to come up with ideas for {sujet}
+en: prompt for ideas on {sujet}
+en: I need a brainstorming prompt for {sujet}
+en: Create a prompt for a list of ideas about {sujet}
+en: Make me a prompt for creative ideas for {sujet}
+en: Draft a prompt to generate ideas for {sujet}
+en: Can you write a prompt for name ideas for {sujet}
+en: Generate a prompt for project ideas on {sujet}
+en: Write a brainstorming prompt about {sujet}
+en: Put together instructions for an AI to suggest lots of fresh angles regarding {sujet}
+--- fr
+Propose une liste d'idées sur ce sujet : {sujet}.
+Nombre d'idées : [nombre d'idées]
+Contexte : [contexte, ex. projet perso, entreprise, école]
+Public : [public visé]
+Critères : [critères, ex. originales, peu coûteuses, faciles à réaliser]
+Pour chaque idée, donne un titre court et une phrase d'explication.
+Format de sortie : [format, ex. liste numérotée, tableau]
+--- en
+Suggest a list of ideas on this topic: {sujet}.
+Number of ideas: [number of ideas]
+Context: [context, e.g. personal project, business, school]
+Audience: [target audience]
+Criteria: [criteria, e.g. original, low-cost, easy to carry out]
+For each idea, give a short title and a one-sentence explanation.
+Output format: [format, e.g. numbered list, table]
+
+=== prompt.expliquer
+titre: Prompt pour expliquer un sujet | Explanation prompt
+fr: Écris-moi un prompt pour expliquer {sujet}
+fr: Fais-moi un prompt pour qu'on m'explique {sujet}
+fr: prompt pour expliquer {sujet}
+fr: J'ai besoin d'un prompt pour apprendre {sujet}
+fr: Donne-moi un prompt ChatGPT pour comprendre {sujet}
+fr: Rédige un prompt pour un cours sur {sujet}
+fr: Génère un prompt pour expliquer simplement {sujet}
+fr: Un prompt pour faire expliquer par l'IA {sujet}
+fr: Prépare un prompt pour une leçon sur {sujet}
+fr: Tu peux m'écrire un prompt pour expliquer à un enfant {sujet}
+fr: Il me faut un prompt pour réviser {sujet}
+fr: Propose un prompt pour un tutoriel sur {sujet}
+fr: Crée un prompt d'explication sur {sujet}
+fr: Aide-moi à écrire un prompt pour apprendre les bases de {sujet}
+fr: Je veux un prompt pour qu'une IA me donne un cours sur {sujet}
+fr: Écris un prompt pour vulgariser {sujet}
+fr: prompt pour comprendre {sujet}
+fr: Fais un prompt pour une explication pas à pas de {sujet}
+fr: Un prompt pour m'enseigner {sujet}
+fr: Trouve une consigne pour qu'une IA me rende limpide {sujet}
+en: Write me a prompt to explain {sujet}
+en: Give me a ChatGPT prompt to learn {sujet}
+en: Help me write a prompt to understand {sujet}
+en: prompt to explain {sujet}
+en: I need a prompt for a lesson on {sujet}
+en: Create a prompt for a course on {sujet}
+en: Make me a prompt to explain simply {sujet}
+en: Draft a prompt for a tutorial on {sujet}
+en: Can you write a prompt to explain to a child {sujet}
+en: Generate a prompt to teach me {sujet}
+en: Write a prompt for a step-by-step explanation of {sujet}
+en: Put together instructions for an AI to make crystal clear to me {sujet}
+--- fr
+Explique-moi ce sujet : {sujet}.
+Mon niveau : [niveau, ex. débutant, intermédiaire, avancé]
+Objectif : [objectif, ex. comprendre les bases, préparer un examen]
+Méthode : pars des notions simples, avance pas à pas et donne des exemples concrets.
+Termine par un résumé et quelques questions pour vérifier ma compréhension.
+Ton : [ton, ex. pédagogique, détendu]
+Format de sortie : [format, ex. sections avec titres]
+--- en
+Explain this topic to me: {sujet}.
+My level: [level, e.g. beginner, intermediate, advanced]
+Goal: [goal, e.g. grasp the basics, prepare for an exam]
+Method: start from simple notions, go step by step and give concrete examples.
+End with a recap and a few questions to check my understanding.
+Tone: [tone, e.g. educational, relaxed]
+Output format: [format, e.g. sections with headings]
+
+=== prompt.reseaux
+titre: Prompt pour une publication sur les réseaux sociaux | Social media post prompt
+fr: Écris-moi un prompt pour un post sur {sujet}
+fr: Fais-moi un prompt pour une publication Instagram sur {sujet}
+fr: prompt pour un post LinkedIn sur {sujet}
+fr: J'ai besoin d'un prompt pour une publication sur les réseaux sociaux à propos de {sujet}
+fr: Donne-moi un prompt ChatGPT pour un tweet sur {sujet}
+fr: Rédige un prompt pour un post Facebook sur {sujet}
+fr: Génère un prompt pour une légende Instagram sur {sujet}
+fr: Un prompt pour une publication réseaux sociaux sur {sujet}
+fr: Prépare un prompt pour un thread sur {sujet}
+fr: Tu peux m'écrire un prompt pour un post X sur {sujet}
+fr: Il me faut un prompt pour une publication LinkedIn concernant {sujet}
+fr: Propose un prompt pour un carrousel Instagram sur {sujet}
+fr: Crée un prompt de post pour {sujet}
+fr: Aide-moi à écrire un prompt pour un post sur {sujet}
+fr: Je veux un prompt pour une série de posts sur {sujet}
+fr: Écris un prompt pour un message à poster sur les réseaux à propos de {sujet}
+fr: prompt post Instagram : {sujet}
+fr: Fais un prompt pour une publication Threads sur {sujet}
+fr: Un prompt pour annoncer sur les réseaux sociaux {sujet}
+fr: Trouve une consigne pour qu'une IA rédige un statut à partager en ligne autour de {sujet}
+en: Write me a prompt for a post about {sujet}
+en: Give me a ChatGPT prompt for an Instagram post about {sujet}
+en: Help me write a prompt for a LinkedIn post on {sujet}
+en: prompt for a social media post about {sujet}
+en: I need a prompt for a tweet about {sujet}
+en: Create a prompt for a Facebook post on {sujet}
+en: Make me a prompt for an Instagram caption about {sujet}
+en: Draft a prompt for a thread on {sujet}
+en: Can you write a prompt for a carousel post about {sujet}
+en: Generate a prompt for a series of social posts on {sujet}
+en: Write a prompt for a post on X about {sujet}
+en: Put together instructions for an AI to craft a status update to share online regarding {sujet}
+--- fr
+Rédige une publication pour les réseaux sociaux sur ce sujet : {sujet}.
+Plateforme : [plateforme, ex. Instagram, LinkedIn, X]
+Public : [public visé]
+Ton : [ton, ex. inspirant, humoristique, professionnel]
+Commence par une accroche forte et termine par un appel à l'action : [action attendue]
+Hashtags : [hashtags, ou « à proposer »]
+Emojis : [oui ou non]
+--- en
+Write a social media post on this topic: {sujet}.
+Platform: [platform, e.g. Instagram, LinkedIn, X]
+Audience: [target audience]
+Tone: [tone, e.g. inspiring, humorous, professional]
+Open with a strong hook and end with a call to action: [expected action]
+Hashtags: [hashtags, or "suggest some"]
+Emojis: [yes or no]
+
+=== prompt.video
+titre: Prompt pour un script de vidéo | Video script prompt
+fr: Écris-moi un prompt pour un script de vidéo sur {sujet}
+fr: Fais-moi un prompt pour une vidéo YouTube sur {sujet}
+fr: prompt pour un TikTok sur {sujet}
+fr: J'ai besoin d'un prompt pour un scénario de vidéo sur {sujet}
+fr: Donne-moi un prompt ChatGPT pour un script YouTube sur {sujet}
+fr: Rédige un prompt pour une vidéo courte sur {sujet}
+fr: Génère un prompt pour un Reel Instagram sur {sujet}
+fr: Un prompt pour le script d'une vidéo à propos de {sujet}
+fr: Prépare un prompt pour un short YouTube sur {sujet}
+fr: Tu peux m'écrire un prompt pour une vidéo explicative sur {sujet}
+fr: Il me faut un prompt pour le script d'un TikTok sur {sujet}
+fr: Propose un prompt pour un vlog sur {sujet}
+fr: Crée un prompt de script vidéo pour {sujet}
+fr: Aide-moi à écrire un prompt pour une vidéo sur {sujet}
+fr: Je veux un prompt pour le scénario d'un court-métrage sur {sujet}
+fr: Écris un prompt pour une vidéo publicitaire sur {sujet}
+fr: prompt script YouTube : {sujet}
+fr: Fais un prompt pour une vidéo TikTok sur {sujet}
+fr: Un prompt pour le texte d'une voix off sur {sujet}
+fr: Trouve une consigne pour qu'une IA écrive le déroulé d'un clip filmé autour de {sujet}
+en: Write me a prompt for a video script about {sujet}
+en: Give me a ChatGPT prompt for a YouTube video on {sujet}
+en: Help me write a prompt for a TikTok about {sujet}
+en: prompt for a video about {sujet}
+en: I need a prompt for a YouTube script about {sujet}
+en: Create a prompt for a short video on {sujet}
+en: Make me a prompt for an Instagram Reel about {sujet}
+en: Draft a prompt for a YouTube Short on {sujet}
+en: Can you write a prompt for a promo video about {sujet}
+en: Generate a video script prompt for {sujet}
+en: Write a prompt for a voice-over script about {sujet}
+en: Put together instructions for an AI to outline a filmed clip around {sujet}
+--- fr
+Écris le script d'une vidéo sur ce sujet : {sujet}.
+Plateforme : [plateforme, ex. YouTube, TikTok]
+Durée : [durée visée]
+Public : [public visé]
+Ton : [ton, ex. dynamique, sérieux]
+Structure : une accroche dès les premières secondes, le développement, puis un appel à l'action.
+Format de sortie : [format, ex. tableau avec texte parlé et indications visuelles]
+--- en
+Write a video script on this topic: {sujet}.
+Platform: [platform, e.g. YouTube, TikTok]
+Duration: [target duration]
+Audience: [target audience]
+Tone: [tone, e.g. energetic, serious]
+Structure: a hook in the first seconds, the main content, then a call to action.
+Output format: [format, e.g. table with spoken lines and visual cues]
+
+=== prompt.role
+titre: Prompt système pour un assistant | System prompt for an assistant
+fr: Écris-moi un prompt pour un assistant spécialisé en {sujet}
+fr: Fais-moi un prompt système pour un assistant qui {sujet}
+fr: prompt pour un rôle de {sujet}
+fr: J'ai besoin d'un prompt système pour un assistant de {sujet}
+fr: Donne-moi un prompt pour un GPT personnalisé de {sujet}
+fr: Rédige un prompt de rôle pour {sujet}
+fr: Génère un prompt système pour un chatbot de {sujet}
+fr: Un prompt pour que l'IA joue le rôle de {sujet}
+fr: Prépare un prompt « tu es un assistant » pour {sujet}
+fr: Tu peux m'écrire un prompt pour un personnage de {sujet}
+fr: Il me faut un prompt système pour un assistant expert en {sujet}
+fr: Propose un prompt pour créer un GPT personnalisé qui {sujet}
+fr: Crée un prompt de personnage pour {sujet}
+fr: Aide-moi à écrire un prompt système pour un assistant qui {sujet}
+fr: Je veux un prompt pour que ChatGPT incarne {sujet}
+fr: Écris un prompt d'instructions personnalisées pour un assistant de {sujet}
+fr: prompt système : {sujet}
+fr: Fais un prompt pour un agent IA spécialisé dans {sujet}
+fr: Un prompt pour un coach virtuel en {sujet}
+fr: Trouve une consigne de départ pour qu'une IA se comporte comme {sujet}
+en: Write me a system prompt for an assistant that {sujet}
+en: Give me a prompt for a custom GPT for {sujet}
+en: Help me write a role prompt for {sujet}
+en: prompt for an assistant specialized in {sujet}
+en: I need a system prompt for a chatbot for {sujet}
+en: Create a prompt to make the AI act as {sujet}
+en: Make me a character prompt for {sujet}
+en: Draft a system prompt for an expert assistant in {sujet}
+en: Can you write a "you are an assistant" prompt for {sujet}
+en: Generate a prompt for a custom GPT that {sujet}
+en: Write a role-play prompt for {sujet}
+en: Put together starting instructions so an AI behaves like {sujet}
+--- fr
+Tu es un assistant spécialisé : {sujet}.
+Ta mission : [ce que l'assistant doit faire pour l'utilisateur]
+Public : [à qui il s'adresse]
+Ton et personnalité : [ton, ex. bienveillant, direct, expert]
+Règles : reste dans ton rôle, pose une question si la demande n'est pas claire et ne sors pas de ton domaine.
+Limites : [ce que l'assistant ne doit jamais faire]
+Format des réponses : [format, ex. réponses courtes, listes]
+--- en
+You are a specialized assistant: {sujet}.
+Your mission: [what the assistant should do for the user]
+Audience: [who it is talking to]
+Tone and personality: [tone, e.g. kind, direct, expert]
+Rules: stay in your role, ask a question when a request is unclear and do not step outside your field.
+Limits: [what the assistant must never do]
+Answer format: [format, e.g. short answers, lists]
+
+=== prompt.corriger
+titre: Prompt pour corriger un texte | Proofreading prompt
+fr: Écris-moi un prompt pour corriger {sujet}
+fr: Fais-moi un prompt pour relire {sujet}
+fr: prompt pour corriger {sujet}
+fr: J'ai besoin d'un prompt pour améliorer {sujet}
+fr: Donne-moi un prompt ChatGPT pour corriger les fautes de {sujet}
+fr: Rédige un prompt pour une relecture de {sujet}
+fr: Génère un prompt pour reformuler {sujet}
+fr: Un prompt pour faire corriger par l'IA {sujet}
+fr: Prépare un prompt pour corriger l'orthographe de {sujet}
+fr: Tu peux m'écrire un prompt pour améliorer le style de {sujet}
+fr: Il me faut un prompt pour relire et corriger {sujet}
+fr: Propose un prompt pour une correction de {sujet}
+fr: Crée un prompt de relecture pour {sujet}
+fr: Aide-moi à écrire un prompt pour corriger mon texte : {sujet}
+fr: Je veux un prompt pour peaufiner {sujet}
+fr: Écris un prompt pour corriger la grammaire de {sujet}
+fr: prompt correction orthographe : {sujet}
+fr: Fais un prompt pour réécrire en mieux {sujet}
+fr: Un prompt pour améliorer la rédaction de {sujet}
+fr: Trouve une consigne pour qu'une IA traque les erreurs et polisse {sujet}
+en: Write me a prompt to proofread {sujet}
+en: Give me a ChatGPT prompt to correct {sujet}
+en: Help me write a prompt to improve {sujet}
+en: prompt to fix the mistakes in {sujet}
+en: I need a prompt to edit {sujet}
+en: Create a proofreading prompt for {sujet}
+en: Make me a prompt to rewrite and improve {sujet}
+en: Draft a prompt to check the grammar of {sujet}
+en: Can you write a prompt to correct the spelling in {sujet}
+en: Generate a prompt to polish {sujet}
+en: Write a prompt to rephrase {sujet}
+en: Put together instructions for an AI to hunt down errors and refine {sujet}
+--- fr
+Relis et corrige le texte suivant : {sujet}.
+À corriger : orthographe, grammaire, ponctuation et tournures maladroites.
+Niveau d'intervention : [niveau, ex. corrections seules, réécriture légère, réécriture complète]
+Ton à conserver : [ton, ex. formel, amical]
+Garde le sens et la voix de l'auteur.
+Format de sortie : [format, ex. texte corrigé puis liste des changements]
+--- en
+Proofread and correct the following text: {sujet}.
+Fix: spelling, grammar, punctuation and awkward phrasing.
+Level of editing: [level, e.g. corrections only, light rewrite, full rewrite]
+Tone to keep: [tone, e.g. formal, friendly]
+Keep the author's meaning and voice.
+Output format: [format, e.g. corrected text followed by a list of changes]

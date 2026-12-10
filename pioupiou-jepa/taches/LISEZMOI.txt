@@ -1,0 +1,32 @@
+# © 2026 Tony dev web. Licence PolyForm Noncommercial 1.0.0 (voir LICENSE).
+Les tâches de l'aiguilleur de Pioupiou JEPA
+===========================================
+
+Un fichier par famille : NN-famille.txt (ex. 10-ecrire.txt → famille « ecrire »).
+Le nombre NN ne sert qu'à l'ordre de lecture (donc du tirage du jeu) : un nouveau
+fichier mis à la fin (90-…) ne change pas les exemples déjà tirés des fichiers d'avant.
+build.rs lit tous les .txt (sauf ce LISEZMOI) à la compilation : rien d'autre à faire.
+
+Format (lignes « clé: valeur », # = commentaire) :
+
+  groupe: Écrire                  ← groupe affiché, vaut pour les tâches qui suivent
+  tache: ecrire.lettre            ← identifiant unique de la tâche (action)
+  fr: Écris une lettre à {personne} au sujet de {objet}.
+  fr: …                           ← autant de phrases que l'on veut
+  test fr: …                      ← exactement une : réservée au test, jamais apprise
+  en: Write a letter to {personne} about {objet}.
+  test en: …                      ← exactement une
+
+Les {champs} possibles sont ceux de jeu::liste / jeu::valeur (personne, objet, texte,
+site, langue, montant, jour, heure, duree…). Le test « tous les champs ont des valeurs »
+vérifie qu'aucun champ n'est inconnu.
+
+Après un changement : cargo run --release --bin jeu, puis --bin entrainer --poids <dossier>.
+
+Tâche pas encore faisable dans Ricuicui (Pioupiou la reconnaît et répond « pas encore
+possible » au lieu de se tromper de tâche) : deux lignes juste après « tache: » :
+
+  disponible: non                 ← sans cette ligne : disponible
+  prevu: court                    ← ou long (obligatoire avec « disponible: non »)
+
+Côté code : jeu::disponible(action) -> bool, jeu::prevu(action) -> Option<"court"|"long">.

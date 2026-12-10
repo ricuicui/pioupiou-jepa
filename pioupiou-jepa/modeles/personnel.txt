@@ -1,0 +1,1061 @@
+# © 2026 Tony dev web. Licence PolyForm Noncommercial 1.0.0 (voir LICENSE).
+
+=== perso.condoleances
+titre: Message de condoléances | Condolence message
+fr: Écris un message de condoléances pour {destinataire}.
+fr: Rédige une carte de condoléances, un ami a perdu son père.
+fr: J'ai besoin d'un mot de soutien après un décès stp
+fr: Prépare-moi un message pour présenter mes condoléances.
+fr: Un message de condoléances pour {destinataire}, s'il te plaît.
+fr: Condoléances
+fr: Mot de condoléances
+fr: Comment présenter ses condoléances à un collègue dont la mère est décédée ?
+fr: Le grand-père d'une amie est mort, je voudrais lui écrire un petit mot
+fr: Mon voisin vient de perdre sa femme, que lui dire par écrit ?
+fr: Je dois écrire une carte de deuil, peux-tu m'aider ?
+fr: Rédige-moi un texte de sympathie pour un décès
+fr: Écris un message de soutien à {destinataire} qui vient de perdre un proche.
+fr: Quel message envoyer à quelqu'un qui a perdu sa maman ?
+fr: Je ne sais pas quoi écrire à un ami endeuillé, des idées de mots ?
+fr: Prépare une lettre de condoléances sobre et sincère.
+fr: Peux-tu écrire un petit mot pour les obsèques d'un collègue ?
+fr: Mon oncle est décédé hier, j'aimerais envoyer un message à ma cousine
+fr: Je souhaite exprimer ma peine après la disparition d'un ami de la famille
+fr: Le papa d'un ami vient de mourir, je ne sais pas quoi lui écrire
+fr: Ma collègue a perdu sa mère, aide-moi à lui dire que je pense à elle
+fr: comment je dis a mon pote que je suis la pour lui depuis le deces de son frere ?
+fr: J'ai appris le décès de la grand-mère de {destinataire}, écris un message de soutien
+fr: Je veux montrer ma sympathie à une voisine qui vient de perdre son mari
+fr: Aide-moi à trouver les mots pour une amie en deuil
+fr: Rédige un petit texte pour accompagner les fleurs à l'enterrement
+fr: mon amie a perdu son pere hier, je veux lui ecrire mais je sais pas comment
+fr: Écris un message pour dire à un ami que je partage sa peine
+fr: Vous pouvez m'aider à écrire à une famille qui vient de perdre un proche ?
+fr: Mon meilleur ami a perdu sa maman, prépare un mot réconfortant
+fr: Comment je témoigne mon soutien à quelqu'un dont le conjoint est décédé ?
+fr: Rédige un mot pour la carte qu'on signe au bureau suite au décès du père d'un collègue
+fr: il faut que j'ecrive a ma cousine, son mari est mort, aide moi
+fr: Écris quelques lignes pleines de tendresse pour une amie qui vient de perdre quelqu'un
+fr: Aide-moi à écrire quelques mots à une famille en deuil.
+en: Write a condolence message for {destinataire}.
+en: Draft a sympathy card for a friend who lost his father.
+en: I need a few words of support after a death.
+en: Condolences message please
+en: Write a message of condolence to {destinataire}.
+en: What should I write to a colleague whose mother passed away?
+en: My neighbour just lost his wife, can you help me write a note?
+en: I need to send a sympathy note after someone died.
+en: Can you write a short card of sympathy for a funeral?
+en: Draft a bereavement message for a friend who lost a parent.
+en: My friend's grandfather died, I'd like to send her a few kind words.
+en: A friend's dad just died and I don't know what to write
+en: My colleague lost her mother, help me tell her I'm thinking of her
+en: how do i tell my buddy i'm here for him since his brother passed away?
+en: I want to show sympathy to a neighbour who just lost her husband
+en: Help me find the words for a grieving friend
+en: Write a short note to go with the flowers for the funeral
+en: Tell {destinataire} that I share their grief
+en: My best friend lost his mum, write something comforting
+en: How do I show support to someone whose partner died?
+en: my cousin's husband passed away, help me write to her
+en: Help me write to a grieving family.
+--- fr
+{destinataire|Cher ami},
+C'est avec une grande tristesse que j'ai appris le décès de [nom du défunt].
+Je pense très fort à toi et à tes proches en ces moments difficiles.
+[Un souvenir ou une qualité de la personne.]
+N'hésite pas si je peux t'aider de quelque façon que ce soit.
+Avec toute mon amitié,
+[Votre prénom]
+--- en
+{destinataire|Dear friend},
+I was deeply saddened to hear of the passing of [name of the deceased].
+My thoughts are with you and your family at this difficult time.
+[A memory or a quality of the person.]
+Please let me know if there is anything I can do to help.
+With all my sympathy,
+[Your first name]
+
+=== perso.excuses
+titre: Message d'excuses à un ami | Apology to a friend
+fr: Écris un message d'excuses à {destinataire}.
+fr: Rédige un mot pour m'excuser auprès d'un ami.
+fr: J'ai fait une bêtise avec un pote, aide-moi à m'excuser stp
+fr: Prépare-moi un message pour demander pardon à un ami.
+fr: Excuses à {destinataire}
+fr: Je veux m'excuser auprès d'un ami, tu peux m'aider ?
+fr: Écris-moi un message pour demander pardon à ma meilleure amie.
+fr: Je me suis embrouillé avec un pote, comment lui présenter mes excuses ?
+fr: J'ai oublié l'anniversaire d'une amie, il me faut un message d'excuses.
+fr: Rédige un texte pour m'excuser d'avoir annulé à la dernière minute.
+fr: Je suis désolé, aide-moi à le dire à mon ami par écrit stp
+fr: Mot d'excuses pour un ami que j'ai vexé
+fr: J'ai dit des choses blessantes à un proche, je voudrais réparer en lui écrivant.
+fr: Prépare un petit message de pardon pour un copain.
+fr: Comment m'excuser par SMS auprès d'un ami après une dispute ?
+fr: Je dois m'excuser d'un retard et d'un râteau auprès d'un pote, un message ?
+fr: Écris un mot sincère pour réparer une querelle avec mon amie.
+fr: Peux-tu écrire des excuses à un ami que j'ai déçu ?
+fr: Je regrette ce que j'ai fait à un camarade, rédige-moi un message de réconciliation
+fr: Je me suis emporté contre mon meilleur ami, je veux me faire pardonner
+fr: J'ai oublié l'anniversaire de ma copine d'enfance, aide-moi à m'excuser
+fr: jai dit des trucs blessants a mon pote, comment je lui dis que je regrette ?
+fr: Rédige un message pour demander pardon à {destinataire} après notre dispute
+fr: Je n'ai pas été là quand mon amie avait besoin de moi, je veux lui écrire que je suis désolé
+fr: Aide-moi à recoller les morceaux avec un ami que j'ai vexé
+fr: Écris un texto sincère pour m'excuser auprès de ma pote d'avoir annulé à la dernière minute
+fr: j'ai merde avec un ami, je veux lui envoyer un message pour me rattraper
+fr: Prépare un mot pour reconnaître mes torts envers une amie et proposer d'en parler
+fr: Comment je dis à un ami que je regrette mon comportement de samedi ?
+fr: Mon ami m'en veut et il a raison, rédige quelque chose pour me faire pardonner
+fr: Vous pouvez m'aider à écrire à une amie que je n'ai pas voulu la blesser ?
+fr: Rédige un message d'excuses pour une blague qui est mal passée auprès d'un ami
+fr: je veux faire la paix avec ma meilleure amie apres notre engueulade
+fr: Écris un message pour dire à un vieil ami que notre amitié compte et que je m'excuse
+fr: Je voudrais présenter mes excuses à quelqu'un que j'ai blessé, un texte sincère ?
+en: Write an apology message to {destinataire}.
+en: Draft a note to say sorry to a friend.
+en: I messed up with a friend, help me apologise please.
+en: Apology message to a friend please.
+en: I need to say sorry to my best friend, can you write something?
+en: Write an apology to {destinataire} for what I said.
+en: I forgot my friend's birthday, I need a message to apologise.
+en: Draft a text to say sorry for cancelling at the last minute.
+en: How do I apologise by text after an argument with a friend?
+en: I hurt a mate's feelings and want to make it right in writing.
+en: Prepare a heartfelt sorry note for a pal.
+en: I lost my temper with my best friend and I want to make it up to him
+en: I forgot my childhood friend's birthday, help me apologise
+en: i said hurtful things to my buddy, how do i tell him i'm sorry?
+en: I wasn't there when my friend needed me, I want to write that I'm sorry
+en: Help me patch things up with a friend I upset
+en: Write a sincere text apologising for cancelling on my friend last minute
+en: How do I tell a friend I regret how I acted on Saturday?
+en: Say sorry to {destinataire} after our argument
+en: I want to make peace with my best friend after our fight
+en: Write an apology for a joke that hurt a friend
+en: Can you write a sincere message asking someone I hurt for forgiveness?
+--- fr
+{destinataire|Cher ami},
+Je tenais à te présenter mes excuses pour [ce qui s'est passé].
+Je me rends compte que mon attitude t'a blessé(e), et je le regrette sincèrement.
+Ce n'était pas du tout mon intention.
+J'aimerais pouvoir en discuter calmement avec toi, quand tu le voudras.
+Ton amitié compte énormément pour moi.
+Je t'embrasse,
+[Votre prénom]
+--- en
+{destinataire|Dear friend},
+I wanted to apologise for [what happened].
+I realise my behaviour hurt you, and I truly regret it.
+That was never my intention.
+I would love to talk it through calmly whenever you feel ready.
+Your friendship means a great deal to me.
+Warmly,
+[Your first name]
+
+=== perso.felicitations_naissance
+titre: Félicitations pour une naissance | Congratulations on a birth
+fr: Écris un message de félicitations pour la naissance du bébé de {destinataire}.
+fr: Rédige une carte pour féliciter des amis qui viennent d'avoir un bébé.
+fr: J'ai besoin d'un petit mot pour une naissance stp
+fr: Fais-moi un message sympa pour l'arrivée d'un nouveau-né.
+fr: Félicitations pour la naissance
+fr: Mot pour une naissance
+fr: Ma collègue vient d'accoucher, je voudrais lui écrire un petit mot.
+fr: Ma meilleure amie a eu un bébé, que lui écrire ?
+fr: Écris un message de félicitations pour l'heureux événement de {destinataire}.
+fr: Rédige un petit texte pour un faire-part de naissance reçu.
+fr: Mon frère vient d'être papa, aide-moi à lui écrire.
+fr: Des amis viennent d'avoir un enfant, un message de félicitations stp
+fr: Carte de félicitations pour un nouveau-né
+fr: Je voudrais féliciter de jeunes parents pour leur petite fille.
+fr: Quel message pour la naissance du fils d'un ami ?
+fr: Prépare une carte pour féliciter les parents de la naissance de leur bébé.
+fr: Peux-tu écrire quelques lignes pour la naissance du bébé de ma voisine ?
+fr: Il est né hier, j'aimerais féliciter les parents par écrit
+fr: Dis-moi quoi écrire à des amis qui attendent leur premier enfant et viennent d'accoucher
+fr: Mes amis viennent d'avoir leur premier bébé, je veux leur envoyer un petit mot
+fr: Ma sœur a accouché ce matin, aide-moi à la féliciter
+fr: mon collegue est devenu papa, ecris un message sympa pour lui
+fr: Rédige une carte pour célébrer l'arrivée du bébé de {destinataire}
+fr: Une amie vient d'avoir une petite fille, je veux lui dire combien je suis heureuse pour elle
+fr: Aide-moi à écrire aux jeunes parents pour la naissance de leur fils
+fr: Écris un message pour accompagner le cadeau de naissance
+fr: mes potes ont eu des jumeaux, faut que je leur ecrive un truc mignon
+fr: Comment je félicite mon cousin qui vient d'être papa ?
+fr: Prépare un texte tendre pour féliciter mes voisins de la naissance de leur bébé
+fr: Vous pouvez rédiger un mot pour le faire-part de naissance qu'on a reçu ?
+fr: Ma meilleure amie est maman depuis hier, écris-lui quelque chose de doux
+fr: Rédige un message pour les nouveaux parents avec un clin d'œil aux nuits blanches
+fr: le bebe de ma collegue est ne, on veut lui envoyer un mot de toute l'equipe
+fr: Écris quelques lignes pour dire aux parents qu'on a hâte de rencontrer leur bébé
+fr: Le bébé de mon amie est arrivé cette nuit, écris-lui une carte pour la féliciter de cette naissance
+fr: Rédige un message tendre pour féliciter ma cousine qui vient de devenir maman
+fr: Mes voisins m'ont annoncé la naissance de leur petit garçon, aide-moi à les féliciter
+fr: Prépare des félicitations pour des amis qui accueillent leur deuxième enfant
+fr: Écris un texto joyeux pour dire bravo à mon neveu et sa compagne pour leur nouveau-né
+fr: Aide-moi à écrire à {destinataire} pour fêter la naissance de leur bébé
+fr: Un texte pour souhaiter la bienvenue au petit dernier de mes cousins, tu peux m'aider ?
+en: Write a congratulations message on the birth of {destinataire}'s baby.
+en: Draft a card for friends who just had a baby.
+en: I need a short note for a newborn please.
+en: Congratulations on the birth of a baby
+en: Write a note for a newborn's parents.
+en: My colleague just had a baby, I'd like to write her a few words.
+en: My best friend gave birth, what should I write to her?
+en: Draft a congratulations card for new parents of a baby girl.
+en: My brother just became a dad, help me write to him.
+en: What message should I send for the birth of a friend's son?
+en: Write a short message for the arrival of {destinataire}'s baby.
+en: My friends just had their first baby, I want to send them a note
+en: My sister gave birth this morning, help me congratulate her
+en: my colleague became a dad, write a nice message for him
+en: A friend just had a baby girl, tell her how happy I am for her
+en: Write a message to go with the baby gift
+en: my friends had twins, write something cute
+en: How do I congratulate my cousin who just became a father?
+en: Write a card celebrating the arrival of {destinataire}'s baby
+en: Our coworker's baby was born, we want a note from the whole team
+en: Tell the parents we can't wait to meet their little one
+en: My friend just had a baby, write a card congratulating her on the birth
+en: Draft a sweet message for my cousin and his wife who became parents this week
+en: Write congratulations to the new parents next door on the arrival of their baby girl
+en: Help me congratulate my sister on the birth of her son
+en: Can you help me welcome my cousins' new little one with a few kind words?
+--- fr
+{destinataire|Chers amis},
+Quelle merveilleuse nouvelle que l'arrivée de [prénom du bébé] !
+Toutes nos félicitations aux heureux parents.
+Nous vous souhaitons beaucoup de bonheur, de tendresse et quelques nuits tranquilles.
+Profitez de chaque instant de ces premiers jours.
+Hâte de faire sa connaissance !
+Affectueusement,
+[Votre prénom]
+--- en
+{destinataire|Dear friends},
+What wonderful news about the arrival of [baby's name]!
+Warmest congratulations to the happy parents.
+We wish you lots of joy, cuddles and a few peaceful nights.
+Enjoy every moment of these first days.
+We can't wait to meet the little one!
+With love,
+[Your first name]
+
+=== perso.felicitations_mariage
+titre: Félicitations pour un mariage | Congratulations on a wedding
+fr: Écris un message de félicitations pour le mariage de {destinataire}.
+fr: Rédige une carte pour féliciter des jeunes mariés.
+fr: J'ai besoin d'un mot pour un mariage stp
+fr: Prépare-moi quelques lignes pour souhaiter du bonheur à deux amis qui se marient.
+fr: Félicitations pour un mariage
+fr: Message pour des jeunes mariés
+fr: Mes amis se marient samedi, un petit mot de félicitations stp
+fr: Écris une carte de vœux pour le mariage de {destinataire}.
+fr: Rédige un texte pour féliciter un couple qui vient de se dire oui.
+fr: Que dire dans une carte de mariage ?
+fr: Mon collègue se marie bientôt, je voudrais lui écrire un message.
+fr: Prépare des vœux de bonheur pour deux amis qui s'unissent.
+fr: Je cherche un message pour les noces d'un cousin
+fr: Peux-tu écrire un mot pour les mariés ?
+fr: Mon meilleur ami épouse sa copine, aide-moi à lui écrire quelque chose de touchant.
+fr: Message d'amour et de félicitations pour un mariage
+fr: Il me faut une jolie phrase pour féliciter les mariés le jour de leur mariage.
+fr: J'ai été invité à une noce, je voudrais envoyer mes félicitations aux époux.
+fr: Écris un petit texte pour souhaiter une vie heureuse à un couple fraîchement marié
+fr: Mes amis se sont dit oui samedi, je veux leur écrire un petit mot
+fr: Mon frère vient de se marier, aide-moi à rédiger quelque chose de touchant
+fr: je peux pas aller au mariage de ma pote, je veux quand meme lui envoyer un message pour son union
+fr: Rédige une carte pour les jeunes mariés {destinataire}
+fr: Écris un mot à glisser dans le livre d'or du mariage
+fr: Aide-moi à souhaiter plein de bonheur à un couple qui vient de s'unir
+fr: ma collegue s'est mariee, on veut lui faire une carte de toute l'equipe
+fr: Prépare un message de félicitations pour les jeunes mariés
+fr: Comment je félicite mon cousin pour ses noces ?
+fr: Vous pouvez écrire un texte chaleureux pour les mariés de ce week-end ?
+fr: Ma meilleure amie a épousé l'homme de sa vie, écris-lui quelque chose de beau
+fr: Rédige un message pour souhaiter une longue vie à deux aux nouveaux époux
+fr: mes voisins se sont maries, ecris un petit mot sympa
+fr: Écris un texto pour dire bravo à des amis qui viennent de se passer la bague au doigt
+fr: Il faut que j'envoie mes vœux de bonheur à un couple d'amis pour leur mariage, aide-moi
+fr: Mes amis viennent de se marier, écris une carte pour féliciter les nouveaux époux
+fr: Rédige un message pour souhaiter tout le bonheur du monde à ma collègue qui vient de se marier
+fr: Prépare des félicitations pour le mariage de mon cousin et de sa fiancée
+fr: Écris quelques mots doux pour célébrer l'union de deux amis qui se sont dit oui
+fr: Aide-moi à féliciter ma nièce pour son mariage célébré ce week-end
+fr: Rédige une carte pour féliciter {destinataire} de leur mariage
+fr: Aide-moi à trouver les mots pour les noces de ma sœur.
+en: Write a congratulations message for {destinataire}'s wedding.
+en: Draft a card for a newlywed couple.
+en: I need a few words for a wedding please.
+en: Congratulations on a wedding
+en: Wedding wishes for a couple please.
+en: My friends are getting married soon, I need a short message.
+en: Write a card for the bride and groom.
+en: What should I write in a wedding card?
+en: Draft a message to congratulate a newly married couple.
+en: My cousin's wedding is coming up, can you write a few kind words?
+en: My best friend is marrying his girlfriend, help me write something touching.
+en: My friends tied the knot on Saturday, I want to write them a note
+en: My brother just got married, help me write something touching
+en: i can't go to my friend's wedding but want to send a message for her big day
+en: Write a note for the wedding guest book
+en: Help me wish lots of happiness to a newly married couple
+en: my coworker got married, we want a card from the whole team
+en: Write a message to go with the wedding gift
+en: How do I congratulate my cousin on his wedding?
+en: Write a card for the newlyweds {destinataire}
+en: Send best wishes to a couple of friends who just said I do
+en: My friends just got married, write a card congratulating the newlyweds
+en: Draft a message wishing my colleague happiness on her wedding
+en: Write congratulations to my cousin and his bride on their marriage
+en: Help me congratulate a couple of friends who just tied the knot
+en: Help me find the right words for my sister's marriage.
+--- fr
+{destinataire|Chers amis},
+Toutes nos félicitations pour votre mariage !
+Nous sommes très heureux de partager ce grand jour avec vous, au moins par la pensée.
+Que votre union soit remplie d'amour, de rires et de belles aventures.
+Nous vous souhaitons une vie à deux pleine de bonheur.
+Longue vie aux mariés !
+Avec toute notre affection,
+[Votre prénom]
+--- en
+{destinataire|Dear friends},
+Warmest congratulations on your wedding!
+We are so happy to share this special day with you, even if only in spirit.
+May your marriage be filled with love, laughter and wonderful adventures.
+We wish you a lifetime of happiness together.
+Long live the newlyweds!
+With all our love,
+[Your first name]
+
+=== perso.felicitations_diplome
+titre: Félicitations pour un diplôme | Congratulations on a diploma
+fr: Écris un message de félicitations pour le diplôme de {destinataire}.
+fr: Rédige un mot pour féliciter quelqu'un qui a réussi son examen.
+fr: Il a eu son bac, j'ai besoin d'un petit message stp
+fr: Prépare-moi une carte pour une remise de diplôme.
+fr: Félicitations pour une réussite à un examen
+fr: Message de félicitations pour un diplôme obtenu
+fr: Mon neveu a eu son bac, que lui écrire ?
+fr: Écris un mot pour féliciter {destinataire} qui vient de réussir ses examens.
+fr: Ma sœur a décroché son master, j'aimerais lui envoyer un message.
+fr: Rédige une carte pour une remise de diplômes.
+fr: Un ami a réussi son permis et ses partiels, un petit bravo par écrit stp
+fr: Mot pour une licence réussie
+fr: Prépare un message pour féliciter un étudiant diplômé.
+fr: Ma fille a eu son diplôme d'infirmière, comment lui dire ma fierté ?
+fr: Je veux féliciter un collègue pour son titre obtenu après des années d'études.
+fr: Peux-tu écrire un petit mot de bravo pour une réussite scolaire ?
+fr: Il a réussi son examen, aide-moi à lui écrire quelques mots d'encouragement et de fierté
+fr: Écris-moi un message pour une graduation
+fr: Quel message pour un doctorat soutenu avec succès ?
+fr: Mon neveu a eu son bac, je veux lui dire que je suis fier de lui
+fr: Ma copine vient de réussir son master, aide-moi à la féliciter
+fr: mon pote a enfin eu son diplome d'infirmier, ecris lui un message
+fr: Rédige un mot pour {destinataire} qui a obtenu son diplôme
+fr: Ma fille a décroché son brevet, écris-lui un petit message tout fier
+fr: Aide-moi à féliciter un ami qui a réussi son examen final après des années d'études
+fr: Écris une carte pour la remise des diplômes de ma cousine
+fr: mon cousin est enfin ingenieur diplome, ecris un message de bravo
+fr: Comment je dis bravo à une collègue qui a validé sa formation diplômante ?
+fr: Prépare un message pour célébrer la réussite d'un étudiant que je connais
+fr: Vous pouvez rédiger un mot pour féliciter mon filleul de sa licence ?
+fr: Ma sœur a soutenu sa thèse, je veux lui écrire quelque chose de chaleureux
+fr: Rédige un message pour dire à un ami que tous ses efforts d'étude ont payé
+fr: ma meilleure amie est diplomee, faut feter ca, ecris lui un mot
+fr: Écris un texto pour féliciter mon fils qui a eu son CAP
+fr: Comment dire bravo à un ami qui vient de décrocher son concours ? Aide-moi à l'écrire.
+en: Write a congratulations message for {destinataire}'s graduation.
+en: Draft a note to congratulate someone who passed their exam.
+en: My friend just got his degree, I need a short message please.
+en: Congratulations on passing an exam
+en: Message to congratulate someone on a diploma.
+en: My nephew passed his baccalaureate, what should I write to him?
+en: Write a note to congratulate {destinataire} on graduating.
+en: My sister got her master's degree, I'd like to send her a message.
+en: Draft a card for a graduation ceremony.
+en: A friend passed all his finals, I need a short well done note.
+en: How do I tell my daughter I'm proud she got her nursing degree?
+en: My nephew passed his final exams, I want to tell him I'm proud
+en: My girlfriend just got her master's degree, help me congratulate her
+en: my buddy finally got his nursing degree, write him a message
+en: My daughter earned her diploma, write her a proud little note
+en: Help me congratulate a friend who passed after years of studying
+en: Write a card for my cousin's graduation ceremony
+en: How do I say well done to a colleague who completed her degree?
+en: Write a note for {destinataire} who graduated
+en: My sister defended her thesis, I want to write something warm
+en: my best friend graduated, write her a note to celebrate
+en: How do I say well done to a friend who just passed a competitive exam? Help me write it.
+--- fr
+{destinataire|Cher ami},
+Bravo pour ton diplôme, tu peux être très fier(ère) de toi !
+Toutes ces heures de travail et ces efforts ont fini par payer.
+Ta réussite est largement méritée.
+Je suis certain(e) que de belles perspectives s'ouvrent maintenant à toi.
+On fêtera ça dignement bientôt !
+Félicitations encore,
+[Votre prénom]
+--- en
+{destinataire|Dear friend},
+Congratulations on your diploma, you should be very proud of yourself!
+All those hours of hard work have finally paid off.
+You truly deserve this success.
+I am sure exciting opportunities are opening up for you now.
+We will celebrate properly very soon!
+Congratulations again,
+[Your first name]
+
+=== perso.remerciement_cadeau
+titre: Remerciement pour un cadeau | Thank-you for a gift
+fr: Écris un message pour remercier {destinataire} de son cadeau.
+fr: Rédige une carte de remerciement pour un cadeau reçu.
+fr: J'ai besoin d'un mot de remerciement pour un cadeau stp
+fr: Prépare-moi un petit texte pour dire merci à ma tante pour son présent.
+fr: Remerciements pour un cadeau
+fr: Mot de remerciement pour {destinataire}
+fr: Merci pour le cadeau, je voudrais l'écrire joliment.
+fr: Ma grand-mère m'a offert un pull, comment la remercier par écrit ?
+fr: Écris une carte de remerciements pour un cadeau d'anniversaire.
+fr: Rédige un message de gratitude pour un présent de Noël.
+fr: J'ai reçu un joli cadeau, il me faut un mot de remerciement.
+fr: Un collègue m'a offert un livre, un petit merci stp
+fr: Prépare un texte pour remercier des amis de leur généreux cadeau.
+fr: Peux-tu écrire un mot pour dire merci à mon parrain pour son cadeau de naissance ?
+fr: Je voudrais remercier mon oncle pour son chèque cadeau
+fr: Message pour dire que j'adore le cadeau reçu
+fr: Comment remercier quelqu'un pour une attention qui m'a fait plaisir ?
+fr: Mot de remerciement pour une jolie surprise offerte par une amie
+fr: Écris-moi un petit merci pour le présent que mes voisins m'ont donné
+fr: Ma tante m'a offert un super pull pour Noël, je veux la remercier
+fr: Mes collègues m'ont fait un cadeau de départ, aide-moi à leur dire merci
+fr: mon pote m'a offert un livre trop bien pour mon anniv, ecris un message de remerciement
+fr: Rédige un mot pour remercier {destinataire} de son joli présent
+fr: J'ai reçu un colis surprise d'une amie, je veux lui dire que ça m'a touchée
+fr: Aide-moi à remercier mes grands-parents pour leur cadeau d'anniversaire
+fr: Écris une carte pour dire merci pour les cadeaux que nous avons reçus
+fr: ma belle mere m'a offert un truc, faut que je la remercie meme si bon
+fr: Comment je remercie un ami qui m'a offert un cadeau beaucoup trop généreux ?
+fr: Prépare un message pour remercier ma voisine de la plante qu'elle m'a offerte
+fr: Vous pouvez écrire un mot pour remercier mon parrain de son cadeau ?
+fr: On m'a offert un bon pour un week-end, rédige un merci chaleureux
+fr: Rédige un texto pour dire à ma sœur que j'adore ce qu'elle m'a offert
+fr: les enfants ont recu des jouets de leur oncle, aide moi a le remercier
+fr: Écris quelques lignes pour remercier une amie du cadeau qu'elle a déposé pour la naissance de mon bébé
+fr: Mon amie m'a offert un bijou pour mon anniversaire, écris un petit mot pour la remercier
+fr: Rédige un message personnel pour dire merci à mon cousin pour le cadeau qu'il m'a envoyé
+fr: J'ai adoré le livre que mon parrain m'a offert, aide-moi à le remercier avec chaleur
+fr: Prépare une carte pour remercier ma tante de la jolie surprise qu'elle m'a faite
+fr: Écris un texto affectueux pour remercier une copine du présent qu'elle m'a apporté
+fr: Fais un mot pour dire merci à {destinataire} pour son cadeau, j'en suis ravie
+fr: On m'a offert un joli cadeau, aide-moi à exprimer ma gratitude.
+en: Write a message to thank {destinataire} for the gift.
+en: Draft a thank-you card for a present I received.
+en: I need a thank-you note for a gift please.
+en: Thank-you note for a present
+en: Thank you message for {destinataire}'s gift.
+en: My grandmother gave me a sweater, how do I thank her in writing?
+en: Write a thank-you card for a birthday gift.
+en: Draft a message of gratitude for a Christmas present.
+en: I got a wedding gift and need a thank-you note.
+en: A colleague gave me a book, write me a quick thanks.
+en: How can I thank my uncle for his gift card?
+en: My aunt gave me a great sweater for Christmas, I want to thank her
+en: My colleagues gave me a farewell present, help me say thank you
+en: my friend got me an awesome book for my birthday, write a thank-you
+en: I got a surprise parcel from a friend, tell her it touched me
+en: Help me thank my grandparents for their birthday present
+en: Write a card thanking guests for our wedding gifts
+en: How do I thank a friend for an overly generous gift?
+en: Thank {destinataire} for the lovely present
+en: Write a text telling my sister I love what she gave me
+en: the kids got toys from their uncle, help me thank him
+en: My aunt sent me a lovely present, write a short note to thank her
+en: Draft a personal thank-you card to a friend for the birthday gift she gave me
+en: Help me thank my godfather for the book he offered me
+en: Write a warm text thanking my cousin for the surprise present
+en: Someone gave me a lovely present, help me express my gratitude.
+--- fr
+{destinataire|Cher ami},
+Un immense merci pour [le cadeau], il m'a vraiment touché(e).
+C'était une très belle attention, et il me plaît énormément.
+Je m'en servirai souvent et j'aurai chaque fois une pensée pour toi.
+Merci d'avoir pensé à moi.
+J'espère que nous nous verrons bientôt.
+Je t'embrasse,
+[Votre prénom]
+--- en
+{destinataire|Dear friend},
+Thank you so much for [the gift], it really touched me.
+It was a very thoughtful gesture, and I love it.
+I will use it often and think of you every time.
+Thank you for thinking of me.
+I hope we will see each other soon.
+Warmly,
+[Your first name]
+
+=== perso.invitation_anniversaire
+titre: Invitation à un anniversaire | Birthday party invitation
+fr: Écris une invitation pour mon anniversaire à {destinataire}.
+fr: Rédige un message pour inviter mes amis à une fête d'anniversaire.
+fr: J'organise une fête d'anniversaire, fais-moi une invitation stp
+fr: Prépare-moi un petit texte pour convier des proches à fêter mes 40 ans.
+fr: Invitation d'anniversaire
+fr: Texte d'invitation pour une fête d'anniversaire
+fr: Je fête mes 30 ans le {date}, je voudrais inviter mes amis.
+fr: Écris un message pour inviter {destinataire} à mon anniversaire.
+fr: Rédige une invitation pour l'anniversaire de ma fille, elle a 7 ans.
+fr: Carton d'invitation pour une soirée d'anniversaire
+fr: Comment inviter des copains à fêter mon anniversaire ?
+fr: Je veux organiser un goûter d'anniversaire pour mon fils, un petit texte d'invitation stp
+fr: Prépare un message pour convier la famille à un anniversaire surprise.
+fr: Peux-tu écrire une invitation pour fêter les 50 ans de mon père ?
+fr: Invite mes amis à ma fête d'anniversaire samedi soir
+fr: Il me faut un faire-part sympa pour une fête d'anniversaire
+fr: Je cherche les mots pour inviter des collègues à mon pot d'anniversaire
+fr: Écris-moi une invitation décontractée pour un anniversaire entre potes
+fr: Je fête mes 30 ans le mois prochain, je veux inviter mes potes
+fr: On organise l'anniversaire de mon fils, aide-moi à inviter ses copains
+fr: je fais une soiree pour mon anniv, ecris un message pour inviter tout le monde
+fr: Rédige une invitation pour la fête des 40 ans de mon mari, c'est le {date}
+fr: Je veux réunir mes amis pour souffler mes bougies, prépare le message
+fr: Aide-moi à inviter la famille au goûter d'anniversaire de ma fille
+fr: Écris un texto pour convier les amis à mon apéro d'anniversaire samedi
+fr: c'est bientot mon anniv, je veux faire venir les copains a la maison
+fr: Comment j'invite mes collègues à fêter mon anniversaire au resto ?
+fr: Prépare une invitation à une fête surprise pour les 50 ans de ma sœur
+fr: Vous pouvez écrire le message pour inviter {destinataire} à mon anniversaire ?
+fr: Mon fils fête ses 8 ans, rédige un mot pour les parents de ses camarades
+fr: Rédige un message pour inviter les amis à un barbecue pour mes 25 ans
+fr: je veux une invitation fun pour mon anniversaire avec l'heure et le lieu
+fr: Écris un message pour demander aux copains de me confirmer s'ils viennent à ma fête d'anniv
+fr: Je voudrais lancer les invitations pour l'anniversaire de mon fils, tu m'aides à rédiger ?
+en: Write a birthday invitation for {destinataire}.
+en: Draft a message inviting my friends to a birthday party.
+en: I'm throwing a birthday party, write me an invitation please.
+en: Birthday party invitation
+en: Invite {destinataire} to my birthday party.
+en: I'm turning 30 on {date}, I'd like to invite my friends.
+en: Write an invitation for my daughter's seventh birthday.
+en: How do I invite my mates to celebrate my birthday?
+en: Draft a message inviting the family to a surprise birthday party.
+en: I need a fun invitation text for a birthday bash.
+en: Write an invite for my dad's 50th birthday.
+en: I'm turning 30 next month and want to invite my friends
+en: We're throwing my son's birthday party, help me invite his friends
+en: i'm having a party for my birthday, write a message inviting everyone
+en: I want to gather my friends to blow out the candles, write the message
+en: Help me invite the family to my daughter's birthday afternoon
+en: How do I invite my coworkers to celebrate my birthday at a restaurant?
+en: Write an invitation to a surprise party for my sister's 50th
+en: Invite {destinataire} to my birthday on {date}
+en: My son turns 8, write a note for his classmates' parents
+en: I want a fun birthday invitation with the time and place
+en: I'd like to send out invitations for my son's birthday, can you help me word them?
+--- fr
+{destinataire|Chers amis},
+Pour fêter [mon anniversaire], je vous invite à venir partager un moment convivial.
+Rendez-vous le {date} à [heure], à [lieu].
+Il y aura de quoi manger, boire et surtout bien rigoler.
+Merci de me confirmer ta présence avant [date limite de réponse].
+Viens avec ta bonne humeur !
+À très bientôt,
+[Votre prénom]
+--- en
+{destinataire|Dear friends},
+To celebrate [my birthday], I would love for you to join me for a fun get-together.
+It will take place on {date} at [time], at [place].
+There will be plenty to eat and drink, and above all lots of laughs.
+Please let me know by [reply deadline] if you can come.
+Just bring your good mood!
+See you soon,
+[Your first name]
+
+=== perso.mot_absence_ecole
+titre: Mot d'absence pour l'école | School absence note
+fr: Écris un mot d'absence pour l'école de mon enfant, à l'attention de {destinataire}.
+fr: Rédige un mot à la maîtresse pour justifier l'absence de ma fille.
+fr: J'ai besoin d'un mot d'excuse pour l'école stp
+fr: Prépare-moi un message pour expliquer à l'enseignant pourquoi mon fils était absent.
+fr: Mot d'absence
+fr: Mot d'excuse pour l'école
+fr: Justifier l'absence de mon fils auprès de la maîtresse
+fr: Ma fille avait de la fièvre lundi, il me faut un mot pour l'école.
+fr: Écris un mot au professeur pour excuser mon enfant absent le {date}.
+fr: Rédige un billet d'absence pour le collège.
+fr: Mon enfant a eu rendez-vous chez le médecin, je dois prévenir l'école par écrit.
+fr: Prépare un mot pour l'instituteur, mon fils n'est pas venu hier.
+fr: Comment justifier une absence scolaire de mon enfant ?
+fr: Peux-tu écrire un courrier d'absence pour la directrice de l'école ?
+fr: Il était malade, j'ai besoin d'un mot pour son enseignante
+fr: Billet d'absence à l'attention de {destinataire}
+fr: Je veux excuser le retard et l'absence de ma fille en classe
+fr: Écris-moi un petit mot pour la crèche ou l'école, mon petit est resté à la maison
+fr: Un petit mot à la maîtresse pour une absence de mon enfant
+fr: Mon fils a eu de la fièvre hier et n'est pas allé en classe, il faut prévenir la maîtresse
+fr: Ma fille a raté l'école pour un rendez-vous chez le dentiste, aide-moi à l'excuser
+fr: le petit etait malade lundi, faut que j'ecrive un mot pour son prof
+fr: Rédige un mot pour justifier l'absence de mon enfant le {date}
+fr: Écris un petit mot pour le carnet de correspondance, mon fils était absent pour raison familiale
+fr: Aide-moi à expliquer au collège pourquoi ma fille n'était pas là mardi
+fr: Vous pouvez rédiger un mot pour la maîtresse, mon enfant avait une gastro ?
+fr: ma fille a manque les cours pour un enterrement, comment je l'excuse aupres de l'ecole ?
+fr: Prépare un message pour la vie scolaire afin d'excuser l'absence de mon fils
+fr: Comment je préviens l'instituteur que mon enfant a manqué la classe ce matin ?
+fr: Rédige un mot d'excuse pour la CPE, mon ado était chez le médecin
+fr: mon gamin a pas pu aller a l'ecole a cause d'un rhume, ecris le mot pour {destinataire}
+fr: Il faut que je justifie auprès de l'école deux jours d'absence de ma fille
+fr: Écris un mot pour dire à l'enseignante que mon fils reprend les cours demain après sa maladie
+fr: Aide-moi à écrire au directeur que ma fille n'a pas pu venir à cause d'un souci de transport
+fr: Écris un mot d'excuse pour l'instituteur, mon enfant a manqué la classe hier
+fr: Rédige le petit mot des parents pour justifier l'absence de ma fille en cours ce matin
+fr: Prépare un message à la maîtresse : mon fils est resté à la maison, il reprend l'école demain
+fr: Aide-moi à excuser auprès de la vie scolaire l'absence de mon enfant pendant deux jours
+fr: Je suis maman et je dois justifier une journée d'absence de mon petit à l'école primaire
+fr: Écris un mot pour excuser l'absence de mon enfant en classe le {date}
+fr: Mon petit était malade hier, comment je préviens son instituteur ? Écris-moi un petit mot.
+en: Write a school absence note for my child, addressed to {destinataire}.
+en: Draft a note to the teacher explaining my daughter's absence.
+en: I need an excuse note for school please.
+en: School absence note
+en: Excuse note for my child's teacher
+en: I need to justify my son's absence at school.
+en: My daughter had a fever on Monday, I need a note for her school.
+en: Write a note to the teacher to excuse my child's absence on {date}.
+en: Draft an absence slip for the school.
+en: My child had a doctor's appointment, I have to let the school know in writing.
+en: Write a letter to the headmistress about my child missing class.
+en: My son had a fever yesterday and missed class, I need to tell the teacher
+en: My daughter missed school for a dentist appointment, help me excuse her
+en: the little one was sick on monday, i need to write a note for his teacher
+en: Write a note excusing my child's absence on {date}
+en: Help me explain to the school why my daughter wasn't there on Tuesday
+en: My child had a stomach bug, write a note for the teacher
+en: How do I let the teacher know my kid missed class this morning?
+en: I need to justify two days of my daughter's absence to the school
+en: Tell the teacher my son returns to class tomorrow after being ill
+en: my daughter missed lessons for a funeral, how do i excuse her to the school?
+en: Write an excuse note for the teacher, my child missed class yesterday
+en: Draft a parent's note explaining why my daughter was absent from school this morning
+en: Tell the school office my son stayed home and will be back in class tomorrow
+en: Help me excuse my child's two-day absence from primary school
+en: My son was sick yesterday, how do I let his teacher know? Write me a short note.
+--- fr
+{destinataire|Madame, Monsieur},
+Je vous informe que mon enfant, [prénom de l'enfant], a été absent(e) le {date}.
+Cette absence est due à [motif de l'absence].
+Il/elle pourra reprendre les cours dès [jour de retour].
+Je vous remercie de bien vouloir excuser cette absence.
+Je reste à votre disposition pour tout renseignement.
+Cordialement,
+[Votre nom]
+--- en
+{destinataire|Dear Madam or Sir},
+I am writing to let you know that my child, [child's first name], was absent on {date}.
+The absence was due to [reason for the absence].
+He/she will be back in class from [day of return].
+Thank you for kindly excusing this absence.
+Please do not hesitate to contact me if you need any further information.
+Kind regards,
+[Your name]
+
+=== perso.demande_service
+titre: Demande de service à un ami | Asking a friend for a favour
+fr: Écris un message pour demander un service à {destinataire}.
+fr: Rédige un mot pour demander un coup de main à un ami.
+fr: J'ai besoin d'un petit service, aide-moi à le demander à un pote stp
+fr: Prépare-moi un message pour solliciter l'aide d'un voisin.
+fr: Demande de service
+fr: Je cherche à demander un service à un ami
+fr: Pourrais-tu m'écrire un message pour demander un coup de main à {destinataire} ?
+fr: Je dois demander à un voisin de garder mon chat, un petit message ?
+fr: Comment demander gentiment à un ami de me dépanner ?
+fr: Écris un mot pour solliciter un service auprès d'un proche.
+fr: Rédige un message pour demander à un copain de m'aider à déménager.
+fr: J'aimerais qu'un ami me prête sa voiture le {date}, aide-moi à lui demander.
+fr: Prépare un texte pour demander à une amie de m'héberger quelques jours.
+fr: Peux-tu écrire un message pour demander de l'aide à un ami ?
+fr: Je voudrais demander à un pote de venir chercher mes enfants à l'école
+fr: Message pour quémander une faveur sans être lourd
+fr: Il me faut un message poli pour demander un petit service
+fr: Demande de coup de main à un voisin
+fr: Écris-moi une demande d'aide amicale, j'ai besoin qu'on m'arrose les plantes
+fr: Je pars en vacances, j'aimerais demander à un ami de nourrir mon chat
+fr: J'ai besoin d'un coup de main pour mon déménagement, comment je le demande à un pote ?
+fr: tu peux m'aider a demander a ma voisine d'arroser mes plantes pendant mon absence ?
+fr: Rédige un message pour demander à {destinataire} s'il peut me prêter sa voiture
+fr: Je dois demander à une amie de garder mes enfants un soir, écris quelque chose de gentil
+fr: Aide-moi à demander à un copain de m'accompagner à l'aéroport sans le mettre mal à l'aise
+fr: Écris un texto pour savoir si mon frère peut m'aider à monter un meuble ce week-end
+fr: j'ai besoin qu'un ami recupere un colis pour moi, ecris lui un message
+fr: Comment je demande un petit service à une amie sans qu'elle se sente obligée ?
+fr: Prépare un message pour demander à un ami de passer relever mon courrier
+fr: Vous pouvez m'aider à demander à mon voisin de me prêter sa perceuse ?
+fr: Rédige un message pour demander à une copine si elle est dispo le {date} pour m'aider
+fr: il faut que quelqu'un promene mon chien demain, aide moi a demander a un pote
+fr: Écris un mot pour solliciter l'aide d'un ami bricoleur, en lui disant que je lui revaudrai ça
+fr: Je suis coincé, je voudrais demander à une amie de me dépanner, rédige le message
+fr: Écris à une amie pour lui demander si elle peut me rendre un petit service ce week-end
+fr: Rédige un texto à mon voisin pour lui demander de me dépanner en gardant mes clés
+fr: Prépare un message amical pour demander à un proche de m'aider à repeindre ma chambre
+fr: Aide-moi à demander à un copain de me rendre service sans qu'il se sente obligé
+fr: J'ai besoin qu'un pote m'emmène à la gare, rédige un mot sympa pour lui demander
+fr: Demande à {destinataire} s'il peut me filer un coup de main le {date}
+fr: Comment demander gentiment à quelqu'un de me rendre un service ? Écris-moi le texte.
+en: Write a message asking {destinataire} for a favour.
+en: Draft a note asking a friend for a hand.
+en: I need a small favour, help me ask a friend please.
+en: Asking a friend for a favour
+en: Write a message to ask {destinataire} for a favour.
+en: I need to ask a neighbour to look after my cat.
+en: How do I nicely ask a friend to help me out?
+en: Draft a note asking a buddy to help me move house.
+en: I'd like a friend to lend me her car on {date}, help me ask.
+en: Write a polite request for a small favour.
+en: Can you write a message asking a friend if I can stay at her place for a few days?
+en: I'm going on holiday and want to ask a friend to feed my cat
+en: I need a hand with my move, how do I ask a buddy?
+en: help me ask my neighbour to water my plants while I'm away
+en: I have to ask a friend to babysit one evening, write something kind
+en: Help me ask a friend to drive me to the airport without making it awkward
+en: I need a friend to pick up a parcel for me, write him a message
+en: How do I ask a friend for a small favour without pressuring her?
+en: Ask {destinataire} if they can lend me their car
+en: someone needs to walk my dog tomorrow, help me ask a friend
+en: Write a note asking a handy friend for help, saying I'll return the favour
+en: Write to a friend asking if they could do me a small favour this weekend
+en: Draft a text asking my neighbour to keep my keys for me
+en: Help me ask a mate to give me a lift to the station without pressuring him
+en: Write a friendly message asking a relative to help me paint my room
+en: How do I politely ask someone to do me a good turn? Write the text for me.
+--- fr
+{destinataire|Cher ami},
+J'espère que tu vas bien.
+J'aurais un petit service à te demander : [le service souhaité].
+Cela me rendrait vraiment service, mais ne te sens surtout pas obligé(e).
+Dis-moi simplement si tu es disponible le {date}.
+Je te revaudrai ça avec plaisir !
+Merci d'avance,
+[Votre prénom]
+--- en
+{destinataire|Dear friend},
+I hope you are doing well.
+I have a small favour to ask: [the favour].
+It would be a great help to me, but please don't feel obliged.
+Just let me know if you are available on {date}.
+I would be happy to return the favour!
+Thanks in advance,
+[Your first name]
+
+=== perso.annonce_demenagement
+titre: Annonce de déménagement | Moving announcement
+fr: Écris un message pour annoncer mon déménagement à {destinataire}.
+fr: Rédige un faire-part pour prévenir mes proches que je change d'adresse.
+fr: Je déménage, j'ai besoin d'un message pour prévenir tout le monde stp
+fr: Prépare-moi un texte pour annoncer à mes amis ma nouvelle adresse.
+fr: Annonce de déménagement
+fr: Faire-part de déménagement
+fr: Nous changeons d'adresse, il faut prévenir tout le monde.
+fr: Écris un message pour dire à {destinataire} que j'ai déménagé.
+fr: Rédige un mot pour annoncer ma nouvelle adresse à la famille.
+fr: Je déménage le {date}, comment l'annoncer à mes amis ?
+fr: Prépare un texte pour inviter mes amis à ma crémaillère et donner mon adresse.
+fr: Message à envoyer pour dire qu'on emménage dans une nouvelle maison
+fr: Peux-tu écrire un petit mot pour prévenir mes proches de mon changement d'adresse ?
+fr: On part vivre dans une autre ville, un message pour l'annoncer stp
+fr: Je voudrais informer mes contacts de mon nouveau domicile
+fr: Carte pour annoncer notre emménagement
+fr: Il me faut un texte pour communiquer ma nouvelle adresse postale à mes amis
+fr: Écris-moi un message d'annonce pour notre départ de l'appartement
+fr: Comment dire à la famille qu'on a trouvé un nouveau logement ?
+fr: On change de ville le mois prochain, je veux prévenir les amis
+fr: Nous avons acheté une maison, aide-moi à annoncer la nouvelle adresse à la famille
+fr: on demenage, ecris un message pour donner notre nouvelle adresse aux potes
+fr: Rédige un message pour dire à {destinataire} qu'on part vivre ailleurs
+fr: Je quitte mon appart pour un nouveau quartier, prépare un mot pour mes proches
+fr: Aide-moi à annoncer à mes amis qu'on déménage et les inviter à la crémaillère
+fr: Écris un message groupé pour informer tout le monde de notre changement de domicile
+fr: on part a la campagne, faut que je previenne la famille
+fr: Comment j'annonce à mes amis que nous partons vivre à l'étranger ?
+fr: Prépare un texte pour partager notre nouvelle adresse à partir du {date}
+fr: Vous pouvez rédiger un mot pour dire aux voisins et amis qu'on s'en va ?
+fr: Rédige un message joyeux pour annoncer notre emménagement dans notre nouvelle maison
+fr: je change d'adresse, ecris un message aux copains, mon numero reste le meme
+fr: Écris un mot pour dire à la famille qu'on quitte la région, avec un peu de nostalgie
+fr: Il faut que j'informe mes proches de notre nouvelle adresse, aide-moi
+fr: On quitte notre logement le mois prochain, aide-moi à en informer la famille.
+en: Write a message announcing my move to {destinataire}.
+en: Draft a note to let my family know I'm changing address.
+en: I'm moving house, I need a message to tell everyone please.
+en: Moving announcement
+en: Write a message to tell {destinataire} I have moved.
+en: Draft a note announcing my new address to the family.
+en: I'm moving on {date}, how do I tell my friends?
+en: We're changing address and need to let everyone know.
+en: Write a message to invite my friends to my housewarming and share my new address.
+en: We're moving to another city, I need a message to announce it.
+en: Help me write a change of address note to my friends.
+en: We're moving to another city next month, I want to tell our friends
+en: We bought a house, help me share the new address with family
+en: we're moving, write a message giving our friends our new address
+en: I'm leaving my flat for a new neighbourhood, write a note for my loved ones
+en: Help me tell friends we're moving and invite them to the housewarming
+en: How do I tell my friends we're moving abroad?
+en: Let {destinataire} know we're moving on {date}
+en: Write a cheerful message announcing we've moved into our new home
+en: i'm changing address, write to my friends, my phone number stays the same
+en: I need to tell my relatives our new address, help me
+en: Help me tell my friends we're leaving our place next month and give them our new address.
+--- fr
+{destinataire|Chers amis},
+Nous avons une nouvelle à vous annoncer : nous déménageons !
+À partir du {date}, notre nouvelle adresse sera [nouvelle adresse].
+Nous sommes ravis de cette nouvelle étape, même si nous quitterons ce quartier avec un peu de nostalgie.
+Notre numéro de téléphone ne change pas.
+Vous êtes les bienvenus pour pendre la crémaillère !
+À bientôt,
+[Votre prénom]
+--- en
+{destinataire|Dear friends},
+We have some news to share: we are moving!
+As of {date}, our new address will be [new address].
+We are thrilled about this new chapter, though we will leave the neighbourhood with a touch of nostalgia.
+Our phone number stays the same.
+You are all welcome to our housewarming!
+See you soon,
+[Your first name]
+
+=== perso.prise_de_nouvelles
+titre: Prise de nouvelles | Getting back in touch
+fr: Écris un message pour prendre des nouvelles de {destinataire}.
+fr: Rédige un mot pour renouer avec un ami perdu de vue.
+fr: Ça fait longtemps que je n'ai pas donné signe de vie, aide-moi à écrire à un pote stp
+fr: Prépare-moi un message pour demander des nouvelles à un vieil ami.
+fr: Prise de nouvelles
+fr: Je voudrais prendre des nouvelles d'un ami
+fr: Écris un message pour renouer avec {destinataire}.
+fr: Un message pour savoir comment va une amie que je n'ai pas vue depuis longtemps
+fr: Rédige un petit mot pour reprendre contact avec un ancien collègue.
+fr: Comment reprendre contact avec un vieil ami perdu de vue ?
+fr: Ça fait des mois sans nouvelles de mon cousin, aide-moi à lui écrire.
+fr: Prépare un texte pour demander à un ami comment il va.
+fr: Peux-tu écrire un message pour donner des nouvelles et en demander à un ami d'enfance ?
+fr: Je pense à une copine de fac, j'aimerais la recontacter
+fr: Dis-moi quoi écrire pour relancer le contact avec un proche
+fr: Un petit coucou pour savoir ce que devient un ami
+fr: Écris-moi un mot pour réveiller une vieille amitié
+fr: Je veux écrire à un ami éloigné pour savoir comment se passe sa vie
+fr: Ça fait des mois que je n'ai pas parlé à une vieille amie, je veux savoir comment elle va
+fr: J'ai perdu de vue un copain de fac, aide-moi à reprendre contact
+fr: ca fait longtemps que j'ai pas ecrit a mon cousin, je veux savoir ce qu'il devient
+fr: Rédige un message pour renouer avec {destinataire}
+fr: Je pensais à mon ancienne collègue, écris-lui un petit mot pour prendre des nouvelles
+fr: Aide-moi à écrire à un ami d'enfance que je n'ai pas vu depuis des années
+fr: Écris un message pour proposer un café à une amie que j'ai un peu négligée
+fr: on s'est perdu de vue avec ma pote, comment je reprends contact sans que ce soit bizarre ?
+fr: Comment je redonne signe de vie à un ami après un long silence ?
+fr: Prépare un texto pour demander à mon oncle comment il va depuis tout ce temps
+fr: Vous pouvez m'aider à écrire à une amie pour savoir ce qu'elle devient ?
+fr: Rédige un mail pour reprendre contact avec mon ancien colocataire
+fr: j'ai envie de savoir comment va ma vieille copine, ecris un message
+fr: Écris un mot sympa pour donner de mes nouvelles et en demander à un ami lointain
+fr: Il faut que je rappelle à une amie que je pense à elle, ça fait trop longtemps
+fr: Je voudrais reprendre contact avec quelqu'un que je n'ai pas vu depuis des années, tu peux m'aider ?
+en: Write a message asking {destinataire} how they are doing.
+en: Draft a note to reconnect with a friend I lost touch with.
+en: It's been ages since I got in touch, help me write to a friend please.
+en: Getting back in touch
+en: Write a message to ask {destinataire} how they've been.
+en: I'd like to check in on a friend.
+en: How do I reconnect with an old friend I lost touch with?
+en: Draft a note to catch up with a former colleague.
+en: I haven't heard from my cousin in months, help me write to him.
+en: Write a message to see how an old school friend is doing.
+en: Help me write a quick hello to revive an old friendship.
+en: It's been months since I spoke to an old friend, I want to know how she's doing
+en: I lost touch with a college buddy, help me reconnect
+en: haven't written to my cousin in ages, i want to know what he's up to
+en: I was thinking of my former colleague, write her a note to check in
+en: Help me write to a childhood friend I haven't seen in years
+en: How do I get back in touch with a friend after a long silence?
+en: Reconnect with {destinataire}
+en: Write an email to catch up with my old roommate
+en: we drifted apart, how do i reach out without it being weird?
+en: Write a friendly note to share my news and ask for theirs
+en: I'd like to get back in touch with someone I haven't seen in years, can you help?
+--- fr
+{destinataire|Cher ami},
+Cela fait bien longtemps que nous ne nous sommes pas donné de nouvelles, et je pensais à toi.
+Comment vas-tu ? Que deviens-tu depuis tout ce temps ?
+De mon côté, [quelques nouvelles de ta vie].
+J'aimerais beaucoup qu'on se retrouve autour d'un café ou d'un appel.
+Dis-moi quand tu es disponible.
+Je t'embrasse,
+[Votre prénom]
+--- en
+{destinataire|Dear friend},
+It has been a long time since we last spoke, and I have been thinking of you.
+How are you? What have you been up to all this time?
+As for me, [a bit of news about your life].
+I would love for us to catch up over a coffee or a call.
+Let me know when you are free.
+Warmly,
+[Your first name]
+
+=== perso.refus_invitation
+titre: Refus poli d'une invitation | Politely declining an invitation
+fr: Écris un message pour décliner poliment l'invitation de {destinataire}.
+fr: Rédige un mot pour refuser une invitation sans vexer personne.
+fr: Je ne pourrai pas venir à une fête, aide-moi à m'excuser gentiment stp
+fr: Prépare-moi un message pour dire non à une invitation avec tact.
+fr: Refus d'invitation
+fr: Décliner une invitation poliment
+fr: Je dois refuser l'invitation de {destinataire} sans le froisser.
+fr: Écris un message pour dire que je ne viendrai pas à la soirée.
+fr: Rédige une réponse négative à une invitation à un mariage.
+fr: Je suis invité mais je ne peux pas venir le {date}, que répondre ?
+fr: Prépare un mot pour m'excuser de ne pas assister à un événement.
+fr: Comment refuser gentiment une invitation à dîner ?
+fr: Peux-tu écrire un message pour décliner une invitation à un anniversaire ?
+fr: Je voudrais répondre non, merci à une invitation avec élégance
+fr: Message pour dire que je suis désolé de ne pas pouvoir venir
+fr: Il me faut un texte pour décliner une invitation sans donner trop de détails
+fr: Réponse polie à un faire-part, je ne pourrai pas venir
+fr: Un ami m'invite à un pot et je suis pris, aide-moi à répondre
+fr: Écris-moi un refus courtois pour une invitation à une fête
+fr: Ma copine m'a invitée à sa fête mais je travaille ce soir-là, comment je lui dis ?
+fr: Je ne pourrai pas aller à la soirée de mon ami, aide-moi à refuser gentiment
+fr: j'ai deja un truc prevu le jour du barbecue de mon pote, ecris un message pour dire que je viens pas
+fr: Rédige un message pour dire à {destinataire} que je ne serai pas là pour son dîner
+fr: Mes amis m'invitent à un week-end mais je n'ai pas le budget, écris un refus délicat
+fr: Aide-moi à expliquer à ma cousine que je ne peux pas venir à son anniversaire
+fr: Écris un texto pour décommander l'apéro chez mes voisins sans les vexer
+fr: je peux pas aller a la cremaillere de ma pote, comment je lui dis sans la decevoir ?
+fr: Comment je dis à un ami que je ne viendrai pas à sa soirée du {date} ?
+fr: Prépare un message pour remercier pour l'invitation mais dire que je suis absent ce jour-là
+fr: Vous pouvez m'aider à refuser une invitation à dîner de ma belle-sœur ?
+fr: Rédige un mot pour dire à des amis que je rate leur fête parce que je suis en déplacement
+fr: j'ai pas envie d'aller a la soiree mais je veux rester sympa, ecris le message
+fr: Écris un message pour expliquer à mon ami que je ne pourrai pas être à son pot de départ
+fr: Il faut que je dise non à l'invitation de ma voisine, aide-moi à le faire poliment
+fr: Comment répondre que je suis indisponible pour la soirée à laquelle on m'a convié ? Écris-moi ça.
+en: Write a message politely declining {destinataire}'s invitation.
+en: Draft a note to turn down an invitation without offending anyone.
+en: I can't make it to a party, help me say no nicely please.
+en: Declining an invitation
+en: Write a reply to decline {destinataire}'s invitation politely.
+en: I need to turn down an invitation without upsetting anyone.
+en: Write a message saying I won't be coming to the party.
+en: Draft a reply declining a wedding invitation.
+en: I'm invited but can't make it on {date}, what should I reply?
+en: How can I politely say no to a dinner invitation?
+en: Write a courteous refusal to a party invitation.
+en: My friend invited me to her party but I'm working that night, how do I tell her?
+en: I can't make it to my friend's party, help me say no kindly
+en: i already have plans the day of my buddy's barbecue, write that i won't come
+en: My friends invited me for a weekend but I can't afford it, write a gentle no
+en: Help me tell my cousin I can't come to her birthday
+en: Write a text cancelling drinks at my neighbours without offending them
+en: How do I tell a friend I won't be at their party on {date}?
+en: Thank them for the invite but say I'm away that day
+en: i don't really want to go to the party but want to stay nice, write the message
+en: I need to turn down my neighbour's invitation politely
+en: How do I reply that I'm unavailable for the evening I was invited to? Write it for me.
+--- fr
+{destinataire|Cher ami},
+Merci beaucoup pour ton invitation, cela me touche vraiment.
+Malheureusement, je ne pourrai pas être des vôtres le {date} à cause de [raison].
+Je suis sincèrement désolé(e) de manquer ce moment.
+Je vous souhaite une très belle fête.
+J'espère que nous trouverons bientôt une occasion de nous voir.
+Amicalement,
+[Votre prénom]
+--- en
+{destinataire|Dear friend},
+Thank you so much for your invitation, it means a lot to me.
+Unfortunately, I won't be able to join you on {date} because of [reason].
+I am truly sorry to miss it.
+I wish you a wonderful celebration.
+I hope we will find an occasion to meet up soon.
+Best wishes,
+[Your first name]
+
+=== perso.bon_retablissement
+titre: Message de bon rétablissement | Get-well-soon message
+fr: Écris un message de bon rétablissement pour {destinataire}.
+fr: Rédige une carte pour souhaiter une bonne guérison à un ami malade.
+fr: Mon pote est à l'hôpital, j'ai besoin d'un petit mot de réconfort stp
+fr: Prépare-moi un message pour souhaiter un prompt rétablissement.
+fr: Message de bon rétablissement
+fr: Souhaiter un prompt rétablissement
+fr: Un ami est malade, je voudrais lui écrire pour qu'il guérisse vite.
+fr: Écris un mot de réconfort pour {destinataire} qui est hospitalisé.
+fr: Rédige une carte de bon rétablissement pour une collègue.
+fr: Mon père est opéré demain, que lui écrire pour lui souhaiter du courage ?
+fr: Je veux envoyer un message à une amie qui se remet d'une opération.
+fr: Prépare un mot de guérison pour un voisin.
+fr: Carte de rétablissement pour quelqu'un d'alité
+fr: Peux-tu écrire un petit message pour souhaiter une bonne guérison ?
+fr: Un collègue est en arrêt maladie, un mot pour lui remonter le moral ?
+fr: Comment souhaiter un bon rétablissement à un proche ?
+fr: Il s'est cassé la jambe, j'aimerais lui envoyer un message
+fr: Écris-moi quelques mots pour encourager un ami en convalescence
+fr: Message pour dire rétablis-toi vite à une personne souffrante
+fr: Mon ami s'est cassé la jambe au ski, je veux lui envoyer un petit mot
+fr: Ma collègue est à l'hôpital, aide-moi à lui écrire pour la soutenir
+fr: mon pote se fait operer demain, ecris un message pour lui donner du courage
+fr: Rédige un message pour souhaiter à {destinataire} de vite aller mieux
+fr: Ma grand-mère est tombée malade, écris-lui quelque chose de doux
+fr: Aide-moi à écrire à un ami qui a le covid pour lui dire de bien se reposer
+fr: Écris une carte pour un collègue en convalescence de la part de toute l'équipe
+fr: ma pote a une grosse grippe, faut que je lui envoie un message
+fr: Comment je dis à une amie malade que je pense à elle et que je peux l'aider ?
+fr: Prépare un texto pour encourager mon oncle qui sort de l'hôpital
+fr: Vous pouvez rédiger un mot pour une voisine qui se remet d'une opération ?
+fr: Rédige un message pour dire à mon frère de prendre soin de lui après son accident
+fr: mon ami est cloue au lit, ecris lui un petit mot sympa
+fr: Écris un message réconfortant pour une amie qui est souffrante en ce moment
+fr: Il faut que j'écrive à mon parrain qui est malade, aide-moi à trouver les mots
+fr: Quelqu'un de mon entourage est souffrant, aide-moi à lui envoyer quelques mots chaleureux.
+en: Write a get-well-soon message for {destinataire}.
+en: Draft a card wishing a sick friend a speedy recovery.
+en: My buddy is in hospital, I need a little comforting note please.
+en: Get well soon message
+en: Write a get-well message for {destinataire} who is in hospital.
+en: My friend is ill, I'd like to wish him a quick recovery.
+en: Draft a get-well card for a colleague.
+en: My dad has surgery tomorrow, what can I write to cheer him up?
+en: I want to send a message to a friend recovering from an operation.
+en: Write a note to wish a neighbour a speedy recovery.
+en: He broke his leg, I'd like to send him a note.
+en: My friend broke his leg skiing, I want to send him a note
+en: My colleague is in hospital, help me write to support her
+en: my buddy has surgery tomorrow, write a message to cheer him up
+en: My grandmother fell ill, write her something gentle
+en: Help me write to a friend with covid telling him to rest
+en: Write a card for a recovering coworker from the whole team
+en: How do I tell a sick friend I'm thinking of her and can help?
+en: Wish {destinataire} a speedy recovery
+en: my friend is stuck in bed, write him a nice little note
+en: Write a comforting message for a friend who is unwell right now
+en: Someone close to me is unwell, help me send them a few warm words.
+--- fr
+{destinataire|Cher ami},
+J'ai appris que tu étais souffrant(e), et je pense beaucoup à toi.
+Je te souhaite un très prompt rétablissement.
+Repose-toi bien et prends soin de toi, le reste peut attendre.
+Si tu as besoin de quoi que ce soit, n'hésite pas à me le dire.
+J'ai hâte de te retrouver en pleine forme.
+Gros bisous,
+[Votre prénom]
+--- en
+{destinataire|Dear friend},
+I heard you have been unwell, and I am thinking of you a lot.
+I wish you a very speedy recovery.
+Rest well and look after yourself, everything else can wait.
+If you need anything at all, please just ask.
+I can't wait to see you back on your feet.
+Big hugs,
+[Your first name]

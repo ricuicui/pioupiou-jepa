@@ -1,0 +1,663 @@
+# © 2026 Tony dev web. Licence PolyForm Noncommercial 1.0.0 (voir LICENSE).
+# Modèles adaptés des modèles de lettres de service-public.gouv.fr (DILA), licence ouverte Etalab 2.0.
+
+# Source : service-public.gouv.fr, modèle R11657 (licence ouverte)
+=== off.plainte_partie_civile
+titre: Plainte avec constitution de partie civile | Criminal complaint with civil party application
+fr: Rédige une plainte avec constitution de partie civile auprès du juge d'instruction.
+fr: Ma plainte au procureur a été classée sans suite, je veux saisir le juge d'instruction, écris la lettre
+fr: J'ai besoin d'une lettre pour me constituer partie civile, les faits datent du {date}
+fr: plainte partie civile juge d instruction stp
+fr: Le procureur n'a pas répondu depuis plus de 3 mois à ma plainte, aide-moi à porter plainte avec constitution de partie civile
+fr: Modèle de plainte avec constitution de partie civile pour escroquerie
+fr: Prépare-moi un courrier au doyen des juges d'instruction pour une plainte contre X
+fr: Victime d'un abus de confiance le {date}, rédige ma plainte avec constitution de partie civile au tribunal judiciaire
+fr: Comment écrire au juge d'instruction pour porter plainte et me constituer partie civile ?
+fr: Fais-moi la lettre de constitution de partie civile, je veux aussi être dispensé de consignation car je gagne peu
+fr: plainte avec constitution de partie civile article 88 code de procedure penale consignation
+fr: Écris une plainte contre X avec constitution de partie civile pour un vol commis le {date}
+fr: Je veux relancer l'action pénale moi-même après un classement sans suite, rédige la plainte au juge d'instruction
+fr: Lettre au juge d'instruction : plainte avec partie civile, demande du montant de la consignation à verser au greffe
+fr: aide moi a me constituer partie civile devant le juge d instruction svp
+fr: J'ai été escroqué, ma plainte simple n'a rien donné, prépare la plainte avec constitution de partie civile
+fr: Rédige une plainte avec constitution de partie civile pour des faits survenus le {date}
+fr: Courrier au tribunal judiciaire pour saisir un juge d'instruction en me portant partie civile
+fr: Il me faut un modèle de plainte au juge d'instruction avec demande de dispense de consignation
+fr: Le procureur a classé mon affaire sans suite mais je veux que l'enquête continue, comment aller plus loin moi-même ?
+fr: ma plainte pour escroquerie a ete classee, je veux passer directement devant un juge d instruction
+fr: J'ai déposé plainte il y a quatre mois et toujours rien du parquet, aide-moi à saisir un juge pour qu'il enquête
+fr: Je veux obliger la justice à instruire mon dossier de harcèlement après un classement sans suite, rédige le courrier
+fr: Comment devenir partie au procès pénal pour obtenir réparation après qu'on a refusé de poursuivre ?
+fr: Écris au doyen des juges d'instruction, je suis victime de faux et usage de faux et le parquet ne bouge pas
+fr: On m'a volé mes économies, le parquet n'a rien fait, je veux qu'un juge d'instruction s'en charge, prépare la lettre
+fr: je gagne tres peu et je veux deposer plainte devant le juge d instruction sans payer la consignation, aide moi
+fr: Plainte classée pour l'agression du {date}, je veux relancer l'affaire en me constituant partie civile
+fr: Il faut que j'envoie au tribunal ma plainte pour que l'affaire soit instruite malgré le silence du procureur
+fr: Mon avocat est trop cher, aide-moi à rédiger moi-même la saisine du juge d'instruction comme victime
+fr: Peux-tu préparer le courrier par lequel je demande l'ouverture d'une information judiciaire en tant que victime ?
+fr: Victime d'une arnaque en ligne, ma première plainte n'a rien donné, je veux maintenant saisir un juge d'instruction
+fr: Le parquet refuse de poursuivre mon ancien associé pour détournement, rédige la plainte au juge d'instruction
+fr: Comment contourner un classement sans suite et faire juger les faits que j'ai subis ? Écris la lettre
+fr: L'affaire a été enterrée par le parquet, je veux qu'un magistrat instructeur enquête quand même : écris ma lettre pour devenir partie au procès pénal
+en: Write a criminal complaint with civil party application to the investigating judge.
+en: The prosecutor dropped my complaint, help me file a complaint as a civil party before the investigating judge
+en: I need a civil party complaint letter for an offence committed on {date}
+en: civil party complaint investigating judge letter please
+en: Draft a complaint against X with civil party status for fraud
+en: My complaint to the public prosecutor got no answer for over 3 months, write the letter to the juge d'instruction
+en: Prepare a complaint to the investigating judge and ask to be exempted from the deposit because of low income
+en: Template for joining criminal proceedings as a civil party in a French court, facts dated {date}
+en: How do I write to the investigating judge to become a partie civile?
+en: Letter to the court asking the investigating judge how much deposit I must pay for my civil party complaint
+en: Write my civil party complaint for breach of trust committed on {date}
+en: The prosecutor closed my case without action but I want the investigation to go on, how do I take it further myself?
+en: my fraud complaint was dropped, I want to go straight to an investigating judge
+en: I filed a complaint four months ago and heard nothing from the prosecutor, help me get a judge to investigate
+en: I want to force the courts to investigate my harassment case after it was dropped, draft the letter
+en: How do I become a party to the criminal case to get compensation after they refused to prosecute?
+en: My savings were stolen and the prosecutor did nothing, I want an investigating judge to take it on
+en: I earn very little and want to file with the investigating judge without paying the deposit, help me
+en: Complaint dropped for the assault on {date}, I want to revive the case as a civil party
+en: Can you prepare the letter asking for a judicial investigation to be opened, as the victim?
+en: Scammed online, my first complaint went nowhere, now I want to bring it before an investigating judge
+en: The prosecution closed my case without action and I want an examining magistrate to look into it anyway, write the letter that makes me a party to the criminal case
+--- fr
+[Vos nom et prénom]
+[Votre adresse et vos coordonnées]
+Tribunal judiciaire de [ville]
+[Adresse du tribunal judiciaire du lieu de l'infraction ou du domicile de l'auteur des faits]
+[lieu], le [date du courrier]
+Objet : Plainte avec constitution de partie civile
+Madame/Monsieur le juge d'instruction,
+J'ai l'honneur par la présente de porter plainte avec constitution de partie civile contre [X / nom, prénom et adresse de la personne suspectée] pour [qualification juridique de l'infraction : vol / escroquerie / abus de confiance / autre].
+Les faits dont je m'estime victime se sont déroulés le {date} à [lieu des faits] : [exposé détaillé des faits].
+Vous trouverez ci-joint les justificatifs et témoignages étayant ces affirmations.
+[Si une plainte simple préalable était obligatoire :] La plainte simple adressée au procureur de la République [a été classée sans suite le [date du classement] / est restée sans réponse plus de 3 mois]. Vous trouverez ci-joint les justificatifs.
+[Si vous pouvez verser une consignation :] Conformément à l'article 88 du code de procédure pénale, je vous serais reconnaissant de me faire savoir le montant de la somme que je devrai consigner au greffe de votre juridiction. Cette somme doit être fixée en tenant compte de mes revenus qui sont de [revenu mensuel net] par mois.
+[Si vos ressources sont très faibles :] Conformément à l'article 88 du code de procédure pénale, compte tenu de mes faibles ressources, à savoir [revenu mensuel net] par mois, et eu égard à l'importance de l'affaire, je vous demande d'être dispensé de payer une consignation à verser au greffe.
+Je vous prie d'agréer, Madame/Monsieur le juge d'instruction, l'expression de mes salutations distinguées.
+[Signature]
+--- en
+[Your full name]
+[Your address and contact details]
+Tribunal judiciaire (court of first instance) of [town]
+[Address of the court for the place of the offence or the home of the offender]
+[place], [date of letter]
+Subject: Criminal complaint with civil party application
+Dear Investigating Judge,
+I hereby file a criminal complaint, applying to join the proceedings as a civil party, against [X / name, first name and address of the suspected person] for [legal classification of the offence: theft / fraud / breach of trust / other].
+The facts of which I consider myself a victim took place on {date} at [place of the facts]: [detailed account of the facts].
+Please find enclosed the supporting documents and witness statements backing these statements.
+[If a prior simple complaint was required:] The simple complaint addressed to the public prosecutor (procureur de la République) [was closed without further action on [date of closure] / has remained unanswered for more than 3 months]. Please find the supporting documents enclosed.
+[If you can pay a deposit:] In accordance with Article 88 of the French Code of Criminal Procedure, I would be grateful if you would let me know the amount I will have to deposit with the registry of your court. This amount must be set taking into account my income, which is [net monthly income] per month.
+[If your income is very low:] In accordance with Article 88 of the French Code of Criminal Procedure, given my limited means, namely [net monthly income] per month, and in view of the importance of the case, I ask to be exempted from paying a deposit to the registry.
+Yours faithfully,
+[Signature]
+
+# Source : service-public.gouv.fr, modèle R994 (licence ouverte)
+=== off.surendettement_mesures_imposees
+titre: Demande de mesures imposées à la commission de surendettement | Request for imposed measures from the over-indebtedness commission
+fr: Rédige une demande de mesures imposées à la commission de surendettement.
+fr: Aucun accord n'a été trouvé avec mes créanciers, écris à la commission de surendettement pour imposer des mesures
+fr: Lettre à la Banque de France pour demander des mesures imposées, dossier n° {reference}
+fr: mesures imposees surendettement lettre stp
+fr: La commission de surendettement m'a dit que mes créanciers refusent le plan amiable, prépare la demande de mesures imposées
+fr: Modèle de courrier pour demander à la commission d'imposer des mesures (articles L733-1 et L733-9)
+fr: Écris au secrétariat de la commission de surendettement de mon département, dossier {reference}, pour obtenir des mesures imposées
+fr: Échec de la conciliation avec mes créanciers dans mon dossier de surendettement, fais-moi la lettre
+fr: Aide-moi à demander à la commission de surendettement d'imposer un rééchelonnement de mes dettes
+fr: j ai un dossier de surendettement et pas d accord avec les creanciers, ecris la demande de mesures imposees
+fr: Comment demander des mesures imposées après l'échec du plan conventionnel de surendettement ?
+fr: Prépare une lettre à {destinataire} pour demander des mesures imposées dans mon dossier de surendettement
+fr: Plan de surendettement refusé par les créanciers : courrier à la Banque de France pour des mesures imposées
+fr: Rédige ma demande d'imposition de mesures par la commission de surendettement, référence {reference}
+fr: Mes créanciers n'ont pas accepté le plan, je veux que la commission de surendettement tranche, rédige le courrier
+fr: Lettre de demande de mesures imposées surendettement suite à la notification d'absence d'accord
+fr: Fais-moi un courrier pour la commission de surendettement : pas d'accord amiable, je demande des mesures imposées
+fr: Demande à la Banque de France d'imposer un report ou un étalement de mes dettes, dossier de surendettement
+fr: J'ai reçu la lettre disant qu'aucun accord n'a pu être conclu avec mes créanciers, écris la suite pour la commission
+fr: Mes créanciers n'ont pas voulu du plan d'étalement proposé par la Banque de France, je veux que la commission décide à leur place
+fr: les banques refusent tout arrangement dans mon dossier de surendettement, comment je demande a la commission de trancher
+fr: Le plan amiable a capoté parce qu'un organisme de crédit a dit non, aide-moi à demander à la commission d'imposer une solution
+fr: Mon dossier de surendettement est recevable mais aucun accord avec les prêteurs, il faut écrire pour passer à l'étape suivante
+fr: Je voudrais que la commission de surendettement fixe elle-même l'étalement de mes dettes puisque mes créanciers bloquent
+fr: Il faut que j'envoie à la commission ma demande pour qu'elle impose un moratoire à mes créanciers, rédige-la
+fr: Un de mes créanciers refuse l'accord, je demande à la commission de surendettement de décider des mesures, écris le courrier
+fr: J'ai reçu l'avis d'échec de la phase amiable de mon surendettement, je veux demander des mesures sans l'accord des créanciers
+fr: Comment demander à la Banque de France d'imposer un effacement partiel ou un report de mes dettes après un refus des créanciers ?
+fr: mon plan conventionnel de surendettement a echoue, ecris pour que la commission impose un plan
+fr: Peux-tu rédiger pour mon dossier {reference} la lettre demandant à la commission d'imposer des mesures ?
+fr: Mes créanciers n'ont pas répondu ou ont dit non au plan, je souhaite que la commission tranche, aide-moi
+fr: Écris à la commission de surendettement que je sollicite des mesures imposées après le désaccord avec mes prêteurs
+fr: Le secrétariat m'a informé que la conciliation avec mes créanciers a échoué, prépare la demande pour que la commission impose un rééchelonnement
+fr: Dossier de surendettement bloqué faute d'accord avec les créanciers, je veux que la commission statue, rédige le courrier
+fr: Les organismes à qui je dois de l'argent ont tous dit non au plan d'apurement, je veux que l'instance de la Banque de France décide à leur place : écris-lui
+en: Write a request for imposed measures to the over-indebtedness commission.
+en: No agreement could be reached with my creditors, write to the Banque de France debt commission to impose measures
+en: Letter asking the over-indebtedness commission for imposed measures, file no. {reference}
+en: imposed measures debt commission letter please
+en: My creditors rejected the amicable repayment plan, prepare the request for imposed measures
+en: Draft a letter to {destinataire} asking for measures under Articles L733-1 and L733-9 of the Consumer Code
+en: Help me ask the surendettement commission to impose a rescheduling of my debts, case {reference}
+en: How do I ask the debt commission to impose measures after the conciliation failed?
+en: Template letter to the Banque de France: no deal with creditors, I request imposed measures
+en: Write to the over-indebtedness commission secretariat requesting imposed measures in my file
+en: The commission told me my creditors refused the plan, write the follow-up letter asking it to impose measures
+en: My creditors rejected the repayment plan proposed by the Banque de France, I want the commission to decide instead
+en: the banks refuse any arrangement in my over-indebtedness case, how do I ask the commission to settle it
+en: The amicable plan collapsed because one lender said no, help me ask the commission to impose a solution
+en: My debt file was accepted but there's no agreement with lenders, I need to write to move to the next stage
+en: I'd like the over-indebtedness commission to set my debt rescheduling itself since my creditors are blocking
+en: I got notice that the amicable phase of my debt case failed, I want to request measures without creditors' consent
+en: How do I ask the Banque de France to impose a partial write-off or a postponement after creditors refused?
+en: Can you write the letter for my file {reference} asking the commission to impose measures?
+en: my debt conciliation failed, write so the commission imposes a plan
+en: Write to the debt commission that I request imposed measures after disagreement with my lenders
+en: The people I owe money to all turned down the repayment plan, and I want the French central bank's debt panel to decide for them: write to it
+--- fr
+[Vos nom, prénoms, profession]
+[Votre adresse]
+Secrétariat de la commission de surendettement de [département]
+Banque de France de [ville]
+[Adresse de la commission]
+[lieu], le [date du courrier]
+Objet : Demande de mesures imposées – dossier n° {reference}
+{destinataire|Madame, Monsieur},
+Par lettre du [date de réception de la lettre de notification], la commission de surendettement de [adresse du secrétariat à la Banque de France] m'a fait savoir qu'aucun accord n'a pu être conclu avec mes créanciers.
+Je soussigné(e) [nom, prénoms, profession, adresse] vous demande d'imposer tout ou partie des mesures prévues aux articles L733-1 et L733-9 du code de la consommation.
+Ma demande a été examinée par la commission de surendettement sous le numéro {reference}.
+Je me tiens à votre disposition pour vous fournir toute information complémentaire.
+Fait à [ville], le [date du courrier].
+[Signature]
+--- en
+[Your surname, first names, occupation]
+[Your address]
+Secretariat of the over-indebtedness commission (commission de surendettement) of [département]
+Banque de France, [town]
+[Address of the commission]
+[place], [date of letter]
+Subject: Request for imposed measures – file no. {reference}
+{destinataire|Dear Sir or Madam},
+By letter of [date of receipt of the notification letter], the over-indebtedness commission of [address of the secretariat at the Banque de France] informed me that no agreement could be reached with my creditors.
+I, the undersigned [surname, first names, occupation, address], ask you to impose all or part of the measures provided for in Articles L733-1 and L733-9 of the French Consumer Code.
+My application was examined by the over-indebtedness commission under number {reference}.
+I remain at your disposal to provide any further information.
+Done at [town], on [date of letter].
+[Signature]
+
+# Source : service-public.gouv.fr, modèle R993 (licence ouverte)
+=== off.surendettement_recours
+titre: Recours contre l'irrecevabilité d'un dossier de surendettement | Appeal against the rejection of an over-indebtedness file
+fr: Rédige un recours contre la décision d'irrecevabilité de mon dossier de surendettement.
+fr: Mon dossier de surendettement a été déclaré irrecevable, écris la lettre de contestation
+fr: Contester le rejet de mon dossier de surendettement notifié le {date}
+fr: recours irrecevabilite surendettement stp
+fr: La Banque de France a refusé mon dossier de surendettement, aide-moi à contester
+fr: Modèle de lettre de recours contre le rejet d'un dossier de surendettement (articles R722-1 et R722-4)
+fr: Écris à la commission de surendettement pour contester l'irrecevabilité, dossier {reference}
+fr: On m'a refusé l'ouverture de la procédure de surendettement, prépare le recours
+fr: j ai recu un refus pour mon dossier de surendettement, comment le contester ?
+fr: Lettre de contestation de la décision d'irrecevabilité reçue le {date}, dossier n° {reference}
+fr: Fais-moi un courrier pour contester la décision de la commission de surendettement qui rejette ma demande
+fr: Prépare une contestation à {destinataire} contre l'irrecevabilité de ma demande de surendettement
+fr: Ma demande de surendettement est jugée irrecevable, je veux faire appel de cette décision, rédige la lettre
+fr: Recours surendettement : dossier rejeté, je conteste pour mes raisons
+fr: Aide-moi à écrire pour contester le refus de recevabilité de mon dossier de surendettement
+fr: Je ne suis pas d'accord avec la commission qui a déclaré mon dossier irrecevable, écris la contestation
+fr: Rédige un recours contre le rejet du dossier de surendettement, référence {reference}
+fr: Contestation de la décision de la commission de surendettement, irrecevabilité notifiée par recommandé
+fr: Comment faire un recours quand la Banque de France rejette mon dossier de surendettement ?
+fr: La Banque de France ne veut même pas étudier mon dossier de surendettement, elle dit que je ne suis pas de bonne foi, je veux contester
+fr: mon dossier surendettement a ete refuse des le debut, je suis pas d accord, comment je fais appel
+fr: La commission a jugé que ma situation n'était pas assez grave pour être traitée, aide-moi à contester ce refus
+fr: On m'a répondu que mon dossier de surendettement n'était pas recevable, il faut que j'écrive pour m'y opposer
+fr: Comment contester la décision qui refuse d'examiner ma demande de surendettement ? Rédige le recours
+fr: La commission dit que je peux rembourser seul, mais c'est faux, je veux contester l'irrecevabilité de mon dossier
+fr: Prépare ma contestation, à transmettre au juge, de la décision de la commission de ne pas recevoir mon dossier de surendettement
+fr: Ma demande d'aide pour mes dettes a été refusée par la Banque de France, je veux qu'un juge réexamine, écris la lettre
+fr: je suis endette jusqu au cou et ils ont rejete mon dossier, rediger un recours svp
+fr: Il faut que j'envoie dans les 15 jours ma contestation de la décision d'irrecevabilité notifiée le {date}
+fr: Aide-moi à expliquer pourquoi la commission s'est trompée en déclarant ma demande de surendettement irrecevable
+fr: La commission a considéré que j'étais de mauvaise foi et a rejeté mon dossier, rédige ma contestation
+fr: Mon dossier de surendettement est refusé parce que je suis commerçant selon eux, je conteste, aide-moi
+fr: Peux-tu rédiger le recours contre le refus de la commission d'ouvrir ma procédure de surendettement ?
+fr: Refus de recevabilité de mon dossier de surendettement : écris la contestation destinée au juge des contentieux de la protection
+fr: La commission m'a écrit que je ne pouvais pas bénéficier de la procédure pour mes dettes, je trouve ça injuste et je veux m'y opposer : fais le courrier
+en: Write an appeal against the inadmissibility of my over-indebtedness file.
+en: My surendettement file was declared inadmissible, write the challenge letter
+en: Challenge the rejection of my debt relief file notified on {date}
+en: appeal over-indebtedness rejection letter please
+en: The Banque de France turned down my over-indebtedness application, help me contest it
+en: Letter contesting the commission's inadmissibility decision, file {reference}
+en: Template appeal under Articles R722-1 and R722-4 of the Consumer Code against a rejected debt file
+en: Draft a letter to {destinataire} disputing the refusal to open the over-indebtedness procedure
+en: How do I contest the rejection of my over-indebtedness file notified on {date}, file no. {reference}?
+en: They refused to open the debt procedure for me, prepare the appeal
+en: Write a challenge against the debt commission decision that declared my application inadmissible
+en: The Banque de France won't even look at my debt file, they say I'm not acting in good faith, I want to challenge it
+en: my over-indebtedness file was refused from the start, I disagree, how do I appeal
+en: The commission decided my situation wasn't serious enough to be handled, help me contest the refusal
+en: They replied that my over-indebtedness file is inadmissible, I need to write to oppose it
+en: The commission says I can repay on my own but that's wrong, I want to challenge the inadmissibility of my file
+en: My request for help with my debts was turned down by the Banque de France, I want a judge to review it, write the letter
+en: I'm drowning in debt and they rejected my file, write an appeal please
+en: I need to send within 15 days my challenge to the inadmissibility decision notified on {date}
+en: The commission deemed me in bad faith and rejected my debt file, draft my challenge
+en: Can you write the appeal against the commission's refusal to open my over-indebtedness procedure?
+en: The French central bank panel wrote that I'm not eligible for its debt scheme and I want to object to that: write the letter
+--- fr
+[Vos nom et prénom]
+[Votre adresse]
+Banque de France
+Secrétariat de la commission de surendettement de [département]
+[Adresse de la commission]
+[lieu], le [date du courrier]
+Objet : Contestation de la décision d'irrecevabilité – dossier n° {reference}
+{destinataire|Madame, Monsieur},
+Je soussigné(e) [nom et prénom] demeurant à [adresse],
+Référence de dossier : {reference},
+conformément aux dispositions des articles R722-1 et R722-4 du code de la consommation, déclare contester la décision de la commission de surendettement qui a déclaré irrecevable ma demande visant à bénéficier de la procédure de surendettement prévue aux articles L711-1 et suivants du même code.
+Cette décision de refus d'ouverture de la procédure m'a été notifiée le {date}.
+Je la conteste pour les raisons suivantes : [motifs de la contestation].
+Fait à [lieu], le [date du courrier].
+[Signature]
+--- en
+[Your full name]
+[Your address]
+Banque de France
+Secretariat of the over-indebtedness commission (commission de surendettement) of [département]
+[Address of the commission]
+[place], [date of letter]
+Subject: Challenge to the inadmissibility decision – file no. {reference}
+{destinataire|Dear Sir or Madam},
+I, the undersigned [full name], residing at [address],
+File reference: {reference},
+in accordance with Articles R722-1 and R722-4 of the French Consumer Code, hereby contest the decision of the over-indebtedness commission declaring inadmissible my application to benefit from the over-indebtedness procedure provided for in Articles L711-1 et seq. of the same Code.
+This decision refusing to open the procedure was notified to me on {date}.
+I contest it for the following reasons: [grounds for the challenge].
+Done at [place], on [date of letter].
+[Signature]
+
+# Source : service-public.gouv.fr, modèle R2237 (licence ouverte)
+=== off.manifestation_voie_publique
+titre: Déclaration préalable d'une manifestation sur la voie publique | Prior notice of a demonstration on the public highway
+fr: Rédige une déclaration préalable de manifestation sur la voie publique pour notre association.
+fr: Notre collectif organise un rassemblement sur la place le {date}, écris la déclaration préalable au maire
+fr: Déclaration de manifestation sur la voie publique à la préfecture stp
+fr: declaration prealable manif voie publique asso
+fr: Prépare la déclaration d'une manifestation sur la voie publique avec la liste des organisateurs
+fr: Modèle de déclaration préalable au préfet pour une manifestation de rue
+fr: Nous voulons défiler sur le boulevard et l'avenue le {date}, fais la déclaration préalable de manifestation
+fr: Il faut déclarer notre rassemblement au maire avec le nombre de participants attendus, rédige-la
+fr: Aide-moi à déclarer à la préfecture la manifestation de notre association sur la voie publique
+fr: Écris la déclaration préalable d'un événement sur la voie publique : horaires, lieux, nombre maximum de personnes
+fr: Comment déclarer une manifestation sur la voie publique au maire ou au préfet ?
+fr: Déclaration préalable de manifestation sur la voie publique prévue le {date}
+fr: Notre collectif prévoit une marche dans les rues de la ville, prépare la déclaration au préfet
+fr: fais moi la declaration de manif pour la prefecture avec les noms des organisateurs
+fr: Lettre au maire pour déclarer un rassemblement dans un parc et sur une place
+fr: Rédige la déclaration de notre cortège sur la voie publique avec heure de début et heure de fin
+fr: Nous organisons une manifestation le {date}, il faut prévenir le préfet par une déclaration écrite
+fr: J'ai besoin du courrier de déclaration préalable d'une manifestation revendicative sur la voie publique
+fr: Déclarer une manifestation de l'association au préfet, écris le courrier
+fr: On veut protester contre la fermeture de la maternité en marchant jusqu'à la mairie, il faut le déclarer avant
+fr: notre syndicat organise un defile dans les rues, qu est ce qu on doit envoyer au prefet avant
+fr: Nous préparons un sit-in de protestation devant l'usine sur le trottoir, rédige la déclaration aux autorités
+fr: Le collectif des parents d'élèves veut manifester dans la rue contre les fermetures de classes, écris la déclaration préalable
+fr: Comment prévenir officiellement la préfecture qu'on fait une marche pour le climat en ville ?
+fr: Il faut que j'envoie au maire la déclaration de notre rassemblement de soutien, avec le parcours et les horaires
+fr: Notre asso de défense des animaux veut manifester devant un cirque sur la voie publique, prépare la déclaration
+fr: On organise une chaîne humaine de protestation sur le pont, aide-moi à faire la déclaration au préfet
+fr: Rédige la déclaration de notre marche blanche en hommage à la victime, avec l'itinéraire dans la commune
+fr: je suis organisateur d une manif de soutien aux agriculteurs, il faut declarer le cortege, ecris le courrier
+fr: Peux-tu préparer la déclaration écrite de notre défilé revendicatif, trois organisateurs domiciliés dans le département ?
+fr: Nous voulons manifester avec banderoles sur la place centrale le {date}, fais la déclaration en mairie
+fr: Les riverains veulent protester dans la rue contre le projet d'autoroute, écris la déclaration préalable au préfet
+fr: Notre intersyndicale organise un cortège de grève en centre-ville, il faut déclarer le parcours aux autorités
+fr: Comment déclarer en préfecture un rassemblement pacifique de protestation devant le siège du département ?
+fr: On veut descendre dans la rue avec des pancartes samedi prochain, il paraît qu'il faut prévenir les autorités avant : écris le papier
+en: Write a prior notice of a demonstration on the public highway for our association.
+en: Our group is holding a rally in the square on {date}, write the prior declaration to the mayor
+en: Declaration of a street demonstration to the prefecture please
+en: prior notice street protest letter
+en: Prepare the declaration of a public demonstration with the list of organisers
+en: Template prior declaration to the prefect for a march on {date}
+en: Help me notify the prefect of our association's demonstration on public roads, with times and places
+en: How do I declare a demonstration on the public highway to the mayor or the prefect?
+en: We plan a march through the streets, write the declaration with the expected number of people
+en: Draft a letter to the town hall declaring a gathering in a park and on a square on {date}
+en: Write our association's prior notice of a public procession with start and end times
+en: We want to protest the maternity ward closure by marching to the town hall, it has to be declared first
+en: our union is organising a march through the streets, what do we send the prefect beforehand
+en: We're planning a protest sit-in on the pavement outside the factory, draft the declaration to the authorities
+en: The parents' group wants to take to the streets against class closures, write the prior declaration
+en: How do I officially notify the prefecture of a climate march through town?
+en: I need to send the mayor the declaration of our support rally, with the route and times
+en: We're organising a silent march in memory of the victim, write the declaration with the route through the town
+en: Local residents want to protest in the street against the motorway project, write the prior declaration to the prefect
+en: We want to demonstrate with banners on the main square on {date}, make the declaration to the town hall
+en: Our unions are holding a strike procession downtown, the route must be declared to the authorities
+en: We want to take to the streets with banners next weekend and I heard the authorities must be told beforehand: write that paper
+--- fr
+[Nom, adresse et téléphone de l'association ou du collectif]
+[Nom, adresse et téléphone de son représentant légal]
+[Adresse de la mairie / de la préfecture]
+À [lieu], le [date du courrier]
+Objet : Déclaration préalable d'une manifestation sur la voie publique
+[Madame ou Monsieur le Maire / Madame ou Monsieur le Préfet],
+Je vous informe que [l'association / le collectif] souhaite organiser [type d'événement], sous l'appellation [nom de l'événement] :
+- le {date} [ou du … au … inclus],
+- à [lieu(x)].
+Le bon déroulement de la manifestation requiert une occupation temporaire du domaine public par [l'association / le collectif] :
+- le {date} [ou du … au … inclus],
+- heure de début : [heure],
+- heure de fin : [heure],
+- à l'endroit suivant (ou aux endroits suivants) :
+- place(s) : [préciser]
+- boulevard(s) / avenue(s) / rue(s) : [préciser]
+- parc(s) / jardin(s) : [préciser]
+- abords du (des) bâtiment(s) public(s) : [préciser]
+J'estime le nombre maximum de personnes susceptibles d'être rassemblées au même endroit au même moment à [nombre].
+Vous trouverez, ci-joint, la liste des personnes mandatées pour assurer la bonne organisation de l'événement, avec leurs nom, prénom, domicile et moyens de contact :
+[Prénom, nom, domicile des organisateurs habitant dans le département où a lieu la manifestation]
+Je me tiens à votre disposition pour tout renseignement complémentaire que vous jugerez utile.
+Je vous prie d'agréer, [Madame ou Monsieur le Maire / Madame ou Monsieur le Préfet], l'assurance de ma considération distinguée.
+[Prénom, nom et signature de l'un des organisateurs précités]
+--- en
+[Name, address and telephone number of the association or group]
+[Name, address and telephone number of its legal representative]
+[Address of the town hall / prefecture]
+[place], [date of letter]
+Subject: Prior notice of a demonstration on the public highway
+[Dear Mayor / Dear Prefect],
+I hereby inform you that [the association / the group] wishes to organise [type of event], under the name [name of the event]:
+- on {date} [or from … to … inclusive],
+- at [place(s)].
+The smooth running of the event requires a temporary occupation of public land by [the association / the group]:
+- on {date} [or from … to … inclusive],
+- start time: [time],
+- end time: [time],
+- at the following place (or places):
+- square(s): [specify]
+- boulevard(s) / avenue(s) / street(s): [specify]
+- park(s) / garden(s): [specify]
+- surroundings of the public building(s): [specify]
+I estimate the maximum number of people likely to be gathered in the same place at the same time at [number].
+Please find enclosed the list of the persons appointed to ensure the proper organisation of the event, with their surname, first name, home address and contact details:
+[First name, surname and home address of the organisers living in the département where the demonstration takes place]
+I remain at your disposal for any further information you may consider useful.
+Yours faithfully,
+[First name, surname and signature of one of the above organisers]
+
+# Source : service-public.gouv.fr, modèles R24391 et R24390 (licence ouverte), fusionnés
+=== off.buvette_temporaire
+titre: Demande d'ouverture d'une buvette associative temporaire | Request to open a temporary association refreshment bar
+fr: Rédige une demande d'ouverture de buvette temporaire pour notre association.
+fr: Notre asso tient une buvette à la fête du village le {date}, écris la demande au maire
+fr: Demande d'ouverture d'un débit de boissons temporaire pour une foire stp
+fr: buvette asso temporaire lettre maire
+fr: Prépare la déclaration de débit temporaire de boissons pour notre stand à l'exposition
+fr: Modèle de demande de buvette associative pour une vente de charité
+fr: Nous voulons vendre des boissons des groupes 1 à 3 lors de notre fête le {date}, fais la demande au maire
+fr: Aide-moi à demander l'autorisation d'ouvrir une buvette pendant le tournoi de foot du club
+fr: Écris au maire pour ouvrir un débit de boissons temporaire à la kermesse de l'école
+fr: Il nous faut une buvette pour la fête de la musique du comité des fêtes, rédige la demande au maire
+fr: Comment demander une buvette temporaire pour une association ?
+fr: Demande d'ouverture de buvette pour la foire du {date} avec le nom du tenancier
+fr: fais moi la demande de buvette pour le loto de l asso
+fr: Courrier au maire : débit de boissons temporaire au stand de notre association à la foire, avec l'avis du commissaire général
+fr: Notre association veut servir bière et cidre pendant la fête publique, prépare la demande
+fr: Rédige la demande pour tenir une buvette associative avec boissons sans alcool et alcools légers
+fr: Débit de boissons temporaire du {date} pour notre association, écris la lettre au maire
+fr: J'ai besoin d'un courrier pour ouvrir un bar éphémère associatif lors du festival
+fr: Lettre de demande de buvette temporaire pour une vente organisée par l'association
+fr: Pour le match de gala du club, on aimerait vendre des boissons au profit de l'association, il faut demander à la mairie
+fr: on veut servir des bieres et des sodas au concert de l asso, faut l accord du maire, ecris la demande
+fr: Notre association organise un bal et voudrait tenir le bar pour financer ses activités, rédige la demande au maire
+fr: Comment avoir le droit de vendre de l'alcool léger à la brocante organisée par notre amicale ?
+fr: Le comité des fêtes veut un comptoir à boissons pendant le feu d'artifice, prépare le courrier pour la mairie
+fr: Il faut que j'envoie au maire une demande pour vendre vin et bière sur notre stand associatif
+fr: L'association sportive voudrait ouvrir un point de vente de boissons pendant la course à pied, aide-moi à faire la demande
+fr: Peux-tu écrire au maire pour que l'amicale des pompiers puisse servir à boire lors du bal du 14 juillet ?
+fr: fais la demande pour tenir le bar a la soiree de l association, on vendra du cidre et des jus
+fr: Notre club de rugby organise un tournoi le {date}, on veut un débit de boissons sur place, rédige la lettre
+fr: L'APE de l'école voudrait vendre café, jus et bière au spectacle de fin d'année, il faut l'accord de la mairie
+fr: Je suis trésorier d'une asso et on veut une buvette pour la fête du quartier, comment je la demande ?
+fr: On aimerait un stand rafraîchissements avec boissons alcoolisées légères pour notre course caritative, écris au maire
+fr: Rédige la demande au maire pour que notre association puisse vendre des boissons lors de son marché de Noël
+fr: Notre association culturelle veut un bar temporaire pendant le festival avec un responsable désigné, prépare la demande
+fr: Notre association veut vendre des boissons alcoolisées lors de sa fête, rédige la demande de débit temporaire
+fr: Écris au maire pour ouvrir une buvette avec bière et vin pendant notre tournoi
+fr: Prépare la demande d'autorisation de débit de boissons pour le bar associatif de la kermesse
+fr: Il faut une autorisation temporaire pour servir à boire à notre soirée associative, fais le courrier au maire
+fr: Rédige la lettre au maire pour tenir un comptoir de boissons des groupes autorisés pendant notre brocante
+fr: Demande d'ouverture d'un débit de boissons temporaire au profit de l'asso pour le {date}
+fr: Modèle de lettre pour demander une autorisation de buvette temporaire
+fr: Pour la fête annuelle du club on voudrait vendre des verres de vin et des sodas sur place : écris à la commune pour qu'on ait le droit
+en: Write a request to open a temporary refreshment bar for our association.
+en: Our club runs a drinks stall at the village fair on {date}, write the request to the mayor
+en: Request to open a temporary drinks outlet at a trade fair please
+en: temporary association bar request letter
+en: Prepare the declaration of a temporary drinks stall at the exhibition, with the name of the person in charge
+en: Template letter for an association buvette at a charity sale on {date}
+en: Help me ask the mayor to let our association sell group 1 to 3 drinks at our festival
+en: How do I apply to open a temporary bar selling drinks for a non-profit event?
+en: Write to the mayor to open a pop-up bar at the school fete on {date}
+en: We want to sell beer and cider at the public fete, draft the buvette request
+en: Letter to the town hall for a temporary drinks counter at our stand at the fair
+en: For the club's gala match we'd like to sell drinks to raise money for the association, we need the town hall's okay
+en: we want to serve beer and soft drinks at the association's concert, the mayor must agree, write the request
+en: Our association is holding a dance and wants to run the bar to fund its activities, draft the request to the mayor
+en: How do we get the right to sell light alcohol at the second-hand sale our club is organising?
+en: The festival committee wants a drinks counter during the fireworks, prepare the letter to the town hall
+en: Can you write to the mayor so the firefighters' association can serve drinks at the Bastille Day ball?
+en: The school parents' association wants to sell coffee, juice and beer at the end-of-year show, we need the mayor's consent
+en: I'm treasurer of a non-profit and we want a refreshment stall at the street party, how do I ask for it?
+en: Our rugby club holds a tournament on {date}, we want to sell drinks on site, draft the letter
+en: Write to the mayor so our association can sell drinks at its Christmas market
+en: Write to the mayor asking to open a temporary drinks bar at our association's fete
+en: Draft a request for a temporary licence to sell beer and cider at our club tournament
+en: Our association wants to serve alcoholic drinks at its dance, prepare the request to the town hall
+en: Request permission for a temporary refreshment bar selling drinks at our charity fair
+en: For the club's yearly party we would like to sell glasses of wine and soft drinks on site: write to the council so we are allowed to
+--- fr
+[Nom et adresse de l'association]
+[Adresse de la mairie]
+À [lieu], le [date du courrier]
+Objet : Demande d'ouverture d'un débit de boissons temporaire
+Madame ou Monsieur le maire,
+J'ai l'honneur de solliciter de votre bienveillance l'autorisation pour l'association [nom de l'association] d'ouvrir un débit de boissons temporaire (buvette) aux lieu, jour et heures suivants :
+- le {date} [ou du … au …], de [heure de début] à [heure de fin], à [lieu], à l'occasion de [fête publique / foire / vente / exposition : nom de l'événement] [organisée par [nom de l'organisateur]].
+Nous souhaitons rendre disponibles à la vente, pour être consommées sur place, des boissons relevant des groupes 1 à 3 de la classification officielle des boissons.
+La personne responsable de la tenue du stand et de la buvette est [prénom et nom du tenancier / moi-même].
+[Pour une foire ou une exposition :] Vous trouverez, ci-joint, l'avis favorable du commissaire général de [la foire / l'exposition].
+Je me tiens à votre disposition pour tout renseignement complémentaire que vous jugerez utile.
+Dans l'attente de votre réponse, que j'espère favorable, je vous prie d'agréer, Madame ou Monsieur le maire, l'assurance de ma considération distinguée.
+Pour l'association, [le Président / le Vice-Président / le Secrétaire]
+[Prénom, nom et signature]
+[Le tenancier, si différent du signataire : prénom, nom et signature]
+--- en
+[Name and address of the association]
+[Address of the town hall]
+[place], [date of letter]
+Subject: Request to open a temporary drinks outlet
+Dear Mayor,
+I respectfully request your authorisation for the association [name of the association] to open a temporary drinks outlet (buvette) at the following place, day and times:
+- on {date} [or from … to …], from [start time] to [end time], at [place], on the occasion of [public fete / fair / sale / exhibition: name of the event] [organised by [name of the organiser]].
+We wish to offer for sale, for consumption on the premises, drinks belonging to groups 1 to 3 of the official French classification of beverages.
+The person responsible for running the stall and the bar is [first name and surname of the bar keeper / myself].
+[For a fair or exhibition:] Please find enclosed the favourable opinion of the general commissioner of [the fair / the exhibition].
+I remain at your disposal for any further information you may consider useful.
+Looking forward to what I hope will be a favourable reply, I remain,
+Yours faithfully,
+For the association, [the Chair / the Vice-Chair / the Secretary]
+[First name, surname and signature]
+[The bar keeper, if different from the signatory: first name, surname and signature]
+
+# Source : service-public.gouv.fr, modèle R2628 (licence ouverte)
+=== off.siren_association
+titre: Demande de numéros Siren et Siret pour une association subventionnée | Request for Siren and Siret numbers for a subsidised association
+fr: Rédige une demande de numéro Siren pour notre association subventionnée.
+fr: Notre association va recevoir des subventions, écris à l'Insee pour obtenir un Siren et un Siret
+fr: Demande de numéros Siren et Siret à l'Insee pour une association stp
+fr: siren siret asso insee lettre
+fr: Prépare le courrier à l'Insee pour immatriculer notre association au répertoire Sirene
+fr: Modèle de lettre pour demander un numéro Siret pour une association
+fr: La mairie exige un numéro Siret pour verser l'aide, écris la demande à l'Insee
+fr: Aide-moi à demander un Siren à {destinataire} pour notre association déclarée en préfecture
+fr: Comment obtenir un numéro Siren pour une association loi 1901 ?
+fr: Écris à l'Insee avec les statuts et le Journal officiel pour avoir notre Siren
+fr: fais moi la demande de siret pour l association, on a plusieurs etablissements
+fr: Notre club n'a pas de numéro Siren, il en faut un pour les aides publiques, rédige la lettre à l'Insee
+fr: Courrier à {destinataire} pour attribuer un Siren et des Siret à notre association
+fr: Demande d'inscription au répertoire Sirene pour une association qui touchera des fonds publics
+fr: J'ai besoin d'un numéro Siret pour mon asso, prépare la lettre à l'Insee
+fr: Lettre de demande d'attribution d'un numéro Siren, association déclarée à la préfecture
+fr: Le président de l'association doit demander un Siren, écris le courrier à {destinataire}
+fr: Rédige la demande de Siret pour l'établissement secondaire de notre association
+fr: On nous réclame un numéro Siret pour le dossier de financement, écris à l'Insee
+fr: Le département veut nous donner une aide mais il nous faut d'abord un numéro d'identification Insee, aide-moi à le demander
+fr: on a cree notre asso l an dernier et pour toucher des sous de la commune on nous demande un siret, comment l avoir
+fr: Notre association va embaucher et recevoir des fonds publics, il faut qu'on soit inscrits au répertoire des entreprises de l'Insee
+fr: Il faut que j'envoie à l'Insee une demande d'immatriculation pour notre club, sinon pas de subvention
+fr: La région bloque notre dossier de financement faute de numéro Siren, rédige la lettre pour l'obtenir
+fr: Comment notre association peut-elle obtenir un numéro d'identification officiel pour recevoir l'argent de la mairie ?
+fr: Le formulaire de demande d'aide publique exige un Siret que notre asso n'a pas, prépare le courrier à la direction régionale de l'Insee
+fr: Notre association ouvre une antenne dans une autre ville, il lui faut un numéro d'établissement, écris à l'Insee
+fr: je suis tresorier, la banque et la mairie nous demandent un numero siren, ecris la demande
+fr: Peux-tu rédiger la lettre à l'Insee pour enregistrer notre association et recevoir ses numéros d'identification ?
+fr: Nous venons d'obtenir une promesse de subvention, il faut maintenant faire immatriculer l'association auprès de l'Insee
+fr: Aide-moi à demander l'identifiant Insee de notre association, avec copie des statuts et de la parution au Journal officiel
+fr: La caisse d'allocations familiales nous demande notre Siret pour un financement, comment l'obtenir ? Rédige la lettre
+fr: Notre asso de quartier n'a aucun numéro Insee et la communauté de communes veut nous aider, écris la demande
+fr: Prépare une demande d'inscription de notre association au répertoire national de l'Insee pour pouvoir toucher une aide
+fr: Le département nous demande un identifiant d'entreprise à 14 chiffres pour nous aider financièrement, mais notre club n'en a pas : écris à l'organisme de statistique pour l'obtenir
+en: Write a request for a Siren number for our subsidised association.
+en: Our association will receive public grants, write to Insee for Siren and Siret numbers
+en: Siren and Siret request to Insee for an association please
+en: siren siret non-profit insee letter
+en: Prepare the letter to {destinataire} to register our association in the Sirene directory
+en: Template letter asking for a Siret number for an association
+en: The council needs our Siret number to pay the funding, write the request to Insee
+en: How do I get a Siren number for a French non-profit?
+en: Draft a letter to Insee with our statutes and the Official Journal notice to get a Siren
+en: Help me ask {destinataire} to assign Siren and Siret numbers to our club
+en: Our association has several premises, write to Insee requesting the Siret numbers
+en: The county wants to give us funding but first we need an Insee identification number, help me request it
+en: we set up our association last year and to get money from the town they want a Siret, how do we get one
+en: Our association will hire staff and receive public money, we must be registered in Insee's business directory
+en: The region is blocking our funding file because we have no Siren number, draft the letter to get one
+en: How can our association get an official identification number to receive money from the council?
+en: Our association is opening a branch in another town and needs an establishment number, write to Insee
+en: I'm the treasurer, the bank and the town hall want a Siren number, write the request
+en: We just got a grant promise, now the association has to be registered with Insee
+en: The family allowance fund wants our Siret for funding, how do we get it? Draft the letter
+en: Our neighbourhood group has no Insee number and the local authority wants to help us, write the request
+en: The region wants a 14-digit business identifier before funding our club, and we do not have one: write to the national statistics office to get it
+--- fr
+[Nom et adresse de l'association]
+Insee – [adresse de la direction régionale compétente]
+[Commune du siège social de l'association], le [date du courrier]
+Objet : Demande d'attribution de numéros Siren / Siret
+{destinataire|Madame, Monsieur},
+Notre association, qui a été déclarée à la préfecture de [département de déclaration] le [date de la déclaration], a vocation à recevoir des subventions publiques.
+[Le cas échéant :] Notre association comprend le ou les établissements suivants : [nom], [adresse].
+Je vous prie de lui attribuer en conséquence [un numéro Siren / les numéros Siren et Siret utiles].
+Notre association a pour activité principale [activité principale].
+Vous trouverez, ci-joint, les copies de ses statuts et du témoin de parution au Journal officiel.
+Je vous prie d'agréer, {destinataire|Madame, Monsieur}, l'assurance de ma considération distinguée.
+[Prénom, nom et signature]
+Président(e)
+--- en
+[Name and address of the association]
+Insee (French national statistics institute) – [address of the relevant regional office]
+[Town of the association's registered office], [date of letter]
+Subject: Request for Siren / Siret numbers
+{destinataire|Dear Sir or Madam},
+Our association, which was declared to the prefecture of [département of declaration] on [date of declaration], is intended to receive public grants.
+[Where applicable:] Our association comprises the following establishment(s): [name], [address].
+I would therefore ask you to assign it [a Siren number / the relevant Siren and Siret numbers].
+The main activity of our association is [main activity].
+Please find enclosed copies of its statutes and of the proof of publication in the Journal officiel (Official Journal).
+Yours faithfully,
+[First name, surname and signature]
+Chair
+
+# Source : service-public.gouv.fr, modèle R10959 (licence ouverte)
+=== off.attestation_vide_grenier
+titre: Attestation sur l'honneur pour un vide-grenier (ventes au déballage) | Sworn statement for a car boot sale (non-professional seller)
+fr: Rédige une attestation sur l'honneur pour participer à un vide-grenier.
+fr: Je vends au vide-grenier du {date}, il me faut l'attestation de non-participation à plus de 2 ventes dans l'année
+fr: Attestation sur l'honneur brocante particulier stp
+fr: attestation vide grenier 2 ventes par an
+fr: Prépare l'attestation d'un exposant particulier pour une vente au déballage
+fr: Modèle d'attestation sur l'honneur de non-participation à deux autres ventes au déballage
+fr: L'organisateur de la brocante me demande une attestation sur l'honneur, écris-la
+fr: Je tiens un stand de particulier à la braderie le {date}, fais-moi l'attestation
+fr: Aide-moi à attester que je vends des objets personnels et usagés au vide-grenier
+fr: Comment remplir l'attestation sur l'honneur pour exposer à un vide-grenier ?
+fr: Attestation de participant non professionnel à une brocante organisée par une association
+fr: J'ai déjà fait un vide-grenier cette année, écris l'attestation pour celui du {date}
+fr: fais moi l attestation sur l honneur pour la brocante du village
+fr: Rédige la déclaration sur l'honneur que je n'ai participé à aucune autre vente au déballage cette année
+fr: Attestation exposant vide-grenier : objets personnels, pas plus de deux ventes par an
+fr: Il me faut une attestation sur l'honneur pour un vide-maison organisé par le comité des fêtes
+fr: Écris l'attestation à remettre à l'association pour vendre mes affaires à la brocante du {date}
+fr: Prépare une attestation sur l'honneur de particulier pour un marché aux puces
+fr: Je m'inscris comme exposant au vide-grenier du quartier, rédige l'attestation sur l'honneur
+fr: Je veux vider mon garage en vendant mes vieilles affaires dimanche au déballage du village, l'organisateur veut un papier signé
+fr: je fais la braderie de la rue pour la premiere fois, ils me demandent de certifier que je suis pas pro
+fr: Pour avoir un emplacement à la foire à tout, il faut déclarer sur l'honneur que je ne vends que des objets à moi
+fr: Comment certifier que je ne participe pas à plus de deux brocantes par an en tant que particulier ?
+fr: L'association qui organise la foire aux jouets me demande un document signé sur mes ventes de l'année, rédige-le
+fr: Il faut que je remette à l'organisateur du déballage une déclaration disant que je vends mes affaires usagées
+fr: Je vais vendre les vêtements de mes enfants à la bourse aux vêtements de dimanche, prépare l'engagement sur l'honneur
+fr: je vends mes vieux disques au marche aux puces samedi, il me faut le papier sur l honneur, ecris le
+fr: Peux-tu rédiger la déclaration signée que je suis un simple particulier vendant ses objets personnels à la brocante ?
+fr: J'ai réservé un stand à la braderie de la ville le {date}, l'organisateur exige mon attestation, aide-moi
+fr: Ma mère veut vendre sa vaisselle au vide-grenier de l'école, il lui faut un document certifiant qu'elle n'est pas commerçante
+fr: Rédige l'engagement sur l'honneur d'un vendeur occasionnel pour la foire à la brocante du quartier
+fr: On vend nos affaires personnelles au vide-grenier paroissial, il faut certifier que c'est au plus notre deuxième vente de l'année
+fr: Je dois prouver à la mairie organisatrice que je ne suis pas un professionnel pour exposer à la brocante, écris le document
+fr: Aide-moi à préparer le papier signé à joindre à mon inscription au vide-grenier : objets usagés et personnels uniquement
+fr: Je vais déballer mes vieux jouets et vêtements sur un stand dimanche, les organisateurs veulent que je signe que je ne suis pas un pro et que je ne le fais pas souvent : écris-le
+en: Write a sworn statement to take part in a car boot sale.
+en: I'm selling at the flea market on {date}, I need the statement that I haven't done more than 2 sales this year
+en: Sworn statement for a private seller at a garage sale please
+en: vide-grenier sworn statement two sales per year
+en: Prepare the certificate of a non-professional exhibitor at a jumble sale
+en: Template sworn statement of non-participation in two other unpacking sales (ventes au déballage)
+en: The flea market organiser asks for a sworn statement, write it for the sale on {date}
+en: Help me certify that I'm selling my own used belongings at the brocante
+en: How do I fill in the honour statement to have a stall at a vide-grenier?
+en: Write the statement to give the association so I can sell my stuff at the jumble sale on {date}
+en: I already did one car boot sale this year, draft the sworn statement for the next one
+en: I want to clear out my garage by selling old stuff at the village sale on Sunday, the organiser wants a signed paper
+en: first time doing the street jumble sale, they want me to certify I'm not a trader
+en: To get a pitch at the flea fair I must declare on my honour that I only sell my own things
+en: How do I certify I don't take part in more than two second-hand sales a year as a private person?
+en: The association running the toy fair wants a signed document about my sales this year, draft it
+en: I'm selling my kids' clothes at Sunday's second-hand clothes sale, prepare the honour pledge
+en: selling my old records at the flea market saturday, I need the sworn paper, write it
+en: I booked a stall at the town's jumble sale on {date}, the organiser requires my statement, help me
+en: My mum wants to sell her dishes at the school car boot sale, she needs a document saying she's not a trader
+en: Help me prepare the signed paper to attach to my car boot sale registration: used personal items only
+en: I'm going to lay out my old toys and clothes on a stall this weekend and the organisers want me to sign that I'm not a trader and don't do it often: write it
+--- fr
+Vente au déballage organisée par [nom et adresse de l'association ou du collectif]
+À [lieu de la vente], le {date}
+Attestation sur l'honneur
+Je soussigné(e) [prénom, nom], né(e) le [date de naissance] à [lieu de naissance] et domicilié(e) [adresse complète], participant non professionnel à la vente au déballage désignée ci-dessus, déclare sur l'honneur :
+- [n'avoir participé dans l'année à aucune autre vente de même nature / avoir participé à une seule autre vente de même nature dans l'année, à [lieu] le [date de cette vente]].
+Je déclare également sur l'honneur que les marchandises proposées à la vente sont des objets personnels et usagés.
+Fait à [lieu], le [date du courrier].
+[Signature]
+--- en
+Unpacking sale (vente au déballage) organised by [name and address of the association or group]
+At [place of the sale], on {date}
+Sworn statement
+I, the undersigned [first name, surname], born on [date of birth] in [place of birth] and residing at [full address], a non-professional participant in the unpacking sale named above, solemnly declare on my honour:
+- [that I have not taken part in any other sale of the same kind this year / that I have taken part in only one other sale of the same kind this year, at [place] on [date of that sale]].
+I also declare on my honour that the goods offered for sale are personal, used items.
+Done at [place], on [date of letter].
+[Signature]

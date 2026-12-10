@@ -1,0 +1,194 @@
+# © 2026 Tony dev web. Licence PolyForm Noncommercial 1.0.0 (voir LICENSE).
+# Capitales des pays (faits établis). pays_fr | pays_en | capitale_fr | capitale_en ; variantes séparées par « / ».
+# Exclus volontairement (plusieurs capitales ou capitale contestée) : Afrique du Sud, Bolivie, Israël, Palestine, Sri Lanka, Nauru.
+Afghanistan	Afghanistan/Afganistán	Kaboul	Kabul
+Albanie	Albania/Albanien	Tirana	Tirana
+Algérie	Algeria/Argelia/Algerien	Alger	Algiers
+Allemagne	Germany/Alemania/Germania/Deutschland	Berlin	Berlin
+Andorre	Andorra	Andorre-la-Vieille	Andorra la Vella
+Angola	Angola	Luanda	Luanda
+Antigua-et-Barbuda	Antigua and Barbuda	Saint John's	Saint John's
+Arabie saoudite	Saudi Arabia/Arabia Saudita/Arabia Saudí/Saudi-Arabien	Riyad	Riyadh
+Argentine	Argentina/Argentinien	Buenos Aires	Buenos Aires
+Arménie	Armenia/Armenien	Erevan	Yerevan
+Australie	Australia/Australien	Canberra	Canberra
+Autriche	Austria/Österreich	Vienne	Vienna
+Azerbaïdjan	Azerbaijan/Azerbaiyán/Azerbaigian/Aserbaidschan	Bakou	Baku
+Bahamas	Bahamas/The Bahamas	Nassau	Nassau
+Bahreïn	Bahrain	Manama	Manama
+Bangladesh	Bangladesh	Dacca/Dhaka	Dhaka
+Barbade	Barbados	Bridgetown	Bridgetown
+Belgique	Belgium/Bélgica/Belgio/Belgien	Bruxelles	Brussels
+Belize	Belize	Belmopan	Belmopan
+Bénin	Benin	Porto-Novo	Porto-Novo
+Bhoutan	Bhutan	Thimphou	Thimphu
+Biélorussie/Bélarus	Belarus/Bielorrusia/Bielorussia/Weißrussland	Minsk	Minsk
+Birmanie/Myanmar	Myanmar/Burma	Naypyidaw	Naypyidaw
+Bosnie-Herzégovine	Bosnia and Herzegovina	Sarajevo	Sarajevo
+Botswana	Botswana	Gaborone	Gaborone
+Brésil	Brazil/Brasil/Brasile/Brasilien	Brasília	Brasília/Brasilia
+Brunei	Brunei	Bandar Seri Begawan	Bandar Seri Begawan
+Bulgarie	Bulgaria/Bulgarien	Sofia	Sofia
+Burkina Faso	Burkina Faso	Ouagadougou	Ouagadougou
+Burundi	Burundi	Gitega	Gitega
+Cambodge	Cambodia	Phnom Penh	Phnom Penh
+Cameroun	Cameroon/Camerún/Camerun/Kamerun	Yaoundé	Yaoundé/Yaounde
+Canada	Canada/Canadá/Kanada	Ottawa	Ottawa
+Cap-Vert	Cape Verde/Cabo Verde	Praia	Praia
+Chili	Chile/Cile	Santiago	Santiago
+Chine	China/Cina	Pékin	Beijing
+Chypre	Cyprus/Chipre/Cipro/Zypern	Nicosie	Nicosia
+Colombie	Colombia/Kolumbien	Bogota	Bogotá/Bogota
+Comores	Comoros	Moroni	Moroni
+Corée du Nord	North Korea/Corea del Norte/Corea del Nord/Nordkorea	Pyongyang	Pyongyang
+Corée du Sud	South Korea/Corea del Sur/Corea del Sud/Südkorea	Séoul	Seoul
+Costa Rica	Costa Rica	San José	San José/San Jose
+Côte d'Ivoire	Ivory Coast/Côte d'Ivoire	Yamoussoukro	Yamoussoukro
+Croatie	Croatia/Croacia/Croazia/Kroatien	Zagreb	Zagreb
+Cuba	Cuba/Kuba	La Havane	Havana
+Danemark	Denmark/Dinamarca/Danimarca/Dänemark	Copenhague	Copenhagen
+Djibouti	Djibouti	Djibouti	Djibouti
+Dominique	Dominica	Roseau	Roseau
+Égypte	Egypt/Egipto/Egitto/Ägypten	Le Caire	Cairo
+Émirats arabes unis	United Arab Emirates	Abou Dabi	Abu Dhabi
+Équateur	Ecuador	Quito	Quito
+Érythrée	Eritrea	Asmara	Asmara
+Espagne	Spain/España/Espana/Spagna/Spanien	Madrid	Madrid
+Estonie	Estonia/Estland	Tallinn	Tallinn
+Eswatini/Swaziland	Eswatini/Swaziland	Mbabane	Mbabane
+États-Unis	United States/USA/Estados Unidos/Stati Uniti/Vereinigte Staaten	Washington	Washington, D.C./Washington
+Éthiopie	Ethiopia/Etiopía/Etiopia/Äthiopien	Addis-Abeba	Addis Ababa
+Fidji	Fiji	Suva	Suva
+Finlande	Finland/Finlandia/Finnland	Helsinki	Helsinki
+France	France/Francia/Frankreich	Paris	Paris
+Gabon	Gabon	Libreville	Libreville
+Gambie	Gambia/The Gambia	Banjul	Banjul
+Géorgie	Georgia/Georgien	Tbilissi	Tbilisi
+Ghana	Ghana	Accra	Accra
+Grèce	Greece/Grecia/Griechenland	Athènes	Athens
+Grenade	Grenada	Saint-Georges	St. George's/Saint George's
+Guatemala	Guatemala	Guatemala	Guatemala City
+Guinée	Guinea	Conakry	Conakry
+Guinée-Bissau	Guinea-Bissau	Bissau	Bissau
+Guinée équatoriale	Equatorial Guinea	Malabo	Malabo
+Guyana	Guyana	Georgetown	Georgetown
+Haïti	Haiti/Haití	Port-au-Prince	Port-au-Prince
+Honduras	Honduras	Tegucigalpa	Tegucigalpa
+Hongrie	Hungary/Hungría/Ungheria/Ungarn	Budapest	Budapest
+Inde	India/Indien	New Delhi	New Delhi
+Indonésie	Indonesia/Indonesien	Jakarta	Jakarta
+Irak	Iraq/Irak	Bagdad	Baghdad
+Iran	Iran/Irán	Téhéran	Tehran
+Irlande	Ireland/Irlanda/Irland	Dublin	Dublin
+Islande	Iceland/Islandia/Islanda/Island	Reykjavik	Reykjavík/Reykjavik
+Italie	Italy/Italia/Italien	Rome	Rome
+Jamaïque	Jamaica/Giamaica/Jamaika	Kingston	Kingston
+Japon	Japan/Japón/Giappone	Tokyo	Tokyo
+Jordanie	Jordan/Jordania/Giordania/Jordanien	Amman	Amman
+Kazakhstan	Kazakhstan/Kazajistán/Kazakistan/Kasachstan	Astana	Astana
+Kenya	Kenya/Kenia	Nairobi	Nairobi
+Kirghizistan	Kyrgyzstan	Bichkek	Bishkek
+Kiribati	Kiribati	Tarawa-Sud	South Tarawa/Tarawa
+Kosovo	Kosovo	Pristina	Pristina
+Koweït	Kuwait	Koweït	Kuwait City
+Laos	Laos	Vientiane	Vientiane
+Lesotho	Lesotho	Maseru	Maseru
+Lettonie	Latvia/Letonia/Lettonia/Lettland	Riga	Riga
+Liban	Lebanon/Líbano/Libano/Libanon	Beyrouth	Beirut
+Liberia	Liberia	Monrovia	Monrovia
+Libye	Libya/Libia/Libyen	Tripoli	Tripoli
+Liechtenstein	Liechtenstein	Vaduz	Vaduz
+Lituanie	Lithuania/Lituania/Litauen	Vilnius	Vilnius
+Luxembourg	Luxembourg/Luxemburgo/Lussemburgo/Luxemburg	Luxembourg	Luxembourg
+Macédoine du Nord	North Macedonia	Skopje	Skopje
+Madagascar	Madagascar/Madagaskar	Antananarivo	Antananarivo
+Malaisie	Malaysia	Kuala Lumpur	Kuala Lumpur
+Malawi	Malawi	Lilongwe	Lilongwe
+Maldives	Maldives	Malé	Malé/Male
+Mali	Mali/Malí	Bamako	Bamako
+Malte	Malta	La Valette	Valletta
+Maroc	Morocco/Marruecos/Marocco/Marokko	Rabat	Rabat
+Îles Marshall	Marshall Islands	Majuro	Majuro
+Maurice	Mauritius	Port-Louis	Port Louis
+Mauritanie	Mauritania	Nouakchott	Nouakchott
+Mexique	Mexico/México/Messico/Mexiko	Mexico	Mexico City
+Micronésie	Micronesia	Palikir	Palikir
+Moldavie	Moldova	Chișinău/Chisinau	Chișinău/Chisinau
+Monaco	Monaco/Mónaco	Monaco	Monaco
+Mongolie	Mongolia/Mongolei	Oulan-Bator	Ulaanbaatar/Ulan Bator
+Monténégro	Montenegro	Podgorica	Podgorica
+Mozambique	Mozambique	Maputo	Maputo
+Namibie	Namibia	Windhoek	Windhoek
+Népal	Nepal	Katmandou	Kathmandu
+Nicaragua	Nicaragua	Managua	Managua
+Niger	Niger	Niamey	Niamey
+Nigeria	Nigeria	Abuja	Abuja
+Norvège	Norway/Noruega/Norvegia/Norwegen	Oslo	Oslo
+Nouvelle-Zélande	New Zealand/Nueva Zelanda/Nuova Zelanda/Neuseeland	Wellington	Wellington
+Oman	Oman	Mascate	Muscat
+Ouganda	Uganda	Kampala	Kampala
+Ouzbékistan	Uzbekistan	Tachkent	Tashkent
+Pakistan	Pakistan/Pakistán	Islamabad	Islamabad
+Palaos	Palau	Ngerulmud	Ngerulmud
+Panama	Panama/Panamá	Panama	Panama City
+Papouasie-Nouvelle-Guinée	Papua New Guinea	Port Moresby	Port Moresby
+Paraguay	Paraguay	Asuncion	Asunción/Asuncion
+Pays-Bas	Netherlands/Países Bajos/Holanda/Paesi Bassi/Olanda/Niederlande/Holland	Amsterdam	Amsterdam
+Pérou	Peru/Perú/Perù	Lima	Lima
+Philippines	Philippines/Filipinas/Filippine/Philippinen	Manille	Manila
+Pologne	Poland/Polonia/Polen	Varsovie	Warsaw
+Portugal	Portugal/Portogallo	Lisbonne	Lisbon
+Qatar	Qatar	Doha	Doha
+République centrafricaine	Central African Republic	Bangui	Bangui
+République démocratique du Congo	Democratic Republic of the Congo/DR Congo	Kinshasa	Kinshasa
+République du Congo	Republic of the Congo	Brazzaville	Brazzaville
+République dominicaine	Dominican Republic	Saint-Domingue	Santo Domingo
+République tchèque/Tchéquie	Czech Republic/Czechia/República Checa/Repubblica Ceca/Tschechien	Prague	Prague
+Roumanie	Romania/Rumania/Rumänien	Bucarest	Bucharest
+Royaume-Uni	United Kingdom/UK/Reino Unido/Regno Unito/Vereinigtes Königreich/Großbritannien/Gran Bretaña/Gran Bretagna	Londres	London
+Russie	Russia/Rusia/Russland	Moscou	Moscow
+Rwanda	Rwanda	Kigali	Kigali
+Saint-Christophe-et-Niévès	Saint Kitts and Nevis	Basseterre	Basseterre
+Sainte-Lucie	Saint Lucia	Castries	Castries
+Saint-Marin	San Marino	Saint-Marin	San Marino
+Saint-Vincent-et-les-Grenadines	Saint Vincent and the Grenadines	Kingstown	Kingstown
+Salvador	El Salvador	San Salvador	San Salvador
+Samoa	Samoa	Apia	Apia
+Sao Tomé-et-Principe	São Tomé and Príncipe	São Tomé	São Tomé
+Sénégal	Senegal	Dakar	Dakar
+Serbie	Serbia/Serbien	Belgrade	Belgrade
+Seychelles	Seychelles	Victoria	Victoria
+Sierra Leone	Sierra Leone	Freetown	Freetown
+Singapour	Singapore	Singapour	Singapore
+Slovaquie	Slovakia/Eslovaquia/Slovacchia/Slowakei	Bratislava	Bratislava
+Slovénie	Slovenia/Eslovenia/Slowenien	Ljubljana	Ljubljana
+Somalie	Somalia	Mogadiscio	Mogadishu
+Soudan	Sudan/Sudán	Khartoum	Khartoum
+Soudan du Sud	South Sudan	Djouba	Juba
+Suède	Sweden/Suecia/Svezia/Schweden	Stockholm	Stockholm
+Suisse	Switzerland/Suiza/Svizzera/Schweiz	Berne	Bern
+Suriname	Suriname	Paramaribo	Paramaribo
+Syrie	Syria/Siria/Syrien	Damas	Damascus
+Tadjikistan	Tajikistan	Douchanbé	Dushanbe
+Taïwan	Taiwan	Taipei	Taipei
+Tanzanie	Tanzania	Dodoma	Dodoma
+Tchad	Chad	N'Djaména	N'Djamena
+Thaïlande	Thailand/Tailandia/Thailandia	Bangkok	Bangkok
+Timor oriental	East Timor/Timor-Leste	Dili	Dili
+Togo	Togo	Lomé	Lomé/Lome
+Tonga	Tonga	Nukuʻalofa/Nuku'alofa	Nukuʻalofa/Nuku'alofa
+Trinité-et-Tobago	Trinidad and Tobago	Port-d'Espagne	Port of Spain
+Tunisie	Tunisia/Túnez/Tunesien	Tunis	Tunis
+Turkménistan	Turkmenistan	Achgabat	Ashgabat
+Turquie	Turkey/Türkiye/Turquía/Turchia/Türkei	Ankara	Ankara
+Tuvalu	Tuvalu	Funafuti	Funafuti
+Ukraine	Ukraine/Ucrania/Ucraina	Kiev/Kyiv	Kyiv/Kiev
+Uruguay	Uruguay	Montevideo	Montevideo
+Vanuatu	Vanuatu	Port-Vila	Port Vila
+Vatican	Vatican City	Vatican	Vatican City
+Venezuela	Venezuela	Caracas	Caracas
+Viêt Nam/Vietnam	Vietnam	Hanoï	Hanoi
+Yémen	Yemen	Sanaa	Sanaa
+Zambie	Zambia	Lusaka	Lusaka
+Zimbabwe	Zimbabwe	Harare	Harare
+Îles Salomon	Solomon Islands	Honiara	Honiara

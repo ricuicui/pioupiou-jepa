@@ -1,0 +1,448 @@
+# © 2026 Tony dev web. Licence PolyForm Noncommercial 1.0.0 (voir LICENSE).
+# Famille « calculer » : Calculs, pourcentages et conversions.
+# Format : voir taches/LISEZMOI.txt. « test » = phrase réservée au test (jamais vue à l'entraînement).
+
+groupe: Calculer
+
+tache: calcul
+fr: Calcule {operation}.
+fr: Combien font {operation} ?
+fr: Résultat de {operation} ?
+fr: Ça fait combien {operation} ?
+fr: Calcule-moi {operation}.
+fr: Combien ça fait, {operation} ?
+fr: Donne-moi le résultat de {operation}.
+fr: {operation}, ça donne quoi ?
+fr: Fais-moi ce calcul : {operation}.
+fr: Combien font 6 fois 9 ?
+fr: Combien font 12 fois 4 ?
+fr: Combien font 15 fois 3 ?
+fr: Ça fait combien, 9 fois 6 ?
+fr: Combien font 45 divisé par 5 ?
+fr: Combien font 128 plus 76 ?
+fr: Combien fait 7 au carré ?
+fr: Quel est le carré de 12 ?
+fr: Combien vaut 15 au carré ?
+fr: Calcule 4 au cube.
+fr: Quelle est la racine carrée de 81 ?
+fr: Combien font 6 puissance 3 ?
+fr: 11 au carré, ça fait combien ?
+fr: Donne-moi le cube de 5.
+fr: Quelle est la racine carrée de 144 ?
+fr: Combien vaut 2 puissance 10 ?
+test fr: Fais le calcul : {operation}.
+en: Calculate {operation}.
+en: Work out {operation}.
+en: What is {operation} equal to?
+en: Compute {operation}.
+en: How much is {operation}?
+en: Give me the result of {operation}.
+en: What is 9 times 7?
+en: What is 12 times 11?
+en: How much is 15 times 4?
+en: What is 81 divided by 9?
+en: What is 8 squared?
+en: What is the square of 13?
+en: How much is 14 squared?
+en: What is 3 cubed?
+en: What is the square root of 64?
+en: What is 5 to the power of 4?
+en: Work out 20 squared.
+en: What is the cube of 6?
+en: What is the square root of 169?
+en: What is 2 to the power of 8?
+test en: What's {operation}?
+
+tache: pourcentage
+fr: Combien font {pourcent} % de {montant} ?
+fr: Calcule {pourcent} % de {montant}.
+fr: {pourcent} % de {montant}, ça fait combien ?
+fr: Calcule une remise de {pourcent} % sur {montant}.
+fr: Retire {pourcent} % à {montant}.
+fr: Quelle est la TVA à {pourcent} % sur {montant} ?
+fr: Ajoute {pourcent} % à {montant}.
+test fr: Applique une remise de {pourcent} % sur {montant}.
+en: What's {pourcent}% of {montant}?
+en: Work out {pourcent}% of {montant}.
+en: Add {pourcent}% to {montant}.
+en: What's a {pourcent}% discount on {montant}?
+test en: Take {pourcent}% off {montant}.
+
+tache: conversion.unites
+fr: Convertis {conversion}.
+fr: Combien font {conversion} ?
+fr: Convertis-moi {conversion}.
+fr: Ça fait combien, {conversion} ?
+fr: Donne-moi l'équivalent : {conversion}.
+fr: Combien ça fait, {conversion} ?
+fr: Conversion : {conversion}.
+fr: {conversion}
+fr: {conversion} ?
+fr: {conversion} stp
+test fr: Fais la conversion : {conversion}.
+en: Convert {conversion}.
+en: What's {conversion}?
+en: Work out {conversion}.
+en: Conversion: {conversion}.
+en: Turn {conversion}.
+en: {conversion}
+en: {conversion}?
+test en: How much is {conversion}?
+
+tache: conversion.devises
+fr: Convertis {devises}.
+fr: Ça fait combien, {devises} ?
+fr: Fais le change : {devises}.
+fr: Combien vaut {devises} ?
+fr: Convertis-moi {devises}.
+fr: Convertis {devises} au cours du jour.
+test fr: Change {devises}, au cours du jour.
+en: Convert {devises}.
+en: What is {devises} worth?
+en: Exchange {devises}.
+en: Change {devises} for me.
+en: Convert {devises} at today's rate.
+test en: How much is {devises} today?
+
+tache: calcul.interets
+disponible: non
+prevu: court
+fr: Calcule les intérêts de {montant} placés à 3 % pendant 5 ans.
+fr: Combien me rapportent {montant} sur un livret à 2,4 % ?
+fr: Intérêts d'un placement de {montant} à 4 % sur dix ans ?
+fr: Tu peux calculer les intérêts composés de {montant} à 5 % sur 8 ans ?
+fr: Peux-tu me dire combien d'intérêts je paierai sur un prêt de {montant} à 3,9 % ?
+fr: J'aimerais connaître les intérêts d'un emprunt de {montant} sur 4 ans à 6 %.
+fr: Intérêts composés, s'il te plaît.
+fr: Intérêts simples sur {montant}, taux 2 %, 3 ans.
+fr: Je place {montant} à 3 %, j'aurai combien dans 6 ans ?
+fr: Si je laisse {montant} sur mon livret A pendant 10 ans, ça me fait combien d'intérêts ?
+fr: Combien d'intérêts au total pour un crédit de {montant} à 4,5 % ?
+fr: Quel est le coût des intérêts d'un prêt de {montant} sur 7 ans ?
+fr: Calcule ce que rapporte un placement à 3,5 % par an.
+fr: Mon banquier me propose 2,8 % sur {montant}, ça donne quoi en intérêts au bout de 5 ans ?
+fr: J'ai {montant} qui dorment sur un compte, combien je gagnerais en les plaçant à 3 % ?
+fr: Ça rapporte combien, {montant} à 4 % l'an ?
+fr: Fais-moi le calcul des intérêts : {montant}, 2,5 %, 12 ans.
+fr: Rendement de {montant} placés à 3 % sur 20 ans ?
+fr: Combien vont me coûter les intérêts si j'emprunte {montant} à 5 % ?
+fr: Calcul d'intérêts.
+fr: Évalue les intérêts produits par {montant} au taux de 1,5 % sur trois ans.
+fr: Je voudrais savoir combien d'intérêts génère une épargne de {montant} à 3 %.
+fr: Quel capital j'aurai si je place {montant} à 4 % pendant 15 ans, intérêts compris ?
+fr: Pourriez-vous estimer les intérêts d'un placement de {montant} au taux annuel de 2 % ?
+fr: Les intérêts sur {montant} à 6 % pendant deux ans, ça fait combien ?
+fr: On m'a prêté {montant} à 3 %, combien je dois rendre en intérêts après 4 ans ?
+fr: Combien rapporte un livret à 3 % par an pour {montant} ?
+fr: Calcule les intérêts annuels de mon assurance-vie : {montant} à 2,7 %.
+fr: Montant des intérêts pour {montant} sur 5 ans au taux de 4 %.
+test fr: Avec {montant} épargnés à 3 % par an, je toucherai quels intérêts d'ici 10 ans ?
+en: Work out the interest on {montant} at 3% over 5 years.
+en: How much interest will {montant} earn at 2.5% a year?
+en: Calculate the compound interest on {montant} at 4% for ten years.
+en: Can you tell me the interest on a {montant} loan at 5% over 4 years?
+en: Could you figure out how much interest I'll pay on a {montant} loan?
+en: I'd like to know how much {montant} would grow to at 3% over 8 years.
+en: Compound interest, please.
+en: Simple interest on {montant}, 2% rate, three years.
+en: If I put {montant} in a savings account at 4%, how much will I have in 6 years?
+en: What's the total interest on a {montant} loan at 6.5%?
+en: How much does {montant} earn in interest at 3.5% per annum?
+en: Interest calculation.
+en: My bank is offering 2.8% on {montant}, what does that give me after five years?
+en: I've got {montant} sitting in a current account, how much interest would I get at 3%?
+en: What's the return on {montant} invested at 5% over 20 years?
+en: Estimate the interest charges on borrowing {montant} at 4.5% for seven years.
+en: How much interest accrues on {montant} at 1.5% after two years?
+test en: If I save {montant} at 3% a year, what interest will I have earned in a decade?
+
+tache: calcul.mensualite_pret
+disponible: non
+prevu: court
+fr: Calcule la mensualité pour emprunter {montant} sur 20 ans.
+fr: Combien je rembourserai par mois si j'emprunte {montant} sur 15 ans ?
+fr: Mensualité d'un crédit de {montant} à 3,8 % sur 25 ans ?
+fr: Tu peux calculer les mensualités d'un prêt de {montant} sur 10 ans ?
+fr: Peux-tu simuler un crédit immobilier de {montant} sur 20 ans à 3,5 % ?
+fr: J'aimerais savoir combien je paierai chaque mois pour un prêt auto de {montant} sur 5 ans.
+fr: Simulation de prêt.
+fr: Mensualités pour {montant} sur 7 ans.
+fr: Je veux acheter un appartement, si j'emprunte {montant} sur 25 ans, ça fait combien par mois ?
+fr: On envisage un crédit de {montant} pour la voiture, quelle serait la mensualité sur 4 ans ?
+fr: Combien par mois pour rembourser {montant} en 3 ans ?
+fr: Fais-moi une simulation de crédit : {montant}, 20 ans, 4 %.
+fr: Quelle mensualité pour un emprunt de {montant} au taux de 3,2 % ?
+fr: Ça me coûterait combien par mois, un prêt de {montant} sur 12 ans ?
+fr: Simule les remboursements mensuels d'un crédit de {montant}.
+fr: Mensualité de prêt immobilier.
+fr: Si je prends un crédit conso de {montant} sur 48 mois, je rembourse combien chaque mois ?
+fr: Je peux mettre 900 € par mois, combien je peux emprunter sur 20 ans ?
+fr: Calcule le remboursement mensuel d'un emprunt de {montant} sur 30 ans.
+fr: Quelle serait ma traite mensuelle pour {montant} empruntés à 4,1 % ?
+fr: Pourriez-vous estimer les échéances d'un prêt de {montant} sur quinze ans ?
+fr: Avec un prêt de {montant} sur 20 ans, je paie combien par mois, assurance comprise ?
+fr: Combien de mensualités et de quel montant pour {montant} sur 6 ans ?
+fr: Je voudrais connaître la mensualité d'un crédit travaux de {montant}.
+fr: La banque me propose {montant} sur 25 ans à 3,6 %, ça fait des mensualités de combien ?
+fr: Donne-moi le tableau d'amortissement d'un prêt de {montant} sur 10 ans.
+fr: Emprunter {montant} sur 18 ans, c'est combien par mois ?
+fr: Mon crédit de {montant} sur 20 ans, quelle mensualité ?
+fr: Estime ma mensualité si je finance {montant} sur 8 ans.
+test fr: Pour un crédit de {montant} remboursé en 20 ans, je verserai combien tous les mois ?
+en: Work out the monthly repayment on a {montant} loan over 20 years.
+en: How much would I pay each month if I borrowed {montant} over 15 years?
+en: Monthly payment on a {montant} mortgage at 3.8% over 25 years?
+en: Can you calculate the monthly instalments on a {montant} car loan over 5 years?
+en: Could you run a mortgage simulation for {montant} over 25 years?
+en: I'd like to know my monthly payments on a {montant} loan at 4%.
+en: Loan calculator.
+en: Monthly repayments for {montant} over 7 years.
+en: We're thinking of taking out {montant} for the car, what would the monthly payment be over 4 years?
+en: How much a month to pay back {montant} in three years?
+en: If I borrow {montant} for 30 years at 4.2%, what's my monthly payment?
+en: Mortgage repayment calculation, please.
+en: I can afford 900 euros a month, how much can I borrow over 20 years?
+en: Show me the amortisation schedule for a {montant} loan over 10 years.
+en: What would a {montant} personal loan over 48 months cost me per month?
+en: Estimate my monthly instalment if I finance {montant} over eight years.
+en: Borrowing {montant} over 18 years, what's that per month?
+test en: For a {montant} loan paid back over 20 years, what will I owe every month?
+
+tache: calcul.age
+disponible: non
+prevu: court
+fr: Quel âge j'aurai en 2040 ?
+fr: Quel âge a quelqu'un né en 1987 ?
+fr: Calcule l'âge d'une personne née le {date} 1962.
+fr: Tu peux me dire quel âge a {personne}, né en 1975 ?
+fr: Peux-tu calculer mon âge exact, je suis né le {date} 1990 ?
+fr: J'aimerais savoir quel âge j'aurai à la fin de mon prêt en 2049.
+fr: Né en 1958, ça fait quel âge ?
+fr: Âge pour une naissance en 2003 ?
+fr: Ma grand-mère est née en 1938, elle a quel âge maintenant ?
+fr: Combien d'années a quelqu'un né en 1999 ?
+fr: J'ai quel âge, si je suis née en 1984 ?
+fr: Quel âge aura mon fils en 2035, il est né en 2016 ?
+fr: Calcule mon âge en années, mois et jours.
+fr: Calcul d'âge.
+fr: Il a quel âge, un enfant né en 2019 ?
+fr: En quelle année j'aurai 60 ans si je suis né en 1971 ?
+fr: Mon père est né le {date} 1950, quel âge fête-t-il cette année ?
+fr: Quel âge avait {personne} en 2000, sachant qu'il est né en 1968 ?
+fr: Je dois remplir un formulaire, quel est l'âge d'une personne née en 1946 ?
+fr: Dans combien d'années j'aurai 50 ans, je suis né en 1983 ?
+fr: Elle est de 1992, ça lui fait quel âge ?
+fr: Pourriez-vous me donner l'âge d'une personne née le {date} 1979 ?
+fr: J'aurai quel âge à la retraite en 2051 ?
+fr: Né en 1965, quel âge en 2030 ?
+fr: Quel âge on a quand on est né en 2010 ?
+fr: Je voudrais connaître l'âge de mon chat, né en 2014.
+fr: Ça fait combien d'années que je suis né, en 1988 ?
+fr: Mon âge l'année prochaine, je suis de 1977 ?
+fr: Calcule l'âge de {personne}, née en 1955.
+test fr: Quelqu'un qui a vu le jour en 1981, il a combien d'années aujourd'hui ?
+en: How old will I be in 2040?
+en: How old is someone born in 1987?
+en: Work out the age of a person born on {date} 1962.
+en: Can you tell me how old {personne} is, born in 1975?
+en: Could you calculate my exact age? I was born on {date} 1990.
+en: I'd like to know how old I'll be when my mortgage ends in 2049.
+en: Born in 1958, how old is that?
+en: Age calculator.
+en: My nan was born in 1938, how old is she now?
+en: How old will my son be in 2035? He was born in 2016.
+en: Calculate my age in years, months and days.
+en: What year will I turn 60 if I was born in 1971?
+en: She's a 1992 baby, so how old is she?
+en: How old was {personne} in 2000 if he was born in 1968?
+en: How many years until I turn 50? I was born in 1983.
+en: How old would someone born in 2010 be now?
+en: I need the age of a person born in 1946 for a form.
+en: What age is someone born in 1964?
+en: Work out how old I am, I was born in 1993.
+en: If I was born on {date} 1985, how old am I?
+en: Age of a person born in 1972?
+en: I was born in 2001, what's my age?
+en: Tell me the age of someone born in 1949.
+en: How old does that make someone born in 1997?
+en: My dad is from 1955, how old is he this year?
+en: What's the age of {personne}, born in 1980?
+en: How old will I be on my next birthday? I was born in 1978.
+en: Calculate the age for a birth year of 2005.
+en: Could you work out my grandad's age? He was born in 1941.
+test en: Someone who came into the world in 1981, how many years old are they today?
+
+tache: calcul.duree_entre_dates
+disponible: non
+prevu: court
+fr: Combien de jours entre le {date} et le {date} ?
+fr: Calcule le nombre de jours jusqu'au {date}.
+fr: Il reste combien de semaines avant le {date} ?
+fr: Tu peux compter les jours entre le {date} et aujourd'hui ?
+fr: Peux-tu me dire combien de jours séparent le {date} du {date} ?
+fr: J'aimerais savoir combien de semaines il y a entre le {date} et le {date}.
+fr: Jours restants avant le {date}.
+fr: Écart entre deux dates.
+fr: Mes vacances commencent le {date}, ça fait combien de jours d'ici là ?
+fr: Combien de temps s'est écoulé depuis le {date} ?
+fr: Ça fait combien de jours qu'on a signé, le {date} ?
+fr: Nombre de semaines entre le {date} et le {date} ?
+fr: Calcule la durée en jours entre ces deux dates : {date} et {date}.
+fr: Combien de mois et de jours d'ici le {date} ?
+fr: Il y a combien de jours ouvrés entre le {date} et le {date} ?
+fr: Le mariage est le {date}, il reste combien de semaines ?
+fr: Dans combien de jours on sera le {date} ?
+fr: Compte à rebours jusqu'au {date}.
+fr: Combien de jours se sont passés depuis mon arrivée le {date} ?
+fr: Calcul de durée entre dates.
+fr: J'ai commencé le {date}, ça fait combien de semaines que je bosse ici ?
+fr: La facture date du {date}, ça fait combien de jours de retard ?
+fr: Pourriez-vous calculer l'intervalle entre le {date} et le {date} ?
+fr: Combien de jours fait la période du {date} au {date} ?
+fr: Il nous reste combien de jours avant l'échéance du {date} ?
+fr: Je voudrais savoir le nombre de jours écoulés depuis le {date}.
+fr: Du {date} au {date}, ça fait combien de nuits ?
+fr: Combien de week-ends d'ici le {date} ?
+fr: Combien de semaines de grossesse depuis le {date} ?
+fr: Combien de jours séparent le {date_annee} et le {date_annee} ?
+fr: Quel est le nombre de jours entre le {date_annee} et le {date_annee} ?
+fr: Combien y a-t-il de jours du {date_annee} au {date_annee} ?
+fr: Calcule le nombre de jours entre le {date_annee} et le {date_annee}.
+fr: Entre le {date_annee} et le {date_annee}, combien de jours se sont écoulés ?
+fr: Il s'est passé combien de jours entre le {date_annee} et le {date_annee} ?
+fr: Du {date_annee} au {date_annee}, cela fait combien de jours ?
+fr: Combien de jours depuis le {date_annee} ?
+fr: Je suis né le {date_annee}, combien de jours ai-je vécu jusqu'au {date_annee} ?
+fr: Le chantier a démarré le {date_annee} et s'est terminé le {date_annee}. Combien de jours a-t-il duré ?
+test fr: Entre le {date} et le {date}, ça représente quelle durée en jours ?
+en: How many days between {date} and {date}?
+en: Count the days until {date}.
+en: How many weeks are left before {date}?
+en: Can you work out how many days it's been since {date}?
+en: Could you tell me the number of days from {date} to {date}?
+en: I'd like to know how many weeks there are between {date} and {date}.
+en: Days left until {date}.
+en: Date difference calculator.
+en: My holiday starts on {date}, how many days to go?
+en: How long has it been since {date}?
+en: How many working days are there between {date} and {date}?
+en: The wedding's on {date}, how many weeks away is that?
+en: Countdown to {date}.
+en: I started on {date}, how many weeks have I been here?
+en: The invoice is dated {date}, how many days overdue is it?
+en: From {date} to {date}, how many nights is that?
+en: How many weekends until {date}?
+en: How many days are there between {date_annee} and {date_annee}?
+en: How many days separate {date_annee} from {date_annee}?
+en: Calculate the number of days between {date_annee} and {date_annee}.
+en: What is the number of days from {date_annee} to {date_annee}?
+en: How many days passed between {date_annee} and {date_annee}?
+en: From {date_annee} to {date_annee}, how many days is that?
+en: How many days have gone by since {date_annee}?
+en: The project ran from {date_annee} to {date_annee}. How many days did it last?
+en: Work out the days elapsed between {date_annee} and {date_annee}.
+test en: What's the gap in days separating {date} from {date}?
+
+tache: calcul.moyenne
+disponible: non
+prevu: court
+fr: Calcule la moyenne de 12, 15 et 9.
+fr: Fais la moyenne de mes notes : 14, 11, 16, 8.
+fr: Quelle est la moyenne de ces nombres : 120, 340, 95, 210 ?
+fr: Tu peux me calculer la moyenne de ces valeurs ?
+fr: Peux-tu faire la moyenne de mes dépenses des trois derniers mois ?
+fr: J'aimerais connaître ma moyenne générale ce trimestre.
+fr: Moyenne de 7, 13, 18 et 10.
+fr: Moyenne pondérée, s'il te plaît.
+fr: Ma fille a eu 12, 15 et 17 en maths, ça fait quelle moyenne ?
+fr: Calcule la moyenne pondérée : 14 coefficient 2, 10 coefficient 1.
+fr: Donne-moi la valeur moyenne de cette série : {chiffres}
+fr: J'ai couru 5, 7 et 9 km cette semaine, ça fait combien en moyenne ?
+fr: Moyenne arithmétique de ces chiffres.
+fr: Quelle est ma moyenne si j'ai 9, 13, 15 et 11 ?
+fr: Fais-moi la moyenne de ces températures : 18, 21, 23, 19.
+fr: Combien en moyenne, entre 450, 520 et 610 ?
+fr: J'ai besoin de la moyenne et de la médiane de ces nombres.
+fr: Calcule la médiane de 4, 8, 15, 16, 23, 42.
+fr: J'ai eu 8 au dernier contrôle, combien il me faut au prochain pour avoir 12 de moyenne ?
+fr: Moyenne des notes.
+fr: Pourriez-vous calculer la moyenne de ces relevés : 3,2, 4,1 et 2,8 ?
+fr: Combien je dépense en moyenne par semaine si j'ai fait 80, 95 et 70 € ?
+fr: Je voudrais la moyenne de mes heures de travail : 7, 8, 9, 6, 8.
+fr: Fais la moyenne de 1 200, 1 450 et 1 380.
+fr: En moyenne, ça donne quoi : 22, 25, 19, 30 ?
+fr: Moyenne de ma classe avec ces résultats : 10, 12, 9, 14, 16.
+fr: Quelle note moyenne pour 13, 13, 17 et 9 ?
+fr: Calcule la moyenne de toutes ces valeurs, s'il te plaît.
+fr: La moyenne de 3, 5, 8 ?
+test fr: J'additionne 11, 14 et 17 puis je divise : calcule-moi cette moyenne pour vérifier.
+en: Work out the average of 12, 15 and 9.
+en: Average my grades: 14, 11, 16, 8.
+en: What's the mean of these numbers: 120, 340, 95, 210?
+en: Can you calculate the average of these values?
+en: Could you average out my spending over the last three months?
+en: I'd like to know my overall average this term.
+en: Average of 7, 13, 18 and 10.
+en: Weighted average, please.
+en: My daughter got 12, 15 and 17 in maths, what's her average?
+en: I ran 5, 7 and 9 km this week, what's that on average?
+en: Find the median of 4, 8, 15, 16, 23, 42.
+en: What's the mean temperature if it was 18, 21, 23 and 19?
+en: I got 8 on my last test, what do I need next time to average 12?
+en: Mean and median of these figures, please.
+en: How much do I spend per week on average if it was 80, 95 and 70?
+en: What does 22, 25, 19 and 30 average out to?
+en: Calculate the weighted average: 14 with weight 2, 10 with weight 1.
+test en: If I add up 11, 14 and 17 and divide, what's the mean I get?
+
+tache: calcul.regle_de_trois
+disponible: non
+prevu: court
+fr: Si 3 kg coûtent 12 €, combien pour 5 kg ?
+fr: Fais une règle de trois : 4 pour 10, combien pour 7 ?
+fr: Calcule un produit en croix : 250 g pour 6 personnes, combien pour 9 ?
+fr: Tu peux me faire une règle de trois ?
+fr: Peux-tu adapter ma recette de 4 à 10 personnes ?
+fr: J'aimerais faire un produit en croix : 15 litres pour 200 km, combien pour 350 km ?
+fr: Règle de trois.
+fr: Produit en croix.
+fr: 2 heures pour 50 pages, il me faudra combien pour 175 pages ?
+fr: Si 8 ouvriers mettent 6 jours, combien en mettront 12 ?
+fr: La recette est pour 6, on sera 4, je mets combien de farine si c'est 300 g ?
+fr: 5 litres de peinture couvrent 40 m², combien de litres pour 65 m² ?
+fr: Résous la proportion : 3 sur 7 égale x sur 21.
+fr: J'ai payé 18 € pour 1,5 kg de cerises, combien coûteraient 4 kg ?
+fr: Je roule 120 km avec 8 litres, combien de litres pour 450 km ?
+fr: Combien pour 9 si 6 coûtent 24 € ?
+fr: Calcule la quatrième proportionnelle de 2, 5 et 8.
+fr: Mon dosage c'est 10 ml pour 2 litres d'eau, combien pour 7 litres ?
+fr: Il faut combien de temps pour 30 km si je fais 12 km en une heure ?
+fr: Règle de proportionnalité : 450 € pour 3 jours, combien pour 8 jours ?
+fr: Pourriez-vous appliquer une règle de trois à ces quantités ?
+fr: Je voudrais savoir le prix de 750 g si le kilo est à 14 €.
+fr: Mets à l'échelle : 1 cm pour 25 km, 7 cm ça fait combien ?
+fr: Pour 4 personnes c'est 2 œufs, et pour 11 ?
+fr: Une imprimante sort 20 pages en 3 minutes, combien en 25 minutes ?
+fr: Si 12 boîtes pèsent 30 kg, combien pèsent 17 boîtes ?
+fr: Calcule proportionnellement : 3 m de tissu pour 2 rideaux, combien pour 5 ?
+fr: Avec un produit en croix, trouve combien font 7 parts si 4 parts valent 56.
+fr: Proportion à calculer : 9 pour 27, combien pour 40 ?
+test fr: Sachant que 6 bouteilles reviennent à 15 €, fais une règle de trois pour trouver le prix de 10 bouteilles.
+en: If 3 kg costs 12 euros, how much for 5 kg?
+en: Do a rule of three: 4 for 10, how many for 7?
+en: Scale my recipe from 4 servings to 10.
+en: Can you work out a cross-multiplication for me?
+en: Could you solve this proportion: 3 over 7 equals x over 21?
+en: I'd like to scale 250 g for 6 people up to 9 people.
+en: Rule of three.
+en: Cross-multiply, please.
+en: 2 hours for 50 pages, how long for 175 pages?
+en: 5 litres of paint covers 40 square metres, how much do I need for 65?
+en: I paid 18 euros for 1.5 kg of cherries, what would 4 kg cost?
+en: My car does 120 km on 8 litres, how much fuel for 450 km?
+en: The recipe serves 6, we're 4, how much flour if it says 300 g?
+en: A printer does 20 pages in 3 minutes, how many in 25 minutes?
+en: The map scale is 1 cm to 25 km, how far is 7 cm?
+en: If 12 boxes weigh 30 kg, what do 17 boxes weigh?
+en: Work it out proportionally: 450 euros for 3 days, how much for 8 days?
+test en: Given that 6 bottles come to 15 euros, use the rule of three to tell me what 10 bottles would cost.

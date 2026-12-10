@@ -1,0 +1,785 @@
+# © 2026 Tony dev web. Licence PolyForm Noncommercial 1.0.0 (voir LICENSE).
+# Famille « activite » : Devis, factures, clients, prospects, contacts et chiffres de l'activité.
+# Format : voir taches/LISEZMOI.txt. « test » = phrase réservée au test (jamais vue à l'entraînement).
+
+groupe: Gérer l'activité
+
+tache: devis.creer
+fr: Crée un devis pour {client} : {quantite} {produit}.
+fr: Fais un devis de {montant} pour {client}.
+fr: Nouveau devis pour {client} : {quantite} {produit}.
+fr: Établis un devis de {montant} pour {client}.
+fr: Fais le devis de {client}, {montant}.
+fr: Génère un devis {client} pour {quantite} {produit}.
+fr: Un devis pour {client} stp, {montant}.
+test fr: Prépare un devis {client}, {quantite} {produit}.
+en: Create a quote for {client}: {quantite} {produit}.
+en: New quote for {client}: {quantite} {produit}.
+en: Prepare a quote of {montant} for {client}.
+en: Quote {client} for {quantite} {produit}.
+test en: Make a {montant} quote for {client}.
+
+tache: facture.creer
+fr: Crée une facture de {montant} pour {client}.
+fr: Facture {client} pour {quantite} {produit}.
+fr: Fais une facture pour {client} de {montant}.
+fr: Nouvelle facture : {client}, {montant}.
+fr: Prépare la facture de {client} : {quantite} {produit}.
+fr: Édite une facture {client} pour {montant}.
+fr: Génère la facture de {montant} pour {client}.
+fr: Fais la facture de {quantite} {produit} pour {client}.
+test fr: Établis la facture {client}, {montant}.
+en: Create an invoice for {client}, {montant}.
+en: Make an invoice for {client} for {montant}.
+en: New invoice: {client}, {montant}.
+en: Bill {client} {montant}.
+en: Send an invoice to {client} for {quantite} {produit}.
+en: Bill {client} for {quantite} {produit}.
+test en: Invoice {client} for {quantite} {produit}.
+
+tache: client.ajouter
+fr: Ajoute {personne} comme client.
+fr: Nouveau client : {personne}, à {ville}.
+fr: Crée la fiche client de {personne}.
+fr: Ajoute un nouveau client : {personne}.
+fr: {personne} devient client, enregistre-le.
+fr: Mets {personne} dans le fichier clients.
+fr: Inscris {personne} comme client à {ville}.
+fr: Enregistre {personne} comme client.
+fr: Ajoute {personne} dans mes clients.
+test fr: Enregistre {personne} dans mes clients.
+en: Add {personne} as a customer.
+en: Create a customer record for {personne}.
+en: Register {personne} as a new client.
+en: Put {personne} in the customer list.
+test en: New customer: {personne}, in {ville}.
+
+tache: prospect.ajouter
+fr: Ajoute {personne} aux prospects.
+fr: Nouveau prospect : {personne}, {ville}.
+fr: Ajoute {personne} à ma liste de prospects.
+fr: Mets {personne} en prospect.
+fr: Inscris {personne} dans les prospects.
+fr: Classe {personne} en prospect à {ville}.
+test fr: Mets {personne} dans les prospects à suivre.
+en: Add {personne} as a lead.
+en: Put {personne} on my prospect list.
+en: Add {personne} to my leads.
+en: Save {personne} as a prospect.
+test en: New prospect: {personne} from {ville}.
+
+tache: contact.chercher
+fr: Cherche le contact de {personne}.
+fr: Tu as le numéro de {personne} ?
+fr: Donne-moi les coordonnées de {personne}.
+fr: Quel est le téléphone de {personne} ?
+fr: Trouve l'adresse de {personne}.
+fr: Affiche le contact {personne}.
+fr: Où est la fiche contact de {personne} ?
+fr: Ouvre la fiche de {personne}.
+fr: Montre la fiche contact de {personne}.
+fr: Affiche la fiche de {personne} dans les contacts.
+fr: Cherche {personne} dans mes contacts.
+fr: Retrouve le contact de {personne}.
+fr: Retrouve les coordonnées de {personne}.
+fr: Retrouve le numéro de {personne}.
+fr: Ressors la fiche de {personne}.
+fr: Retrouve la fiche contact de {personne}.
+fr: Retrouve-moi la fiche de {personne}.
+test fr: Retrouve la fiche de {personne}.
+en: Find the contact details for {personne}.
+en: Get me {personne}'s phone number.
+en: Show the contact card for {personne}.
+en: Where is {personne}'s address?
+en: Open the contact card of {personne}.
+en: Find {personne} in the address book.
+en: Search my contacts for {personne}.
+en: Find {personne} in my address book.
+en: Look for {personne} among my contacts.
+test en: Look up {personne} in my contacts.
+
+tache: tableau_bord.chiffre
+fr: Donne-moi {indicateur}.
+fr: C'est combien, {indicateur} ?
+fr: Quel est {indicateur} ?
+fr: Affiche {indicateur}.
+fr: Montre-moi {indicateur}.
+fr: Donne {indicateur}.
+test fr: Où en est {indicateur} ?
+en: What's {indicateur}?
+en: Tell me {indicateur}.
+en: Display {indicateur}.
+en: Show {indicateur} please.
+en: Give me {indicateur}.
+test en: Show me {indicateur}.
+
+tache: facture.payee
+fr: Marque la facture {facture} comme payée.
+fr: La facture {facture} a été réglée.
+fr: Note que {client} a payé la facture {facture}.
+fr: Passe la facture {facture} en payée.
+fr: {client} a réglé sa facture, mets-la à jour.
+fr: Enregistre le paiement de la facture {facture}.
+fr: Facture {facture} encaissée.
+fr: Indique que la facture {facture} est soldée.
+fr: J'ai reçu le règlement de {client} pour la facture {facture}.
+fr: Classe la facture {facture} comme réglée.
+fr: Tu peux passer la facture {facture} en payée ?
+fr: Peux-tu enregistrer le paiement de la facture {facture} ?
+test fr: Tu peux noter la facture {facture} comme payée ?
+en: Mark invoice {facture} as paid.
+en: Invoice {facture} has been settled.
+en: {client} paid invoice {facture}.
+en: Record the payment for invoice {facture}.
+en: Set invoice {facture} to paid.
+en: I received {client}'s payment for invoice {facture}.
+en: Invoice {facture} is paid, update it.
+en: Can you mark invoice {facture} as paid?
+en: Could you record the payment of invoice {facture}?
+test en: Could you mark invoice {facture} as settled?
+
+tache: devis.transformer
+fr: Transforme le devis de {client} en facture.
+fr: Convertis le devis de {client} en facture.
+fr: {client} a accepté le devis, fais-en une facture.
+fr: Passe le devis de {client} en facture.
+fr: Fais la facture à partir du devis de {client}.
+fr: Le devis de {client} est signé, transforme-le en facture.
+fr: Change le devis {client} en facture.
+fr: Génère la facture depuis le devis accepté de {client}.
+fr: Bascule le devis de {client} en facture.
+fr: Reprends le devis de {client} pour en faire une facture.
+fr: Tu peux convertir le devis de {client} en facture ?
+fr: Peux-tu faire la facture à partir du devis de {client} ?
+test fr: Tu peux transformer le devis signé de {client} en facture ?
+en: Turn {client}'s quote into an invoice.
+en: Convert the quote for {client} into an invoice.
+en: {client} accepted the quote, make it an invoice.
+en: Create the invoice from {client}'s quote.
+en: The quote for {client} is signed, convert it to an invoice.
+en: Change {client}'s quote into an invoice.
+en: Generate the invoice from the accepted quote for {client}.
+en: Can you convert {client}'s quote into an invoice?
+en: Could you create the invoice from the quote for {client}?
+test en: Could you turn the signed quote for {client} into an invoice?
+
+tache: devis.relancer
+disponible: non
+prevu: court
+fr: Relance {client} pour son devis.
+fr: Relance le devis de {client}.
+fr: {client} n'a pas répondu au devis, relance-le.
+fr: Devis en attente : relance {client}.
+fr: Tu peux relancer {client} au sujet du devis envoyé ?
+fr: Peux-tu faire une relance pour le devis de {client} ?
+fr: Je veux relancer tous les devis sans réponse.
+fr: J'aimerais savoir si {client} a vu mon devis, relance-le gentiment.
+fr: Relance devis {client}.
+fr: Quels devis sont toujours en attente de réponse ?
+fr: Rappelle à {client} que son devis expire bientôt.
+fr: Envoie un petit rappel à {client} pour le devis de la semaine dernière.
+fr: Le devis de {client} dort depuis quinze jours, relance-le.
+fr: Fais une relance polie sur le devis {client}.
+fr: Relance les devis non signés.
+fr: Devis sans nouvelles de {client}, on relance ?
+fr: Demande à {client} s'il a pu étudier notre devis.
+fr: Relance les clients qui n'ont pas validé leur devis.
+fr: Envoie une relance pour le devis de {montant} à {client}.
+fr: Devis pas encore accepté par {client}, fais le suivi.
+fr: {client} reste silencieux sur le devis, il faudrait le relancer.
+fr: Pas de nouvelles de {client} depuis l'envoi du devis.
+fr: Dis-moi comment relancer {client} pour le devis sans être lourd.
+fr: J'ai envoyé une proposition chiffrée à {client} il y a trois semaines et toujours rien.
+fr: Le devis de {client} est resté lettre morte, recontacte-le.
+fr: J'aimerais rafraîchir la mémoire de {client} au sujet de notre devis.
+fr: Écris à {client} pour savoir où il en est de sa décision sur le devis.
+fr: Mon devis pour {client} n'a jamais eu de retour.
+fr: On n'a toujours pas de réponse pour le devis {client}, tu t'en occupes ?
+fr: Relance commerciale sur le devis de {montant}.
+fr: Un petit mot à {client} pour le devis, s'il te plaît.
+fr: Le client ne donne plus signe de vie depuis notre devis.
+test fr: Ça fait un moment que {client} n'a rien dit sur le devis, tu peux le relancer ?
+en: Follow up with {client} on the quote.
+en: Chase {client} about their quote.
+en: {client} hasn't replied to the quote, send a reminder.
+en: Pending quote: follow up with {client}.
+en: Can you nudge {client} about the estimate we sent?
+en: Could you follow up on {client}'s quote?
+en: I need to chase all the unanswered quotes.
+en: Which quotes are still waiting for an answer?
+en: Remind {client} their quote expires soon.
+en: Send a polite follow-up on the quote to {client}.
+en: Chase the unsigned quotes.
+en: Ask {client} whether they've had a chance to look at our quote.
+en: No news about the quote from {client}.
+en: Tell me how to nudge {client} on the estimate without being pushy.
+en: We sent {client} a proposal three weeks ago and heard nothing back.
+en: I'd like to jog {client}'s memory about our quote.
+en: Still no word on the estimate, can you chase it up?
+en: Please check in with {client} about where they are on the quote.
+test en: {client} has gone quiet on the quote, could you chase them?
+
+tache: factures.impayees
+disponible: non
+prevu: court
+fr: Quelles factures sont impayées ?
+fr: Liste des factures impayées.
+fr: Montre-moi les factures en retard de paiement.
+fr: Factures en retard.
+fr: Qui ne m'a pas encore payé ?
+fr: Tu peux me sortir les factures non réglées ?
+fr: Peux-tu afficher les impayés ?
+fr: Je veux voir toutes les factures qui ne sont pas encore payées.
+fr: J'aimerais connaître le total des impayés.
+fr: Combien d'argent mes clients me doivent ?
+fr: Impayés du mois.
+fr: Quelles factures ont dépassé l'échéance ?
+fr: Liste les clients qui ont des factures en souffrance.
+fr: Est-ce que {client} a des factures impayées ?
+fr: Les factures non payées depuis plus de 30 jours ?
+fr: Fais le point sur les retards de paiement.
+fr: On attend combien de règlements en tout ?
+fr: Affiche les factures échues et non encaissées.
+fr: Il reste des factures pas réglées ?
+fr: Montre les impayés classés du plus ancien au plus récent.
+fr: C'est la fin du mois, dis-moi qui me doit encore de l'argent.
+fr: Il y a des clients qui traînent pour payer ?
+fr: J'ai l'impression que des factures n'ont jamais été réglées.
+fr: Le compte est à sec, quelles factures attendent toujours leur règlement ?
+fr: J'aimerais l'état des créances clients.
+fr: Encours clients ?
+fr: Les mauvais payeurs, c'est qui ce mois-ci ?
+fr: Liste les factures dont l'échéance est passée sans paiement.
+fr: Combien d'argent dort dans les factures non encaissées ?
+fr: Factures pas encore payées par {client} ?
+fr: Tu peux me dire ce qui reste à encaisser ?
+test fr: Donne-moi les factures que les clients n'ont toujours pas réglées.
+en: Which invoices are unpaid?
+en: List of unpaid invoices.
+en: Show me the overdue invoices.
+en: Overdue invoices.
+en: Who hasn't paid me yet?
+en: Can you pull up the outstanding invoices?
+en: Could you show me what's still owed?
+en: I need the total of unpaid invoices.
+en: How much do my customers owe me?
+en: Does {client} have any unpaid invoices?
+en: Invoices more than 30 days past due?
+en: Which invoices have passed their due date?
+en: It's the end of the month, tell me who still owes me money.
+en: Are any clients dragging their feet on payment?
+en: I'd like a list of outstanding receivables.
+en: Who are the late payers this month?
+en: How much money is tied up in unpaid client invoices?
+en: Has {client} settled everything, or is something still outstanding?
+en: Please show me the invoices nobody has paid.
+test en: Give me the invoices customers still haven't settled.
+
+tache: avoir.creer
+disponible: non
+prevu: court
+fr: Fais un avoir pour {client}.
+fr: Crée un avoir de {montant} pour {client}.
+fr: Établis une note de crédit pour {client}.
+fr: Avoir pour {client}.
+fr: Tu peux faire un avoir sur la facture {facture} ?
+fr: Peux-tu émettre un avoir de {montant} à {client} ?
+fr: Je veux annuler la facture {facture} avec un avoir.
+fr: J'aimerais rembourser {client} en partie, fais un avoir.
+fr: Nouvel avoir.
+fr: Note de crédit {client}, {montant}.
+fr: {client} a renvoyé {quantite} {produit}, prépare l'avoir.
+fr: Génère un avoir pour l'erreur sur la facture {facture}.
+fr: Rédige un avoir partiel pour {client}.
+fr: Il faut un avoir pour {client}, la livraison était incomplète.
+fr: Fais une note de crédit sur la facture {facture}.
+fr: Un avoir de {montant}, s'il te plaît, pour {client}.
+fr: Établis l'avoir correspondant au retour de {client}.
+fr: Avoir total sur {facture}.
+fr: Prépare un geste commercial sous forme d'avoir pour {client}.
+fr: Crée une facture d'avoir pour {client}.
+fr: {client} s'est plaint d'un article abîmé, il faut le dédommager par un avoir.
+fr: J'ai facturé trop cher {client}, corrige ça avec un avoir.
+fr: Dis-moi comment faire un avoir sur {facture}.
+fr: J'aimerais créditer {client} de {montant} sur sa prochaine commande.
+fr: Facture {facture} erronée : émets la note de crédit qui va avec.
+fr: Annule partiellement la facture {facture}.
+fr: Avoir à faire pour le retour de {produit}.
+fr: On doit rembourser {montant} à {client} via une facture d'avoir.
+fr: La commande de {client} a été annulée après facturation, fais l'avoir.
+fr: Contre-passe la facture {facture} par un avoir.
+fr: Un avoir de régularisation pour {client}.
+test fr: Il faut créditer {client} de {montant}, tu peux préparer l'avoir ?
+en: Issue a credit note for {client}.
+en: Create a credit note of {montant} for {client}.
+en: Credit note for {client}.
+en: Can you raise a credit note against invoice {facture}?
+en: Could you issue {client} a credit of {montant}?
+en: I need to cancel invoice {facture} with a credit note.
+en: New credit note.
+en: {client} sent back {quantite} {produit}, prepare the credit note.
+en: Do a partial credit note for {client}.
+en: Make out a credit memo for {client}.
+en: Raise a full credit note on {facture}.
+en: I want to refund {client} partly with a credit note.
+en: {client} complained about a damaged item, compensate them with a credit note.
+en: I overcharged {client}, fix it with a credit note.
+en: Tell me how to do a credit note on {facture}.
+en: I'd like to credit {client} {montant} against their next order.
+en: Invoice {facture} was wrong, issue the matching credit memo.
+en: {client}'s order was cancelled after invoicing, raise the credit note.
+en: Partially cancel invoice {facture} with a credit.
+test en: We need to credit {client} {montant}, could you draw up the credit note?
+
+tache: catalogue.produits
+disponible: non
+prevu: court
+fr: Montre-moi le catalogue.
+fr: Liste de mes produits et de leurs prix.
+fr: Catalogue produits.
+fr: Quels produits je vends ?
+fr: Combien coûte {produit} dans mon catalogue ?
+fr: Tu peux afficher ma liste de prix ?
+fr: Peux-tu me montrer le tarif de {produit} ?
+fr: Je veux voir tous mes articles avec les prix.
+fr: J'aimerais ajouter {produit} au catalogue.
+fr: Ma grille tarifaire.
+fr: Ouvre la liste des produits.
+fr: Change le prix de {produit} à {montant}.
+fr: C'est quoi mon prix de vente pour {produit} ?
+fr: Affiche les tarifs de mes prestations.
+fr: Liste des articles en vente.
+fr: Retire {produit} du catalogue.
+fr: Quels sont mes produits les plus chers ?
+fr: Tarifs ?
+fr: Donne-moi la référence et le prix de {produit}.
+fr: Montre-moi mes produits classés par catégorie.
+fr: Un client me demande mes prix, montre-moi le catalogue.
+fr: Dis-moi combien je facture {produit}.
+fr: J'aimerais revoir les prix de toute ma gamme.
+fr: Ma gamme de produits, s'il te plaît.
+fr: Je ne me souviens plus du tarif de {produit}.
+fr: Quelles références j'ai en catalogue ?
+fr: Mets à jour le prix unitaire de {produit} : {montant}.
+fr: Liste les prestations que je propose avec leurs tarifs.
+fr: Fiche produit de {produit}.
+fr: Ajoute une nouvelle référence : {produit} à {montant}.
+fr: C'est quoi déjà le prix catalogue de {produit} ?
+test fr: Je voudrais voir mes articles et les prix que je pratique.
+en: Show me the catalogue.
+en: List my products and their prices.
+en: Product catalog.
+en: What products do I sell?
+en: How much is {produit} in my catalogue?
+en: Can you show me my price list?
+en: Could you add {produit} to the catalogue?
+en: I need to see all my items with prices.
+en: Change the price of {produit} to {montant}.
+en: Remove {produit} from the catalogue.
+en: My price list.
+en: What do I charge for {produit}?
+en: A customer is asking for my prices, show me the catalogue.
+en: Tell me the price I sell {produit} at.
+en: I'd like to review prices across my whole range.
+en: My product range, please.
+en: Update the unit price of {produit} to {montant}.
+en: Add a new line to the catalogue: {produit} at {montant}.
+en: What's the list price of {produit} again?
+test en: Pull up my list of items and what I charge for them.
+
+tache: compta.exporter
+disponible: non
+prevu: court
+fr: Fais l'export comptable.
+fr: Exporte la compta pour le comptable.
+fr: Génère le FEC.
+fr: Export comptable de l'année.
+fr: Tu peux préparer les fichiers pour mon expert-comptable ?
+fr: Peux-tu exporter le grand livre ?
+fr: Je veux envoyer mes écritures au comptable.
+fr: J'aimerais un export comptable du trimestre.
+fr: Sors-moi le fichier des écritures comptables.
+fr: Fichier FEC.
+fr: Exporte les ventes et les achats au format comptable.
+fr: Prépare le dossier de fin d'année pour le cabinet comptable.
+fr: Génère le journal des ventes.
+fr: Mon comptable a besoin du grand livre, exporte-le.
+fr: Export compta en CSV.
+fr: Exporte les écritures de janvier à mars.
+fr: Il me faut le FEC pour le contrôle fiscal.
+fr: Envoie l'export comptable du mois.
+fr: Prépare la balance et le grand livre.
+fr: Extrais la comptabilité de l'exercice.
+fr: Le cabinet comptable me réclame mes écritures, prépare l'export.
+fr: Dis-moi comment sortir le FEC.
+fr: C'est la clôture de l'exercice, envoie tout au comptable sous forme d'export.
+fr: J'aimerais transmettre la compta du mois à mon expert-comptable.
+fr: Extraction des écritures pour le bilan.
+fr: Exporte le journal des achats.
+fr: Il me faut un fichier lisible par le logiciel du comptable.
+fr: Mon comptable veut les écritures de l'année au format FEC.
+fr: Sors la comptabilité de l'exercice en fichier.
+fr: Fichier des écritures pour l'expert-comptable, s'il te plaît.
+fr: Prépare l'export pour la liasse fiscale.
+test fr: Mon expert-comptable attend les écritures de l'exercice, tu peux les exporter ?
+en: Do the accounting export.
+en: Export the books for my accountant.
+en: Generate the FEC file.
+en: Accounting export for the year.
+en: Can you prepare the files for my accountant?
+en: Could you export the general ledger?
+en: I need to send my journal entries to the accountant.
+en: Export this quarter's bookkeeping.
+en: Export sales and purchases in an accounting format.
+en: My accountant needs the ledger, export it.
+en: Accounting export as CSV.
+en: Prepare the trial balance and general ledger.
+en: My accountant is asking for my entries, prepare the export.
+en: Tell me how to export the FEC.
+en: It's year end, send everything to the accountant as an export.
+en: I'd like to pass this month's books to my accountant.
+en: Export the purchase journal.
+en: I need a file my accountant's software can import.
+en: Please dump the bookkeeping for the financial year.
+test en: My accountant is waiting for this year's entries, could you export them?
+
+tache: tresorerie.prevision
+disponible: non
+prevu: long
+fr: Fais une prévision de trésorerie.
+fr: Prévisionnel de trésorerie sur six mois.
+fr: Combien j'aurai sur le compte dans trois mois ?
+fr: Prévision de trésorerie.
+fr: Tu peux estimer ma trésorerie pour la fin de l'année ?
+fr: Peux-tu me faire un plan de trésorerie mois par mois ?
+fr: Je veux savoir si j'aurai assez de trésorerie pour payer la TVA en juillet.
+fr: J'aimerais anticiper les mois où la trésorerie sera tendue.
+fr: Projette mes encaissements et mes décaissements sur l'année.
+fr: Est-ce que je vais manquer de trésorerie cet été ?
+fr: Trésorerie prévisionnelle.
+fr: Construis un tableau de trésorerie avec les rentrées et les sorties prévues.
+fr: Simule ma trésorerie si {client} paie avec deux mois de retard.
+fr: Estime le solde bancaire à la fin de chaque mois.
+fr: Prévois mes flux de trésorerie pour le prochain trimestre.
+fr: Est-ce que je peux me permettre d'investir {montant} au vu de ma trésorerie ?
+fr: Fais-moi une projection de cash sur douze mois.
+fr: Voici mes chiffres, calcule la trésorerie prévisionnelle : {chiffres}
+fr: Quand est-ce que mon compte risque de passer dans le rouge ?
+fr: Anticipe la trésorerie en tenant compte des factures à encaisser.
+fr: J'ai un gros achat prévu en septembre, est-ce que ma trésorerie tiendra ?
+fr: Dis-moi combien il me restera en banque à la fin du trimestre.
+fr: J'ai peur d'être à découvert dans les mois qui viennent.
+fr: J'aimerais voir l'évolution prévue de mon solde sur l'année.
+fr: Prévisions de cash.
+fr: Aurai-je de quoi payer les charges sociales en décembre ?
+fr: Fais un budget de trésorerie pour l'an prochain.
+fr: Anticipe mes rentrées d'argent des six prochains mois.
+fr: Mon solde va-t-il fondre cet hiver ?
+fr: Établis un plan de financement à court terme.
+fr: Les fins de mois s'annoncent difficiles ? Projette ma trésorerie.
+test fr: J'ai peur d'être à court d'argent dans quelques mois, tu peux prévoir ma trésorerie ?
+en: Make a cash flow forecast.
+en: Six-month cash forecast.
+en: How much will I have in the account in three months?
+en: Cash flow projection.
+en: Can you estimate my cash position at year end?
+en: Could you build a month-by-month cash plan?
+en: I need to know if I'll have enough cash to pay the VAT in July.
+en: Will I run short of cash this summer?
+en: Project my incoming and outgoing payments for the year.
+en: Simulate my cash flow if {client} pays two months late.
+en: When is my account likely to go overdrawn?
+en: Here are my figures, forecast my cash flow: {chiffres}
+en: I've got a big purchase in September, will my cash hold up?
+en: Tell me how much I'll have in the bank at the end of the quarter.
+en: I'm worried I'll be overdrawn in the coming months.
+en: I'd like to see how my balance is expected to move over the year.
+en: Cash forecast for next year, please.
+en: Will I be able to cover the payroll taxes in December?
+en: Forecast my cash runway.
+test en: I'm worried about running out of money in a few months, can you forecast my cash?
+
+tache: tableau_bord.auto
+disponible: non
+prevu: long
+fr: Envoie-moi un tableau de bord automatique chaque lundi.
+fr: Fais-moi un tableau de bord complet tous les mois.
+fr: Je veux recevoir mes indicateurs automatiquement chaque semaine.
+fr: Tableau de bord automatique.
+fr: Tu peux me préparer un bilan d'activité envoyé tout seul chaque fin de mois ?
+fr: Peux-tu automatiser un rapport hebdo avec ventes, impayés et trésorerie ?
+fr: J'aimerais un tableau de bord qui se met à jour tout seul.
+fr: Programme un rapport mensuel de l'activité, envoyé par mail.
+fr: Chaque vendredi, envoie-moi le récapitulatif de la semaine : ventes, devis, factures.
+fr: Rapport automatique.
+fr: Mets en place un tableau de bord régulier pour suivre l'entreprise.
+fr: Envoie le tableau de bord mensuel à {personne} automatiquement.
+fr: Je voudrais un rapport hebdomadaire sans avoir à le demander.
+fr: Crée un tableau de bord complet avec tous mes indicateurs, mis à jour chaque semaine.
+fr: Tous les premiers du mois, fais-moi un point automatique sur l'activité.
+fr: Automatise le suivi de mes chiffres avec un rapport régulier.
+fr: Prépare un tableau de bord récurrent pour mon associé.
+fr: Bilan hebdo automatique.
+fr: Génère tout seul un rapport d'activité chaque trimestre.
+fr: Envoie-moi chaque matin un tableau de bord de la veille.
+fr: Chaque semaine, sans que j'aie à le réclamer, fais-moi le bilan de l'entreprise.
+fr: Je voudrais suivre la santé de ma société automatiquement, avec un récap régulier.
+fr: Dis-moi comment recevoir tout seul un état de l'activité chaque mois.
+fr: Je n'ai jamais le temps de regarder les chiffres, envoie-les-moi d'office tous les lundis.
+fr: Mets en place un reporting automatique pour l'entreprise.
+fr: Synthèse de l'activité de ma boîte envoyée d'elle-même chaque semaine.
+fr: Fais-moi parvenir régulièrement les indicateurs clés de ma société.
+fr: Reporting mensuel automatisé.
+fr: Mon associé veut un état hebdo de la boîte sans avoir à le demander, programme-le.
+fr: Chaque fin de trimestre, envoie de toi-même un tableau des ventes, des marges et des impayés.
+fr: J'aimerais un suivi complet de l'activité qui arrive tout seul, sans que je demande rien.
+test fr: J'aimerais recevoir toutes les semaines, sans rien faire, un point complet sur mon activité.
+en: Send me an automatic dashboard every Monday.
+en: Build me a full dashboard every month.
+en: I want my KPIs emailed to me automatically each week.
+en: Automated dashboard.
+en: Can you set up a monthly business report that sends itself?
+en: Could you automate a weekly report with sales, unpaid invoices and cash?
+en: I'd like a dashboard that updates on its own.
+en: Every Friday, send me the week's recap: sales, quotes, invoices.
+en: Email the monthly dashboard to {personne} automatically.
+en: Weekly report, automated.
+en: Set up a recurring dashboard to keep track of the business.
+en: Generate an activity report on its own every quarter.
+en: Each week, without me asking, send me a full overview of how the business is doing.
+en: I'd like the company's key figures to land in my inbox automatically.
+en: Tell me how to get a business report sent to me every month on its own.
+en: I never have time to check the numbers, push them to me every Monday.
+en: Set up automated reporting for the company.
+en: Monthly KPI pack, sent automatically.
+en: My partner wants a weekly business update without having to ask, schedule it.
+test en: I'd like a complete overview of the business landing in my inbox every week without asking.
+
+tache: banque.rapprochement
+disponible: non
+prevu: long
+fr: Fais le rapprochement bancaire.
+fr: Rapproche mon relevé de banque avec mes factures.
+fr: Pointe les opérations bancaires du mois.
+fr: Rapprochement bancaire.
+fr: Tu peux vérifier que chaque virement reçu correspond à une facture ?
+fr: Peux-tu rapprocher le relevé de ce mois avec la compta ?
+fr: Je veux savoir quels paiements de la banque ne correspondent à aucune facture.
+fr: J'aimerais pointer mon compte pro.
+fr: Associe les mouvements du relevé bancaire aux factures.
+fr: Pointage du relevé.
+fr: Compare le relevé de banque et les factures encaissées.
+fr: Il y a des écarts entre la banque et mes factures ?
+fr: Trouve les opérations bancaires non rapprochées.
+fr: Voici le relevé, fais le rapprochement : {chiffres}
+fr: Lettre les encaissements avec les factures clients.
+fr: Vérifie que les prélèvements du relevé sont bien enregistrés.
+fr: Fais correspondre les virements reçus aux factures en attente.
+fr: Le relevé du mois est arrivé, pointe-le.
+fr: Quels virements restent à identifier sur le compte ?
+fr: Réconcilie la banque et la comptabilité pour le trimestre.
+fr: J'ai reçu le relevé de la banque, dis-moi à quelles factures correspondent les virements.
+fr: Un virement de {montant} est arrivé, à quelle facture il se rapporte ?
+fr: J'aimerais m'assurer que mes comptes collent avec la banque.
+fr: Mes chiffres ne collent pas avec le relevé, trouve l'écart.
+fr: Pointage bancaire du trimestre.
+fr: Lettrage des paiements reçus.
+fr: Rapproche les encaissements du mois avec les factures émises.
+fr: Il y a un débit inconnu sur le relevé, retrouve à quoi il correspond.
+fr: Vérifie la concordance entre le compte bancaire et mes écritures.
+fr: Fais coïncider les lignes du relevé avec mes pièces comptables.
+fr: Contrôle mon relevé ligne par ligne par rapport aux factures.
+test fr: Regarde mon relevé bancaire et dis-moi à quelle facture correspond chaque paiement.
+en: Do the bank reconciliation.
+en: Reconcile my bank statement with my invoices.
+en: Match this month's bank transactions.
+en: Bank reconciliation.
+en: Can you check that every incoming transfer matches an invoice?
+en: Could you reconcile this month's statement with the books?
+en: I need to find payments on the statement that don't match any invoice.
+en: Are there discrepancies between the bank and my invoices?
+en: Find the unreconciled transactions.
+en: Here's the statement, reconcile it: {chiffres}
+en: Match the received transfers to outstanding invoices.
+en: Reconcile the bank account for the quarter.
+en: I've got the bank statement, tell me which invoices the transfers relate to.
+en: A payment of {montant} came in, which invoice does it match?
+en: My figures don't tally with the statement, find the difference.
+en: I'd like to make sure my books agree with the bank.
+en: Tick off the statement lines against the invoices.
+en: There's an unknown debit on my statement, work out what it's for.
+en: Bank rec for the quarter, please.
+test en: Go through my bank statement and tell me which invoice each payment belongs to.
+
+tache: frais.note
+disponible: non
+prevu: long
+fr: Fais une note de frais avec cette photo de ticket.
+fr: Ajoute ce ticket de caisse à mes notes de frais.
+fr: Enregistre ce reçu en note de frais.
+fr: Note de frais.
+fr: Tu peux lire ce ticket de restaurant et créer la note de frais ?
+fr: Peux-tu scanner ce justificatif pour mes frais ?
+fr: Je veux déclarer ce repas d'affaires en note de frais.
+fr: J'aimerais transformer la photo de mon ticket en dépense.
+fr: Voici le ticket du plein d'essence, ajoute-le aux frais.
+fr: Note de frais : {image}.
+fr: Récupère le montant et la TVA sur ce ticket : {image}.
+fr: Crée une dépense à partir de ce reçu.
+fr: Classe ce justificatif de taxi dans mes frais.
+fr: Prépare ma note de frais du mois avec tous les tickets.
+fr: J'ai une facture de péage en photo, mets-la en frais.
+fr: Ajoute ce ticket de parking aux frais professionnels.
+fr: Lis ce reçu et remplis la note de frais.
+fr: Frais de déplacement à {ville}, voici les tickets.
+fr: Enregistre cette dépense, j'ai pris le ticket en photo.
+fr: Fais le récap de mes notes de frais pour me faire rembourser.
+fr: Je rentre de déplacement avec plein de tickets, fais-moi la note de frais.
+fr: Dis-moi comment me faire rembourser ce déjeuner client.
+fr: J'ai payé l'hôtel avec ma carte perso, enregistre-le en frais.
+fr: J'aimerais saisir mes dépenses de la semaine à partir des reçus.
+fr: Justificatif de dépense à enregistrer : {image}.
+fr: Mes tickets de train, à passer en frais.
+fr: Calcule les indemnités kilométriques de mon trajet à {ville}.
+fr: Garde ce reçu pour mes frais pro.
+fr: Un reçu de restaurant à déclarer.
+fr: Voici les tickets du salon, prépare la demande de remboursement.
+fr: Dépense pro : photo du reçu jointe.
+test fr: J'ai photographié le reçu du déjeuner client, tu peux en faire une note de frais ?
+en: Create an expense claim from this receipt photo.
+en: Add this receipt to my expenses.
+en: Expense report.
+en: Can you read this restaurant receipt and file the expense?
+en: Could you scan this receipt for my expenses?
+en: I need to claim this business lunch as an expense.
+en: Here's the fuel receipt, add it to expenses.
+en: Pull the amount and VAT off this receipt: {image}.
+en: Log this taxi receipt as a business expense.
+en: Put together this month's expense report with all the receipts.
+en: Travel expenses for {ville}, here are the receipts.
+en: Record this expense, I've taken a picture of the receipt.
+en: I'm back from a business trip with loads of receipts, do my expense claim.
+en: Tell me how to get reimbursed for this client lunch.
+en: I paid for the hotel on my own card, put it through as an expense.
+en: I'd like to log this week's spending from the receipts.
+en: Work out the mileage allowance for my drive to {ville}.
+en: Here's a restaurant receipt to claim.
+en: Please file these train tickets as expenses.
+test en: I snapped the receipt from the client lunch, could you turn it into an expense claim?
+
+tache: stock.consulter
+disponible: non
+prevu: long
+fr: Où en est le stock ?
+fr: État du stock.
+fr: Combien il me reste de {produit} ?
+fr: Quels articles faut-il recommander ?
+fr: Tu peux me montrer les produits en rupture de stock ?
+fr: Peux-tu vérifier le stock de {produit} ?
+fr: Je veux savoir ce qui est presque épuisé.
+fr: J'aimerais faire l'inventaire de mon stock.
+fr: Stock bas.
+fr: Liste les articles sous le seuil de réapprovisionnement.
+fr: Qu'est-ce que je dois commander chez le fournisseur ?
+fr: Il reste combien de pièces en réserve ?
+fr: Donne-moi les quantités en stock pour chaque produit.
+fr: Prépare une liste de réassort.
+fr: Est-ce qu'on a encore {quantite} {produit} en stock ?
+fr: Quels produits ne se vendent pas et dorment en stock ?
+fr: Montre-moi la valeur totale du stock.
+fr: Inventaire des marchandises.
+fr: Préviens-moi quand le stock de {produit} devient trop bas.
+fr: Fais-moi la liste des réapprovisionnements à prévoir.
+fr: J'ai une grosse commande qui arrive, est-ce que j'ai assez de {produit} ?
+fr: Dis-moi ce qu'il reste en entrepôt.
+fr: On risque de manquer de {produit} ?
+fr: J'aimerais connaître les niveaux de stock avant de passer commande.
+fr: Ruptures ?
+fr: Les étagères se vident, qu'est-ce qui est en train de s'épuiser ?
+fr: Quelles références sont à zéro ?
+fr: Combien d'unités de {produit} en magasin ?
+fr: Fais le point sur l'inventaire.
+fr: Disponibilité de {produit} en réserve ?
+fr: Les produits à réapprovisionner en priorité ?
+test fr: Je vais passer commande, dis-moi quels articles sont presque à zéro dans mon stock.
+en: How's the stock looking?
+en: Stock levels.
+en: How many {produit} do I have left?
+en: Which items need reordering?
+en: Can you show me what's out of stock?
+en: Could you check the stock of {produit}?
+en: I need to know what's running low.
+en: List items below the reorder point.
+en: What do I need to order from the supplier?
+en: Do we still have {quantite} {produit} in stock?
+en: Show me the total value of my inventory.
+en: Let me know when {produit} runs low.
+en: A big order is coming in, do I have enough {produit}?
+en: Tell me what's left in the warehouse.
+en: Are we about to run out of {produit}?
+en: I'd like to know stock levels before ordering.
+en: Which lines are at zero?
+en: How many units of {produit} are on hand?
+en: Please give me an inventory check.
+test en: I'm about to place an order, tell me which items are nearly out of stock.
+
+tache: paie.fiche
+disponible: non
+prevu: long
+fr: Fais une fiche de paie pour {personne}.
+fr: Prépare le bulletin de salaire de {personne}.
+fr: Fiche de paie du mois.
+fr: Établis la fiche de paie de mon apprenti.
+fr: Tu peux calculer le salaire net de {personne} ?
+fr: Peux-tu faire le bulletin de paie de ce mois ?
+fr: Je veux faire la paie de mon salarié.
+fr: J'aimerais générer une fiche de paie simple pour {personne}.
+fr: Bulletin de salaire.
+fr: Calcule les cotisations sur un salaire brut de {montant}.
+fr: Combien me coûte {personne} charges comprises ?
+fr: Prépare les fiches de paie de l'équipe.
+fr: Ajoute les heures supplémentaires sur la fiche de paie de {personne}.
+fr: Fais la paie de novembre.
+fr: Passe du brut au net pour {montant}.
+fr: Génère le bulletin de paie avec les congés payés de {personne}.
+fr: Édite la fiche de paie de {personne} pour octobre.
+fr: Il faut faire les salaires, prépare les bulletins.
+fr: Fiche de paie à temps partiel pour {personne}.
+fr: Prépare la paie avec une prime de {montant} pour {personne}.
+fr: Dis-moi combien {personne} va toucher net ce mois-ci.
+fr: Mon salarié me réclame son bulletin, tu peux le faire ?
+fr: J'aimerais établir les bulletins de paie de décembre.
+fr: Paie de fin de mois.
+fr: Quel sera le net à payer de {personne} avec ses heures sup ?
+fr: Prépare le bulletin de salaire de {personne}, il a eu deux jours d'absence.
+fr: Embauche récente : il me faut le premier bulletin de {personne}.
+fr: Calcule la paie de mon employé à mi-temps.
+fr: Les salaires de l'équipe sont à faire pour vendredi.
+fr: Bulletin de paie de {personne} avec le treizième mois.
+test fr: C'est la fin du mois, tu peux sortir le bulletin de salaire de {personne} ?
+en: Make a payslip for {personne}.
+en: Prepare {personne}'s pay slip.
+en: This month's payslip.
+en: Can you work out {personne}'s net pay?
+en: Could you do the payroll for this month?
+en: I need to run payroll for my employee.
+en: Generate a simple payslip for {personne}.
+en: Calculate contributions on a gross salary of {montant}.
+en: Add overtime to {personne}'s payslip.
+en: Prepare payslips for the team.
+en: Gross to net for {montant}.
+en: Do the payroll with a bonus of {montant} for {personne}.
+en: It's the end of the month, the payslips need doing.
+en: Tell me how much {personne} will take home this month.
+en: My employee wants their payslip, can you make it?
+en: I'd like to run December's payroll.
+en: Month-end payroll.
+en: What's {personne}'s net pay with overtime?
+en: Please draw up a pay stub for {personne}.
+fr: Génère le salaire du mois pour {personne}.
+fr: Il faut le bulletin de paie de {personne} pour ce mois.
+fr: Sors la paie de {personne}.
+en: Run payroll for {personne} this month.
+en: Produce the pay slip for {personne}.
+en: Generate {personne}'s payslip for this month.
+test en: It's the end of the month, can you produce {personne}'s pay slip?

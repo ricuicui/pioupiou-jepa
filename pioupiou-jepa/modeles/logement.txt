@@ -1,0 +1,900 @@
+# © 2026 Tony dev web. Licence PolyForm Noncommercial 1.0.0 (voir LICENSE).
+
+=== logement.candidature_location
+titre: Candidature pour une location | Rental application letter
+fr: Rédige ma lettre de candidature pour louer un appartement chez {destinataire}.
+fr: Écris une lettre pour postuler à la location d'un logement.
+fr: J'ai besoin d'une lettre de présentation pour un dossier de location stp
+fr: Prépare-moi un courrier pour candidater à un appartement à louer.
+fr: lettre de candidature location stp
+fr: J'ai visité un appartement et je veux déposer mon dossier, écris la lettre pour l'agence
+fr: Je cherche un logement, fais-moi une lettre pour convaincre le propriétaire
+fr: Modèle de lettre de présentation pour un dossier de location
+fr: Rédige une candidature pour le logement de {destinataire}, référence {reference}
+fr: Peux-tu écrire un mot pour accompagner mon dossier de location ?
+fr: Courrier pour me présenter à un propriétaire
+fr: Je souhaite louer un T2, aide-moi à rédiger ma lettre au bailleur
+fr: Une lettre pour candidater à une annonce de location sur un site d'annonces
+fr: Dossier de location : écris la lettre d'accompagnement pour l'agence immobilière
+fr: Peux-tu me préparer une lettre pour être retenu comme locataire ?
+fr: Fais-moi une lettre de candidature locataire simple et sérieuse
+fr: Je veux louer ce logement, aide-moi à écrire au propriétaire
+fr: Candidature location, lettre à {destinataire}
+fr: Écris-moi un courrier pour me présenter comme futur locataire
+fr: J'ai trouvé l'appart idéal sur une annonce, comment je convaincs le proprio de me le louer ?
+fr: on est plein de candidats pour le meme studio, aide moi a me demarquer aupres de l'agence
+fr: Je viens d'être muté dans une nouvelle ville et je postule pour un meublé, écris au bailleur
+fr: Prépare le texte qui présente mon couple et nos revenus pour obtenir l'appartement en location
+fr: je suis etudiant avec un garant, il faut que j'envoie un mot au proprietaire pour qu'il me choisisse
+fr: Comment je dis à l'agence que je suis très intéressé par la maison à louer qu'on a visitée hier ?
+fr: Écris quelques lignes pour me présenter comme locataire fiable, CDI et loyers toujours payés
+fr: Mon dossier part demain pour l'appartement, il manque juste la lettre qui le présente
+fr: Aide-moi à expliquer au bailleur pourquoi je serais un bon occupant pour son logement
+fr: Vous pouvez m'aider à postuler pour l'appartement proposé par {destinataire} ?
+fr: Je voudrais emménager dans la petite maison qui est à louer près de chez mes parents, écris au propriétaire
+fr: On cherche à louer un trois-pièces avec les enfants, rédige notre présentation pour l'agence
+fr: fais un mail pour l'annonce du studio a louer, je suis serieux et dispo tout de suite
+fr: Il faut que je montre au propriétaire que je prendrai soin de son appart, rédige ça pour moi
+fr: Je réponds à l'annonce {reference} pour un appartement à louer, aide-moi à me présenter
+fr: Aide-moi à rédiger un message pour que mon dossier de location soit choisi.
+en: Write my rental application letter to {destinataire}.
+en: Draft a letter applying to rent a flat.
+en: I need a cover letter for my rental application
+en: Write a letter to a landlord to apply for an apartment please
+en: I visited a flat and want to apply, write the letter for the agency
+en: Rental application cover letter template
+en: Draft an application to rent the property listed by {destinataire}, reference {reference}
+en: Help me write a letter to introduce myself as a prospective tenant
+en: I'm looking for a place to rent, can you write to the landlord?
+en: Prepare a note to go with my tenancy application
+en: Write a letter to the estate agent saying I would like to rent the flat
+en: I found the perfect flat online, how do I convince the owner to rent it to me?
+en: There are lots of applicants for the same studio, help me stand out to the letting agent
+en: I'm relocating for work and want to rent a furnished place, write to the landlord
+en: Write a short introduction of me and my partner so the agency picks us for the apartment
+en: im a student with a guarantor, need to send something to the landlord so he chooses me
+en: Tell the agency I'm really keen on the house we viewed yesterday and want to rent it
+en: Help me show the owner I'd be a reliable tenant who always pays on time
+en: My rental file goes out tomorrow, I just need the letter that presents it
+en: We're a family looking to rent a three-bed, write our introduction to the landlord
+en: I'm answering the listing {reference} for a flat to let, help me introduce myself
+en: Please compose a pitch that makes a landlord choose me as their renter.
+--- fr
+Objet : Candidature pour la location du logement situé [adresse du logement]
+{destinataire|Madame, Monsieur},
+Suite à la visite du logement situé [adresse du logement], je vous adresse mon dossier de candidature (référence {reference|annonce}).
+Je suis [profession], en [type de contrat] depuis [date], avec des revenus mensuels de [montant des revenus].
+Mon dossier comprend les pièces justificatives habituelles ainsi que les coordonnées de mon garant.
+Je suis une personne soigneuse et ponctuelle dans mes paiements, et je souhaite m'installer durablement.
+Je reste disponible pour toute information complémentaire ou pour une seconde visite.
+Je vous prie d'agréer, {destinataire|Madame, Monsieur}, l'expression de mes salutations distinguées.
+[Votre nom]
+--- en
+Subject: Application to rent the property at [property address]
+{destinataire|Dear Sir or Madam},
+Following my visit to the property at [property address], I am sending you my application (reference {reference|listing}).
+I work as [occupation], on a [contract type] since [date], with a monthly income of [income].
+My file includes the usual supporting documents as well as my guarantor's details.
+I am a tidy tenant who always pays on time, and I am looking to settle for the long term.
+I remain available for any further information or a second viewing.
+Kind regards,
+[Your name]
+
+=== logement.logement_social
+titre: Demande de logement social | Social housing application
+fr: Rédige ma demande de logement social pour {destinataire}.
+fr: Écris une lettre pour demander un logement social.
+fr: J'ai besoin d'un courrier pour une demande de HLM stp
+fr: Prépare-moi une lettre de demande de logement social à envoyer à la mairie.
+fr: demande de logement social stp
+fr: Je cherche un HLM depuis longtemps, écris la lettre pour le bailleur social
+fr: Ma situation est difficile, il me faut une lettre pour obtenir un logement social
+fr: Modèle de lettre de demande de HLM avec numéro d'enregistrement
+fr: Rédige un courrier de relance pour ma demande de logement social, numéro {reference}
+fr: Peux-tu écrire une lettre pour appuyer ma demande de logement social ?
+fr: Courrier à {destinataire} pour obtenir un logement HLM
+fr: Je veux faire valoir ma situation familiale pour un logement social, aide-moi à rédiger
+fr: Une lettre à la mairie pour un logement à loyer modéré
+fr: Demande de HLM : lettre pour le service logement
+fr: Peux-tu me préparer un courrier pour être prioritaire sur la liste des logements sociaux ?
+fr: Fais-moi une lettre de demande de logement social claire et respectueuse
+fr: Je dois écrire à l'office HLM, aide-moi
+fr: Logement social, lettre à {destinataire}, dossier {reference}
+fr: Écris-moi un courrier pour expliquer pourquoi j'ai besoin d'un logement social
+fr: On vit à cinq dans un deux-pièces, il faut que j'obtienne un HLM, écris pour moi
+fr: je suis seule avec mes enfants et mon loyer est trop cher, aide moi a demander un logement a loyer modere
+fr: Ça fait trois ans que j'attends un appartement de l'office public, rédige une lettre pour relancer mon dossier
+fr: Comment je demande à la mairie un logement aidé, je touche juste le SMIC ?
+fr: Mon logement actuel est insalubre, prépare un courrier pour obtenir un logement social au plus vite
+fr: Écris à la commission d'attribution pour expliquer ma situation et mon besoin d'un HLM
+fr: il me faut un appart pas cher via le bailleur social, j'ai perdu mon emploi
+fr: Je suis handicapé et mon logement n'est pas adapté, aide-moi à demander un logement social
+fr: Rédige ma lettre pour la préfecture afin d'être reconnu prioritaire pour un logement à loyer modéré
+fr: Je dois quitter mon logement après un divorce et je n'ai pas les moyens, écris à l'office HLM
+fr: Vous pourriez m'aider à appuyer ma demande auprès de {destinataire} pour un logement aidé ?
+fr: Mon numéro unique de demande est {reference}, rédige une relance pour enfin avoir un HLM
+fr: aide moi a dire au service logement de la ville que ma famille a besoin d'un logement plus grand a loyer modere
+fr: Prépare un courrier pour demander un logement social près de mon travail, je fais de longs trajets
+fr: Je suis hébergé chez des amis depuis des mois, écris pour obtenir un logement social
+fr: Aide-moi à rédiger un message pour qu'on me propose enfin un toit à loyer modéré.
+en: Write my social housing application to {destinataire}.
+en: Draft a letter requesting social housing.
+en: I need a letter for a council housing application
+en: Write a letter to the council asking for a social housing flat please
+en: I've been waiting a long time for subsidised housing, write the letter
+en: Social housing application letter template with registration number
+en: Draft a follow-up on my social housing request, number {reference}
+en: Help me write a letter to support my housing application
+en: Can you write to {destinataire} to ask for affordable housing?
+en: Prepare a letter explaining why my family needs a social housing unit
+en: I need to contact the housing office, write the letter for me
+en: Five of us live in a two-room flat, I need to get council housing, write it for me
+en: im a single mum and rent is too expensive, help me ask for low-cost housing
+en: I've been on the housing list for three years, write a letter to chase my application
+en: How do I ask the council for subsidised housing on a minimum wage?
+en: My current home is unfit to live in, prepare a letter to get social housing quickly
+en: Write to the allocation committee explaining why I urgently need a council flat
+en: I'm disabled and my home isn't adapted, help me apply for social housing
+en: After my divorce I can't afford rent anywhere, write to the housing association for a flat
+en: I've been sofa-surfing for months, write a letter to get a social housing unit
+en: Can you help me back my application with {destinataire} for affordable housing?
+en: Please compose a plea for a low-rent home on my behalf.
+--- fr
+Objet : Demande de logement social (numéro d'enregistrement {reference|à compléter})
+{destinataire|Madame, Monsieur},
+Je me permets de solliciter l'attribution d'un logement social pour mon foyer, composé de [nombre de personnes].
+Je vis actuellement dans [situation actuelle : hébergé, logement trop petit, loyer trop élevé…].
+Mes ressources mensuelles s'élèvent à [montant des ressources] et ne me permettent pas de me loger dans de bonnes conditions.
+Ma demande est enregistrée depuis le [date de la demande] et je vous joins les justificatifs utiles.
+Je vous remercie de bien vouloir examiner ma situation avec attention.
+Je vous prie d'agréer, {destinataire|Madame, Monsieur}, l'expression de mes salutations distinguées.
+[Votre nom]
+--- en
+Subject: Social housing application (registration number {reference|to be completed})
+{destinataire|Dear Sir or Madam},
+I would like to request a social housing unit for my household, made up of [number of people].
+I currently live in [current situation: staying with others, flat too small, rent too high…].
+My monthly income is [income amount] and does not allow me to be housed in decent conditions.
+My application has been registered since [application date] and I enclose the relevant supporting documents.
+Thank you for kindly looking into my situation.
+Kind regards,
+[Your name]
+
+=== logement.syndic
+titre: Courrier au syndic de copropriété | Letter to the building management company
+fr: Rédige une lettre au syndic de mon immeuble, {destinataire}.
+fr: Écris un courrier au syndic de copropriété pour signaler un problème.
+fr: J'ai besoin d'une lettre pour le syndic stp
+fr: Prépare-moi une réclamation à envoyer au syndic.
+fr: lettre au syndic stp
+fr: L'ascenseur est en panne depuis des semaines, écris au syndic
+fr: Il y a une fuite dans les parties communes, il me faut un courrier pour le syndic
+fr: Modèle de lettre de réclamation au syndic de copropriété
+fr: Rédige un courrier à {destinataire}, syndic de mon immeuble, dossier {reference}
+fr: Peux-tu écrire une demande d'intervention au syndic ?
+fr: Courrier pour me plaindre de la gestion de mon immeuble
+fr: Le syndic ne répond pas à mes demandes, aide-moi à rédiger une relance
+fr: Une lettre recommandée au syndic pour les charges de copropriété
+fr: Syndic : lettre pour demander l'entretien des parties communes
+fr: Peux-tu me préparer un courrier au gestionnaire de l'immeuble ?
+fr: Fais-moi une lettre au syndic claire et polie
+fr: Je veux alerter le syndic sur l'état de la cage d'escalier, aide-moi à écrire
+fr: Lettre au syndic {destinataire} pour une demande de travaux dans l'immeuble
+fr: Écris-moi un courrier pour réclamer au syndic un devis de réparation
+fr: Les poubelles de la copro débordent et personne ne fait rien, écris au gestionnaire de l'immeuble
+fr: la porte du hall ferme plus depuis un mois, il faut que j'envoie un courrier au syndic
+fr: Comment je dis au syndic que l'éclairage de la cage d'escalier est en panne ?
+fr: Je suis copropriétaire et je trouve les charges trop élevées, demande des explications au syndic pour moi
+fr: Prépare un courrier au cabinet qui gère notre résidence pour le ménage des parties communes qui n'est pas fait
+fr: Il y a des infiltrations dans le parking de l'immeuble, rédige une lettre au syndic
+fr: aide moi a ecrire au syndic, l'interphone marche pas et j'ai deja appele trois fois
+fr: Je voudrais consulter les comptes de la copropriété, écris au syndic pour les demander
+fr: Écris au syndic pour qu'il fasse venir un dératiseur dans les caves de l'immeuble
+fr: Vous pouvez rédiger un courrier pour {destinataire}, qui gère notre copropriété, à propos de la toiture ?
+fr: Le portail du parking de la résidence est cassé, il faut alerter le syndic
+fr: J'ai un dégât des eaux qui vient d'une colonne commune, prévient le syndic par écrit
+fr: Rédige une réclamation au syndic sur l'appel de charges que je ne comprends pas
+fr: Mon syndic ignore mes mails depuis des mois, aide-moi à lui écrire fermement
+fr: Problème de chauffage collectif dans tout l'immeuble, écris au syndic, dossier {reference}
+fr: Aide-moi à rédiger un message à l'administrateur de la résidence pour qu'il règle ce souci.
+en: Write a letter to my building's management company, {destinataire}.
+en: Draft a complaint to the building management company.
+en: I need a letter for the property manager of my building
+en: Write to the managing agent about a problem in the building please
+en: The lift has been broken for weeks, write to the management company
+en: There is a leak in the common areas, I need a letter for the building manager
+en: Letter template to a condominium management company
+en: Draft a letter to {destinataire}, the managing agent, file {reference}
+en: Help me write a follow-up to a managing agent who isn't answering
+en: Prepare a request for repairs to the shared parts of my building
+en: Can you write to the residents' association administrator about the stairwell?
+en: The bins in our building are overflowing and nobody acts, write to the property manager
+en: the front door of the block hasn't locked for a month, I need to tell the managing agent
+en: How do I tell the building management that the stairwell lights are out?
+en: I'm a co-owner and the service charges seem too high, ask the managing agent to explain
+en: There's water coming into the building's car park, write to the management company
+en: The entry phone is broken and I've called three times, help me write to the managing agent
+en: I'd like to see the condominium accounts, write to the managing agent to request them
+en: Ask the building management to send pest control to the basement
+en: The communal heating is down in the whole block, write to the managing agent
+en: Draft something for {destinataire}, who manages our building, about the roof
+en: Please compose a note urging the block's administrator to sort this out.
+--- fr
+Objet : Demande d'intervention dans la copropriété (dossier {reference|à compléter})
+{destinataire|Madame, Monsieur},
+Je suis copropriétaire (ou locataire) du lot situé [adresse et étage] dans l'immeuble que vous gérez.
+Je vous signale le problème suivant : [description du problème dans les parties communes].
+Il persiste depuis le [date] malgré mes précédents signalements.
+Je vous demande de bien vouloir intervenir rapidement et de me préciser les démarches prévues.
+Je vous remercie de me tenir informé(e) des suites données à cette demande.
+Je vous prie d'agréer, {destinataire|Madame, Monsieur}, l'expression de mes salutations distinguées.
+[Votre nom]
+--- en
+Subject: Request for action in the building (file {reference|to be completed})
+{destinataire|Dear Sir or Madam},
+I am an owner (or tenant) of the unit located at [address and floor] in the building you manage.
+I would like to report the following problem: [description of the problem in the common areas].
+It has been going on since [date] despite my earlier reports.
+I ask you to act quickly and to let me know what steps are planned.
+Please keep me informed of the follow-up to this request.
+Kind regards,
+[Your name]
+
+=== logement.etat_des_lieux
+titre: Contestation de l'état des lieux de sortie | Dispute of the move-out inspection
+fr: Rédige ma contestation de l'état des lieux de sortie pour {destinataire}.
+fr: Écris une lettre pour contester l'état des lieux de mon départ.
+fr: J'ai besoin d'un courrier pour contester mon état des lieux stp
+fr: Prépare-moi une lettre pour contester les dégradations notées à la sortie du logement.
+fr: contestation état des lieux stp
+fr: Le propriétaire m'accuse de dégâts que je n'ai pas faits, écris la lettre de contestation
+fr: Je ne suis pas d'accord avec l'état des lieux de sortie, il me faut un courrier
+fr: Modèle de lettre de contestation d'état des lieux
+fr: Rédige un courrier à {destinataire} pour contester l'état des lieux, bail {reference}
+fr: Peux-tu écrire une lettre pour contester des retenues injustifiées sur ma caution ?
+fr: Courrier pour dire que l'état des lieux de sortie est inexact
+fr: Mon bailleur a noté des dégradations qui existaient déjà à mon arrivée, aide-moi à répondre
+fr: Une lettre recommandée pour contester l'état des lieux à la fin de ma location
+fr: État des lieux de sortie : lettre pour contester les remarques du bailleur
+fr: Peux-tu me préparer une réponse à l'état des lieux que j'ai refusé de signer ?
+fr: Fais-moi une lettre de contestation d'état des lieux claire et polie
+fr: Je veux protester contre le constat de sortie, aide-moi à écrire
+fr: Contestation de l'état des lieux, lettre à {destinataire}, bail {reference}
+fr: Écris-moi un courrier pour contredire l'état des lieux établi quand j'ai rendu les clés
+fr: J'ai rendu les clés et l'agence a noté des trous dans les murs qui étaient déjà là, je conteste comment ?
+fr: le proprio dit que la moquette est abimee alors que c'est l'usure normale, aide moi a repondre a son etat des lieux
+fr: Je n'étais pas d'accord avec ce qui est écrit sur le constat de départ, rédige ma contestation
+fr: Comment je réponds à l'agence qui m'impute des dégradations à la fin du bail ?
+fr: Écris que la peinture était déjà jaunie à mon entrée, comme le montre l'état des lieux d'entrée
+fr: On m'a fait signer l'état des lieux de sortie trop vite, il comporte des erreurs, aide-moi à le contester
+fr: il faut que j'envoie au bailleur mes remarques sur le constat de sortie, il exagere tout
+fr: L'agence a comparé l'entrée et la sortie et m'accuse d'avoir cassé le placard, ce n'est pas moi
+fr: Prépare une lettre pour contester les réparations qu'on veut me faire payer après mon départ
+fr: Je pars de l'appartement et on me reproche une tache sur le parquet qui existait, réponds pour moi
+fr: Vous pouvez m'aider à dire à {destinataire} que son constat de sortie est faux ?
+fr: J'ai des photos qui prouvent que le logement était propre quand je suis parti, écris la contestation
+fr: aide-moi a contester les degats que l'agence a ajoutes apres coup sur le document de sortie
+fr: Le bailleur a rempli l'état des lieux de sortie sans moi, rédige ma réponse
+fr: Rédige une contestation des remarques de fin de location, le constat date du {date}
+fr: Aide-moi à rédiger une objection au constat établi par mon bailleur au moment de mon départ.
+en: Write my dispute of the move-out inspection report to {destinataire}.
+en: Draft a letter disputing the end-of-tenancy inspection.
+en: I need a letter to challenge my move-out inspection report
+en: Write a letter contesting the damage listed at checkout please
+en: My landlord blames me for damage I didn't cause, write the dispute letter
+en: Inspection report dispute letter template
+en: Draft a letter to {destinataire} disputing the inventory check, lease {reference}
+en: Help me write a letter about unfair deductions from my deposit after the inspection
+en: I disagree with the final inspection, I need a letter
+en: Prepare a reply to the report I refused to sign when I left
+en: Write to my landlord to say the check-out report is inaccurate
+en: I handed back the keys and the agent listed holes in the walls that were already there, how do I dispute it?
+en: the landlord says the carpet is damaged but its normal wear, help me answer his checkout report
+en: I don't agree with what's written on the move-out report, write my challenge
+en: How do I reply to the agency blaming me for damage at the end of the lease?
+en: The paint was already yellow when I moved in, as the check-in report shows, write that
+en: I signed the exit inspection in a rush and it contains mistakes, help me contest it
+en: The agent says I broke the wardrobe after comparing check-in and check-out, that wasn't me
+en: I have photos proving the flat was clean when I left, write the inspection dispute
+en: The landlord filled in the checkout report without me being there, draft my response
+en: Help me tell {destinataire} that their move-out report is wrong
+en: Please compose an objection to the condition survey my landlord drew up when I returned the keys.
+--- fr
+Objet : Contestation de l'état des lieux de sortie du logement situé [adresse du logement]
+{destinataire|Madame, Monsieur},
+Suite à l'état des lieux de sortie établi le {date}, je vous fais part de mon désaccord concernant les points suivants : [liste des points contestés].
+Ces éléments étaient déjà présents à mon entrée dans les lieux, comme le montre l'état des lieux d'entrée (bail {reference|à compléter}).
+Les autres éléments relèvent de l'usure normale et ne peuvent donc pas m'être imputés.
+Je vous joins [photos, état des lieux d'entrée] à l'appui de ma demande.
+Je vous prie de bien vouloir corriger ce document et de ne retenir aucune somme à ce titre.
+Je vous prie d'agréer, {destinataire|Madame, Monsieur}, l'expression de mes salutations distinguées.
+[Votre nom]
+--- en
+Subject: Dispute of the move-out inspection for the property at [property address]
+{destinataire|Dear Sir or Madam},
+Following the move-out inspection carried out on {date}, I wish to express my disagreement on the following points: [list of disputed points].
+These items were already present when I moved in, as shown by the move-in inspection report (lease {reference|to be completed}).
+The remaining items are normal wear and tear and cannot be charged to me.
+I enclose [photos, move-in inspection report] in support of my request.
+I ask you to correct this document and to make no deduction on this basis.
+Kind regards,
+[Your name]
+
+=== logement.revision_loyer
+titre: Révision du loyer (courrier du bailleur) | Rent revision notice (from landlord)
+fr: Rédige un courrier pour informer mon locataire de la révision de son loyer, {destinataire}.
+fr: Écris une lettre de révision de loyer à mon locataire.
+fr: J'ai besoin d'une lettre pour augmenter le loyer de mon locataire stp
+fr: Prépare-moi un courrier d'indexation du loyer à envoyer à mon locataire.
+fr: lettre révision de loyer locataire stp
+fr: Je suis propriétaire et je veux appliquer la révision annuelle du loyer, écris la lettre
+fr: Mon locataire doit être prévenu que son loyer change, il me faut un courrier
+fr: Modèle de lettre de révision annuelle du loyer pour bailleur
+fr: Rédige un avis de nouveau loyer de {montant} pour {destinataire}, à partir du {date}
+fr: Peux-tu écrire une lettre pour informer mon locataire de la hausse de loyer ?
+fr: Courrier au locataire pour lui annoncer le nouveau montant du loyer
+fr: Je loue un appartement et je dois réviser le loyer selon l'indice, aide-moi à rédiger
+fr: Une lettre à mon locataire pour lui communiquer le loyer révisé
+fr: Bailleur : lettre de révision du loyer avec nouvelle quittance
+fr: Peux-tu me préparer un avis d'augmentation de loyer pour mon bail {reference} ?
+fr: Fais-moi une lettre de révision de loyer simple et polie pour mon locataire
+fr: Je veux prévenir mon locataire de l'indexation annuelle, aide-moi à écrire
+fr: Révision du loyer, lettre à {destinataire}, nouveau loyer {montant}
+fr: Écris-moi un courrier pour annoncer à mon locataire que son loyer sera réévalué
+fr: Je loue mon studio et c'est la date anniversaire du bail, comment j'annonce le nouveau loyer au locataire ?
+fr: l'indice des loyers a bouge, je veux mettre a jour ce que paie mon locataire, ecris le
+fr: En tant que bailleur, prépare la lettre qui applique l'IRL au loyer de mon appartement loué
+fr: Aide-moi à dire à mon locataire que son loyer va légèrement augmenter selon l'indice
+fr: J'ai oublié de réviser le loyer l'an dernier, rédige le courrier pour l'appliquer cette année à mon locataire
+fr: Mon locataire paie toujours le même loyer depuis la signature, il faut l'indexer, écris-lui
+fr: Rédige pour moi, propriétaire, la notification du loyer recalculé à mon locataire
+fr: il faut que je previenne la locataire du T2 que le loyer change le mois prochain, fais la lettre
+fr: Comment j'explique à mes locataires le calcul du nouveau loyer avec l'indice de référence ?
+fr: Écris à mon locataire {destinataire} que son loyer est réajusté selon la clause d'indexation
+fr: Je possède un appartement que je loue, prépare l'avis de réévaluation annuelle pour l'occupant
+fr: Vous pouvez écrire à mon locataire que son loyer passe à {montant} ?
+fr: Le bail prévoit une révision chaque année, aide-moi à informer le locataire du montant actualisé
+fr: Je gère moi-même ma location et dois communiquer la hausse indexée au locataire
+fr: Prépare un courrier simple pour que mes locataires sachent combien ils paieront après révision
+fr: Aide-moi à rédiger la notification d'un loyer réajusté à mon occupant.
+en: Write a rent revision notice to my tenant, {destinataire}.
+en: Draft a letter to my tenant about the rent increase.
+en: I need a letter to raise my tenant's rent
+en: Write a rent review letter to my tenant please
+en: I'm a landlord and want to apply the yearly rent adjustment, write the letter
+en: Rent revision letter template for landlords
+en: Draft a notice of the new rent of {montant} to {destinataire}, effective {date}
+en: Help me write to my tenant to announce the indexed rent
+en: Prepare a rent increase notice for lease {reference}
+en: I let a flat and must update the rent, can you write the letter?
+en: Write to my tenant to tell them the new rent amount
+en: I rent out my studio and it's the lease anniversary, how do I tell the tenant the new rent?
+en: the rent index has moved, I want to update what my tenant pays, write it
+en: As a landlord, prepare the letter applying the index to the rent of my let flat
+en: Help me tell my tenant their rent will go up slightly in line with the index
+en: I forgot to review the rent last year, write the letter to apply it to my tenant this year
+en: My tenant still pays the same rent as when we signed, I need to index it, write to them
+en: I need to let the tenant in my two-bed know the rent changes next month
+en: Explain to my tenants how the new rent is calculated from the reference index
+en: The lease has a yearly review clause, help me inform the tenant of the updated amount
+en: Can you write to my tenant that their rent is now {montant}?
+en: Please compose a message letting my occupant know the rent is being readjusted.
+--- fr
+Objet : Révision du loyer du logement situé [adresse du logement]
+{destinataire|Madame, Monsieur},
+Conformément aux clauses de votre bail (référence {reference|à compléter}), le loyer est révisé chaque année.
+Après application de l'indice prévu au contrat, le nouveau loyer mensuel hors charges s'élève à {montant}.
+Ce montant est applicable à compter du {date}.
+Le calcul détaillé est le suivant : [indice de référence, ancien et nouvel indice].
+Je vous remercie de bien vouloir tenir compte de cette modification pour vos prochains paiements.
+Je vous prie d'agréer, {destinataire|Madame, Monsieur}, l'expression de mes salutations distinguées.
+[Votre nom]
+--- en
+Subject: Rent revision for the property at [property address]
+{destinataire|Dear Sir or Madam},
+In accordance with the terms of your lease (reference {reference|to be completed}), the rent is reviewed every year.
+After applying the index set out in the contract, the new monthly rent excluding charges is {montant}.
+This amount applies from {date}.
+The detailed calculation is as follows: [reference index, old and new index].
+Please take this change into account for your next payments.
+Kind regards,
+[Your name]
+
+=== logement.relance_loyer
+titre: Relance pour loyer impayé | Reminder for unpaid rent
+fr: Rédige une relance de loyer impayé pour {destinataire}.
+fr: Écris une lettre à mon locataire qui n'a pas payé son loyer.
+fr: J'ai besoin d'un courrier de relance pour loyer impayé stp
+fr: Prépare-moi une lettre pour réclamer le loyer à mon locataire.
+fr: relance loyer impayé stp
+fr: Mon locataire n'a pas payé ce mois-ci, écris-lui un rappel
+fr: Je suis propriétaire et je n'ai pas reçu le loyer, il me faut une lettre
+fr: Modèle de lettre de relance pour loyer en retard
+fr: Rédige un rappel à {destinataire} pour le loyer de {montant} dû le {date}
+fr: Peux-tu écrire une lettre pour réclamer un loyer en retard ?
+fr: Courrier pour relancer un locataire qui doit plusieurs mois de loyer
+fr: Le loyer de mon appartement n'est pas arrivé, aide-moi à relancer le locataire
+fr: Une lettre amiable pour demander le paiement du loyer
+fr: Bailleur : lettre de rappel pour arriérés de loyer, bail {reference}
+fr: Peux-tu me préparer un courrier ferme mais poli pour un loyer non réglé ?
+fr: Fais-moi une relance de loyer simple et polie
+fr: Je veux rappeler à mon locataire qu'il me doit un loyer, aide-moi à écrire
+fr: Relance de loyer, lettre à {destinataire}, somme due {montant}
+fr: Écris-moi un courrier pour réclamer les loyers en souffrance à mon locataire
+fr: Mon locataire ne répond plus et le virement du loyer n'est pas arrivé, comment je le lui réclame ?
+fr: ca fait deux mois que je touche rien de mon locataire, aide moi a lui ecrire
+fr: Je loue un appartement et le loyer de ce mois manque toujours, rédige un rappel au locataire
+fr: Prépare un courrier pour rappeler à mon locataire qu'il a oublié de payer le loyer
+fr: Comment je dis à mon locataire, sans le brusquer, qu'il doit encore le loyer de janvier ?
+fr: il faut que j'envoie un rappel a la locataire du studio, le loyer est en retard
+fr: En tant que propriétaire, demande à mon locataire de régler le loyer en retard au plus vite
+fr: Écris à mon locataire que je n'ai reçu qu'une partie du loyer et qu'il reste un solde
+fr: Vous pouvez rédiger un rappel à {destinataire} qui n'a pas payé son loyer ?
+fr: Mes locataires accumulent les retards de loyer, prépare un courrier pour qu'ils paient
+fr: Rappelle à mon locataire que le loyer de {montant} n'a pas été versé
+fr: Aide-moi à demander gentiment le paiement du loyer à mon locataire qui traverse une période difficile
+fr: je suis bailleur, le prelevement du loyer a ete rejete, ecris au locataire
+fr: Rédige un message au locataire pour récupérer les loyers qu'il me doit encore
+fr: En tant que propriétaire, écris à mon locataire que son loyer du mois n'est pas arrivé
+fr: Rédige une relance amiable au locataire qui a oublié de payer son loyer
+fr: Prépare un rappel de loyer impayé pour la locataire de mon studio meublé
+fr: Le virement de loyer de mon locataire n'est pas arrivé à l'échéance, aide-moi à le relancer
+fr: Écris au locataire pour lui demander de régulariser le loyer en retard sous quelques jours
+fr: Rappelle au locataire que le loyer dû le {date} reste impayé
+fr: Aide-moi à rédiger un avis de retard de paiement à l'attention de mon occupant.
+en: Write an unpaid rent reminder to {destinataire}.
+en: Draft a letter to my tenant who hasn't paid the rent.
+en: I need a reminder letter for unpaid rent
+en: Write a letter asking my tenant to pay the rent please
+en: My tenant didn't pay this month, write them a reminder
+en: Late rent reminder letter template
+en: Draft a reminder to {destinataire} for the rent of {montant} due on {date}
+en: Help me write to a tenant who owes several months of rent
+en: Prepare a polite but firm letter about overdue rent, lease {reference}
+en: I'm a landlord and haven't received the rent, I need a letter
+en: Write a friendly demand for payment of rent arrears
+en: My tenant isn't answering and the rent transfer hasn't arrived, how do I ask for it?
+en: its been two months with nothing from my tenant, help me write to him
+en: I let a flat and this month's rent is still missing, write a reminder to the tenant
+en: My tenant's rent cheque bounced, write asking them to settle
+en: How do I tell my tenant, gently, that January's rent is still owed?
+en: As the owner, ask my tenant to pay the late rent as soon as possible
+en: I only received part of the rent, tell my tenant there's a balance left
+en: My tenants keep paying the rent late, write to get them to pay
+en: Remind my tenant that the {montant} rent hasn't been paid
+en: im a landlord and the rent direct debit was rejected, write to the tenant
+en: As a landlord, write to my tenant that this month's rent has not arrived
+en: Draft a friendly reminder to a tenant who forgot to pay the rent
+en: My tenant's rent transfer is late, help me chase it politely
+en: Write to the tenant asking them to settle the overdue rent within a few days
+en: Please compose a notice about the payment that is behind for my occupant.
+--- fr
+Objet : Loyer impayé
+{destinataire|Madame, Monsieur},
+Je constate que le loyer de {montant}, dû le {date} pour le logement situé [adresse du logement], ne m'est pas parvenu (bail {reference|à compléter}).
+Il peut s'agir d'un simple oubli, et je vous invite à régulariser votre situation rapidement.
+Je vous demande de bien vouloir procéder au règlement de cette somme dans un délai de [délai].
+Si vous rencontrez une difficulté, je vous remercie de me contacter afin que nous trouvions une solution amiable.
+À défaut de règlement, je serai contraint d'engager les démarches prévues par la loi.
+Je vous prie d'agréer, {destinataire|Madame, Monsieur}, l'expression de mes salutations distinguées.
+[Votre nom]
+--- en
+Subject: Unpaid rent
+{destinataire|Dear Sir or Madam},
+I note that the rent of {montant}, due on {date} for the property at [property address], has not reached me (lease {reference|to be completed}).
+This may be a simple oversight, and I invite you to settle the matter promptly.
+Please pay this amount within [time limit].
+If you are experiencing difficulty, please contact me so that we can find an amicable solution.
+Failing payment, I will be obliged to take the steps provided for by law.
+Kind regards,
+[Your name]
+
+=== logement.conge_proprietaire
+titre: Congé donné par le propriétaire | Notice to quit from the landlord
+fr: Rédige un congé pour vente adressé à mon locataire, {destinataire}.
+fr: Écris une lettre de congé du propriétaire à son locataire.
+fr: J'ai besoin d'un courrier pour donner congé à mon locataire stp
+fr: Prépare-moi un congé pour reprise du logement à envoyer à mon locataire.
+fr: congé propriétaire stp
+fr: Je vends mon appartement loué, écris le congé pour le locataire
+fr: Je veux récupérer mon logement pour y habiter, il me faut une lettre de congé
+fr: Modèle de lettre de congé pour vente ou reprise par le bailleur
+fr: Rédige un congé à {destinataire} pour le bail {reference}, départ le {date}
+fr: Peux-tu écrire un congé de bailleur pour mon locataire ?
+fr: Courrier pour mettre fin au bail à l'initiative du propriétaire
+fr: Mon fils va s'installer dans mon logement loué, aide-moi à rédiger le congé
+fr: Une lettre recommandée pour signifier le congé à mon locataire
+fr: Bailleur : lettre de congé pour vendre le bien
+fr: Peux-tu me préparer un préavis de départ à remettre à mon locataire ?
+fr: Fais-moi une lettre de congé du bailleur simple et polie
+fr: Je dois prévenir mon locataire que je ne renouvelle pas le bail, aide-moi à écrire
+fr: Congé du bailleur, lettre à {destinataire}, fin du bail le {date}
+fr: Écris-moi un courrier pour informer mon locataire qu'il doit quitter les lieux
+fr: Je veux vendre l'appartement que je loue, comment je préviens mon locataire qu'il devra partir ?
+fr: ma fille va habiter dans mon studio loue, il faut que j'annonce au locataire la fin du bail
+fr: En tant que propriétaire, je ne veux pas reconduire le bail, rédige le courrier pour l'occupant
+fr: Aide-moi à dire à mon locataire que je reprends le logement pour y vivre moi-même
+fr: Prépare la lettre qui met fin au bail de mon locataire à son échéance pour vente du bien
+fr: Mon locataire ne respecte pas le bail, je veux lui donner congé à la fin, écris-le
+fr: je recupere ma maison a la fin du bail, ecris au locataire pour le prevenir
+fr: Comment j'informe mon locataire qu'il doit libérer l'appartement à la fin du bail ?
+fr: Écris à la locataire que je vends le logement et qu'elle a un droit de préemption
+fr: Vous pouvez rédiger la lettre pour que {destinataire} quitte mon appartement à la fin du bail ?
+fr: Je prends ma retraite et veux m'installer dans mon appartement loué, prépare le congé
+fr: Rédige pour le bailleur que je suis un courrier mettant fin à la location au {date}
+fr: Mes parents vont occuper le logement que je loue, aide-moi à prévenir le locataire
+fr: Je dois récupérer mon bien à l'échéance, écris le courrier au locataire en respectant le préavis
+fr: il faut que mon locataire parte, je vends, fais la lettre officielle
+fr: Aide-moi à rédiger l'avis par lequel je demande à mon occupant de libérer le logement.
+en: Write a notice to quit for sale to my tenant, {destinataire}.
+en: Draft a landlord's notice to quit to my tenant.
+en: I need a letter to give my tenant notice
+en: Write a letter ending my tenant's lease because I'm selling please
+en: I'm selling my rented flat, write the notice for the tenant
+en: I want my home back to live in it, I need a notice letter
+en: Notice to quit template for sale or owner occupation
+en: Draft a notice to {destinataire} for lease {reference}, move-out on {date}
+en: Help me write to tell my tenant I'm not renewing the lease
+en: Prepare a letter ending the tenancy at the landlord's initiative
+en: Can you write a landlord notice for my tenant?
+en: I want to sell the flat I rent out, how do I tell my tenant they'll have to leave?
+en: my daughter is moving into my rented studio, I need to tell the tenant the lease is ending
+en: As the landlord, I don't want to renew the lease, write the letter to the occupant
+en: Help me tell my tenant I'm taking the property back to live in myself
+en: Prepare the letter ending my tenant's lease at term because I'm selling
+en: I'm taking my house back when the lease ends, write to warn the tenant
+en: Tell the tenant I'm selling the home and she has first right to buy
+en: I'm retiring and want to move into my rented flat, prepare the notice
+en: My parents will live in the place I let, help me warn the tenant
+en: Can you write the letter so {destinataire} leaves my flat at the end of the lease?
+en: Please compose a notice asking my occupant to vacate the property.
+--- fr
+Objet : Congé du bail du logement situé [adresse du logement]
+{destinataire|Madame, Monsieur},
+Par la présente, je vous notifie mon congé du bail référencé {reference|à compléter}, pour le motif suivant : [vente du logement / reprise pour y habiter].
+Le bail prendra fin le {date}, en respectant le préavis prévu par la loi.
+[Précisions sur le motif : identité de l'acquéreur ou de la personne qui occupera le logement.]
+Je vous remercie de bien vouloir libérer les lieux à cette date et de convenir avec moi d'un rendez-vous pour l'état des lieux.
+Je reste à votre disposition pour toute question.
+Je vous prie d'agréer, {destinataire|Madame, Monsieur}, l'expression de mes salutations distinguées.
+[Votre nom]
+--- en
+Subject: Notice to quit for the property at [property address]
+{destinataire|Dear Sir or Madam},
+I hereby give you notice to quit under the lease referenced {reference|to be completed}, for the following reason: [sale of the property / owner's own use].
+The tenancy will end on {date}, in compliance with the notice period required by law.
+[Details of the reason: identity of the buyer or of the person who will occupy the property.]
+Please vacate the premises on that date and agree with me on an appointment for the move-out inspection.
+I remain at your disposal for any questions.
+Kind regards,
+[Your name]
+
+=== logement.colocation
+titre: Changement de colocataire sur le bail | Flatmate change on the lease
+fr: Rédige une lettre pour ajouter un colocataire au bail, adressée à {destinataire}.
+fr: Écris un courrier pour informer le propriétaire du départ d'un colocataire.
+fr: J'ai besoin d'une lettre pour changer de colocataire stp
+fr: Prépare-moi une demande d'avenant au bail pour un nouveau colocataire.
+fr: lettre colocation stp
+fr: Mon colocataire s'en va et quelqu'un le remplace, écris au bailleur
+fr: Un ami emménage chez moi, il me faut un courrier pour l'ajouter au bail
+fr: Modèle de lettre pour remplacer un colocataire
+fr: Rédige un courrier à {destinataire} pour modifier le bail {reference}, arrivée le {date}
+fr: Peux-tu écrire une lettre pour retirer un colocataire du bail ?
+fr: Courrier à l'agence pour signaler l'arrivée d'un nouveau colocataire
+fr: Je quitte la colocation et je veux sortir du bail, aide-moi à rédiger
+fr: Une lettre pour demander l'accord du propriétaire à un nouveau colocataire
+fr: Colocation : lettre de sortie d'un colocataire et entrée d'un autre
+fr: Peux-tu me préparer un message pour prévenir la régie qu'on change de colocataire ?
+fr: Fais-moi une lettre de changement de colocataire simple et polie
+fr: Je veux faire entrer une personne dans notre colocation, aide-moi à écrire
+fr: Changement de colocataire, lettre à {destinataire}, bail {reference}
+fr: Écris-moi un courrier pour modifier la liste des occupants du logement
+fr: Ma coloc part à l'étranger et une copine prend sa chambre, comment je préviens le proprio ?
+fr: on etait trois dans l'appart et l'un s'en va, faut le dire a l'agence par ecrit
+fr: Je veux faire ajouter ma copine sur notre bail de colocation, rédige la demande
+fr: Un des locataires quitte la coloc, prépare un courrier pour qu'il ne soit plus solidaire du bail
+fr: Aide-moi à demander au bailleur d'accepter un nouveau colocataire à la place de l'ancien
+fr: Comment j'écris à la régie qu'une nouvelle personne remplace mon colocataire ?
+fr: il faut que j'envoie un mot au proprio, mon coloc change le mois prochain
+fr: Rédige la lettre pour enlever le nom de mon ancien colocataire du contrat de location
+fr: Je quitte l'appartement partagé mais mes colocs restent, écris au bailleur
+fr: Vous pouvez écrire à {destinataire} que notre colocation accueille quelqu'un de nouveau ?
+fr: Notre colocation se réorganise, l'un part et deux arrivent, prépare le courrier pour l'agence
+fr: Écris au propriétaire pour demander un avenant, mon colocataire est remplacé
+fr: Mon ex-coloc veut que son nom soit retiré du bail, aide-moi à le demander au bailleur
+fr: Prépare un message à l'agence : changement d'occupant dans notre colocation au {date}
+fr: je cherche a faire entrer mon cousin dans la coloc a la place de mon pote qui part
+fr: Aide-moi à rédiger un mot au bailleur pour faire entrer ou sortir un cohabitant.
+en: Write a letter to add a flatmate to the lease, addressed to {destinataire}.
+en: Draft a letter telling the landlord a flatmate is leaving.
+en: I need a letter to change flatmates
+en: Write a request to amend the lease for a new housemate please
+en: My flatmate is moving out and someone is replacing them, write to the landlord
+en: A friend is moving in, I need a letter to add them to the lease
+en: Letter template to replace a flatmate
+en: Draft a letter to {destinataire} to change lease {reference}, arrival on {date}
+en: Help me write to the agency about a new flatmate joining
+en: Prepare a letter to remove a tenant from a shared lease
+en: I'm leaving the house share and want off the lease, write the letter
+en: My flatmate is moving abroad and a friend is taking her room, how do I tell the landlord?
+en: there were three of us in the flat and one is leaving, need to tell the agency in writing
+en: I want my girlfriend added to our house-share lease, write the request
+en: One of us is leaving the house share, write so they're no longer liable under the lease
+en: Help me ask the landlord to accept a new flatmate instead of the old one
+en: Write to remove my former flatmate's name from the tenancy agreement
+en: I'm moving out of the shared flat but my flatmates are staying, write to the landlord
+en: Our house share is reshuffling, one out and two in, prepare the letter for the agency
+en: my ex-flatmate wants his name off the lease, help me ask the landlord
+en: Can you write to {destinataire} that someone new is joining our flatshare?
+en: Please compose a note asking my landlord to let a cohabitant join or leave the tenancy.
+--- fr
+Objet : Modification des colocataires du bail {reference|à compléter}
+{destinataire|Madame, Monsieur},
+Je vous informe que [Nom du colocataire sortant] quittera le logement situé [adresse du logement] à compter du {date}.
+Il (ou elle) sera remplacé(e) par [Nom du nouveau colocataire], dont vous trouverez le dossier et les justificatifs en pièce jointe.
+Je vous demande de bien vouloir établir un avenant au bail prenant en compte ce changement.
+Nous restons solidaires pour le paiement du loyer jusqu'à la signature de cet avenant.
+Je vous remercie de me confirmer votre accord et de m'indiquer la suite à donner.
+Je vous prie d'agréer, {destinataire|Madame, Monsieur}, l'expression de mes salutations distinguées.
+[Votre nom]
+--- en
+Subject: Change of flatmates on lease {reference|to be completed}
+{destinataire|Dear Sir or Madam},
+I am writing to inform you that [outgoing flatmate's name] will leave the property at [property address] on {date}.
+They will be replaced by [new flatmate's name], whose file and supporting documents are attached.
+I ask you to draw up an amendment to the lease reflecting this change.
+We remain jointly responsible for the rent until this amendment is signed.
+Please confirm your agreement and let me know the next steps.
+Kind regards,
+[Your name]
+
+=== logement.travaux_copropriete
+titre: Demande de travaux à l'assemblée générale | Request for works at the owners' meeting
+fr: Rédige une demande de travaux à soumettre à l'assemblée générale, pour {destinataire}.
+fr: Écris une lettre pour faire inscrire des travaux à l'ordre du jour de l'assemblée de copropriété.
+fr: J'ai besoin d'un courrier pour demander l'autorisation de travaux à la copropriété stp
+fr: Prépare-moi une demande d'autorisation de travaux à présenter aux copropriétaires.
+fr: demande de travaux assemblée générale stp
+fr: Je veux abattre une cloison dans mon appartement, écris la demande pour les copropriétaires
+fr: Je souhaite installer une climatisation en façade, il me faut une lettre pour l'assemblée
+fr: Modèle de lettre pour demander à l'assemblée générale l'autorisation de faire des travaux
+fr: Rédige une demande à {destinataire}, syndic, pour inscrire mes travaux à la prochaine assemblée, dossier {reference}
+fr: Peux-tu écrire une demande de travaux affectant les parties communes ?
+fr: Courrier au syndic pour soumettre un projet de travaux au vote
+fr: Je veux changer mes fenêtres et il me faut l'accord de la copropriété, aide-moi à rédiger
+fr: Une lettre pour que ma résolution de travaux figure à l'assemblée générale
+fr: Copropriété : lettre pour demander l'autorisation de travaux privatifs
+fr: Peux-tu me préparer un courrier pour proposer un ravalement ou une réfection à l'assemblée ?
+fr: Fais-moi une demande de travaux en copropriété simple et polie
+fr: Je dois demander aux copropriétaires de voter mes travaux, aide-moi à écrire
+fr: Demande d'autorisation de travaux, lettre à {destinataire}, assemblée du {date}
+fr: Écris-moi un courrier pour obtenir le feu vert de la copropriété avant mes travaux
+fr: Je veux poser une véranda sur ma terrasse, il faut que les autres propriétaires votent, rédige la demande
+fr: je voudrais percer le mur porteur de mon appart, comment je fais inscrire ca a la prochaine AG ?
+fr: Prépare la résolution à ajouter à l'ordre du jour pour installer une borne de recharge dans le parking
+fr: Aide-moi à demander aux copropriétaires l'autorisation de fermer mon balcon
+fr: Comment je propose à l'assemblée des copropriétaires de rénover la façade de l'immeuble ?
+fr: Écris au syndic pour qu'il mette au vote mon projet de pose de volets roulants
+fr: il faut que l'AG autorise mes travaux de salle de bain qui touchent les canalisations communes
+fr: Je souhaite faire voter la mise en place d'un ascenseur, prépare le courrier pour la prochaine assemblée
+fr: Rédige ma demande pour que la copropriété accepte un changement de couleur de mes fenêtres
+fr: Vous pouvez préparer la demande à {destinataire} pour mettre mes travaux au vote de l'AG ?
+fr: Je veux créer une ouverture dans une partie commune, il faut l'accord des copropriétaires
+fr: Aide-moi à soumettre au vote de l'assemblée l'installation de panneaux solaires sur le toit
+fr: Je dois faire approuver mes travaux d'extension par les autres copropriétaires, écris la demande
+fr: Prépare la question à inscrire à l'AG du {date} pour mes travaux de rénovation
+fr: Comment demander que l'isolation des combles soit votée par la copropriété ?
+fr: Aide-moi à rédiger une requête pour que les propriétaires de l'immeuble se prononcent sur mon chantier.
+en: Write a request for works to put to the owners' meeting, for {destinataire}.
+en: Draft a letter to get works added to the agenda of the co-owners' meeting.
+en: I need a letter asking the condominium for permission to do works
+en: Write a request for authorisation of works to present to the co-owners please
+en: I want to knock down a wall in my flat, write the request for the other owners
+en: I'd like to fit air conditioning on the facade, I need a letter for the meeting
+en: Template letter asking the general meeting to authorise works
+en: Draft a request to {destinataire}, the managing agent, to add my works to the next meeting, file {reference}
+en: Help me write a letter to submit a works project to a vote
+en: Prepare a request for works affecting the common parts
+en: I want to replace my windows and need the owners' approval, can you write it?
+en: I want to build a conservatory on my terrace, the other owners must vote, write the request
+en: i want to open up a load-bearing wall, how do I get it on the next owners meeting agenda?
+en: Prepare the resolution to add an EV charger in the car park to the meeting agenda
+en: Help me ask the co-owners for permission to enclose my balcony
+en: How do I propose to the owners' meeting that we renovate the building's facade?
+en: Write to the managing agent to put my roller shutters project to the vote
+en: I'd like the owners to vote on installing a lift, prepare the letter for the next meeting
+en: Help me submit solar panels on the roof to the vote of the general meeting
+en: I need the other co-owners to approve my extension works, write the request
+en: Can you prepare the request to {destinataire} to put my works to the owners' vote?
+en: Please compose a petition so the building's owners rule on my renovation project.
+--- fr
+Objet : Demande d'inscription de travaux à l'ordre du jour de la prochaine assemblée générale
+{destinataire|Madame, Monsieur},
+Je suis copropriétaire du lot situé [adresse et étage] (dossier {reference|à compléter}).
+Je souhaite réaliser les travaux suivants : [description des travaux], pour un coût estimé à [montant estimé].
+Je vous prie d'inscrire à l'ordre du jour de l'assemblée générale du {date} un projet de résolution autorisant ces travaux.
+Vous trouverez ci-joint [devis, plans, notice descriptive] pour permettre aux copropriétaires de se prononcer.
+Je reste à votre disposition pour présenter ce projet en séance.
+Je vous prie d'agréer, {destinataire|Madame, Monsieur}, l'expression de mes salutations distinguées.
+[Votre nom]
+--- en
+Subject: Request to add works to the agenda of the next general meeting
+{destinataire|Dear Sir or Madam},
+I am an owner of the unit located at [address and floor] (file {reference|to be completed}).
+I wish to carry out the following works: [description of the works], at an estimated cost of [estimated amount].
+Please add to the agenda of the general meeting of {date} a draft resolution authorising these works.
+Please find attached [quotes, plans, description] so that the co-owners can make their decision.
+I am available to present this project at the meeting.
+Kind regards,
+[Your name]
+
+=== logement.attestation_loyer
+titre: Demande d'attestation de loyer ou de quittances | Request for a rent certificate or receipts
+fr: Rédige une demande de quittances de loyer pour {destinataire}.
+fr: Écris une lettre à mon propriétaire pour avoir une attestation de loyer.
+fr: J'ai besoin d'un courrier pour demander mes quittances de loyer stp
+fr: Prépare-moi une demande d'attestation de paiement du loyer à envoyer au bailleur.
+fr: demande quittances de loyer stp
+fr: Mon propriétaire ne m'envoie pas mes quittances, écris-lui
+fr: Il me faut un justificatif de loyer pour mon dossier, écris à l'agence
+fr: Modèle de lettre pour réclamer des quittances de loyer
+fr: Rédige un courrier à {destinataire} pour obtenir les quittances de loyer, bail {reference}
+fr: Peux-tu écrire une demande d'attestation de loyer pour la CAF ?
+fr: Courrier pour demander un justificatif de domicile et de paiement des loyers
+fr: J'ai besoin de prouver que je paie mon loyer, aide-moi à rédiger
+fr: Une lettre pour obtenir les quittances des douze derniers mois
+fr: Locataire : lettre de demande de quittance pour un dossier de prêt
+fr: Peux-tu me préparer un courrier pour que mon bailleur atteste que mes loyers sont à jour ?
+fr: Fais-moi une demande de quittances simple et polie
+fr: Je veux récupérer mes reçus de loyer, aide-moi à écrire
+fr: Attestation de loyer, lettre à {destinataire}, loyer de {montant}
+fr: Écris-moi un courrier pour réclamer à mon propriétaire des preuves de paiement
+fr: La CAF me demande une preuve que je paie un loyer, il faut que j'écrive au proprio
+fr: je monte un dossier de pret et la banque veut mes recus de loyer, aide moi a les demander
+fr: Comment je demande à mon bailleur un document qui confirme que je suis à jour de mes loyers ?
+fr: Prépare un courrier pour obtenir mes quittances de l'année dernière auprès de l'agence
+fr: Mon nouveau propriétaire potentiel exige mes trois dernières quittances, écris à mon bailleur actuel
+fr: Écris à la régie pour qu'elle m'envoie chaque mois mes quittances, je n'en reçois jamais
+fr: il faut que j'envoie une demande au proprio pour un justificatif de paiement de loyer pour les impots
+fr: Aide-moi à réclamer à mon propriétaire une attestation qui dit que je règle bien mon loyer
+fr: Vous pouvez rédiger une demande de quittances adressée à {destinataire} ?
+fr: Je pars de mon logement et je veux un certificat de bonne tenue des paiements, écris au bailleur
+fr: Rédige une demande pour que l'agence me remette mes reçus de loyer en version papier
+fr: Je dois prouver mes paiements de loyer pour un dossier administratif, prépare la lettre au propriétaire
+fr: Mon proprio refuse de me donner des quittances, rappelle-lui que c'est obligatoire
+fr: Prépare une demande de quittances mensuelles pour un loyer de {montant}
+fr: comment je fais pour avoir une attestation de loyer de mon bailleur pour ma demande d'aide au logement
+fr: Aide-moi à rédiger un mot afin d'obtenir un papier officiel certifiant que j'ai réglé mes mensualités.
+en: Write a request for rent receipts to {destinataire}.
+en: Draft a letter to my landlord asking for a rent certificate.
+en: I need a letter to ask for my rent receipts
+en: Write a request for a certificate of rent payment to my landlord please
+en: My landlord doesn't send me receipts, write to them
+en: I need proof of rent for my file, write to the agency
+en: Template letter to ask for rent receipts
+en: Draft a letter to {destinataire} to get rent receipts, lease {reference}
+en: Help me write to ask for a rent statement for my loan application
+en: Prepare a request for the last twelve months of rent receipts
+en: I need to prove I pay my rent, can you write the letter?
+en: The housing benefit office wants proof I pay rent, I need to write to the landlord
+en: im applying for a loan and the bank wants my rent receipts, help me ask for them
+en: How do I ask my landlord for a document confirming my rent is up to date?
+en: Prepare a letter to get last year's rent receipts from the agency
+en: My prospective landlord wants my last three receipts, write to my current landlord
+en: Write to the agency so they send me monthly rent receipts, I never get any
+en: Help me ask my landlord for a statement saying I pay my rent properly
+en: My landlord refuses to give me receipts, remind them it's mandatory
+en: I need to prove my rent payments for some paperwork, write to the owner
+en: Can you draft a rent receipts request to {destinataire}?
+en: Please compose a note asking my landlady to confirm in writing that I'm up to date with payments.
+--- fr
+Objet : Demande de quittances de loyer (bail {reference|à compléter})
+{destinataire|Madame, Monsieur},
+Locataire du logement situé [adresse du logement], je vous demande de bien vouloir me délivrer mes quittances de loyer.
+Je souhaite recevoir celles des mois de [période], le loyer s'élevant à {montant} par mois.
+Je vous prie également de me fournir une attestation indiquant que mes loyers sont à jour.
+Ces documents me sont nécessaires pour [motif : dossier administratif, demande d'aide, demande de prêt].
+Je vous remercie de me les adresser par courrier ou par courriel dans les meilleurs délais.
+Je vous prie d'agréer, {destinataire|Madame, Monsieur}, l'expression de mes salutations distinguées.
+[Votre nom]
+--- en
+Subject: Request for rent receipts (lease {reference|to be completed})
+{destinataire|Dear Sir or Madam},
+As the tenant of the property at [property address], I ask you to kindly provide me with my rent receipts.
+I would like those for the months of [period], the rent being {montant} per month.
+Please also provide a certificate stating that my rent is up to date.
+I need these documents for [reason: administrative file, benefit claim, loan application].
+Please send them to me by post or email as soon as possible.
+Kind regards,
+[Your name]
+
+=== logement.nuisances_bailleur
+titre: Demande d'action du bailleur contre un voisin gênant | Asking the landlord to act on a disturbing neighbour
+fr: Rédige une lettre à mon propriétaire pour qu'il agisse contre un voisin bruyant, {destinataire}.
+fr: Écris un courrier à mon bailleur pour signaler les nuisances d'un autre locataire.
+fr: J'ai besoin d'une lettre pour que le bailleur intervienne auprès d'un voisin stp
+fr: Prépare-moi une demande au propriétaire de l'immeuble pour faire cesser les nuisances.
+fr: nuisances voisin bailleur stp
+fr: Mon voisin fait du bruit toutes les nuits, écris au propriétaire de l'immeuble
+fr: Je suis locataire et un autre locataire me dérange, il me faut un courrier pour le bailleur
+fr: Modèle de lettre au bailleur pour des nuisances causées par un autre locataire
+fr: Rédige un courrier à {destinataire} pour lui demander d'intervenir, bail {reference}
+fr: Peux-tu écrire une lettre pour demander à mon bailleur de rappeler à l'ordre un voisin ?
+fr: Courrier à l'agence pour des nuisances sonores et olfactives dans l'immeuble
+fr: Les nuisances continuent malgré mes avertissements, aide-moi à saisir le bailleur
+fr: Une lettre recommandée au propriétaire à propos d'un voisin qui trouble ma jouissance
+fr: Bailleur social : lettre pour signaler un voisin qui perturbe la tranquillité
+fr: Peux-tu me préparer un courrier pour que mon bailleur sanctionne un locataire perturbateur ?
+fr: Fais-moi une lettre au bailleur claire et polie pour un problème de voisinage
+fr: Je veux que mon propriétaire règle ce conflit de voisinage, aide-moi à écrire
+fr: Nuisances de voisinage, lettre à {destinataire}, bail {reference}
+fr: Écris-moi un courrier pour demander au bailleur de faire respecter le règlement par un voisin
+fr: Le locataire du dessus fait des fêtes tous les week-ends, je veux que mon propriétaire le recadre
+fr: mon voisin de palier fume dans le couloir et ca empeste, ecris a notre bailleur pour qu'il agisse
+fr: Je suis locataire et le chien du voisin aboie toute la journée, demande au propriétaire d'intervenir
+fr: Comment je demande à l'office HLM de faire quelque chose contre le voisin qui m'insulte ?
+fr: Prépare un courrier pour que le bailleur fasse respecter le calme par le locataire d'à côté
+fr: Un voisin entasse des déchets sur son balcon et ça attire des nuisibles, alerte notre propriétaire
+fr: il faut que l'agence fasse cesser le bruit du voisin d'en dessous, aide moi a lui ecrire
+fr: Aide-moi à demander à mon bailleur de rappeler à un autre locataire les règles de l'immeuble
+fr: Les voisins du même propriétaire font des travaux à minuit, écris au bailleur pour qu'il réagisse
+fr: Vous pouvez écrire à {destinataire} pour qu'il règle le problème avec le locataire bruyant ?
+fr: J'ai parlé au voisin sans résultat, maintenant je veux que le propriétaire de l'immeuble s'en charge
+fr: Rédige une demande au bailleur social pour qu'il mette fin aux troubles causés par mes voisins
+fr: Mon propriétaire loue aussi l'appartement voisin dont les occupants hurlent la nuit, écris-lui
+fr: Prépare un courrier à l'agence pour qu'elle avertisse le locataire qui squatte le local vélo
+fr: Je n'arrive plus à dormir à cause du voisin, demande à mon bailleur de faire son devoir
+fr: Je suis locataire et un voisin de l'immeuble fait trop de bruit, écris au propriétaire pour qu'il intervienne
+fr: Rédige une lettre à mon bailleur pour qu'il fasse cesser les troubles causés par un autre occupant
+fr: Prépare un courrier à l'agence pour signaler un voisin bruyant et demander au bailleur d'agir
+fr: Aide-moi à demander au propriétaire de rappeler à l'ordre le locataire qui me gêne la nuit
+fr: Les nuisances du voisin du dessous continuent, écris au bailleur pour qu'il le mette en demeure
+fr: Écris au bailleur pour un voisin gênant, bail {reference}
+fr: Aide-moi à rédiger une requête à mon loueur afin qu'il mette fin au tapage d'un occupant de l'immeuble.
+en: Write a letter to my landlord to act against a noisy neighbour, {destinataire}.
+en: Draft a letter to my landlord reporting another tenant's disturbances.
+en: I need a letter asking the landlord to step in with a neighbour
+en: Prepare a request to the building owner to stop the nuisance please
+en: My neighbour is noisy every night, write to the owner of the building
+en: I'm a tenant and another tenant is bothering me, I need a letter for the landlord
+en: Template letter to a landlord about nuisance caused by another tenant
+en: Draft a letter to {destinataire} asking them to intervene, lease {reference}
+en: Help me write to my landlord because the disturbances continue despite my warnings
+en: Can you write to the housing association about a neighbour disrupting the peace?
+en: Write a registered letter to the landlord about a neighbour who spoils my enjoyment of the flat
+en: The tenant upstairs throws parties every weekend, I want my landlord to deal with him
+en: my neighbour smokes in the hallway and it stinks, write to our landlord to act
+en: I'm a tenant and the neighbour's dog barks all day, ask the landlord to step in
+en: How do I ask the housing association to do something about the neighbour who insults me?
+en: A neighbour piles rubbish on his balcony and it attracts pests, alert our landlord
+en: i need the agency to stop the noise from the flat below, help me write to them
+en: I talked to the neighbour with no result, now I want the building owner to handle it
+en: My landlord also lets the flat next door and the occupants scream at night, write to him
+en: I can't sleep because of the neighbour, ask my landlord to do his job
+en: Can you write to {destinataire} to sort out the noisy tenant?
+en: I'm a tenant and a neighbour in the building is too noisy, write to the landlord asking them to step in
+en: Draft a letter asking my landlord to stop the disturbances caused by another occupant
+en: Help me ask the letting agency to warn the tenant who keeps me awake at night
+en: The downstairs neighbour's noise continues, write to the landlord to take action
+en: Please compose a request so that the lessor puts an end to the racket from another resident.
+--- fr
+Objet : Nuisances causées par un autre occupant de l'immeuble (bail {reference|à compléter})
+{destinataire|Madame, Monsieur},
+Locataire du logement situé [adresse du logement], je subis depuis le [date] des nuisances provenant du logement [numéro ou étage du voisin] : [description : bruit, odeurs, comportements].
+J'ai déjà tenté de régler la situation à l'amiable auprès de mon voisin, sans succès.
+Ces troubles portent atteinte à la jouissance paisible de mon logement.
+En tant que bailleur, je vous demande d'intervenir auprès de cet occupant pour faire respecter le bail et le règlement de l'immeuble.
+Je vous remercie de me tenir informé(e) des démarches entreprises.
+Je vous prie d'agréer, {destinataire|Madame, Monsieur}, l'expression de mes salutations distinguées.
+[Votre nom]
+--- en
+Subject: Nuisance caused by another occupant of the building (lease {reference|to be completed})
+{destinataire|Dear Sir or Madam},
+As the tenant of the property at [property address], I have been suffering since [date] from disturbances coming from the unit [neighbour's number or floor]: [description: noise, smells, behaviour].
+I have already tried to settle the matter amicably with my neighbour, without success.
+These disturbances undermine the peaceful enjoyment of my home.
+As the landlord, I ask you to intervene with this occupant so that the lease and the building rules are respected.
+Please keep me informed of the steps taken.
+Kind regards,
+[Your name]

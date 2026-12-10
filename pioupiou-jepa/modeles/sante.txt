@@ -1,0 +1,896 @@
+# © 2026 Tony dev web. Licence PolyForm Noncommercial 1.0.0 (voir LICENSE).
+
+=== sante.rdv_medecin
+titre: Demande de rendez-vous médical | Medical appointment request
+fr: Rédige une demande de rendez-vous pour {destinataire}, mon médecin.
+fr: Écris un courrier pour prendre rendez-vous chez un médecin spécialiste.
+fr: J'ai besoin d'un message pour demander un rendez-vous au cabinet médical
+fr: Prépare-moi un mail pour obtenir une consultation chez le docteur
+fr: demande de rendez-vous médecin stp
+fr: Je voudrais voir un dermatologue, écris la demande de rendez-vous
+fr: Aide-moi à écrire au secrétariat du cabinet pour avoir un créneau de consultation
+fr: Modèle de lettre pour solliciter un rendez-vous chez un spécialiste
+fr: Peux-tu rédiger un message à {destinataire} pour une consultation ?
+fr: Mon médecin traitant m'a adressé à un cardiologue, écris pour fixer un rendez-vous
+fr: Je dois consulter un médecin rapidement, fais-moi un mail pour le cabinet
+fr: Courrier pour demander une consultation médicale
+fr: Rendez-vous chez l'ophtalmo, rédige la demande
+fr: Écris au cabinet pour une première consultation avec le docteur
+fr: Je cherche à avoir une visite chez mon généraliste, prépare le message
+fr: Un message poli pour réserver une consultation médicale
+fr: Rédige-moi une demande de rdv pour un spécialiste, merci
+fr: Je souhaite un rendez-vous médical, aide-moi à rédiger
+fr: Écris-moi un mot pour que le praticien me reçoive en consultation
+fr: J'ai mal au dos depuis des semaines, il faudrait que quelqu'un m'examine, écris au cabinet
+fr: je voudrais passer voir le docteur cette semaine si possible, tu peux leur envoyer un mot ?
+fr: Ça fait longtemps que je n'ai pas fait de bilan de santé, aide-moi à demander à être reçu
+fr: comment je demande au secretariat de me trouver une place pour une consult
+fr: Mon fils a de la fièvre depuis trois jours, prépare un message pour qu'un pédiatre le voie
+fr: Il faut que j'envoie un mail à la gynéco pour qu'elle me donne une date de visite
+fr: J'ai une douleur qui ne passe pas et je voudrais être examiné par un spécialiste, rédige la demande
+fr: nouveau dans la ville, je cherche un generaliste qui accepte de me recevoir, ecris pour moi
+fr: Écris au centre de santé pour savoir quand je peux venir me faire ausculter
+fr: Mes analyses sont revenues bizarres, il faut que je voie un médecin pour en parler, écris-lui
+fr: Peux-tu demander pour moi une place dans l'agenda du docteur {destinataire} ?
+fr: Je n'ai pas de rendez-vous et j'en voudrais un chez le psychiatre, fais-moi la lettre
+fr: j'ai besoin de me faire suivre pour mon diabète, ecris a l'endocrino pour qu'il me prenne
+fr: Mon médecin veut me revoir pour un contrôle, prépare le message pour réserver la date
+fr: Aide-moi à demander au cabinet du pneumologue quand il pourrait me recevoir pour ma toux
+fr: Peux-tu formuler ma requête afin d'être reçu par le médecin dans les meilleurs délais ?
+en: Write a request for a doctor's appointment to {destinataire}.
+en: Draft a letter to book an appointment with a specialist.
+en: I need a message to ask the medical practice for a consultation
+en: Prepare an email to get an appointment with my doctor
+en: doctor appointment request please
+en: I'd like to see a dermatologist, write the appointment request
+en: Help me write to the clinic's front desk to get a consultation slot
+en: Template letter to request a specialist appointment
+en: My GP referred me to a cardiologist, write to arrange a visit
+en: I need to see a doctor soon, write an email to the practice
+en: My back has been hurting for weeks, write to the practice so someone can examine me
+en: I'd like to get checked by a GP this week, can you message the surgery?
+en: My son has had a fever for three days, write so a paediatrician can see him
+en: how do i ask the receptionist to fit me in for a check-up
+en: I just moved here and need a new family doctor to take me on, write to them
+en: My blood test results look odd and I need to see the doctor about them, draft the email
+en: Help me ask the dermatology clinic for a first visit slot
+en: I haven't had a health check in years, help me ask to be seen
+en: Write to the psychiatrist's office, I'd like to be booked in
+en: My doctor wants to see me again for a follow-up, write to book it
+en: Can you word a note so the physician can see me as soon as possible?
+--- fr
+Objet : Demande de rendez-vous
+{destinataire|Madame, Monsieur},
+Je souhaite prendre rendez-vous pour une consultation avec le docteur [nom du médecin].
+Le motif de ma demande est le suivant : [motif de la consultation].
+Je suis disponible [jours et horaires] et peux m'adapter à vos créneaux.
+Vous pouvez me joindre au [numéro de téléphone] pour confirmer la date.
+Je vous remercie de l'attention que vous porterez à ma demande.
+Cordialement,
+[Votre nom]
+--- en
+Subject: Appointment request
+{destinataire|Dear Sir or Madam},
+I would like to book a consultation with Dr [doctor's name].
+The reason for my request is as follows: [reason for the visit].
+I am available [days and times] and can adapt to your schedule.
+You can reach me on [phone number] to confirm the date.
+Thank you for your attention to my request.
+Kind regards,
+[Your name]
+
+=== sante.dossier_medical
+titre: Demande de dossier médical | Medical records request
+fr: Rédige une demande de copie de mon dossier médical pour {destinataire}.
+fr: Écris un courrier pour obtenir mon dossier médical.
+fr: J'ai besoin d'une lettre pour récupérer mon dossier médical stp
+fr: Prépare-moi une demande d'accès à mon dossier patient
+fr: demande de dossier médical
+fr: Je veux une copie de mon dossier médical, aide-moi à écrire à l'hôpital
+fr: Modèle de lettre pour réclamer mes comptes rendus et résultats d'examens
+fr: Peux-tu rédiger une demande de communication de mon dossier médical, référence {reference} ?
+fr: Je change de médecin, il me faut mon dossier, écris au cabinet
+fr: Courrier pour avoir mes radios et analyses en copie
+fr: Écris à la clinique pour obtenir mon dossier de patient
+fr: J'aimerais consulter mon dossier médical, fais-moi la lettre
+fr: Lettre de demande d'accès au dossier médical, merci
+fr: Je dois transmettre mon dossier à un autre praticien, rédige la demande
+fr: Un mail pour demander l'envoi de mon dossier médical
+fr: Aide-moi à écrire pour obtenir les documents de mon suivi médical
+fr: Rédige-moi une requête de dossier médical complet
+fr: Prépare un courrier à {destinataire} pour récupérer mon historique de soins
+fr: Écris-moi un mot pour que l'on me remette l'ensemble de mes pièces médicales
+fr: Je pars vivre à l'étranger et je veux emporter tout mon historique de santé, écris à l'hôpital
+fr: on m'a opéré l'an dernier et je voudrais lire ce qui a été écrit sur moi, aide-moi à le demander
+fr: Comment je demande à la clinique de m'envoyer les comptes rendus de mon opération ?
+fr: Mon nouveau spécialiste veut voir mes anciens examens, il faut que j'écrive pour les récupérer
+fr: j'ai le droit de voir mes papiers medicaux, ecris pour qu'on me les envoie
+fr: Ma mère est décédée à l'hôpital et j'aimerais accéder à son dossier, rédige la demande
+fr: Prépare un courrier pour que le cabinet me transmette les notes de suivi de mon ancien médecin
+fr: Je veux un double de mes IRM et de leurs comptes rendus, écris au service d'imagerie
+fr: Écris au service des archives de l'hôpital pour obtenir les pièces de mon hospitalisation
+fr: Pour mon dossier d'invalidité il me faut tous mes documents médicaux, fais la demande à l'établissement
+fr: aide moi a reclamer mon carnet de suivi et mes resultats au centre de santé
+fr: Mon généraliste part à la retraite, je voudrais récupérer ce qu'il a sur moi
+fr: Rédige une lettre pour avoir accès aux informations de santé me concernant, dossier {reference}
+fr: Il me faut une copie des documents de mon accouchement, écris à la maternité
+fr: J'aimerais savoir ce qu'il y a dans mes fiches à la clinique, demande-leur une copie
+fr: Peux-tu faire en sorte que l'établissement me fournisse mon dossier de santé ?
+en: Write a request for a copy of my medical records to {destinataire}.
+en: Draft a letter to obtain my medical file.
+en: I need a letter to get my medical records please
+en: Prepare a request for access to my patient file
+en: medical records request
+en: I want a copy of my health records, help me write to the hospital
+en: Template letter asking for my test results and reports, reference {reference}
+en: I'm switching doctors and need my file, write to the practice
+en: Letter to get my X-rays and lab results sent to me
+en: Write to the clinic to obtain my patient records
+en: I'm moving abroad and want to take my whole health history with me, write to the hospital
+en: I had surgery last year and want to read what was written about me, help me ask for it
+en: My new specialist wants to see my old scans, I have to write to get them back
+en: how do i ask the clinic to send me the reports from my operation
+en: My mother died in hospital and I'd like to access her file, draft the request
+en: My GP is retiring, I want to get everything he holds about me
+en: For my disability claim I need all my medical documents, ask the facility for them
+en: Write to the hospital records department for the papers from my stay
+en: I need a copy of my maternity ward documents, write to them
+en: I have the right to see my health information, write so they send it to me
+en: Could you ask the facility to hand over my complete health file?
+--- fr
+Objet : Demande de communication de mon dossier médical
+{destinataire|Madame, Monsieur},
+Je vous prie de bien vouloir me transmettre une copie de mon dossier médical, référence {reference}.
+Je souhaite notamment recevoir les comptes rendus, les résultats d'examens et les imageries me concernant.
+Vous trouverez ci-joint une copie de ma pièce d'identité pour justifier ma demande.
+Merci de m'envoyer ces documents à l'adresse suivante : [adresse].
+Je vous remercie par avance de votre diligence.
+Cordialement,
+[Votre nom]
+--- en
+Subject: Request for a copy of my medical records
+{destinataire|Dear Sir or Madam},
+Please send me a copy of my medical records, reference {reference}.
+I would in particular like to receive the reports, test results and imaging concerning me.
+Please find enclosed a copy of my ID to support my request.
+Kindly send these documents to the following address: [address].
+Thank you in advance for your prompt attention.
+Kind regards,
+[Your name]
+
+=== sante.remboursement_mutuelle
+titre: Demande de remboursement à la mutuelle | Health insurer reimbursement request
+fr: Rédige une demande de remboursement pour ma mutuelle.
+fr: Écris un courrier à {destinataire} pour être remboursé de mes soins.
+fr: J'ai besoin d'une lettre pour la mutuelle, je n'ai pas été remboursé
+fr: Prépare-moi une demande de remboursement de frais de santé
+fr: lettre pour la mutuelle stp
+fr: Ma mutuelle ne m'a toujours pas remboursé ma consultation, écris-leur
+fr: Modèle de courrier de remboursement de soins à envoyer à ma complémentaire santé
+fr: Peux-tu rédiger une demande de remboursement de {montant} auprès de ma mutuelle ?
+fr: J'ai avancé des frais de pharmacie, aide-moi à demander le remboursement
+fr: Courrier à la mutuelle pour des frais d'optique non remboursés
+fr: Écris à ma complémentaire santé, dossier {reference}, remboursement attendu
+fr: Je dois relancer ma mutuelle pour des soins dentaires, fais-moi le message
+fr: Remboursement de frais médicaux, rédige la lettre
+fr: Un mail à la mutuelle pour réclamer le versement de mes remboursements
+fr: Aide-moi à écrire à mon assureur santé pour récupérer mes frais
+fr: Prépare un courrier pour obtenir le remboursement de ma facture de soins du {date}
+fr: Rédige-moi une demande de prise en compte de mes factures par la complémentaire
+fr: Je veux que la mutuelle me rembourse mes dépenses de santé
+fr: Fais-moi un mot pour la mutuelle avec mes justificatifs de soins
+fr: J'ai payé mes nouvelles lunettes il y a deux mois et toujours rien sur mon compte, écris à ma complémentaire
+fr: la mutuelle traîne pour me rendre l'argent de mes séances de kiné, tu peux leur écrire ?
+fr: Mes feuilles de soins sont parties depuis longtemps et je n'ai rien touché, prépare une relance à l'organisme complémentaire
+fr: On m'a remboursé seulement une partie de ma facture d'hospitalisation, aide-moi à réclamer le reste à la mutuelle
+fr: comment je leur dis que j'attends toujours mon remboursement pour l'osteo
+fr: J'envoie mes factures de dentiste à ma complémentaire santé, rédige le mot qui les accompagne pour être remboursé
+fr: Il faut que j'envoie mes justificatifs de pharmacie à la mutuelle pour récupérer ce que j'ai avancé
+fr: ma mutuelle m'a oublié, j'ai rien reçu pour mon appareil dentaire, ecris un courrier
+fr: Écris à la mutuelle : la Sécu a payé sa part mais eux n'ont pas versé le complément
+fr: J'ai réglé une facture de soins de {montant}, demande à ma complémentaire de me rembourser
+fr: Je n'ai pas été remboursé de mes séances chez le psychologue par ma mutuelle, aide-moi à le réclamer
+fr: Prépare une lettre pour que ma complémentaire me verse la part qu'elle doit sur mes soins
+fr: J'ai fait des soins à l'étranger pendant mes vacances, je voudrais que ma mutuelle me rembourse
+fr: Le virement de la mutuelle n'est jamais arrivé pour mes semelles orthopédiques, écris-leur
+fr: Aide-moi à dire à mon assurance complémentaire qu'elle me doit encore de l'argent pour mes soins
+fr: Peux-tu m'aider à réclamer à mon organisme complémentaire le règlement de mes dépenses médicales ?
+en: Write a reimbursement request to my health insurer.
+en: Draft a letter to {destinataire} to get reimbursed for my care.
+en: I need a letter for my health insurance, I haven't been reimbursed
+en: Prepare a request to be refunded for medical expenses
+en: letter to my health insurer please
+en: My insurer still hasn't refunded my consultation, write to them
+en: Template letter asking my supplementary health insurance for {montant}, file {reference}
+en: I paid for prescriptions upfront, help me ask for the refund
+en: Letter to my insurer for unreimbursed glasses
+en: I need to chase my health fund for dental care, write the message
+en: I paid for my new glasses two months ago and still nothing back, write to my top-up insurer
+en: my health fund is dragging its feet on refunding my physio sessions, can you write to them?
+en: I sent my receipts ages ago and got nothing, prepare a reminder to my health insurer
+en: They only refunded part of my hospital bill, help me claim the rest from my insurer
+en: National insurance paid its share but my supplementary cover never paid the rest, write to them
+en: I had treatment abroad on holiday and want my health insurer to pay me back
+en: I'm sending my dentist invoices to my health fund, write the covering note to get reimbursed
+en: how do i tell them i'm still waiting for my osteopath refund
+en: The insurer's payment for my orthopaedic insoles never arrived, write to them
+en: Help me tell my health insurance company they still owe me money for my care
+en: Could you help me claim back what I spent on treatment from my cover provider?
+--- fr
+Objet : Demande de remboursement de frais de santé
+{destinataire|Madame, Monsieur},
+Je suis adhérent(e) à votre mutuelle sous le numéro {reference}.
+J'ai engagé des frais de santé d'un montant de {montant}, le {date}, pour [nature des soins].
+Vous trouverez ci-joint les factures et les justificatifs de la Sécurité sociale.
+Je vous prie de bien vouloir procéder au remboursement selon les garanties de mon contrat.
+Je vous remercie par avance.
+Cordialement,
+[Votre nom]
+--- en
+Subject: Health expense reimbursement request
+{destinataire|Dear Sir or Madam},
+I am a member of your health insurance scheme under number {reference}.
+I incurred health expenses of {montant} on {date} for [type of care].
+Please find enclosed the invoices and the national health insurance supporting documents.
+I kindly ask you to reimburse me in line with the cover under my contract.
+Thank you in advance.
+Kind regards,
+[Your name]
+
+=== sante.contestation_secu
+titre: Contestation d'une décision de l'Assurance maladie | Appeal against a health insurance decision
+fr: Rédige une contestation pour la décision de {destinataire}, l'Assurance maladie.
+fr: Écris un courrier pour contester un refus de la Sécu.
+fr: J'ai besoin d'une lettre pour contester la décision de ma caisse d'assurance maladie
+fr: Prépare-moi un recours contre un refus de remboursement de la CPAM
+fr: contestation Sécu stp
+fr: La Sécurité sociale a refusé mon dossier, aide-moi à écrire pour contester
+fr: Modèle de lettre de recours auprès de l'Assurance maladie
+fr: Peux-tu rédiger une contestation du dossier {reference} auprès de la caisse ?
+fr: Ma caisse a rejeté mes indemnités journalières, écris la lettre de contestation
+fr: Courrier de réclamation à la CPAM suite à un refus daté du {date}
+fr: Je ne suis pas d'accord avec la décision de la Sécu, fais-moi un courrier
+fr: Écris à la commission de recours amiable de l'Assurance maladie
+fr: Contester un trop-perçu réclamé par la CPAM, rédige la lettre
+fr: Un recours gracieux pour ma caisse primaire, merci
+fr: Aide-moi à écrire pour faire réexaminer ma demande auprès de la Sécu
+fr: Rédige-moi un courrier pour contester le refus de prise en charge de mes soins par la Sécurité sociale
+fr: Mon remboursement a été refusé par l'Assurance maladie, prépare ma contestation
+fr: Il me faut une lettre pour faire appel d'une décision de la CPAM
+fr: Fais-moi un mot de désaccord adressé à la caisse d'assurance maladie
+fr: La CPAM me réclame de l'argent alors que je ne leur dois rien, aide-moi à leur répondre pour contester
+fr: on m'a refusé mes indemnités d'arrêt maladie à l'assurance maladie, c'est injuste, ecris pour faire revoir
+fr: Le médecin-conseil de la Sécu dit que je peux reprendre le travail mais je ne suis pas d'accord, rédige ma contestation
+fr: Comment je dis à la caisse que leur décision sur mon taux d'invalidité est fausse ?
+fr: Ma demande de reconnaissance en maladie professionnelle a été rejetée par la caisse, prépare le recours
+fr: la secu veut pas me rembourser mon transport en ambulance, je veux contester
+fr: Écris à la commission de recours amiable, on m'a supprimé mes indemnités sans raison
+fr: L'Assurance maladie a refusé ma demande de prise en charge à 100 %, aide-moi à demander qu'ils revoient ça
+fr: Il faut que j'envoie une lettre à la CPAM pour dire que je refuse leur décision du {date}
+fr: Je trouve que la caisse s'est trompée en rejetant mon accident du travail, écris pour faire réexaminer
+fr: ils m'ont coupé les indemnités journalieres, je veux faire un recours a la caisse primaire
+fr: Rédige une lettre pour demander à la Sécu de revenir sur son refus de rembourser mon traitement
+fr: La caisse dit que j'ai trop perçu et veut que je rembourse, je conteste, fais le courrier
+fr: Prépare un recours contre la caisse primaire qui refuse de reconnaître ma rechute
+fr: Aide-moi à expliquer à l'Assurance maladie pourquoi leur refus n'est pas justifié
+fr: Peux-tu formuler ma demande de nouvel examen de mon dossier par la caisse ?
+en: Write an appeal against the decision of {destinataire}, the health insurance.
+en: Draft a letter to dispute a refusal from the national health insurance.
+en: I need a letter to challenge my health insurance fund's decision
+en: Prepare an appeal against a reimbursement refusal from the health insurance office
+en: health insurance appeal please
+en: Social security rejected my claim, help me write to contest it
+en: Template appeal letter to the public health insurance, case {reference}
+en: My sick pay was refused, write the letter of dispute
+en: Complaint letter to the health insurance office about a refusal dated {date}
+en: I disagree with the insurance fund's decision, write me a letter
+en: The national health insurance says I owe them money but I don't, help me reply to dispute it
+en: They refused my sick leave payments, it's unfair, write to get it reviewed
+en: The insurance fund's doctor says I can go back to work but I disagree, draft my appeal
+en: My occupational illness claim was rejected by the fund, prepare the appeal
+en: how do i tell the health insurance office their decision on my disability rate is wrong
+en: Write to the amicable appeals board, my daily allowances were stopped for no reason
+en: The public health insurer won't cover my ambulance transport, I want to challenge that
+en: The fund refused to recognise my workplace accident, write to have it re-examined
+en: Help me explain to the state health insurance why their refusal isn't justified
+en: They claim I was overpaid and want the money back, I dispute it, write the letter to the fund
+en: Could you word my request for the fund to review my case again?
+--- fr
+Objet : Contestation de décision, dossier {reference}
+{destinataire|Madame, Monsieur},
+Je conteste la décision du {date} par laquelle [objet de la décision contestée].
+Cette décision ne me paraît pas justifiée pour les raisons suivantes : [motifs].
+Je joins à ce courrier les pièces utiles à l'examen de mon dossier.
+Je vous demande de bien vouloir réexaminer ma situation et de me communiquer votre réponse par écrit.
+Je vous prie d'agréer, {destinataire|Madame, Monsieur}, l'expression de mes salutations distinguées.
+[Votre nom]
+--- en
+Subject: Appeal against decision, file {reference}
+{destinataire|Dear Sir or Madam},
+I am appealing the decision of {date} regarding [subject of the decision].
+I believe this decision is not justified, for the following reasons: [reasons].
+I enclose the documents relevant to the review of my file.
+I ask you to review my situation again and to reply to me in writing.
+Yours faithfully,
+[Your name]
+
+=== sante.resiliation_mutuelle
+titre: Résiliation de mutuelle santé | Health insurance cancellation
+fr: Rédige une lettre de résiliation de ma mutuelle santé.
+fr: Écris un courrier à {destinataire} pour résilier ma complémentaire santé.
+fr: J'ai besoin d'une lettre pour résilier ma mutuelle stp
+fr: Prépare-moi une résiliation de contrat de mutuelle
+fr: résiliation mutuelle
+fr: Je change de mutuelle, écris la lettre de résiliation de l'ancienne
+fr: Modèle de lettre pour résilier une complémentaire santé après un an
+fr: Peux-tu rédiger la résiliation du contrat {reference} de ma mutuelle ?
+fr: Je veux arrêter ma mutuelle à la date du {date}, fais-moi le courrier
+fr: Mon employeur me met sur sa mutuelle d'entreprise, aide-moi à résilier ma mutuelle perso
+fr: Courrier de résiliation d'assurance santé complémentaire
+fr: Je quitte ma mutuelle, écris-leur
+fr: Résilier ma complémentaire santé, rédige la lettre
+fr: Un mail pour mettre fin à mon contrat de mutuelle
+fr: Aide-moi à écrire pour stopper mon adhésion à la mutuelle
+fr: Écris-moi la résiliation de mon contrat de santé pour l'échéance annuelle
+fr: Je n'ai plus besoin de cette mutuelle, prépare un courrier de résiliation
+fr: Il me faut une lettre pour annuler ma couverture santé complémentaire
+fr: Fais-moi un courrier pour rompre mon contrat avec l'organisme de remboursement de soins
+fr: Ma complémentaire santé augmente encore ses tarifs, j'en ai marre, je veux partir
+fr: je paye une mutuelle qui sert à rien, aide moi à m'en débarrasser
+fr: J'ai trouvé une complémentaire moins chère, comment je préviens l'ancienne que je m'en vais ?
+fr: Je pars à la retraite et je ne veux plus de cette mutuelle, écris pour que le contrat s'arrête
+fr: Il faut que j'envoie un courrier à ma mutuelle pour ne plus être couvert chez eux
+fr: Mon conjoint m'a ajouté sur sa mutuelle, je n'ai plus besoin de la mienne, rédige la lettre de fin de contrat
+fr: J'ai droit à la complémentaire santé solidaire maintenant, aide-moi à arrêter ma mutuelle actuelle
+fr: Écris à l'organisme complémentaire que je ne renouvelle pas mon adhésion cette année
+fr: Je déménage à l'étranger, il faut stopper ma complémentaire santé, prépare le courrier
+fr: plus de mutuelle pour moi a partir du {date}, ecris leur
+fr: Mes cotisations de mutuelle sont devenues trop lourdes, fais un courrier pour arrêter
+fr: Je ne veux plus cotiser à ma complémentaire santé, rédige la lettre pour mettre fin au contrat
+fr: Comment je dis à ma mutuelle que je la quitte en respectant le délai ?
+fr: Ma mutuelle rembourse mal, je veux en changer, écris la lettre pour la quitter
+fr: Dis à ma complémentaire santé que je ne veux plus être adhérent, s'il te plaît
+fr: Écris à ma mutuelle santé pour résilier mon contrat de complémentaire
+fr: Rédige la résiliation de ma complémentaire santé et demande le certificat de radiation
+fr: Prépare un courrier à l'organisme de mutuelle pour mettre fin à mes garanties santé
+fr: Aide-moi à quitter ma mutuelle santé car je suis couvert par celle de mon entreprise
+fr: Je souhaite résilier mon contrat de mutuelle à l'échéance, fais la lettre recommandée
+fr: Résilie ma mutuelle santé, contrat {reference}
+fr: Peux-tu formuler ma demande de fin d'adhésion à ma complémentaire ?
+en: Write a letter to cancel my health insurance.
+en: Draft a letter to {destinataire} to terminate my supplementary health cover.
+en: I need a letter to cancel my health fund membership
+en: Prepare a termination of my health insurance contract
+en: cancel health insurance please
+en: I'm switching insurers, write the cancellation letter for the old one
+en: Template letter to end a supplementary health policy, contract {reference}
+en: I want to stop my health cover on {date}, write the letter
+en: My employer enrols me in a company health plan, help me cancel my private one
+en: Letter to terminate my private medical insurance
+en: My health insurer keeps raising its prices, I'm fed up and want out
+en: I'm paying for health cover that's useless, help me get rid of it
+en: I found cheaper top-up health insurance, how do I tell the old one I'm leaving?
+en: I'm retiring and don't want this health plan any more, write to end the contract
+en: My partner added me to their health plan, I don't need mine now, write the letter to stop it
+en: I'm moving abroad so I have to stop my supplementary health cover, prepare the letter
+en: Tell my health fund I won't renew my membership this year
+en: my health insurance premiums are too high, write to quit
+en: My health insurer reimburses badly, I want to leave them, draft the letter
+en: I no longer want to be a member of my medical insurance scheme, write to them
+en: Write to my health insurer to cancel my supplementary health cover
+en: Draft the cancellation of my health insurance policy and ask for a certificate of termination
+en: Help me leave my health insurance because my employer's plan now covers me
+en: Prepare a letter ending my top-up health insurance contract at renewal
+en: Could you word my request to end my membership of the health plan?
+--- fr
+Objet : Résiliation de mon contrat de mutuelle santé, n° {reference}
+{destinataire|Madame, Monsieur},
+Je vous informe de ma décision de résilier mon contrat de complémentaire santé n° {reference}.
+Cette résiliation prendra effet le {date}, dans le respect des délais prévus.
+Je vous remercie de me confirmer par écrit la date de fin de mes garanties.
+Merci également de me transmettre un certificat de radiation.
+Je vous prie d'agréer, {destinataire|Madame, Monsieur}, l'expression de mes salutations distinguées.
+[Votre nom]
+--- en
+Subject: Cancellation of my health insurance contract, no. {reference}
+{destinataire|Dear Sir or Madam},
+I am writing to cancel my supplementary health insurance contract no. {reference}.
+The cancellation will take effect on {date}, in line with the required notice.
+Please confirm in writing the end date of my coverage.
+Please also send me a certificate of termination.
+Yours faithfully,
+[Your name]
+
+=== sante.certificat_medical
+titre: Demande de certificat médical | Medical certificate request
+fr: Rédige une demande de certificat médical pour {destinataire}.
+fr: Écris un message à mon médecin pour avoir un certificat médical.
+fr: J'ai besoin d'un courrier pour demander un certificat médical de non contre-indication au sport
+fr: Prépare-moi une demande de certificat médical pour l'école de mon fils
+fr: certificat médical stp
+fr: Mon club de sport exige un certificat, écris au docteur pour l'obtenir
+fr: Modèle de lettre pour demander à mon médecin un certificat médical
+fr: Peux-tu rédiger un message pour obtenir un certificat médical avant le {date} ?
+fr: Il me faut un certificat pour la piscine, écris à mon médecin
+fr: Courrier pour qu'un médecin me délivre un certificat d'aptitude
+fr: Je dois fournir un certificat médical, aide-moi à le demander
+fr: Écris au cabinet pour un certificat médical de reprise du travail
+fr: Demande de certificat médical pour le sport, rédige-la
+fr: Un mail pour demander un certificat à mon docteur
+fr: Aide-moi à écrire à mon médecin traitant pour un justificatif médical
+fr: Prépare un mot pour solliciter une attestation médicale pour mon enfant
+fr: Rédige-moi une demande de certificat pour une inscription à une activité
+fr: Je veux faire établir un certificat médical, fais-moi la demande
+fr: Fais-moi un message pour que le praticien atteste de mon état de santé
+fr: Le club de foot de mon fils veut un papier du docteur avant la rentrée, aide-moi à le demander
+fr: je reprend la course a pied en competition et on m'exige un certif, ecris a mon medecin
+fr: Mon patron veut une preuve médicale que je peux reprendre mon poste, prépare le message au médecin
+fr: Il faut que j'envoie un mot au docteur pour qu'il me fasse un papier attestant que je suis apte
+fr: Pour mon permis bateau on me demande un document signé par un médecin, rédige la demande
+fr: Comment je demande à mon médecin un document qui prouve mon état de santé pour l'administration ?
+fr: La colonie de vacances exige un certificat pour ma fille, écris au pédiatre
+fr: On me réclame un certificat pour la salle de musculation, fais-moi le message au cabinet
+fr: Écris au docteur pour qu'il m'établisse un certificat de vaccinations à jour
+fr: Pour mon dossier MDPH il me faut un certificat de mon médecin, aide-moi à lui demander
+fr: j'ai besoin d'un papier du medecin pour un concours de la fonction publique
+fr: Mon assurance de prêt veut un certificat de bonne santé, écris à mon généraliste pour l'obtenir
+fr: Rédige un message à {destinataire} pour qu'il me remette un certificat d'aptitude à la plongée
+fr: L'école de danse ne prendra pas ma fille sans avis médical écrit, prépare la demande au docteur
+fr: Peux-tu demander à mon médecin de m'écrire un certificat pour justifier de mon handicap ?
+fr: Écris à mon médecin pour lui demander de me rédiger un certificat de non contre-indication
+fr: Rédige un message au cabinet médical pour obtenir un certificat d'aptitude à fournir au club
+fr: Prépare la demande au docteur pour qu'il me délivre une attestation médicale pour l'inscription de mon fils
+fr: Je dois demander au médecin traitant un certificat médical exigé par l'administration, aide-moi
+fr: Aide-moi à solliciter auprès du pédiatre un certificat pour la rentrée sportive de ma fille
+fr: Demande au médecin un certificat médical à remettre avant le {date}
+fr: Peux-tu écrire au médecin afin qu'il me remette un papier justifiant mon aptitude physique ?
+en: Write a medical certificate request to {destinataire}.
+en: Draft a message to my doctor for a medical certificate.
+en: I need a letter to ask for a medical certificate for sports
+en: Prepare a request for a medical certificate for my son's school
+en: medical certificate please
+en: My gym requires a certificate, write to the doctor to get one
+en: Template request for a medical certificate for my employer
+en: Write an email to get a medical certificate before {date}
+en: I need a certificate to join the pool, write to my doctor
+en: Letter asking a doctor to issue a fitness certificate
+en: My son's football club needs a doctor's note before the season, help me ask for it
+en: i'm racing again and they want a medical cert, write to my gp
+en: My boss wants medical proof that I'm fit to return to work, write to the doctor
+en: For my boating licence I need a form signed by a doctor, draft the request
+en: The summer camp requires a medical certificate for my daughter, write to the paediatrician
+en: The gym won't let me in without a certificate, message the practice for me
+en: For my disability application I need a certificate from my doctor, help me ask
+en: My loan insurer wants a certificate of good health, write to my GP to get it
+en: I need a doctor to confirm I'm fit for scuba diving, write the request
+en: How do I ask my doctor for a document proving my health condition for the authorities?
+en: Write to my doctor asking for a medical certificate for my sports club
+en: Draft a request to the GP to issue a fitness certificate for my child
+en: Ask the medical practice to provide a certificate I need for an application
+en: Help me request a medical certificate from my doctor before the deadline
+en: Could you write to my GP so I can get a note confirming I'm fit for activity?
+--- fr
+Objet : Demande de certificat médical
+{destinataire|Madame, Monsieur},
+Je vous sollicite pour l'établissement d'un certificat médical.
+Ce document m'est demandé pour [sport, école ou travail] et doit être remis avant le {date}.
+Il doit attester [aptitude, absence de contre-indication ou autre mention].
+Je me tiens à votre disposition pour une consultation si elle est nécessaire.
+Je vous remercie par avance.
+Cordialement,
+[Votre nom]
+--- en
+Subject: Medical certificate request
+{destinataire|Dear Sir or Madam},
+I am writing to ask you to issue a medical certificate.
+It is required for [sport, school or work] and must be handed in by {date}.
+It should state [fitness, no contraindication or other wording].
+I am happy to come in for a consultation if needed.
+Thank you in advance.
+Kind regards,
+[Your name]
+
+=== sante.annulation_rdv_medical
+titre: Annulation ou report de rendez-vous médical | Cancel or reschedule a medical appointment
+fr: Rédige un message pour annuler mon rendez-vous chez {destinataire}, le médecin.
+fr: Écris un courrier pour reporter ma consultation médicale.
+fr: J'ai besoin d'un mot pour décaler mon rendez-vous chez le docteur
+fr: Prépare-moi un message d'annulation de rendez-vous médical
+fr: annuler rdv médecin stp
+fr: Je ne peux pas aller chez le dentiste, écris au cabinet pour annuler
+fr: Je dois reporter ma consultation du {date}, fais-moi le mail
+fr: Peux-tu rédiger un message pour déplacer mon rendez-vous à l'hôpital ?
+fr: Prévenir le cabinet que je suis empêché, aide-moi à écrire
+fr: Courrier pour changer la date de ma consultation avec le spécialiste
+fr: Je suis malade et ne pourrai pas venir à ma visite médicale, écris au cabinet
+fr: Annulation de mon rendez-vous chez le kiné, rédige le message
+fr: Un mail poli pour décaler mon rendez-vous médical
+fr: Écris au secrétariat pour reprogrammer ma consultation
+fr: Aide-moi à prévenir mon médecin que je ne viendrai pas
+fr: Rédige-moi un mot pour me désister de mon rendez-vous de santé
+fr: Mon rendez-vous chez l'ophtalmo est à changer, prépare le message
+fr: Je veux annuler ma consultation médicale, fais-moi un petit mot
+fr: Fais-moi un message pour avertir le praticien d'un empêchement et demander une autre date
+fr: J'ai un imprévu au boulot et je ne pourrai pas être chez le docteur demain, préviens le cabinet
+fr: mon rdv chez le dermato tombe mal, je voudrais le mettre plus tard, ecris leur
+fr: Comment je dis au secrétariat que je ne viendrai pas à ma consultation de jeudi ?
+fr: Je suis coincé à l'étranger et je vais rater mon examen à l'hôpital, aide-moi à prévenir et à décaler
+fr: Il faut que j'envoie un message au dentiste pour libérer mon créneau, je ne peux plus venir
+fr: Mon enfant est malade le jour de son rendez-vous chez l'orthophoniste, écris pour décommander
+fr: Je préfère prévenir le médecin à l'avance que je dois déplacer ma visite, rédige le mot
+fr: Ma voiture est en panne et je ne peux pas aller à mon IRM, préviens le centre et demande une autre date
+fr: Écris au cabinet que j'ai déjà été soigné ailleurs et que je n'ai plus besoin de venir
+fr: j'avais pris rdv chez le kiné mais je dois le repousser d'une semaine
+fr: Aide-moi à dire à la clinique que mon opération doit être repoussée pour raisons personnelles
+fr: Je ne serai pas disponible le {date} pour ma consultation, fais un message pour la déplacer
+fr: Prépare un mail pour décommander ma prise de sang au laboratoire
+fr: Désolé pour le docteur mais je ne pourrai pas honorer mon rendez-vous, écris-lui gentiment
+fr: Mon rendez-vous de suivi tombe pendant mes vacances, demande au praticien de changer la date
+fr: Écris au cabinet médical que j'annule ma consultation chez le médecin
+fr: Rédige un message à la secrétaire du docteur pour décommander mon rendez-vous médical
+fr: Préviens le kinésithérapeute que je ne pourrai pas venir à ma séance et que je souhaite une autre date
+fr: Je suis patient et je dois annuler mon rendez-vous chez le spécialiste, prépare le mot
+fr: Aide-moi à informer le centre de radiologie que je décale mon examen d'imagerie
+fr: Annule mon rendez-vous médical du {date} auprès du cabinet
+fr: Peux-tu écrire au cabinet que je ne suis pas disponible à l'heure prévue et que je souhaite un nouveau créneau ?
+en: Write a message to cancel my appointment with {destinataire}, the doctor.
+en: Draft a letter to reschedule my medical consultation.
+en: I need a note to move my doctor's appointment
+en: Prepare a message cancelling my medical appointment
+en: cancel doctor appointment please
+en: I can't make it to the dentist, write to the practice to cancel
+en: I have to postpone my {date} consultation, write the email
+en: Can you write a message to move my hospital appointment?
+en: Let the clinic know I can't attend, help me write it
+en: Letter to change the date of my appointment with the specialist
+en: Something came up at work and I can't be at the doctor's tomorrow, let the practice know
+en: my dermatologist appointment is badly timed, I want to push it back, write to them
+en: How do I tell the receptionist I won't come to my Thursday consultation?
+en: I'm stuck abroad and will miss my hospital scan, help me warn them and move it
+en: My child is sick on the day of the speech therapist visit, write to call it off
+en: My car broke down and I can't get to my MRI, tell the centre and ask for another date
+en: I already got treated elsewhere so I don't need to come in, write to the practice
+en: I'm not available on {date} for my consultation, write a message to move it
+en: My follow-up visit falls during my holidays, ask the doctor to change the date
+en: Sorry but I won't make it to my medical appointment, write a polite note to the doctor
+en: Write to the medical practice that I'm cancelling my appointment with the doctor
+en: Draft a message to the dentist's receptionist to cancel my appointment
+en: Tell the physiotherapist I can't make my session and would like another date
+en: As a patient, help me cancel my appointment with the specialist
+en: Could you tell the surgery I'm unavailable at the planned time and would like another slot?
+--- fr
+Objet : Annulation de mon rendez-vous du {date}
+{destinataire|Madame, Monsieur},
+Je dispose d'un rendez-vous le {date} à [heure] avec le docteur [nom du médecin].
+Je suis au regret de vous informer que je ne pourrai pas m'y rendre.
+Je souhaite [annuler ce rendez-vous / le reporter à une date ultérieure].
+Merci de libérer ce créneau, et de me proposer une nouvelle date si possible.
+Je vous prie de m'excuser pour la gêne occasionnée.
+Cordialement,
+[Votre nom]
+--- en
+Subject: Cancellation of my appointment on {date}
+{destinataire|Dear Sir or Madam},
+I have an appointment on {date} at [time] with Dr [doctor's name].
+I am sorry to inform you that I will not be able to attend.
+I would like to [cancel it / move it to a later date].
+Please free up this slot and offer me a new date if possible.
+I apologise for any inconvenience.
+Kind regards,
+[Your name]
+
+=== sante.aide_domicile
+titre: Demande d'aide à domicile | Home care request
+fr: Rédige une demande d'aide à domicile pour ma mère.
+fr: Écris un courrier à {destinataire} pour obtenir une aide à domicile pour mon père âgé.
+fr: J'ai besoin d'une lettre pour demander une aide à domicile pour une personne dépendante
+fr: Prépare-moi une demande d'auxiliaire de vie pour mon grand-père
+fr: aide à domicile pour personne âgée stp
+fr: Ma mère ne peut plus rester seule, écris pour demander une aide à la maison
+fr: Modèle de courrier pour solliciter une aide-ménagère et des soins à domicile
+fr: Peux-tu rédiger une demande de prise en charge d'aide à domicile ?
+fr: Je cherche une aide pour mon parent dépendant, aide-moi à écrire au service
+fr: Courrier pour l'allocation d'autonomie et une aide à domicile
+fr: Écris à l'association d'aide à la personne pour une intervention à domicile dès le {date}
+fr: Demande d'auxiliaire de vie pour un proche en perte d'autonomie, rédige-la
+fr: Un mail pour réclamer des heures d'aide à domicile pour ma tante
+fr: Aide-moi à écrire pour faire intervenir quelqu'un chez mon père
+fr: Rédige-moi un courrier pour obtenir du soutien à domicile pour un proche âgé
+fr: Mon grand-père a besoin d'une aide quotidienne, prépare la demande
+fr: Je dois organiser une aide à domicile, fais-moi la lettre
+fr: Écris-moi un message pour demander le passage d'une aide-soignante chez ma mère
+fr: Fais-moi un mot afin que quelqu'un vienne épauler à son domicile un proche qui n'est plus autonome
+fr: Mon père tombe souvent et n'arrive plus à faire ses courses, il faudrait quelqu'un chez lui, écris au service
+fr: ma grand-mère vit seule et ne peut plus se laver toute seule, aide moi à demander du soutien a la maison
+fr: Après mon opération je ne pourrai pas m'occuper de moi pendant quelques semaines, rédige une demande d'aide chez moi
+fr: Comment je demande au CCAS que quelqu'un passe aider ma mère pour le ménage et les repas ?
+fr: Mon mari est handicapé et j'ai besoin qu'une personne vienne m'aider à la maison, prépare la lettre
+fr: Il faut que j'envoie un courrier au département pour obtenir l'APA et une auxiliaire pour ma mère
+fr: Ma tante a Alzheimer et ne peut plus rester chez elle sans surveillance, écris pour qu'on lui envoie une aide
+fr: Écris au service de soins infirmiers à domicile pour que mon père ait des passages réguliers
+fr: mes parents vieillissent et galèrent au quotidien, je voudrais qu'une aide vienne chez eux
+fr: Je sors de l'hôpital et vis seul, aide-moi à demander qu'une aide-ménagère vienne chez moi
+fr: Rédige une demande à {destinataire} pour qu'une personne vienne aider mon oncle à domicile
+fr: Ma mère ne peut plus cuisiner ni s'habiller, il faut organiser des visites chez elle, écris la demande
+fr: Prépare un mail pour la mairie : mon voisin âgé a besoin d'une aide pour son quotidien chez lui
+fr: Mon père refuse la maison de retraite, je voudrais qu'il soit aidé chez lui, rédige le courrier
+fr: On a besoin du portage de repas et d'une aide à la toilette pour ma grand-mère, écris au service
+fr: Peux-tu formuler la requête d'une assistance à la maison pour mon parent vieillissant ?
+en: Write a home help request for my mother.
+en: Draft a letter to {destinataire} to get home care for my elderly father.
+en: I need a letter to ask for home help for a dependent person
+en: Prepare a request for a care assistant for my grandfather
+en: home care for an elderly person please
+en: My mum can't stay alone anymore, write to ask for help at home
+en: Template letter requesting a home helper and home nursing care
+en: Write a home care funding request
+en: I'm looking for support for my dependent parent, help me write to the service
+en: Letter for a care assistant to start visiting from {date}
+en: My dad keeps falling and can't do his shopping, someone needs to come to his house, write to the service
+en: my nan lives alone and can't wash herself any more, help me ask for support at home
+en: After my operation I won't be able to look after myself for weeks, write a request for help at home
+en: My husband is disabled and I need someone to come and help at the house, prepare the letter
+en: My aunt has Alzheimer's and can't stay at home unsupervised, write to get her a carer to visit
+en: Write to the home nursing service so my father gets regular visits
+en: I'm out of hospital and live alone, help me ask for a home helper
+en: My dad refuses to go into a care home, I want him to get help where he lives, draft the letter
+en: We need meals on wheels and help with washing for my grandmother, write to the service
+en: how do i ask the council to send someone to help my mum with cleaning and meals
+en: Could you word a request for someone to assist my ageing relative in their own home?
+--- fr
+Objet : Demande d'aide à domicile pour [nom du proche]
+{destinataire|Madame, Monsieur},
+Je vous écris pour [nom du proche], mon [lien de parenté], âgé(e) de [âge] ans.
+Cette personne n'est plus tout à fait autonome pour [toilette, repas, courses ou ménage].
+Je sollicite la mise en place d'une aide à domicile de [nombre] heures par semaine à partir du {date}.
+Pourriez-vous m'indiquer les démarches à suivre, les pièces à fournir et les aides financières possibles ?
+Vous pouvez me joindre au [numéro de téléphone].
+Je vous remercie de votre aide.
+Cordialement,
+[Votre nom]
+--- en
+Subject: Request for home care for [relative's name]
+{destinataire|Dear Sir or Madam},
+I am writing on behalf of [relative's name], my [relationship], aged [age].
+This person is no longer fully able to manage [washing, meals, shopping or housework] alone.
+I am asking for home help of [number] hours per week starting from {date}.
+Could you tell me the steps to follow, the documents required and the financial support available?
+You can reach me on [phone number].
+Thank you for your help.
+Kind regards,
+[Your name]
+
+=== sante.reclamation_hopital
+titre: Réclamation auprès d'un hôpital | Hospital complaint
+fr: Rédige une réclamation pour {destinataire}, l'hôpital.
+fr: Écris un courrier de plainte à la clinique concernant les soins que j'ai reçus.
+fr: J'ai besoin d'une lettre de réclamation pour un hôpital stp
+fr: Prépare-moi une plainte contre un service d'urgences pour mauvais accueil
+fr: réclamation hôpital
+fr: J'ai été très mal reçu aux urgences, aide-moi à écrire à la direction
+fr: Modèle de lettre de réclamation à une clinique au sujet de la prise en charge
+fr: Peux-tu rédiger une plainte à l'établissement de santé, dossier {reference} ?
+fr: Mon père a été mal soigné à l'hôpital, écris au service des relations avec les usagers
+fr: Courrier pour me plaindre de l'attente et du manque d'information lors de mon séjour du {date}
+fr: Écris à la direction de l'hôpital pour dénoncer un problème de soins
+fr: Je veux signaler un comportement inadmissible d'un membre du personnel soignant, rédige la lettre
+fr: Réclamation pour une erreur de facturation de l'hôpital, fais-moi le courrier
+fr: Un mail pour exprimer mon mécontentement envers le service hospitalier
+fr: Aide-moi à écrire une plainte pour la qualité de l'accueil dans l'établissement
+fr: Rédige-moi un courrier de doléances à la commission des usagers de l'hôpital
+fr: Je suis insatisfait de ma prise en charge à la clinique, prépare la lettre
+fr: Il me faut une lettre pour faire part d'un manquement lors de mon hospitalisation
+fr: Fais-moi un message au centre hospitalier pour faire savoir que mon séjour s'est mal passé
+fr: J'ai attendu huit heures aux urgences sans qu'on m'explique rien, je veux que la direction le sache
+fr: l'infirmière a été odieuse avec ma mère pendant son séjour, ecris pour te plaindre a l'hopital
+fr: Mon dossier a été perdu par la clinique et on m'a refait passer tous les examens, rédige une plainte
+fr: Comment je fais savoir à l'hôpital que mon père est resté sans repas toute une journée ?
+fr: On m'a facturé une chambre seule que je n'avais pas demandée à l'hôpital, aide-moi à réclamer
+fr: Il faut que j'envoie un courrier à la clinique pour dénoncer le manque d'hygiène dans ma chambre
+fr: Ma grand-mère est tombée de son lit à l'hôpital et personne ne nous a prévenus, écris à la direction
+fr: Je veux signaler à l'établissement qu'on m'a laissé sortir sans ordonnance ni explication
+fr: Après mon accouchement à la maternité j'ai été très mal traitée, prépare une lettre de plainte
+fr: les urgences ont renvoyé mon fils chez lui alors qu'il avait une fracture, je suis furieux, ecris a l'hopital
+fr: Aide-moi à me plaindre auprès du médiateur de l'hôpital pour la façon dont on m'a parlé
+fr: Écris au centre hospitalier : mes affaires ont disparu pendant mon hospitalisation du {date}
+fr: Rédige un courrier pour dire à la clinique que l'organisation de ma sortie a été catastrophique
+fr: On a annulé mon opération au dernier moment sans explication, je veux me plaindre à l'hôpital
+fr: Je ne suis pas content de la façon dont mon père a été soigné en gériatrie, fais une lettre à la direction
+fr: Peux-tu mettre par écrit mes griefs à l'encontre de l'établissement qui m'a soigné ?
+en: Write a complaint to {destinataire}, the hospital.
+en: Draft a complaint letter to the clinic about the care I received.
+en: I need a complaint letter for a hospital please
+en: Prepare a complaint about an emergency department for poor reception
+en: hospital complaint
+en: I was treated very badly in the ER, help me write to management
+en: Template complaint letter to a clinic about my treatment
+en: Write a complaint to the healthcare facility, reference {reference}
+en: My father received poor care at the hospital, write to patient relations
+en: Letter to complain about the wait and lack of information during my stay on {date}
+en: I waited eight hours in A&E without any explanation, I want management to know
+en: the nurse was horrible to my mum during her stay, write to complain to the hospital
+en: The clinic lost my file and made me redo every test, draft a complaint
+en: I was charged for a private room I never asked for at the hospital, help me complain
+en: My grandmother fell out of her hospital bed and nobody told us, write to the director
+en: They discharged me without a prescription or any explanation, I want to report it to the hospital
+en: I was treated very poorly at the maternity ward after giving birth, prepare a complaint letter
+en: My belongings disappeared during my hospital stay, write to the facility
+en: My operation was cancelled at the last minute with no reason given, I want to complain to the hospital
+en: how do i let the hospital know my dad went a whole day without being fed
+en: Could you put in writing my grievances about the institution that treated me?
+--- fr
+Objet : Réclamation concernant mon séjour du {date}, dossier {reference}
+{destinataire|Madame, Monsieur},
+Je me permets de vous écrire au sujet de [service concerné], où j'ai été pris(e) en charge le {date}.
+Je souhaite vous faire part des difficultés rencontrées : [description des faits].
+Ces faits m'ont causé [conséquences pour le patient ou ses proches].
+Je vous demande de bien vouloir examiner cette situation et de m'indiquer les suites que vous y donnerez.
+Je reste à votre disposition pour tout échange à ce sujet.
+Je vous prie d'agréer, {destinataire|Madame, Monsieur}, l'expression de mes salutations distinguées.
+[Votre nom]
+--- en
+Subject: Complaint about my stay on {date}, file {reference}
+{destinataire|Dear Sir or Madam},
+I am writing about [department], where I received care on {date}.
+I would like to inform you of the difficulties I encountered: [description of events].
+These events caused [consequences for the patient or relatives].
+I ask you to look into this matter and let me know what action you will take.
+I remain available for any discussion on this subject.
+Yours faithfully,
+[Your name]
+
+=== sante.prise_en_charge
+titre: Demande de prise en charge de soins | Request for prior approval of treatment
+fr: Rédige une demande de prise en charge pour un traitement auprès de ma mutuelle.
+fr: Écris à {destinataire} pour obtenir l'accord de prise en charge de mes soins.
+fr: J'ai besoin d'une lettre de demande de prise en charge pour un devis dentaire
+fr: Prépare-moi une demande d'accord préalable pour des lunettes
+fr: prise en charge mutuelle stp
+fr: Mon dentiste m'a fait un devis pour une couronne, écris à la mutuelle pour la prise en charge
+fr: Modèle de lettre pour faire valider un devis optique par ma complémentaire
+fr: Peux-tu rédiger une demande de prise en charge de {montant} pour mon dossier {reference} ?
+fr: Je dois faire une opération, aide-moi à demander l'accord de ma mutuelle avant
+fr: Courrier pour savoir si mon devis de prothèse dentaire sera pris en charge
+fr: Écris à l'assurance santé pour qu'elle valide le devis joint avant les soins
+fr: Demande d'accord préalable pour un traitement, rédige la lettre
+fr: Un mail à ma mutuelle pour connaître ma couverture avant un soin coûteux
+fr: Aide-moi à écrire pour obtenir une garantie de prise en charge avant le {date}
+fr: Rédige-moi une demande de couverture pour un appareil auditif
+fr: Je veux être sûr que mes soins seront couverts, prépare le courrier avec le devis
+fr: Il me faut une lettre pour solliciter la prise en charge d'une hospitalisation
+fr: Fais-moi un mot pour que l'organisme confirme en amont la couverture de mes frais
+fr: Mon orthodontiste veut poser un appareil à ma fille, je voudrais savoir avant combien la mutuelle paiera
+fr: avant de me faire poser des implants je veux être sûr que ma complementaire suit, ecris leur
+fr: Comment je demande à ma mutuelle si elle couvrira ma chirurgie des yeux avant de prendre rendez-vous ?
+fr: On m'a proposé une cure thermale, il faut l'accord de la caisse avant, rédige la demande
+fr: J'ai un devis pour des lunettes à verres progressifs, aide-moi à demander à ma complémentaire ce qu'elle couvrira
+fr: Il faut que j'envoie le devis de l'hôpital à ma mutuelle pour qu'ils donnent leur feu vert
+fr: Je vais être hospitalisé la semaine prochaine, demande à l'assurance santé de garantir les frais de chambre
+fr: Mon kiné dit qu'il faut une autorisation de la Sécu avant de continuer les séances, prépare le courrier
+fr: j'hesite a faire mes soins dentaires tant que je sais pas ce que la mutuelle rembourse, aide moi a leur demander
+fr: Avant d'acheter un fauteuil roulant, je voudrais l'accord de mon organisme de santé, écris-leur
+fr: Écris à ma complémentaire pour savoir à combien je serai couvert sur le devis de {montant}
+fr: Le chirurgien a besoin que la mutuelle confirme la prise en charge avant l'intervention, rédige la demande
+fr: Je ne veux pas avancer l'argent de mon opération, demande à la mutuelle de régler directement la clinique
+fr: Pour mes séances d'orthophonie il faut un accord préalable, aide-moi à faire la demande
+fr: Rédige une lettre pour que mon assureur santé me dise à l'avance ce qu'il paiera sur ce traitement
+fr: Peux-tu formuler ma requête afin que l'assureur approuve à l'avance le financement de ce traitement ?
+en: Write a prior approval request for a treatment to my health insurer.
+en: Write to {destinataire} to get approval for covering my treatment.
+en: I need a coverage request letter for a dental quote
+en: Prepare a pre-authorisation request for glasses
+en: insurance pre-approval please
+en: My dentist gave me a quote for a crown, write to the insurer for coverage
+en: Template letter to have an optical quote approved by my insurer
+en: Draft a coverage request for {montant}, file {reference}
+en: I need surgery, help me ask my insurer for approval beforehand
+en: Letter to find out whether my dental prosthesis quote will be covered
+en: My orthodontist wants to fit braces on my daughter, I'd like to know beforehand how much the insurer will pay
+en: before getting dental implants I want to be sure my health plan will cover it, write to them
+en: How do I ask my insurer whether they'll cover my eye surgery before booking it?
+en: I've been offered a spa treatment course and need the fund's approval first, draft the request
+en: I have a quote for varifocal glasses, help me ask my top-up insurer what they'll cover
+en: I'm going into hospital next week, ask the health insurer to guarantee the room costs in advance
+en: Before buying a wheelchair I want my health fund's go-ahead, write to them
+en: The surgeon needs the insurer to confirm coverage before the operation, write the request
+en: I don't want to pay upfront for my surgery, ask the insurer to pay the clinic directly
+en: Write so my health insurer tells me in advance what they'll pay for this treatment
+en: Could you word a request so the insurer agrees in advance to fund this treatment?
+--- fr
+Objet : Demande de prise en charge, dossier {reference}
+{destinataire|Madame, Monsieur},
+Je prévois de suivre le traitement suivant : [nature des soins], pour un montant estimé à {montant}.
+Vous trouverez ci-joint le devis établi par [nom du praticien] le {date}.
+Je vous prie de bien vouloir m'indiquer la part prise en charge par ma mutuelle.
+Je vous serais reconnaissant(e) de me répondre par écrit avant le début des soins.
+Je vous remercie par avance.
+Cordialement,
+[Votre nom]
+--- en
+Subject: Request for prior approval of treatment, file {reference}
+{destinataire|Dear Sir or Madam},
+I am planning to undergo the following treatment: [type of care], with an estimated cost of {montant}.
+Please find enclosed the quote issued by [practitioner's name] on {date}.
+Please tell me what share will be covered by my health insurance.
+I would be grateful for a written reply before the treatment begins.
+Thank you in advance.
+Kind regards,
+[Your name]
+
+=== sante.carte_vitale
+titre: Carte Vitale perdue ou à renouveler | Lost or replacement health insurance card
+fr: Rédige une déclaration de perte de ma carte Vitale pour {destinataire}.
+fr: Écris un courrier pour demander une nouvelle carte Vitale.
+fr: J'ai besoin d'une lettre pour signaler la perte de ma carte Vitale
+fr: Prépare-moi une demande de remplacement de carte Vitale
+fr: carte Vitale perdue stp
+fr: On m'a volé ma carte Vitale, écris à ma caisse d'assurance maladie
+fr: Modèle de lettre pour obtenir un duplicata de ma carte de Sécurité sociale
+fr: Peux-tu rédiger une demande de nouvelle carte Vitale, numéro {reference} ?
+fr: J'ai égaré ma carte vitale, aide-moi à écrire à la CPAM
+fr: Courrier pour renouveler ma carte Vitale abîmée
+fr: Écris à la caisse pour déclarer ma carte perdue depuis le {date}
+fr: Demande de nouvelle carte d'assurance maladie, rédige la lettre
+fr: Un mail à la CPAM pour une carte Vitale de remplacement
+fr: Aide-moi à écrire pour faire refaire ma carte Vitale
+fr: Rédige-moi un message pour signaler un vol de ma carte Vitale
+fr: Ma carte Vitale ne fonctionne plus, prépare la demande
+fr: Il me faut une lettre pour avoir une nouvelle carte d'assuré social
+fr: Fais-moi un mot pour que ma caisse m'envoie un nouvel exemplaire de ma carte de santé
+fr: Je ne retrouve plus ma carte de Sécu nulle part, il faut que j'en refasse une
+fr: mon portefeuille s'est fait piquer avec ma carte vitale dedans, ecris a l'assurance maladie
+fr: Ma carte Vitale est cassée en deux, comment je demande à la caisse de m'en envoyer une autre ?
+fr: Ma photo sur la carte Vitale date d'il y a vingt ans, aide-moi à demander une carte à jour
+fr: Le pharmacien n'arrive plus à lire ma carte Vitale, prépare la demande de remplacement
+fr: Mon fils a seize ans et doit avoir sa propre carte Vitale, écris à la CPAM
+fr: J'ai changé de nom en me mariant, il me faut une carte Vitale avec le bon nom, rédige le courrier
+fr: Il faut que j'envoie un mot à la caisse : j'ai laissé ma carte vitale dans un taxi
+fr: Je n'ai jamais reçu ma carte Vitale après mon changement de caisse, aide-moi à la réclamer
+fr: ma carte vitale a fini a la machine a laver, elle marche plus, tu peux leur ecrire
+fr: Écris à l'Assurance maladie pour qu'on me fabrique une nouvelle carte, la mienne a disparu depuis le {date}
+fr: Je pars en voyage bientôt et je n'ai plus ma carte Vitale, demande vite à la caisse de m'en refaire une
+fr: Le médecin m'a dit que ma carte Vitale n'était plus valide, prépare la demande d'une nouvelle
+fr: Ma mère a perdu son sac avec sa carte Vitale, écris à sa caisse pour en commander une autre
+fr: La puce de ma carte Vitale est abîmée, aide-moi à en obtenir une neuve
+fr: Peux-tu écrire à l'organisme pour obtenir un double de ma carte d'assuré après sa disparition ?
+en: Write a lost health insurance card report to {destinataire}.
+en: Draft a letter to request a new Vitale card.
+en: I need a letter to report my health insurance card as lost
+en: Prepare a request to replace my Vitale card
+en: lost Vitale card please
+en: My health card was stolen, write to my insurance fund
+en: Template letter to get a duplicate of my social security card
+en: Write a request for a new health card, number {reference}
+en: I misplaced my Vitale card, help me write to the health insurance office
+en: Letter to renew my damaged health card, lost since {date}
+en: I can't find my health insurance card anywhere, I need a new one
+en: my wallet got nicked with my Vitale card in it, write to the health insurance
+en: My Vitale card snapped in half, how do I ask the fund to send another?
+en: The photo on my health card is twenty years old, help me ask for an updated card
+en: The pharmacist can't read my Vitale card any more, prepare the replacement request
+en: I changed my name when I got married and need a Vitale card with the right name, write the letter
+en: I left my health insurance card in a taxi, write to the fund
+en: I never received my Vitale card after switching insurance offices, help me claim it
+en: my health card went through the washing machine and doesn't work, can you write to them
+en: My mum lost her bag with her Vitale card, write to her fund to order a new one
+en: Could you write to the fund so they issue me a replacement of my insured card after it went missing?
+--- fr
+Objet : Perte de ma carte Vitale, demande de remplacement
+{destinataire|Madame, Monsieur},
+Je vous informe que ma carte Vitale a été perdue le {date}, numéro de sécurité sociale {reference}.
+Je vous prie de bien vouloir la désactiver et de m'en adresser une nouvelle.
+Vous trouverez ci-joint une photo d'identité conforme et une copie de ma pièce d'identité.
+Dans l'attente, pourriez-vous m'indiquer comment bénéficier de mes remboursements ?
+Je vous remercie par avance.
+Cordialement,
+[Votre nom]
+--- en
+Subject: Lost Vitale card, replacement request
+{destinataire|Dear Sir or Madam},
+I am writing to inform you that my Vitale card was lost on {date}, social security number {reference}.
+Please deactivate it and send me a new one.
+Please find enclosed a compliant ID photo and a copy of my identity document.
+In the meantime, could you tell me how I can still receive my reimbursements?
+Thank you in advance.
+Kind regards,
+[Your name]

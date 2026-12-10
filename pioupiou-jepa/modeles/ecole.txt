@@ -1,0 +1,941 @@
+# © 2026 Tony dev web. Licence PolyForm Noncommercial 1.0.0 (voir LICENSE).
+
+=== ecole.inscription
+titre: Inscription d'un enfant à l'école | Enrolling a child in school
+fr: Rédige une demande d'inscription de mon enfant à l'école de {destinataire}.
+fr: Écris une lettre pour inscrire mon fils à l'école.
+fr: J'ai besoin d'un courrier pour inscrire ma fille en maternelle
+fr: Prépare-moi une demande d'inscription scolaire pour la rentrée
+fr: inscription école stp
+fr: Mon enfant entre en CP, il me faut une lettre d'inscription pour le directeur
+fr: Modèle de lettre d'inscription dans une école primaire
+fr: Je viens d'emménager, écris la demande pour inscrire mes enfants à l'école
+fr: Peux-tu écrire une lettre pour l'inscription de mon enfant au collège ?
+fr: Courrier d'inscription scolaire pour la rentrée de septembre
+fr: Je souhaite inscrire mon fils dans votre établissement, aide-moi à rédiger
+fr: Fais-moi un mail pour demander l'inscription de ma fille à l'école
+fr: Demande d'inscription en classe de [niveau] pour la prochaine année scolaire
+fr: Écris au directeur pour inscrire mon enfant dans son école
+fr: Je veux scolariser mon enfant dans cette école, rédige la lettre
+fr: Lettre pour l'inscription de mon enfant à la cantine et à l'école
+fr: Aide-moi à écrire une demande d'inscription scolaire pour mon petit dernier
+fr: Rédige une lettre à la mairie pour une inscription à l'école communale
+fr: Un courrier poli pour faire entrer mon enfant à l'école
+fr: On arrive dans le quartier en janvier et ma fille n'a pas encore d'école, aide-moi à écrire au directeur
+fr: mon petit aura 3 ans en septembre, faut que je le mette a l'ecole, ecris pour moi
+fr: Comment je demande à l'école du village de prendre mon fils l'année prochaine ?
+fr: Nous rentrons de l'étranger et nos enfants doivent reprendre l'école ici, prépare la demande d'admission
+fr: Il faut que j'envoie un courrier à la mairie pour que mon enfant ait une place en petite section
+fr: Ma fille passe en sixième, il faut l'inscrire au collège du secteur, rédige la lettre
+fr: Je voudrais que mon fils rejoigne votre école privée à la rentrée, écris la demande au chef d'établissement
+fr: On vient d'adopter un enfant de 7 ans et il doit aller à l'école, aide-moi à faire la demande
+fr: j'ai besoin d'une place a l'ecole pour mon fils en cours d'annee, on a demenage
+fr: Écris au lycée pour que ma fille y fasse sa seconde l'an prochain
+fr: Rédige un mail à {destinataire} pour que mon enfant soit accueilli dans sa classe dès la rentrée
+fr: Mon enfant était instruit à la maison et doit maintenant aller à l'école, prépare le courrier
+fr: Comment je fais entrer ma fille en maternelle dans l'école à côté de chez nous ?
+fr: Il me faut une lettre pour que mes jumeaux soient admis en CE1 dans cette école
+fr: Prépare la demande pour mettre mon fils à l'école communale à notre arrivée
+fr: Écris à la directrice de l'école de notre secteur pour inscrire mon fils à la rentrée prochaine
+fr: Rédige la demande d'inscription de ma fille en petite section avec les pièces jointes demandées
+fr: Prépare un courrier pour faire scolariser mon enfant dans l'école de notre quartier
+fr: Aide-moi à demander une première inscription scolaire pour mon fils qui entre en maternelle
+fr: Nous venons d'arriver dans la commune, rédige la lettre d'inscription de nos enfants à l'école du secteur
+fr: Demande à {destinataire} d'inscrire mon enfant dans son école
+fr: Je voudrais que mon bambin soit accueilli dans votre école à la rentrée, peux-tu m'écrire le message ?
+en: Write a letter to enrol my child at {destinataire}'s school.
+en: Draft a school enrolment request for my son.
+en: I need a letter to enrol my daughter in primary school
+en: Prepare a school registration letter for the new school year
+en: school enrolment letter please
+en: We just moved, write the request to enrol my kids in school
+en: Can you write a letter to register my child at the local school?
+en: Help me write a school admission request for September
+en: Write to the headteacher to enrol my child in their school
+en: I want to enrol my son in your school, help me write it
+en: Letter to register my child for school
+en: We're moving into the area in January and my daughter has no school yet, help me write to the head
+en: my little one turns 3 in September, I need to get him into school, write it for me
+en: How do I ask the village school to take my son next year?
+en: We're coming back from abroad and the kids need to restart school here, prepare the admission request
+en: My daughter is starting secondary school, I need to register her at the local one, write the letter
+en: We just adopted a 7-year-old who needs to start school, help me make the request
+en: i need a school place for my son mid-year, we moved
+en: My child was home-schooled and now has to go to school, write the letter
+en: I need a letter so my twins can be admitted to year 3 at this school
+en: Write to the secondary school so my daughter can start there next year
+en: Write to the head of our local school to enrol my son for next year
+en: Draft an enrolment request for my daughter in nursery with the required documents
+en: Help me register my child at the school in our neighbourhood
+en: We just moved here, write the letter to enrol our children at the local school
+en: I would like my little one to be welcomed at your school next term, can you write the message?
+--- fr
+Objet : Demande d'inscription de mon enfant
+{destinataire|Madame, Monsieur},
+Je souhaite inscrire mon enfant [nom de l'enfant], né(e) le [date de naissance], dans votre école pour la prochaine rentrée.
+Il/Elle serait scolarisé(e) en classe de [niveau].
+Vous trouverez ci-joint les pièces demandées : livret de famille, justificatif de domicile et carnet de santé.
+Je reste à votre disposition pour tout renseignement ou rendez-vous.
+Je vous prie d'agréer, {destinataire|Madame, Monsieur}, l'expression de mes salutations distinguées.
+[Votre nom]
+--- en
+Subject: School enrolment request for my child
+{destinataire|Dear Sir or Madam},
+I would like to enrol my child [child's name], born on [date of birth], at your school for the coming school year.
+He/She would join the [year group] class.
+Please find enclosed the requested documents: family record, proof of address and health record.
+I remain at your disposal for any information or meeting.
+Kind regards,
+[Your name]
+
+=== ecole.derogation
+titre: Demande de dérogation de secteur | School catchment exemption request
+fr: Rédige une demande de dérogation de secteur scolaire pour {destinataire}.
+fr: Écris une lettre pour demander une dérogation scolaire.
+fr: J'ai besoin d'un courrier de dérogation pour inscrire mon enfant hors secteur
+fr: Prépare-moi une demande de dérogation à la carte scolaire
+fr: dérogation scolaire stp
+fr: Mon fils doit aller dans une autre école que celle de mon secteur, écris la demande
+fr: Modèle de lettre de dérogation de secteur
+fr: Je voudrais une dérogation pour que ma fille change d'établissement, aide-moi à rédiger
+fr: Peux-tu écrire une demande de dérogation pour le collège ?
+fr: Courrier pour obtenir une dérogation à la carte scolaire
+fr: Je veux inscrire mon enfant hors de son secteur, fais-moi la lettre
+fr: Demande de dérogation pour rapprochement du lieu de travail
+fr: Rédige une demande de dérogation au directeur académique
+fr: Lettre de dérogation pour garder mon enfant dans son école actuelle après mon déménagement
+fr: J'ai besoin de justifier une dérogation pour un frère déjà scolarisé dans l'école
+fr: Fais-moi un mail pour demander une dérogation de secteur
+fr: Écris une demande de dérogation pour raisons médicales
+fr: Aide-moi à écrire pour être dispensé de la carte scolaire
+fr: Dérogation de secteur : prépare le courrier de motivation
+fr: L'école de notre quartier est trop loin de mon travail, je voudrais mettre mon fils dans celle près du bureau
+fr: ma fille veut faire allemand et c'est que dans le college d'a coté, pas le notre, aide moi a demander
+fr: Comment je demande à l'inspection que mon enfant aille dans une école qui n'est pas celle de notre adresse ?
+fr: Son grand frère est déjà dans l'autre collège, on voudrait qu'ils soient ensemble, écris pour l'autoriser
+fr: Mon fils a un handicap et l'école de notre zone n'est pas adaptée, prépare la demande pour une autre école
+fr: Il faut que j'envoie un courrier à l'académie : la nounou habite près d'une autre école que celle prévue
+fr: On nous a affectés à un collège mais mon fils est suivi à l'hôpital juste à côté d'un autre, écris pour changer
+fr: j'veux pas que mon gosse aille dans l'ecole qu'on nous impose, je voudrais celle d'a cote
+fr: Écris au maire pour que ma fille soit scolarisée dans une autre commune que la nôtre
+fr: Rédige une lettre à {destinataire} pour accepter mon enfant même si nous ne dépendons pas de son secteur
+fr: Ma fille fait du sport-études dans un collège hors de notre zone, aide-moi à demander l'autorisation
+fr: Je garde mes petits-enfants après l'école, j'aimerais qu'ils soient scolarisés près de chez moi plutôt que dans leur secteur
+fr: Comment justifier qu'on veut une autre école que celle attribuée par la mairie ?
+fr: On nous a imposé un lycée et je voudrais contester l'affectation pour un autre plus proche
+fr: Prépare la lettre pour que mon fils soit accepté dans l'école du quartier de mes parents
+fr: Écris à l'inspection académique pour demander une dérogation à la carte scolaire pour mon fils
+fr: Rédige la demande de dérogation pour que ma fille soit scolarisée hors de notre secteur
+fr: Prépare un courrier à la mairie pour obtenir une dérogation de secteur, l'école voulue n'est pas celle de notre adresse
+fr: Aide-moi à motiver une demande de dérogation pour garder mon enfant dans une école hors périmètre
+fr: On nous a attribué l'école du secteur mais nous voulons celle d'à côté pour raison familiale, rédige la demande de dérogation
+fr: Écris à {destinataire} pour demander une dérogation de secteur scolaire pour mon enfant
+fr: Mon petit ne relève pas du bon périmètre scolaire mais je tiens à cet établissement, peux-tu plaider ma cause par écrit ?
+en: Write a school catchment exemption request to {destinataire}.
+en: Draft a letter asking for a school catchment area exemption.
+en: I need a letter to enrol my child outside our catchment area
+en: Prepare an out-of-catchment school admission request
+en: school catchment waiver please
+en: My son has to attend a different school than ours, write the request
+en: Can you write a request for an exemption from the school zone?
+en: Help me write to ask for my daughter to change school outside our area
+en: Letter asking for an exception to the school zoning
+en: Write to the education authority to request a catchment exemption
+en: I want my child to keep going to the same school after we move, write the letter
+en: Our local school is too far from my work, I'd like my son in the one near the office
+en: my daughter wants to take German and only the school next door offers it, not ours, help me ask
+en: His older brother is already at the other school, we want them together, write to get permission
+en: My son is disabled and our zone's school isn't suitable, prepare a request for another one
+en: The childminder lives near a different school from the one we're assigned, write to the education office
+en: i don't want my kid going to the school they forced on us, i want the one next door
+en: Write to the mayor so my daughter can attend school in another town than ours
+en: My daughter does a sports programme at a school outside our area, help me ask for permission
+en: How do I justify wanting a different school from the one the council assigned?
+en: Write the letter so my son can go to the school in my parents' neighbourhood instead of ours
+en: Write to the education authority requesting a catchment area exemption for my son
+en: Draft an exemption request so my daughter can attend a school outside our zone
+en: Help me justify a request for my child to go to a school other than the one assigned
+en: Ask the town hall for a school catchment waiver for my child
+en: My kid lives in the wrong school district but I really want this school, can you make my case in writing?
+--- fr
+Objet : Demande de dérogation de secteur scolaire
+{destinataire|Madame, Monsieur},
+Je vous sollicite pour obtenir une dérogation de secteur en faveur de mon enfant [nom de l'enfant], domicilié(e) au [adresse].
+Je souhaite qu'il/elle soit scolarisé(e) à l'école [nom de l'école] pour le motif suivant : [motif].
+Cette demande est motivée par [explication de votre situation familiale].
+Je joins à ce courrier les justificatifs nécessaires.
+Dans l'attente de votre réponse, je vous remercie de l'attention portée à ma demande.
+Je vous prie d'agréer, {destinataire|Madame, Monsieur}, l'expression de mes salutations distinguées.
+[Votre nom]
+--- en
+Subject: Request for a school catchment exemption
+{destinataire|Dear Sir or Madam},
+I am writing to request a catchment area exemption for my child [child's name], who lives at [address].
+I would like him/her to attend [name of school] for the following reason: [reason].
+This request is based on [explanation of your family situation].
+I enclose the necessary supporting documents.
+I look forward to your reply and thank you for considering my request.
+Kind regards,
+[Your name]
+
+=== ecole.rdv_professeur
+titre: Demande de rendez-vous avec un professeur | Request for a meeting with a teacher
+fr: Rédige un mot pour demander un rendez-vous à {destinataire}, le professeur de mon enfant.
+fr: Écris à la maîtresse pour demander un rendez-vous.
+fr: J'ai besoin d'un message pour rencontrer le professeur de ma fille
+fr: Prépare-moi une demande de rendez-vous avec l'enseignant de mon fils
+fr: rdv avec la maîtresse stp
+fr: Je voudrais voir le prof principal de mon enfant, écris-lui un mail
+fr: Modèle de lettre pour demander un entretien avec un enseignant
+fr: Mon enfant a des difficultés en maths, écris au professeur pour fixer un rendez-vous
+fr: Peux-tu écrire un message au professeur pour discuter des résultats de ma fille ?
+fr: Courrier pour demander à rencontrer l'instituteur
+fr: Je souhaite échanger avec l'enseignante de mon fils, aide-moi à rédiger
+fr: Demande de rendez-vous avec le professeur
+fr: Fais-moi un mail poli pour solliciter un entretien avec le professeur principal
+fr: Écris un mot dans le cahier de liaison pour avoir un rendez-vous avec la maîtresse
+fr: J'aimerais faire le point avec l'enseignant sur le comportement de mon enfant
+fr: Lettre au professeur pour parler du suivi scolaire de ma fille
+fr: Rédige une demande d'entretien parents-professeur
+fr: Aide-moi à demander une rencontre avec le maître de mon petit
+fr: Message à l'enseignant : je veux qu'on se voie pour la scolarité de mon enfant
+fr: Ma fille rentre tous les soirs en pleurant à cause de ses notes, j'aimerais en parler avec sa maîtresse
+fr: mon fils a eu un mot dans son carnet, je voudrais voir le prof pour comprendre
+fr: Comment je demande à l'enseignant de CM2 de nous recevoir un soir après la classe ?
+fr: Les devoirs me semblent trop durs pour mon enfant, aide-moi à proposer une rencontre à la maîtresse
+fr: Il faut que j'envoie un message au professeur de français pour qu'on se voie au sujet de ma fille
+fr: Mon fils ne veut plus aller en cours de sport, je voudrais échanger avec son prof de vive voix
+fr: On pense que notre fille est dyslexique, on voudrait rencontrer son instituteur pour en discuter
+fr: je comprends pas le bulletin de mon fils, faut que je vois sa prof
+fr: Écris un mot à la maîtresse pour qu'on fasse un point en tête à tête sur le trimestre
+fr: Rédige un message à {destinataire} pour lui proposer de nous voir avant les vacances
+fr: Mon enfant s'ennuie en classe, j'aimerais en parler avec son professeur, prépare le mot
+fr: Aide-moi à demander au prof de maths un entretien sur l'orientation de mon fils
+fr: Ma fille dit qu'elle n'ose plus participer en classe, je voudrais en discuter avec l'enseignante
+fr: Comment je propose au professeur principal de nous retrouver au collège pour parler de mon fils ?
+fr: On aimerait connaître l'avis de l'enseignant sur le passage en classe supérieure, demande-lui à le rencontrer
+fr: Peux-tu m'aider à proposer une entrevue au professeur de mon gamin ?
+en: Write a note asking {destinataire}, my child's teacher, for a meeting.
+en: Draft a message to request a meeting with my daughter's teacher.
+en: I need a message to meet my son's teacher
+en: Prepare a parent-teacher meeting request
+en: teacher meeting request please
+en: My child is struggling in maths, write to the teacher to set up a meeting
+en: Can you write to the teacher to discuss my daughter's results?
+en: Help me write an email to ask for an appointment with the head teacher
+en: Write a polite note asking to see my child's teacher
+en: I would like to talk with my son's teacher about his progress, help me write it
+en: Letter to the teacher about my child's schooling
+en: My daughter comes home crying about her marks every night, I'd like to talk to her teacher
+en: my son got a note in his homework diary, i want to see the teacher to understand
+en: How do I ask the year 6 teacher to see us one evening after class?
+en: The homework seems too hard for my child, help me suggest a meeting with the teacher
+en: We think our daughter might be dyslexic and want to meet her teacher to discuss it
+en: i don't understand my son's report card, I need to see his teacher
+en: My child is bored in class, I'd like to talk to the teacher about it, write the note
+en: Help me ask the maths teacher for a meeting about my son's options
+en: How do I suggest meeting the form tutor at school to talk about my son?
+en: We'd like the teacher's view on whether our child should move up a year, ask to meet them
+en: Could you help me ask my kid's teacher for a sit-down chat?
+--- fr
+Objet : Demande de rendez-vous
+{destinataire|Madame, Monsieur},
+Je suis le parent de [nom de l'enfant], élève de la classe de [classe].
+Je souhaiterais vous rencontrer afin de faire le point sur sa scolarité et sur [sujet].
+Je suis disponible [créneaux] et m'adapterai volontiers à votre emploi du temps.
+Pourriez-vous me proposer une date ?
+Je vous remercie par avance de votre disponibilité.
+Cordialement,
+[Votre nom]
+--- en
+Subject: Meeting request
+{destinataire|Dear Sir or Madam},
+I am the parent of [child's name], a pupil in class [class].
+I would like to meet you to review his/her progress at school and to discuss [topic].
+I am available [time slots] and will gladly adapt to your schedule.
+Could you please suggest a date?
+Thank you in advance for your time.
+Kind regards,
+[Your name]
+
+=== ecole.demande_stage
+titre: Demande de stage | Internship application
+fr: Rédige une demande de stage pour l'entreprise {destinataire}.
+fr: Écris un courrier pour demander un stage, je suis étudiant.
+fr: J'ai besoin d'une demande de stage pour ma formation
+fr: Prépare-moi une lettre pour trouver un stage de [durée] dans une entreprise
+fr: demande de stage stp
+fr: Je cherche un stage d'observation de 3e, écris la lettre
+fr: Modèle de demande de stage pour un étudiant en BTS
+fr: Je suis en licence et cherche un stage, aide-moi à écrire aux entreprises
+fr: Peux-tu écrire une demande de stage de fin d'études ?
+fr: Courrier pour proposer ma candidature à un stage du {date} au [date de fin]
+fr: Je dois faire un stage obligatoire, rédige ma demande pour cette entreprise
+fr: Demande de stage de deux mois dans votre société
+fr: Fais-moi un mail pour solliciter un stage dans le service [service]
+fr: Écris à un employeur pour obtenir un stage d'été
+fr: Aide-moi à rédiger ma demande de stage en alternance
+fr: Je suis lycéen, il me faut un message pour décrocher un stage de seconde
+fr: Rédige une demande de stage poli et motivée pour un étudiant
+fr: Stage de découverte en entreprise : prépare la demande
+fr: Je veux faire mon stage chez vous, écris la demande à la direction
+fr: Je suis en école de commerce et je dois trouver une entreprise pour six mois, aide-moi à les contacter
+fr: faut que je trouve une boite pour ma periode en entreprise de 3eme, ecris pour moi
+fr: Comment je demande à un cabinet d'architectes de m'accueillir quelques semaines pour apprendre ?
+fr: Mon école exige une expérience pratique cet été, prépare un courrier pour une entreprise du coin
+fr: Il faut que j'envoie un mail à une agence de com pour qu'elle me prenne en stagiaire
+fr: Je fais un CAP cuisine et je cherche un restaurant qui m'accueille en stage, rédige la lettre
+fr: J'aimerais découvrir le métier de vétérinaire, écris à une clinique vétérinaire pour y passer une semaine
+fr: je suis en master et je dois faire 6 mois en entreprise, aide moi a trouver une boite qui m'accueille
+fr: Écris à la mairie pour que je puisse faire ma période d'immersion dans leurs services
+fr: Rédige une lettre à {destinataire} pour être accueilli en stage à partir du {date}
+fr: Ma fille en seconde doit trouver un stage d'observation, aide-moi à écrire aux entreprises pour elle
+fr: Je suis en reconversion et je dois faire une période d'immersion en entreprise, prépare la demande
+fr: Comment je convaincs un laboratoire de me prendre pour mon stage de recherche ?
+fr: Je cherche une entreprise pour mon stage de fin de BTS, écris un courrier motivé
+fr: Prépare un mail pour un hôpital : je suis élève infirmière et je cherche un lieu de stage
+fr: Je suis étudiant et je cherche une entreprise pour mon stage obligatoire, rédige la candidature
+fr: Écris à une société pour lui demander de m'accueillir comme stagiaire dans le cadre de mes études
+fr: Prépare une lettre de demande de stage pour un élève de troisième qui veut découvrir un métier
+fr: Aide-moi à postuler pour un stage étudiant de quelques mois avec mon CV joint
+fr: Rédige la candidature spontanée d'un étudiant à un stage dans votre entreprise
+fr: Demande à une entreprise de me prendre en stage à partir du {date}
+fr: Étudiant à la recherche d'une immersion professionnelle, pourrais-tu m'écrire un message pour les patrons ?
+en: Write an internship application for the company {destinataire}.
+en: Draft a letter asking for an internship, I'm a student.
+en: I need an internship request for my studies
+en: Prepare a letter to find a [duration] internship at a company
+en: internship request please
+en: I'm looking for a work experience placement, write the letter
+en: Can you write a final-year internship request?
+en: Help me write to companies for an internship starting {date}
+en: Write a polite internship request for a university student
+en: I have to do a mandatory internship, draft my request to this company
+en: I want to do my placement with you, write to the management
+en: I'm at business school and need a company for six months, help me contact them
+en: need to find a company for my year 10 work experience, write it for me
+en: How do I ask an architecture firm to take me on for a few weeks to learn?
+en: My school requires practical experience this summer, prepare a letter to a local company
+en: I want to discover what vets do, write to a vet clinic to spend a week there
+en: I'm doing a cooking diploma and need a restaurant for my training period, write the letter
+en: I'm retraining and need a work placement in a company, prepare the request
+en: How do I convince a lab to take me for my research placement?
+en: Write to a hospital: I'm a nursing student looking for a placement
+en: My daughter needs to find an observation placement, help me write to companies for her
+en: I'm a student looking for a company for my compulsory internship, write the application
+en: Write to a firm asking them to take me on as an intern as part of my studies
+en: Draft an internship request for a year-ten pupil who wants to discover a job
+en: Help me apply for a student placement of a few months with my CV attached
+en: As a student seeking some hands-on professional experience, could you write a message to the bosses for me?
+--- fr
+Objet : Demande de stage
+{destinataire|Madame, Monsieur},
+Actuellement étudiant(e) en [formation] à [établissement], je recherche un stage de [durée] à partir du {date}.
+Votre entreprise m'intéresse particulièrement pour [raison].
+Je souhaite y découvrir le métier de [métier] et y mettre en pratique mes connaissances.
+Mon CV est joint à ce courrier.
+Je serais ravi(e) de vous rencontrer pour vous exposer ma motivation.
+Je vous prie d'agréer, {destinataire|Madame, Monsieur}, l'expression de mes salutations distinguées.
+[Votre nom]
+--- en
+Subject: Internship application
+{destinataire|Dear Sir or Madam},
+I am currently a student in [programme] at [institution], and I am looking for a [duration] internship starting on {date}.
+Your company interests me in particular because of [reason].
+I would like to discover the profession of [profession] there and put my knowledge into practice.
+My CV is attached to this letter.
+I would be delighted to meet you to explain my motivation.
+Kind regards,
+[Your name]
+
+=== ecole.convention_stage
+titre: Convention de stage | Internship agreement
+fr: Rédige un mail à {destinataire} pour faire signer ma convention de stage.
+fr: Écris pour demander la convention de stage.
+fr: J'ai besoin d'un message pour que l'entreprise signe ma convention de stage
+fr: Prépare-moi un courrier pour relancer la signature de la convention de stage
+fr: convention de stage stp
+fr: Mon école attend la convention de stage signée, écris à mon tuteur
+fr: Modèle de message pour envoyer une convention de stage à signer
+fr: Je dois retourner la convention de stage à mon établissement, aide-moi à rédiger
+fr: Peux-tu écrire un mail pour obtenir la convention de stage ?
+fr: Courrier à l'école pour demander l'envoi de la convention de stage
+fr: Mon stage commence le {date}, il me faut un message pour la convention
+fr: Demande de signature de convention de stage à mon maître de stage
+fr: Fais-moi un mail à l'entreprise pour leur envoyer la convention à compléter
+fr: Écris au secrétariat pour que la convention de mon stage soit éditée
+fr: Aide-moi à demander la convention de stage à mon établissement
+fr: Rédige une relance : la convention de stage n'a pas été signée
+fr: Message à l'entreprise d'accueil pour valider la convention
+fr: Il manque la signature sur ma convention de stage, écris pour la réclamer
+fr: Courriel pour transmettre le document de stage à faire signer avant mon arrivée
+fr: L'entreprise m'a dit oui pour le stage mais le papier tripartite n'est toujours pas revenu signé
+fr: mon tuteur a pas encore signe le document de l'ecole, je peux pas commencer, ecris lui
+fr: Comment je demande à mon école de préparer le document officiel pour le stage que j'ai trouvé ?
+fr: Il faut que j'envoie à l'entreprise d'accueil le contrat de stage pour qu'ils le remplissent
+fr: Le service des stages de ma fac attend les infos de l'entreprise pour éditer le document, aide-moi à les relancer
+fr: Mon stage démarre lundi et l'accord entre l'école et la boîte n'est pas finalisé, rédige un mail urgent
+fr: Le maître de stage a perdu le document à signer, écris pour le lui renvoyer
+fr: Ma convention a une erreur de dates, il faut demander à l'école de la corriger
+fr: je dois faire signer le papier du stage par le directeur de l'entreprise, prepare le mail
+fr: Écris à la responsable RH pour qu'elle complète et retourne l'accord de stage
+fr: Rédige un mot à {destinataire} pour rappeler que la convention doit être signée avant mon arrivée
+fr: Mon école ne m'a pas encore envoyé le document tripartite pour mon stage, aide-moi à le réclamer
+fr: Comment je dis à mon tuteur qu'il manque son tampon sur l'accord de stage ?
+fr: L'entreprise veut modifier les horaires prévus dans ma convention, écris à l'école pour faire un avenant
+fr: Prépare un mail pour que les trois signatures du document de stage soient réunies à temps
+fr: Avant de commencer mon stage, il faut régulariser le papier officiel avec l'école, peux-tu écrire à la personne concernée ?
+en: Write an email to {destinataire} to get my internship agreement signed.
+en: Draft a message asking for the internship agreement.
+en: I need a message so the company signs my internship agreement
+en: Prepare a reminder about signing the internship agreement
+en: internship agreement please
+en: My school is waiting for the signed internship agreement, write to my supervisor
+en: Can you write an email to get the placement agreement?
+en: Help me write to send the internship agreement for signature
+en: Write to my school to ask for the internship agreement
+en: My internship starts on {date}, I need a message about the agreement
+en: Email to the host company to have the training agreement completed
+en: The company said yes to my internship but the three-party agreement still hasn't come back signed
+en: my supervisor hasn't signed the school's form yet so i can't start, write to him
+en: I need to send the host company the internship contract so they can fill it in
+en: My university's placement office needs the company's details to issue the agreement, help me chase them
+en: My internship starts Monday and the agreement between school and company isn't finalised, write an urgent email
+en: My supervisor lost the form to sign, write to send it again
+en: The dates on my placement agreement are wrong, I need to ask the school to fix them
+en: Write to the HR manager so she completes and returns the internship agreement
+en: How do I tell my supervisor his company stamp is missing on the agreement?
+en: The company wants to change the hours in my agreement, write to the school for an amendment
+en: Before my placement begins, the official paperwork must be sorted out with the school, can you write to the right person?
+--- fr
+Objet : Convention de stage
+{destinataire|Madame, Monsieur},
+Dans le cadre de mon stage de [durée] prévu à partir du {date}, la convention de stage doit être établie et signée par toutes les parties.
+Je vous prie de bien vouloir me la faire parvenir, ou de me la retourner signée si elle vous a déjà été transmise.
+Vous trouverez ci-joint les informations nécessaires à son établissement.
+Je vous serais reconnaissant(e) de me la renvoyer avant le [date limite].
+Je vous remercie de votre aide.
+Cordialement,
+[Votre nom]
+--- en
+Subject: Internship agreement
+{destinataire|Dear Sir or Madam},
+For my [duration] internship due to start on {date}, the internship agreement must be drawn up and signed by all parties.
+Please send it to me, or return it signed if it has already been sent to you.
+You will find attached the information needed to prepare it.
+I would be grateful if you could send it back before [deadline].
+Thank you for your help.
+Kind regards,
+[Your name]
+
+=== ecole.bourse
+titre: Demande de bourse d'études | Study grant application
+fr: Rédige une demande de bourse d'études pour {destinataire}.
+fr: Écris une lettre pour demander une bourse.
+fr: J'ai besoin d'une lettre pour une demande de bourse étudiante
+fr: Prépare-moi un courrier pour obtenir une bourse scolaire
+fr: demande de bourse stp
+fr: Je suis étudiant avec peu de ressources, écris ma demande de bourse
+fr: Modèle de lettre de demande de bourse d'études supérieures
+fr: Je veux candidater à une bourse, aide-moi à rédiger ma lettre
+fr: Peux-tu écrire une demande de bourse pour mon fils qui entre au lycée ?
+fr: Courrier pour demander une aide financière aux études
+fr: Demande de bourse de mérite pour mes études
+fr: Fais-moi une lettre pour solliciter une bourse auprès d'une fondation
+fr: Écris une demande de bourse sur critères sociaux
+fr: Je dois financer mes études, rédige la lettre de demande de bourse
+fr: Aide-moi à expliquer ma situation pour obtenir une bourse
+fr: Lettre de motivation pour une bourse d'études à l'étranger
+fr: Rédige un recours : ma bourse m'a été refusée
+fr: Mail à l'organisme pour une demande de bourse
+fr: Dossier de bourse : prépare la lettre d'accompagnement
+fr: Mes parents ne peuvent pas payer mes études à la fac, j'ai besoin d'une aide pour continuer
+fr: sans aide financiere je vais devoir arreter mes etudes, ecris pour demander un soutien
+fr: Comment je demande au Crous une aide pour mon année d'études ?
+fr: Je suis mère seule et je ne peux pas payer la scolarité de mon fils au collège, aide-moi à demander une aide
+fr: Il faut que j'envoie un dossier à une fondation qui finance les étudiants méritants, rédige la lettre
+fr: J'ai été accepté dans une école d'ingénieurs mais les frais sont trop élevés pour nous, prépare une demande de financement
+fr: Je veux partir un semestre en Erasmus mais je n'ai pas les moyens, écris pour obtenir une aide à la mobilité
+fr: mes resultats sont bons mais j'ai pas d'argent pour continuer, je voudrais une aide pour mes etudes
+fr: Écris à la région pour solliciter une aide financière pour ma formation d'infirmier
+fr: Rédige un courrier à {destinataire} pour expliquer que ma famille a peu de revenus et que j'ai besoin d'aide pour étudier
+fr: Ma situation a changé depuis le décès de mon père, je voudrais que mon aide aux études soit réévaluée
+fr: Aide-moi à convaincre l'association de financer mon année de master
+fr: Comment présenter ma situation pour avoir de l'argent pour mes études à l'étranger ?
+fr: Mon fils entre en prépa et on n'a pas les moyens, prépare la demande d'aide financière
+fr: Je travaille à côté de mes études et ça ne suffit pas, écris pour demander une allocation d'études
+fr: Je galère à payer ma scolarité, pourrais-tu m'écrire un courrier pour décrocher un soutien financier ?
+en: Write a study grant application for {destinataire}.
+en: Draft a letter asking for a scholarship.
+en: I need a letter for a student grant application
+en: Prepare a letter to obtain a school grant
+en: scholarship application please
+en: I'm a student with limited means, write my grant request
+en: Can you write a scholarship request for my son starting high school?
+en: Help me write a letter for a merit scholarship for my studies
+en: Write to a foundation to request a bursary
+en: I have to fund my studies, draft the scholarship application letter
+en: Help me explain my situation to get a grant
+en: My parents can't afford my university studies, I need financial help to carry on
+en: without financial aid i'll have to drop out, write to ask for support
+en: How do I ask the student services body for help funding my year?
+en: I got into an engineering school but the fees are too high for us, prepare a funding request
+en: I want to do an Erasmus semester but can't afford it, write to get mobility funding
+en: Write to the regional council to ask for financial help for my nursing training
+en: My situation changed after my father died, I'd like my study aid to be reassessed
+en: Help me convince the charity to fund my master's year
+en: My son is starting a preparatory class and we can't afford it, prepare the financial aid request
+en: I work alongside my studies and it's not enough, write to ask for a student allowance
+en: I'm struggling to pay my tuition, could you write a letter to secure some financial support?
+--- fr
+Objet : Demande de bourse d'études
+{destinataire|Madame, Monsieur},
+Je suis actuellement inscrit(e) en [formation] à [établissement] et je souhaite solliciter une bourse pour l'année [année].
+Ma situation financière et familiale est la suivante : [description de votre situation].
+Mon parcours scolaire et mes résultats témoignent de mon engagement : [résultats].
+Je joins à cette demande l'ensemble des pièces justificatives.
+Je vous remercie de l'attention que vous porterez à mon dossier.
+Je vous prie d'agréer, {destinataire|Madame, Monsieur}, l'expression de mes salutations distinguées.
+[Votre nom]
+--- en
+Subject: Study grant application
+{destinataire|Dear Sir or Madam},
+I am currently enrolled in [programme] at [institution] and would like to apply for a grant for the year [year].
+My financial and family situation is as follows: [description of your situation].
+My academic record and results show my commitment: [results].
+I enclose all the supporting documents with this application.
+Thank you for considering my application.
+Kind regards,
+[Your name]
+
+=== ecole.releve_notes
+titre: Demande de relevé de notes ou de diplôme | Request for a transcript or diploma copy
+fr: Rédige une demande de relevé de notes à {destinataire}.
+fr: Écris une lettre pour obtenir mon relevé de notes.
+fr: J'ai besoin d'un courrier pour récupérer une copie de mon diplôme
+fr: Prépare-moi une demande de duplicata de diplôme
+fr: relevé de notes stp
+fr: Je dois fournir mon relevé de notes, écris à la scolarité
+fr: Modèle de lettre pour demander un relevé de notes à l'université
+fr: J'ai perdu mon diplôme, aide-moi à demander une copie
+fr: Peux-tu écrire un mail au secrétariat pour mes notes de l'année dernière ?
+fr: Courrier pour demander une attestation de réussite
+fr: Demande d'un relevé de notes du baccalauréat
+fr: Fais-moi un message pour obtenir mon bulletin et mon certificat de scolarité
+fr: Écris à mon ancien établissement pour récupérer mes résultats
+fr: Il me faut une copie conforme de mon diplôme pour un employeur, rédige la demande
+fr: Aide-moi à demander mon dossier scolaire
+fr: Lettre pour obtenir mes relevés de notes de master
+fr: Rédige une demande d'attestation de diplôme
+fr: Mail à l'université pour récupérer mon transcript
+fr: Courriel à la scolarité pour retrouver mon parchemin égaré
+fr: Un employeur veut voir mes résultats de BTS et je n'ai plus rien, écris à l'école pour les récupérer
+fr: j'ai paumé mon diplome du bac pendant le demenagement, comment j'en ai un autre
+fr: Comment je demande à la fac un document qui prouve que j'ai validé ma licence ?
+fr: Pour m'inscrire en master on me réclame les notes de mes trois années, aide-moi à les demander
+fr: Il faut que j'envoie un mail au rectorat pour obtenir une attestation de mon CAP
+fr: Je candidate dans une université canadienne qui exige mes notes officielles, rédige la demande à mon ancienne fac
+fr: Mon ancien lycée a fermé, je ne sais pas à qui demander mon bulletin de terminale, écris pour moi
+fr: je dois prouver mon niveau d'etude pour un concours, il me faut une copie de mes notes
+fr: Écris à l'université pour qu'on m'envoie la version papier de mon diplôme de master
+fr: Rédige une lettre à {destinataire} pour récupérer mes résultats d'examens de l'année passée
+fr: Mon diplôme est déchiré et illisible, aide-moi à en obtenir un nouvel exemplaire
+fr: L'administration me demande la preuve de mes études, prépare la demande à mon école
+fr: J'ai besoin de mes notes du brevet pour un dossier, comment les obtenir ?
+fr: Je n'ai jamais reçu mon diplôme de licence, écris à la scolarité pour l'avoir
+fr: Prépare un mail à mon IUT pour avoir le détail de mes notes par matière
+fr: Mon ancienne fac doit m'envoyer le détail de mes résultats, peux-tu écrire à qui de droit ?
+en: Write a transcript request to {destinataire}.
+en: Draft a letter to get my grade transcript.
+en: I need a letter to obtain a copy of my diploma
+en: Prepare a request for a replacement diploma
+en: transcript request please
+en: I have to provide my transcript, write to the registrar
+en: Can you write an email to the office for last year's marks?
+en: Help me ask for a copy of my degree certificate
+en: Write to my former school to get my academic records
+en: I lost my diploma, help me request a copy
+en: Email my university to request my transcript of records
+en: An employer wants to see my vocational diploma results and I have nothing left, write to the school
+en: lost my high school diploma when we moved, how do I get another one
+en: How do I ask the university for a document proving I passed my bachelor's?
+en: To apply for a master's they want my marks from all three years, help me request them
+en: A Canadian university requires my official grades, write the request to my former university
+en: I need proof of my education level for a competitive exam, I need a copy of my marks
+en: My diploma is torn and unreadable, help me get a new copy
+en: I never received my degree certificate, write to the registry to get it
+en: Prepare an email to my college for a breakdown of my grades by subject
+en: The administration wants proof of my studies, prepare the request to my school
+en: My old college has to send me the breakdown of my results, can you write to whoever handles it?
+--- fr
+Objet : Demande de relevé de notes ou de copie de diplôme
+{destinataire|Madame, Monsieur},
+J'ai suivi la formation [intitulé de la formation] au sein de votre établissement de [année de début] à [année de fin].
+Je vous serais reconnaissant(e) de bien vouloir m'adresser un relevé de notes / une copie de mon diplôme.
+Mes informations : nom [nom], date de naissance [date de naissance], numéro d'étudiant [numéro].
+Merci de me l'envoyer à l'adresse suivante : [adresse].
+Je vous remercie par avance de votre aide.
+Je vous prie d'agréer, {destinataire|Madame, Monsieur}, l'expression de mes salutations distinguées.
+[Votre nom]
+--- en
+Subject: Request for a transcript or a copy of my diploma
+{destinataire|Dear Sir or Madam},
+I studied [name of programme] at your institution from [start year] to [end year].
+I would be grateful if you could send me a transcript of my grades / a copy of my diploma.
+My details: name [name], date of birth [date of birth], student number [number].
+Please send it to the following address: [address].
+Thank you in advance for your help.
+Kind regards,
+[Your name]
+
+=== ecole.harcelement
+titre: Signalement de harcèlement scolaire | Reporting bullying at school
+fr: Rédige un signalement de harcèlement pour {destinataire}, le directeur de l'école.
+fr: Écris une lettre au directeur : mon enfant est harcelé.
+fr: J'ai besoin d'un courrier pour signaler du harcèlement à l'école
+fr: Prépare-moi une lettre sur le harcèlement dont ma fille est victime
+fr: harcèlement scolaire lettre stp
+fr: Mon fils se fait harceler au collège, écris au chef d'établissement
+fr: Modèle de lettre pour signaler un cas de harcèlement scolaire
+fr: Je veux alerter l'école sur les moqueries et les coups subis par mon enfant
+fr: Peux-tu écrire un courrier au principal au sujet du harcèlement de ma fille ?
+fr: Courrier pour dénoncer des violences entre élèves
+fr: Mon enfant est victime de brimades dans la cour, aide-moi à écrire à la direction
+fr: Signalement de cyberharcèlement d'un élève au proviseur
+fr: Fais-moi un mail pour demander des mesures contre le harcèlement de mon fils
+fr: Écris à l'école pour que le harcèlement cesse
+fr: Rédige une lettre ferme pour signaler que mon enfant est harcelé depuis le {date}
+fr: J'ai besoin d'alerter la direction : mon enfant est la cible d'intimidations
+fr: Aide-moi à rédiger un signalement de harcèlement à la directrice
+fr: Lettre à l'établissement pour réclamer une protection pour mon enfant
+fr: Message à la direction sur les agressions que subit ma fille à la récréation
+fr: Ma fille ne veut plus aller à l'école parce que des filles de sa classe l'insultent tous les jours
+fr: des eleves rackettent mon fils a la sortie du college, il faut que la direction agisse
+fr: Comment je dis au directeur que mon enfant se fait exclure et frapper par un groupe d'élèves ?
+fr: On a découvert que des camarades font circuler des photos de mon fils sur les réseaux pour se moquer, aide-moi à prévenir l'établissement
+fr: Il faut que j'envoie un courrier au collège : ma fille reçoit des messages menaçants d'autres élèves
+fr: Mon petit a des bleus et dit qu'on le bouscule à la cantine, écris à la directrice
+fr: Ma fille fait des crises d'angoisse à cause des moqueries répétées en classe, prépare une lettre au chef d'établissement
+fr: mon gamin se fait traiter tous les jours a cause de son poids, j'en peux plus, ecris a l'ecole
+fr: Écris au proviseur pour exiger que les intimidations contre mon fils cessent
+fr: Rédige un courrier à {destinataire} : mon enfant est mis à l'écart et humilié par des élèves
+fr: Personne à l'école ne réagit alors que mon fils est maltraité par ses camarades, aide-moi à alerter la direction
+fr: Comment je signale qu'un groupe de collégiens vole les affaires de ma fille et la menace ?
+fr: Mon enfant ne mange plus et ne dort plus à cause de ce qu'il vit à l'école, je veux que la direction le protège
+fr: Prépare un mail au CPE : ma fille est la cible d'un groupe qui la suit et l'insulte
+fr: On se moque de l'accent de mon fils et on le pousse dans les escaliers, il faut prévenir l'école
+fr: Mon enfant est victime de harcèlement à l'école, écris au directeur pour exiger des mesures
+fr: Rédige le signalement d'un parent à l'établissement : ma fille subit des moqueries et des menaces d'autres élèves
+fr: Prépare une lettre au principal pour dénoncer les brimades répétées dont mon fils est la cible
+fr: Aide-moi à alerter le chef d'établissement sur le cyberharcèlement que subit mon ado
+fr: Écris à la direction de l'école pour qu'elle protège mon enfant harcelé par des camarades
+fr: Signale le harcèlement de mon enfant qui dure depuis le {date}
+fr: Mon gamin est la tête de turc de sa classe, peux-tu m'aider à prévenir le responsable de l'école ?
+en: Write a bullying report for {destinataire}, the school head.
+en: Draft a letter to the headteacher: my child is being bullied.
+en: I need a letter to report bullying at school
+en: Prepare a letter about the bullying my daughter is suffering
+en: school bullying letter please
+en: My son is being bullied at school, write to the principal
+en: Can you write to the head about the harassment of my daughter?
+en: Help me alert the school about the teasing and hitting my child is going through
+en: Write a firm letter reporting that my child has been bullied since {date}
+en: Letter to report cyberbullying of a pupil to the head
+en: Write to the school to make the bullying stop
+en: My daughter won't go to school because girls in her class insult her every day
+en: some pupils are taking my son's money outside school, the head needs to act
+en: How do I tell the head my child is being shut out and hit by a group of pupils?
+en: Classmates are sharing photos of my son online to mock him, help me warn the school
+en: My daughter is getting threatening messages from other pupils, I have to write to the school
+en: my kid gets called names every day because of his weight, I can't take it, write to the school
+en: Write to the principal demanding that the intimidation of my son stops
+en: Nobody at school reacts while my son is mistreated by classmates, help me alert the management
+en: My child has stopped eating and sleeping because of what happens at school, I want the head to protect him
+en: They mock my son's accent and push him on the stairs, the school has to be told
+en: My child is being bullied at school, write to the head teacher demanding action
+en: Draft a parent's report to the school: my daughter is mocked and threatened by other pupils
+en: Help me alert the principal about the cyberbullying my teenager is suffering
+en: Write to the school asking them to protect my son from classmates who harass him
+en: My kid is the target of the whole class, can you help me warn the person in charge of the school?
+--- fr
+Objet : Signalement de harcèlement concernant mon enfant
+{destinataire|Madame, Monsieur},
+Je vous écris pour vous signaler que mon enfant [nom de l'enfant], élève de la classe de [classe], est victime de harcèlement depuis le {date}.
+Les faits sont les suivants : [description des faits].
+Cette situation affecte gravement sa santé et sa scolarité.
+Je vous demande de bien vouloir intervenir rapidement et de me préciser les mesures que vous comptez mettre en place.
+Je souhaite également être reçu(e) dans les meilleurs délais.
+Je vous prie d'agréer, {destinataire|Madame, Monsieur}, l'expression de mes salutations distinguées.
+[Votre nom]
+--- en
+Subject: Report of bullying involving my child
+{destinataire|Dear Sir or Madam},
+I am writing to report that my child [child's name], a pupil in class [class], has been bullied since {date}.
+The facts are as follows: [description of the facts].
+This situation is seriously affecting his/her health and schooling.
+I ask you to intervene quickly and to let me know which measures you intend to put in place.
+I would also like to be received as soon as possible.
+Kind regards,
+[Your name]
+
+=== ecole.desinscription
+titre: Désinscription d'un enfant | Withdrawing a child
+fr: Rédige une lettre pour désinscrire mon enfant de l'école de {destinataire}.
+fr: Écris un courrier pour retirer ma fille de l'école.
+fr: J'ai besoin d'une lettre de désinscription pour mon fils
+fr: Prépare-moi un mot pour désinscrire mon enfant de la cantine
+fr: désinscription de mon enfant stp
+fr: Mon enfant arrête le judo, écris pour le désinscrire
+fr: Modèle de lettre de désinscription d'un établissement scolaire
+fr: Nous déménageons, aide-moi à écrire pour radier mon enfant de l'école
+fr: Peux-tu écrire un mail pour annuler l'inscription de ma fille à l'activité ?
+fr: Courrier pour retirer mon enfant du périscolaire à partir du {date}
+fr: Je ne veux plus que mon fils fréquente cet établissement, rédige la lettre
+fr: Demande de désinscription de mon enfant du centre de loisirs
+fr: Fais-moi un message pour annuler la scolarité de mon enfant ici
+fr: Écris à la direction pour mettre fin à l'inscription de ma fille
+fr: Aide-moi à rédiger le retrait de mon enfant de l'atelier du mercredi
+fr: Lettre pour demander un certificat de radiation et quitter l'école
+fr: Rédige une désinscription de l'étude du soir
+fr: Mon fils change d'école, prépare le courrier de départ
+fr: Mail à l'association pour stopper l'inscription de ma fille à l'activité
+fr: On part vivre dans une autre région à la fin du mois, ma fille ne sera plus dans cette école
+fr: mon fils veut plus aller au foot le mercredi, faut prevenir le club qu'il arrete
+fr: Comment je dis à l'école que mon enfant ne reviendra pas après les vacances ?
+fr: J'ai décidé de faire l'instruction en famille, il faut que l'école sache que mon fils la quitte
+fr: Il faut que j'envoie un mot à la mairie pour que ma fille ne mange plus à la cantine
+fr: On a trouvé une place dans une école privée, prépare le courrier pour quitter l'école actuelle
+fr: Ma fille n'ira plus au cours de piano, écris au conservatoire pour retirer son nom
+fr: je veux retirer mon fils de la garderie du matin, j'en ai plus besoin
+fr: Écris au collège que mon fils part à l'étranger avec nous et quitte l'établissement
+fr: Rédige un courrier à {destinataire} : mon enfant quittera l'école à la fin du trimestre
+fr: Mon fils est malade pour longtemps et ne pourra plus suivre l'activité, aide-moi à l'enlever des inscrits
+fr: Comment je préviens le centre aéré que ma fille ne viendra plus cet été ?
+fr: On n'a plus les moyens pour l'école privée, il faut retirer notre fils, prépare la lettre
+fr: Ma fille a été prise dans un internat, écris à son lycée actuel pour qu'elle le quitte
+fr: Prépare un mail pour que mon enfant ne soit plus inscrit au ramassage scolaire
+fr: Notre petit ne viendra plus dans votre structure, pouvez-vous m'écrire l'avis d'arrêt ?
+en: Write a letter to withdraw my child from {destinataire}'s school.
+en: Draft a note to take my daughter out of school.
+en: I need a withdrawal letter for my son
+en: Prepare a note to cancel my child's school lunch
+en: withdraw my child letter please
+en: My child is stopping judo, write to unregister him
+en: Can you write an email to cancel my daughter's activity registration?
+en: We're moving, help me write to remove my child from the school
+en: Write a letter to withdraw my child from after-school care as of {date}
+en: I don't want my son to attend this school any more, write the letter
+en: Message to unenrol my child from the holiday club
+en: We're moving to another region at the end of the month, my daughter won't be at this school any more
+en: my son doesn't want to do football on wednesdays any more, need to tell the club he's quitting
+en: How do I tell the school my child won't be coming back after the holidays?
+en: I've decided to home-school, the school needs to know my son is leaving
+en: We got a place at a private school, prepare the letter to leave the current one
+en: i want to take my son out of breakfast club, don't need it any more
+en: Write to the school that my son is moving abroad with us and leaving
+en: How do I let the holiday camp know my daughter won't come this summer?
+en: We can't afford private school any more, we have to take our son out, prepare the letter
+en: My daughter got into a boarding school, write to her current school so she can leave
+en: Our little one won't be coming to your centre any more, can you write the notice of stopping?
+--- fr
+Objet : Désinscription de mon enfant
+{destinataire|Madame, Monsieur},
+Je vous informe que je souhaite désinscrire mon enfant [nom de l'enfant], inscrit(e) en classe ou activité de [classe ou activité].
+Cette désinscription prendra effet à compter du {date}.
+Le motif de cette décision est le suivant : [motif].
+Je vous remercie de bien vouloir me transmettre un certificat de radiation ou une confirmation écrite.
+Je vous remercie pour l'accueil réservé à mon enfant.
+Je vous prie d'agréer, {destinataire|Madame, Monsieur}, l'expression de mes salutations distinguées.
+[Votre nom]
+--- en
+Subject: Withdrawal of my child
+{destinataire|Dear Sir or Madam},
+I am writing to inform you that I wish to withdraw my child [child's name], enrolled in [class or activity].
+This withdrawal will take effect on {date}.
+The reason for this decision is as follows: [reason].
+Please send me a certificate of withdrawal or written confirmation.
+Thank you for the care shown to my child.
+Kind regards,
+[Your name]
+
+=== ecole.absence_examen
+titre: Justification d'absence à un examen | Justifying an exam absence
+fr: Rédige un justificatif d'absence à un examen pour {destinataire}.
+fr: Écris une lettre pour justifier mon absence à l'examen.
+fr: J'ai besoin d'un courrier pour demander à repasser mon examen
+fr: Prépare-moi une demande de rattrapage après une absence à un partiel
+fr: absence à l'examen stp
+fr: J'étais malade le jour du partiel, écris pour demander une session de rattrapage
+fr: Modèle de lettre pour justifier une absence à un examen
+fr: J'ai raté mon contrôle pour raison médicale, aide-moi à rédiger
+fr: Peux-tu écrire un mail à mon professeur pour repasser l'épreuve ?
+fr: Courrier pour excuser mon absence à l'examen du {date}
+fr: Je n'ai pas pu me présenter à mes examens, rédige la justification
+fr: Demande de session de rattrapage avec certificat médical
+fr: Fais-moi un message au responsable de formation pour une épreuve de remplacement
+fr: Écris à la scolarité pour justifier une absence en examen
+fr: Aide-moi à demander un examen de rattrapage
+fr: Lettre pour expliquer pourquoi j'ai manqué ma soutenance
+fr: Rédige une demande pour repasser un examen manqué à cause d'un décès dans la famille
+fr: J'ai manqué mon examen de fin d'année, prépare le courrier pour justifier mon absence
+fr: Mail au jury : je n'ai pas pu passer l'épreuve, je demande une nouvelle date
+fr: J'ai eu un accident de scooter le matin de mon partiel de droit, je veux qu'on me laisse le repasser
+fr: j'ai ete hospitalise pendant la semaine des exams, ecris a la fac pour expliquer
+fr: Comment je dis à l'université que je n'ai pas pu passer l'épreuve parce que mon train a été annulé ?
+fr: Mon grand-père est décédé la veille de mon oral, aide-moi à expliquer pourquoi je n'y suis pas allé
+fr: Il faut que j'envoie un mail au service des examens : j'avais le covid le jour du contrôle final
+fr: J'ai accouché le jour de mon épreuve écrite, prépare un courrier pour obtenir une autre date
+fr: Je me suis trompé de salle et j'ai raté l'examen, écris pour demander une solution
+fr: j'etais malade le jour de mon partiel, faut justifier mon absence aupres de la fac
+fr: Écris au doyen pour excuser mon absence à l'épreuve pratique et demander une session de remplacement
+fr: Rédige un message à {destinataire} : j'étais convoqué au tribunal le jour de mon examen
+fr: Une grève des transports m'a empêché d'arriver à mon concours, aide-moi à le justifier
+fr: Comment je fais pour qu'on ne me mette pas zéro alors que j'étais aux urgences pendant le partiel ?
+fr: J'avais une compétition sportive officielle le jour de l'examen, prépare la lettre d'excuse au jury
+fr: Mon fils n'a pas pu passer son épreuve de langue pour raison de santé, écris à l'établissement
+fr: Prépare un mail à mon enseignant : j'ai manqué l'évaluation de vendredi pour un rendez-vous médical urgent
+fr: Je suis étudiant et j'ai manqué mon partiel, écris à la scolarité pour demander un rattrapage
+fr: Rédige ma justification d'absence à l'épreuve écrite avec demande de session de remplacement
+fr: Prépare un mail au responsable pédagogique : j'étais absent à mon examen final et je veux le repasser
+fr: Aide-moi à expliquer au jury pourquoi je n'ai pas pu me présenter à mon oral et demander une nouvelle convocation
+fr: Écris à l'université pour justifier mon absence à l'examen et solliciter une épreuve de rattrapage
+fr: Justifie mon absence à l'examen du {date} et demande à le repasser
+fr: Je n'ai pas composé hier faute de pouvoir me déplacer, pouvez-vous me rédiger la demande pour une seconde chance ?
+en: Write an exam absence excuse for {destinataire}.
+en: Draft a letter to justify my absence from the exam.
+en: I need a letter to ask to resit my exam
+en: Prepare a make-up exam request after missing a test
+en: exam absence letter please
+en: I was ill on the day of the exam, write to ask for a resit
+en: Can you write an email to my professor to retake the test?
+en: Help me write to justify missing the exam on {date}
+en: Write a request to retake an exam I missed with a medical certificate
+en: I couldn't attend my exams, write the justification
+en: Email the registrar to explain an exam absence and ask for another session
+en: I had a scooter accident on the morning of my law exam, I want to be allowed to resit it
+en: i was in hospital during exam week, write to the university to explain
+en: How do I tell the university I couldn't sit the paper because my train was cancelled?
+en: My grandfather died the day before my oral exam, help me explain why I didn't go
+en: I had covid on the day of the final test, I have to email the exams office
+en: I gave birth on the day of my written exam, prepare a letter to get another date
+en: A transport strike stopped me from reaching my competitive exam, help me justify it
+en: How do I avoid getting a zero when I was in A&E during the exam?
+en: I had an official sports competition on exam day, prepare the excuse letter to the board
+en: My son couldn't sit his language exam for health reasons, write to the school
+en: I'm a student and missed my exam, write to the registrar asking for a resit
+en: Draft my justification for missing the written exam and request a replacement session
+en: Help me explain to the exam board why I couldn't attend my oral and ask for a new date
+en: Write to the university justifying my exam absence and requesting a make-up exam
+en: I didn't sit the paper yesterday because I couldn't get there, can you write the request for a second chance?
+--- fr
+Objet : Justification d'absence à l'examen et demande de rattrapage
+{destinataire|Madame, Monsieur},
+Je n'ai pas pu me présenter à l'examen de [matière] qui s'est tenu le {date}.
+Mon absence est due à [motif], comme le justifie le document ci-joint.
+Je vous prie de bien vouloir excuser cette absence.
+Je sollicite l'organisation d'une épreuve de rattrapage dès que cela vous sera possible.
+Je reste à votre disposition pour toute information complémentaire.
+Je vous prie d'agréer, {destinataire|Madame, Monsieur}, l'expression de mes salutations distinguées.
+[Votre nom]
+--- en
+Subject: Exam absence justification and request for a resit
+{destinataire|Dear Sir or Madam},
+I was unable to attend the [subject] exam held on {date}.
+My absence was due to [reason], as shown in the attached document.
+Please kindly excuse this absence.
+I request that a resit be arranged as soon as it is convenient for you.
+I remain at your disposal for any further information.
+Kind regards,
+[Your name]
+
+=== ecole.lettre_parents
+titre: Lettre aux parents d'élèves | Letter to parents
+fr: Rédige une lettre aux parents de ma classe pour {destinataire}.
+fr: Écris un mot aux parents pour annoncer une sortie scolaire.
+fr: J'ai besoin d'une lettre aux parents d'élèves pour une réunion d'information
+fr: Prépare-moi une circulaire pour les parents de ma classe
+fr: lettre aux parents stp
+fr: Je suis enseignant, écris aux familles pour la sortie au musée du {date}
+fr: Modèle de lettre aux parents pour une sortie de classe
+fr: Je dois convoquer les parents à une réunion de rentrée, aide-moi à rédiger
+fr: Peux-tu écrire un mot pour les familles au sujet du voyage scolaire ?
+fr: Courrier aux parents avec une demande d'autorisation de sortie
+fr: En tant que maîtresse, je veux informer les parents d'une réunion le {date}
+fr: Fais-moi un mot à glisser dans les cahiers pour la sortie de fin d'année
+fr: Écris une lettre d'information aux parents sur le voyage de classe
+fr: Rédige l'invitation à la réunion parents-professeurs
+fr: Aide-moi à informer les parents du séjour de [durée] en classe de neige
+fr: Lettre de l'enseignant aux familles pour demander une autorisation signée
+fr: Message aux parents : réunion d'information sur l'orientation
+fr: Prépare le courrier de la sortie piscine pour les parents de ma classe
+fr: Note aux familles concernant le coût de la sortie, {montant} par élève
+fr: Je suis prof de CE2 et je dois prévenir les familles qu'on part au zoo le mois prochain
+fr: en tant que maitresse faut que je dise aux parents de mettre des bottes pour la sortie en foret
+fr: Comment j'annonce aux familles de mes élèves qu'il y aura une kermesse avant les vacances ?
+fr: Je dois demander aux parents de ma classe de fournir une boîte de mouchoirs et des feutres, rédige le mot
+fr: Il faut que j'envoie un message à toutes les familles : des poux ont été repérés dans la classe
+fr: Je suis instit et je veux présenter le fonctionnement de la classe aux parents en début d'année
+fr: Aide-moi à informer les familles que le spectacle de fin d'année aura lieu le {date}
+fr: je cherche des parents accompagnateurs pour la piscine, ecris aux familles de mes eleves
+fr: Écris aux parents d'élèves pour leur rappeler les règles sur les téléphones portables en classe
+fr: Prépare une note aux familles de ma classe sur la photo de classe et son prix de {montant}
+fr: Rédige un mot pour les parents : la classe de neige approche, voici la liste des affaires à prévoir
+fr: Je suis professeur principal et je veux inviter les parents à la remise des bulletins
+fr: Comment je préviens les parents de mes élèves que je serai absente et remplacée la semaine prochaine ?
+fr: Il faut demander aux familles de ma classe leur accord pour publier des photos des enfants sur le blog de l'école
+fr: Aide-moi à écrire aux parents de ma classe pour présenter notre projet de correspondance avec une école anglaise
+fr: Je suis enseignante et je dois informer les parents de ma classe d'une sortie scolaire
+fr: Rédige le courrier de l'école aux familles pour annoncer une réunion d'information
+fr: Prépare la lettre de la maîtresse aux parents pour demander l'autorisation de sortie signée
+fr: Aide-moi à écrire aux familles de mes élèves pour le voyage de classe et sa participation financière
+fr: Écris une circulaire aux parents d'élèves pour présenter la sortie pédagogique du trimestre
+fr: Informe les parents de ma classe de la sortie du {date}
+fr: En tant que prof principal, je souhaite écrire aux responsables légaux de mes élèves pour les prévenir d'une excursion, tu peux t'en charger ?
+en: Write a letter to the parents of my class for {destinataire}.
+en: Draft a note to parents announcing a school trip.
+en: I need a letter to parents for an information meeting
+en: Prepare a circular for the parents of my class
+en: letter to parents please
+en: I'm a teacher, write to the families about the museum trip on {date}
+en: Can you write a note to families about the class trip?
+en: Help me write to invite parents to a start-of-year meeting
+en: Write a letter to parents asking for a permission slip for the outing
+en: Teacher letter to families about the trip costing {montant} per pupil
+en: Write the invitation to the parents' evening
+en: I teach year 3 and need to tell families we're going to the zoo next month
+en: as the teacher i need to tell parents to send wellies for the forest outing
+en: I have to ask the parents in my class to supply tissues and felt pens, write the note
+en: I need to message all families: head lice have been spotted in the class
+en: I'm a teacher and want to explain how the class works to parents at the start of the year
+en: Help me tell families the end-of-year show will be on {date}
+en: I need parent helpers for swimming, write to my pupils' families
+en: Write a note to parents: the ski trip is coming, here's the kit list
+en: How do I let my pupils' parents know I'll be away and replaced next week?
+en: Help me write to my class's parents about our pen-pal project with a school abroad
+en: I'm a teacher and need to tell my class's parents about a school trip
+en: Draft the school's letter to families announcing an information meeting
+en: Write a note from the teacher asking parents to sign the trip permission slip
+en: Help me write to my pupils' families about the class outing and its cost
+en: As a form tutor, I want to write to my pupils' guardians to warn them about an excursion, can you take care of it?
+--- fr
+Objet : Sortie scolaire et réunion d'information
+{destinataire|Chers parents},
+Nous vous informons que la classe de [classe] se rendra à [lieu] le {date}.
+Le départ aura lieu à [heure] et le retour est prévu vers [heure de retour].
+Une participation de {montant} par élève est demandée.
+Merci de nous retourner l'autorisation ci-jointe, signée, avant le [date limite].
+Une réunion d'information se tiendra le [date de réunion] à [heure] en salle [salle].
+Nous restons à votre disposition pour toute question.
+Cordialement,
+[Votre nom]
+--- en
+Subject: School trip and information meeting
+{destinataire|Dear parents},
+We would like to inform you that class [class] will visit [place] on {date}.
+Departure will be at [time] and the return is expected around [return time].
+A contribution of {montant} per pupil is requested.
+Please return the attached permission slip, signed, before [deadline].
+An information meeting will be held on [meeting date] at [time] in room [room].
+We remain at your disposal for any questions.
+Kind regards,
+[Your name]

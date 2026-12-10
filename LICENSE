@@ -1,0 +1,30 @@
+Pioupiou JEPA 1.8 — licences / licenses
+Copyright © 2026 Tony dev web
+
+1. Les poids (pioupiou-jepa-1.8-0000*-of-00002.gguf)
+   Creative Commons Attribution - Pas d'utilisation commerciale 4.0 International (CC BY-NC 4.0)
+   SPDX : CC-BY-NC-4.0 — https://creativecommons.org/licenses/by-nc/4.0/legalcode.fr
+   Texte complet : LICENSE-POIDS
+
+2. Les sources Rust (dossier pioupiou-jepa/)
+   PolyForm Noncommercial License 1.0.0
+   SPDX : PolyForm-Noncommercial-1.0.0 — https://polyformproject.org/licenses/noncommercial/1.0.0/
+   Texte complet : LICENSE-CODE
+
+3. L'architecture
+   L'architecture de Pioupiou JEPA (prédire le sens au lieu du mot suivant, plusieurs petits modèles
+   JEPA reliés autour d'un modèle principal) peut être reprise librement par tous, y compris pour un
+   usage commercial, à condition d'écrire son propre code et d'entraîner ses propres poids. Les
+   licences non commerciales ci-dessus portent seulement sur le code et les poids fournis ici.
+   Le moteur de calcul JEPA seul (pioupiou-moteur-jepa) est publié à part sous licence MIT.
+
+En bref : usage personnel, recherche, enseignement et associations : oui. Usage commercial du code
+ou des poids : non, sauf accord écrit de l'auteur.
+
+---
+
+1. Weights: CC BY-NC 4.0 (see LICENSE-POIDS).
+2. Rust sources: PolyForm Noncommercial 1.0.0 (see LICENSE-CODE).
+3. Architecture: anyone may reuse the Pioupiou JEPA architecture, including commercially, by writing
+   their own code and training their own weights. The non-commercial licenses above cover only the
+   code and weights provided here.

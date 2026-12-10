@@ -1,0 +1,192 @@
+# © 2026 Tony dev web. Licence PolyForm Noncommercial 1.0.0 (voir LICENSE).
+# Famille « strategie » : aider à bâtir une stratégie simple (épargne, révisions, clients), fiches validées par Tony le 26/11.
+# Format : voir taches/LISEZMOI.txt. Tournures écrites à la main, jamais tirées d'un banc.
+
+groupe: Stratégie
+
+tache: strategie
+fr: Je veux mettre 800 € de côté en 5 mois, aide-moi à faire un plan.
+fr: Comment économiser 1 200 euros d'ici l'année prochaine ?
+fr: Aide-moi à épargner 300 € pour les vacances.
+fr: Fais-moi une stratégie pour mettre de l'argent de côté.
+fr: J'aimerais économiser 50 € par mois, comment m'y prendre ?
+fr: Donne-moi un plan pour épargner 2 000 € en un an.
+fr: Je n'arrive pas à mettre de l'argent de côté, tu peux m'aider ?
+fr: Plan d'épargne pour acheter un vélo à 600 € dans 4 mois.
+fr: Comment je fais pour économiser 5 000 euros en 2 ans ?
+fr: Je veux me constituer une épargne de 1 000 €.
+fr: Aide-moi à réviser mon bac, il est dans 6 semaines.
+fr: Fais-moi un plan de révision pour mes partiels dans un mois.
+fr: Comment préparer le concours qui a lieu dans 3 mois ?
+fr: J'ai un examen dans 10 jours, comment je révise ?
+fr: Donne-moi une stratégie pour réviser le brevet.
+fr: Je dois préparer mon examen de permis, il est dans 5 semaines.
+fr: Organise mes révisions pour l'examen de fin d'année.
+fr: Quelle méthode pour réviser un partiel en 2 semaines ?
+fr: Aide-moi à préparer mon oral dans 8 semaines.
+fr: Je veux trouver 10 nouveaux clients en 3 mois.
+fr: Comment attirer plus de clients pour ma boulangerie ?
+fr: Donne-moi une stratégie pour trouver des clients.
+fr: J'aimerais avoir 5 clients de plus d'ici l'été.
+fr: Fais-moi un plan pour décrocher 20 clients cette année.
+fr: Je lance mon activité de graphiste, comment trouver mes premiers clients ?
+fr: Aide-moi à gagner 3 nouveaux clients en 6 semaines.
+fr: Comment vendre plus dans ma petite boutique ?
+fr: Plan pour trouver 15 clients en 4 mois pour mon salon.
+fr: Je veux une stratégie simple pour atteindre mon objectif.
+fr: Aide-moi à me fixer un plan pour réussir mon objectif.
+fr: Je voudrais mettre 150 € de côté chaque mois, tu peux me faire un plan ?
+fr: Comment faire pour économiser 3 000 € avant mon déménagement ?
+fr: Aide-moi à garder 200 euros par mois pour mon permis.
+fr: Je dois rassembler 1 500 € en 6 mois pour ma voiture, comment faire ?
+fr: Fais un plan pour que j'épargne 700 € avant Noël.
+fr: J'ai besoin d'économiser 400 € d'ici la rentrée.
+fr: Je veux épargner pour mon mariage, 4 000 € en un an et demi.
+fr: Peux-tu m'aider à mettre de l'argent de côté pour un voyage ?
+fr: Comment réussir à épargner chaque mois ?
+fr: Donne-moi des étapes pour économiser 250 € en 3 mois.
+fr: Je veux mettre 10 € de côté par semaine, aide-moi.
+fr: Prépare-moi un plan d'économies pour 2 500 euros.
+fr: Mon but : 900 € d'épargne en 9 mois. Par où commencer ?
+fr: Comment je peux mettre 600 euros de côté pour acheter un ordinateur ?
+fr: Je veux économiser 1 000 € pour un apport, aide-moi à m'organiser.
+fr: J'aimerais avoir 500 € d'épargne de précaution, comment faire ?
+fr: Aide-moi à faire des économies, je voudrais garder 100 € par mois.
+fr: Quelle stratégie pour mettre 2 000 euros de côté en 10 mois ?
+fr: Je n'épargne jamais rien, aide-moi à mettre 50 € de côté par mois.
+fr: Comment arriver à 3 500 € d'économies l'an prochain ?
+fr: Plan simple pour épargner 120 € par mois.
+fr: Je voudrais me faire une cagnotte de 800 euros pour l'été.
+fr: Aide-moi à préparer mon bac de français dans 2 mois.
+fr: Comment organiser mes révisions pour le bac dans 12 semaines ?
+fr: J'ai mes partiels dans 3 semaines, fais-moi un planning de révision.
+fr: Je passe le code de la route dans un mois, comment réviser ?
+fr: Aide-moi à réviser mon concours d'infirmier dans 4 mois.
+fr: Fais-moi un programme pour préparer mon examen de maths.
+fr: Comment je m'organise pour réviser le brevet en 6 semaines ?
+fr: J'ai un oral d'anglais dans 15 jours, aide-moi à me préparer.
+fr: Je dois réviser 8 chapitres d'histoire pour mon examen dans 3 semaines.
+fr: Quelle méthode pour préparer un concours en un an ?
+fr: Prépare-moi un plan de révisions pour mes examens de fin de semestre.
+fr: Mon examen de droit est dans 5 semaines, comment je révise ?
+fr: Aide-moi à préparer le TOEIC dans 2 mois.
+fr: Je voudrais une méthode pour réviser sans stresser avant l'examen.
+fr: Comment réviser efficacement pour mon partiel de jeudi dans 2 semaines ?
+fr: J'ai le bac blanc dans 10 jours, aide-moi à réviser.
+fr: Organise-moi un planning pour préparer mon CAP dans 3 mois.
+fr: Fais-moi une stratégie pour réviser mes examens.
+fr: Je n'arrive pas à réviser, fais-moi un plan pour mon examen dans un mois.
+fr: Comment je me prépare à l'examen du permis bateau ?
+fr: Je veux trouver mes 5 premiers clients ce trimestre.
+fr: Aide-moi à attirer de nouveaux clients pour mon restaurant.
+fr: Comment trouver 8 clients en 2 mois pour mon activité de ménage ?
+fr: Je suis artisan, comment avoir plus de clients ?
+fr: Fais-moi un plan pour gagner 12 nouveaux clients d'ici décembre.
+fr: Je viens d'ouvrir mon salon, comment trouver des clientes ?
+fr: Comment décrocher mes premiers clients en freelance ?
+fr: Aide-moi à avoir 30 clients de plus dans ma boutique en 6 mois.
+fr: Je donne des cours particuliers, comment trouver 4 élèves de plus ?
+fr: Stratégie pour trouver des clients pour mon site de bijoux.
+fr: J'aimerais conquérir 10 nouveaux clients en un trimestre.
+fr: Comment trouver des clients quand on débute comme photographe ?
+fr: Je veux remplir mon agenda de clients, aide-moi à faire un plan.
+fr: Comment attirer des clients dans ma petite entreprise de jardinage ?
+fr: Plan pour trouver 6 nouveaux clients en 8 semaines.
+fr: Je cherche des clients pour mon entreprise de plomberie.
+fr: Aide-moi à vendre plus sur les marchés le week-end.
+fr: Comment je fais pour avoir plus de ventes dans mon magasin ?
+fr: Fais-moi une stratégie commerciale simple pour trouver des clients.
+fr: Je suis coach sportif, comment avoir 10 clients réguliers ?
+fr: J'ai besoin d'un plan pour atteindre mon objectif.
+fr: Aide-moi à transformer mon objectif en étapes.
+fr: Fais-moi une stratégie simple, étape par étape.
+fr: Comment je m'y prends pour atteindre mon but ?
+fr: Découpe mon objectif en petites étapes.
+fr: Aide-moi à construire un plan d'action.
+fr: Je veux un plan d'action pour réussir mon projet.
+fr: Quelles étapes suivre pour atteindre mon objectif ?
+fr: Aide-moi à fixer un objectif réaliste avec des étapes.
+fr: J'ai un objectif, aide-moi à faire une stratégie.
+test fr: Aide-moi à mettre 400 € de côté en 8 mois.
+en: I want to save $800 in 5 months, help me make a plan.
+en: How can I save 1,000 euros by next year?
+en: Help me put aside $300 for my holidays.
+en: Give me a strategy to save money.
+en: I'd like to save $50 a month, how do I go about it?
+en: Make me a plan to save $2000 in one year.
+en: I can't manage to save any money, can you help?
+en: Savings plan to buy a $600 bike in 4 months.
+en: Help me revise for my exam in 6 weeks.
+en: Make me a revision plan for my finals in a month.
+en: How should I prepare for the entrance exam in 3 months?
+en: I have an exam in 10 days, how do I study?
+en: Give me a strategy to study for my driving test.
+en: Organise my revision for the end-of-year exams.
+en: I want to find 10 new customers in 3 months.
+en: How do I attract more customers to my bakery?
+en: Give me a strategy to find customers.
+en: I'd like 5 more customers by summer.
+en: Make me a plan to win 20 customers this year.
+en: I'm starting as a freelance designer, how do I find my first customers?
+en: How can I make more sales in my small shop?
+en: I want a simple strategy to reach my goal.
+en: I'd like to put aside $150 every month, can you make me a plan?
+en: How can I save $3000 before I move house?
+en: Help me keep 200 euros a month for my driving lessons.
+en: I need to gather $1500 in 6 months for a car, how do I do it?
+en: Make me a plan to save $700 before Christmas.
+en: I need to save $400 by September.
+en: I want to save for my wedding, $4000 in eighteen months.
+en: Can you help me put money aside for a trip?
+en: How do I manage to save every month?
+en: Give me steps to save $250 in 3 months.
+en: I want to set aside $10 a week, help me.
+en: Prepare a savings plan for 2500 euros.
+en: My goal: $900 of savings in 9 months. Where do I start?
+en: How can I put $600 aside to buy a laptop?
+en: I want to save $1000 for a deposit, help me get organised.
+en: I'd like an emergency fund of $500, how do I build it?
+en: Help me cut costs, I'd like to keep $100 a month.
+en: What strategy to put $2000 aside in 10 months?
+en: I never save anything, help me set aside $50 a month.
+en: Help me prepare for my final exams in 2 months.
+en: How should I organise my revision for an exam in 12 weeks?
+en: My exams are in 3 weeks, make me a revision schedule.
+en: I'm taking the driving theory test in a month, how do I revise?
+en: Help me revise for my nursing entrance exam in 4 months.
+en: Make me a study programme for my maths exam.
+en: I have an English oral in two weeks, help me prepare.
+en: I have to revise 8 history chapters for my exam in 3 weeks.
+en: What method to prepare for a competitive exam in a year?
+en: Prepare a revision plan for my end-of-term exams.
+en: My law exam is in 5 weeks, how do I study?
+en: Help me prepare for the TOEFL in 2 months.
+en: I'd like a way to revise without stress before my exam.
+en: Make me a strategy to study for my exams.
+en: I can't get myself to study, make me a plan for my exam in a month.
+en: I want to find my first 5 customers this quarter.
+en: Help me attract new customers to my restaurant.
+en: How do I find 8 customers in 2 months for my cleaning business?
+en: I'm a craftsman, how do I get more customers?
+en: Make me a plan to win 12 new customers by December.
+en: I just opened my hair salon, how do I find clients?
+en: How do I land my first freelance clients?
+en: Help me get 30 more customers in my shop in 6 months.
+en: I give private lessons, how do I find 4 more students?
+en: Strategy to find customers for my jewellery website.
+en: How do I find clients when I'm starting out as a photographer?
+en: I want to fill my calendar with clients, help me make a plan.
+en: Plan to find 6 new customers in 8 weeks.
+en: I'm looking for customers for my plumbing business.
+en: Help me sell more at weekend markets.
+en: Give me a simple sales strategy to find customers.
+en: I'm a personal trainer, how do I get 10 regular clients?
+en: I need a plan to reach my goal.
+en: Help me turn my goal into steps.
+en: Make me a simple strategy, step by step.
+en: How do I go about reaching my goal?
+en: Break my goal down into small steps.
+en: Help me build an action plan.
+en: What steps should I follow to reach my goal?
+en: I have a goal, help me make a strategy.
+test en: Help me find 6 new customers in 2 months.

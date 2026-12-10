@@ -1,0 +1,444 @@
+# © 2026 Tony dev web. Licence PolyForm Noncommercial 1.0.0 (voir LICENSE).
+# Modèles de réponses à des e-mails reçus (lot 2).
+
+=== rep.rdv_accepter
+titre: Réponse : accepter un rendez-vous | Reply: accept a meeting
+fr: Réponds oui à ce mail : Bonjour, seriez-vous disponible le {date} pour un rendez-vous dans nos locaux ? Cordialement, {destinataire}
+fr: Accepte : Salut, on peut se caler un appel mardi matin pour parler du projet ? Dis-moi si ça te va.
+fr: Confirme ce rendez-vous : Bonjour, je vous propose une réunion le {date} à 14 h pour faire le point sur le dossier.
+fr: Réponds oui : Objet : Proposition de rendez-vous. Madame, Monsieur, je souhaiterais vous rencontrer afin de vous présenter notre offre. Quand seriez-vous disponible ? {destinataire}
+fr: Accepte ce rendez-vous : Bonjour, est-ce qu'un appel visio jeudi en fin de journée vous conviendrait ?
+fr: Dis oui à ce mail : coucou, on se voit pour un café la semaine prochaine pour en discuter ? bises, {destinataire}
+fr: Confirme : Bonjour, suite à notre échange téléphonique, je vous propose de nous retrouver le {date} à 10 h à l'agence.
+fr: Réponds que c'est d'accord : Bonjour, pourrions-nous organiser une réunion d'équipe lundi pour préparer le lancement ?
+fr: Accepte la réunion : Objet : Point mensuel. Bonjour à tous, je vous invite à notre point mensuel mercredi à 9 h en salle B. Merci de confirmer votre présence.
+fr: Réponds oui à ce mail : bonjour, je voudrais prendre rdv avec vous pour un entretien, seriez vous dispo vendredi aprem ? merci {destinataire}
+fr: Confirme ce créneau : Bonjour, notre conseiller peut vous rappeler le {date} entre 11 h et midi. Ce créneau vous convient-il ?
+fr: Accepte : Bonjour, je serai de passage dans votre ville en début de semaine prochaine, pourrait-on se rencontrer pour discuter de notre collaboration ?
+fr: Réponds oui : Salut, ça te dit qu'on fasse un point rapide au téléphone demain matin ? A+
+fr: Confirme le rendez-vous : Objet : Entretien. Bonjour, nous avons bien étudié votre profil et souhaiterions vous rencontrer le {date} à 15 h. Cordialement, {destinataire}
+fr: Dis oui : Bonjour, je vous propose un rendez-vous de suivi dans nos bureaux. Le créneau de mardi à 16 h vous irait-il ?
+fr: Accepte ce rendez-vous : Bonjour Monsieur, comme convenu, je vous propose de faire la visite du chantier ensemble jeudi matin. Bien à vous, {destinataire}
+fr: Réponds que oui : Bonjour, avez-vous un moment pour un appel de présentation cette semaine ? Une demi-heure suffira.
+fr: Confirme : bonjour, je propose qu'on se retrouve le {date} pour signer les documents, ca vous va ?
+fr: Accepte la proposition : Bonjour, afin de préparer la rentrée, je souhaiterais organiser une réunion avec vous en début de mois prochain. Quelles sont vos disponibilités ?
+fr: Réponds oui à ce mail : Bonjour, je me permets de vous proposer une démonstration de notre logiciel en visio, à l'horaire de votre choix. Cordialement, {destinataire}
+fr: Accepte : Bonjour, pourriez-vous passer à l'étude pour un rendez-vous de signature ? Je vous propose le créneau de lundi à 11 h.
+fr: Accepte ce rendez-vous : Bonjour, pourrions-nous faire un point budget vendredi à 14 h ? Merci, {destinataire}
+fr: Dis oui : Bonjour, je souhaiterais organiser une réunion le {date} pour relire le contrat ensemble. Cela vous conviendrait-il ?
+fr: Confirme la réunion : Objet : Point projet. Salut, on se retrouve lundi à 10 h en salle de conférence pour passer en revue les chiffres ? A plus, {destinataire}
+fr: Réponds oui : Bonjour, votre rendez-vous avec le comptable est fixé jeudi à 11 h. Merci de bien vouloir le confirmer.
+fr: Accepte : salut, dispo pour un appel visio cet aprem pour régler les derniers détails ? {destinataire}
+fr: Confirme le rendez-vous : Madame, Monsieur, notre commercial souhaiterait vous rendre visite le {date} pour vous présenter notre nouvelle gamme. Salutations distinguées, {destinataire}
+fr: Dis que ça me va : Bonjour, le client souhaite nous rencontrer dans ses locaux mardi après-midi. Pouvez-vous être présent ?
+fr: Accepte la réunion : Bonjour, je réunis les fournisseurs la semaine prochaine et j'aimerais que vous soyez là. Mercredi matin, ça vous va ?
+fr: Confirme ce rendez-vous : Objet : Rencontre. Bonjour, je vous propose de nous rencontrer le {date} à 9 h 30 dans nos bureaux pour lancer le projet. Merci de me confirmer. Bien cordialement, {destinataire}
+en: Reply yes to this: Hello, would you be available on {date} for a meeting at our office? Best regards, {destinataire}
+en: Accept this: Hi, can we schedule a quick call on Tuesday morning to discuss the project?
+en: Confirm this meeting: Dear Sir or Madam, I would like to meet you to present our services. When would suit you?
+en: Say yes: hey, fancy grabbing a coffee next week to talk it over? cheers, {destinataire}
+en: Accept: Subject: Monthly review. Hi all, our monthly review will take place on Wednesday at 9 am in room B. Please confirm your attendance.
+en: Reply yes: Hello, our advisor can call you back on {date} between 11 am and noon. Does that work for you?
+en: Confirm: Good morning, following our phone call, I suggest we meet at the agency on Thursday afternoon. Kind regards, {destinataire}
+en: Accept this meeting: Hi, I'll be in town early next week, could we meet to discuss our partnership?
+en: Reply yes to this email: Subject: Interview. Hello, we have reviewed your application and would like to meet you on {date} at 3 pm.
+en: Accept: Hi, do you have half an hour this week for an introductory video call?
+en: Confirm this slot: Hello, I propose a follow-up meeting at our offices on Tuesday at 4 pm. Would that suit you? {destinataire}
+en: Say yes to this: Hello, could we set up a team meeting on Monday to prepare the launch?
+en: Accept this: Hi, would Friday at 2 pm work for a call to go over the budget? Thanks, {destinataire}
+en: Say yes: Hello, I'd like to arrange a meeting on {date} to review the contract together. Would that be convenient?
+en: Confirm the meeting: Subject: Project update. Hi, shall we meet in the conference room on Monday at 10 am to go through the figures? Best, {destinataire}
+en: Accept the meeting: hi there, free for a quick catch-up tomorrow around lunchtime? cheers
+en: Reply yes to this meeting request: Dear Sir or Madam, our sales representative would like to visit you on {date} to present our new range. Kind regards, {destinataire}
+en: Confirm the appointment: Hello, your appointment with the accountant has been scheduled for Thursday at 11 am. Could you please confirm?
+en: Say yes to the call: Hi, could we jump on a video call this afternoon to sort out the last details? Thanks, {destinataire}
+en: Accept this: Good afternoon, I'm putting together a short meeting with the suppliers next week and would like you to attend. Are you available on Wednesday morning?
+en: Tell them it works for me: Subject: Meeting request. Hello, I suggest we meet on {date} at the café opposite your office to talk about the next steps. Cheers, {destinataire}
+en: Confirm the meeting: hello, can we do the handover meeting monday 9am? let me know
+en: Accept: Hi, the client would like to meet us at their premises on Tuesday afternoon. Can you make it? Best regards, {destinataire}
+en: Say yes: Dear colleague, I would be grateful if we could meet briefly on {date} to discuss your annual review. Kind regards
+en: Confirm this meeting: Subject: Kick-off. Hello, I suggest we meet at our offices on {date} at 9:30 am to start the project. Please let me know. Best regards, {destinataire}
+--- fr
+Bonjour {destinataire|},
+Merci pour votre message.
+Je vous confirme avec plaisir notre rendez-vous du {date}.
+Je serai présent(e) à l'heure et au lieu convenus.
+N'hésitez pas à me contacter d'ici là si besoin.
+Bien cordialement,
+[Votre nom]
+--- en
+Dear {destinataire|Sir or Madam},
+Thank you for your message.
+I am happy to confirm our meeting on {date}.
+I will be there at the agreed time and place.
+Please do not hesitate to contact me in the meantime if needed.
+Kind regards,
+[Your name]
+
+=== rep.rdv_autre_creneau
+titre: Réponse : proposer un autre créneau | Reply: suggest another time
+fr: Propose un autre créneau : Bonjour, seriez-vous disponible le {date} pour un rendez-vous dans nos locaux ? Cordialement, {destinataire}
+fr: Je ne suis pas dispo, propose une autre date : Salut, on peut se caler un appel mardi matin pour parler du projet ?
+fr: Propose un autre horaire : Bonjour, je vous propose une réunion le {date} à 14 h pour faire le point sur le dossier.
+fr: Je ne peux pas à cette date, propose autre chose : Objet : Rendez-vous. Madame, Monsieur, je souhaiterais vous rencontrer jeudi à 10 h afin de vous présenter notre offre. {destinataire}
+fr: Propose un autre créneau : Bonjour, est-ce qu'un appel visio vendredi en fin de journée vous conviendrait ?
+fr: Réponds que je suis pas libre et propose un autre jour : coucou, on se voit samedi pour un café ? bises, {destinataire}
+fr: Propose une autre date : Bonjour, suite à notre échange, je vous propose de nous retrouver le {date} à 10 h à l'agence.
+fr: Dis que je ne suis pas disponible et propose un autre moment : Bonjour, pourrions-nous organiser une réunion lundi matin pour préparer le lancement ?
+fr: Propose un autre créneau : Objet : Point mensuel. Bonjour, je vous invite à notre point mensuel mercredi à 9 h. Merci de confirmer votre présence.
+fr: Je suis pas dispo, propose autre chose : bonjour, je voudrais prendre rdv avec vous pour un entretien vendredi aprem, c'est possible ? merci {destinataire}
+fr: Propose un autre horaire : Bonjour, notre technicien peut passer chez vous le {date} entre 8 h et midi. Ce créneau vous convient-il ?
+fr: Propose un autre créneau : Bonjour, je serai de passage dans votre ville mardi prochain, pourrait-on se rencontrer à cette occasion ?
+fr: Pas dispo, propose un autre jour : Salut, ça te dit qu'on fasse un point au téléphone demain matin ? A+
+fr: Propose une autre date : Objet : Entretien. Bonjour, nous souhaiterions vous rencontrer le {date} à 15 h dans nos locaux. Cordialement, {destinataire}
+fr: Je ne serai pas là, propose un autre créneau : Bonjour, je vous propose un rendez-vous de suivi mardi à 16 h. Ce créneau vous irait-il ?
+fr: Propose un autre moment : Bonjour Monsieur, je vous propose de faire la visite du chantier ensemble jeudi matin. Bien à vous, {destinataire}
+fr: Réponds que je ne peux pas et propose une autre date : Bonjour, avez-vous un moment pour un appel de présentation demain après-midi ?
+fr: Propose un autre créneau : bonjour, je propose qu'on se retrouve le {date} pour signer les documents, ca vous va ?
+fr: Je suis pris ce jour-là, propose un autre horaire : Bonjour, le comité se réunira lundi à 11 h et nous aimerions que vous veniez présenter votre projet.
+fr: Propose un autre créneau : Bonjour, je me permets de vous proposer une démonstration de notre logiciel en visio mercredi à 10 h. Cordialement, {destinataire}
+fr: Je ne suis pas disponible, propose une autre date : Bonjour, pourriez-vous passer au cabinet pour faire le point la semaine prochaine, disons jeudi ?
+fr: Propose un autre créneau : Bonjour, un appel vendredi à 14 h pour le budget, ça vous irait ? Merci, {destinataire}
+fr: Je ne suis pas libre, propose une autre date : Bonjour, je souhaiterais organiser une réunion le {date} pour relire le contrat.
+fr: Propose un autre horaire : Objet : Point projet. Salut, on se retrouve lundi à 10 h pour passer en revue les chiffres ? A plus, {destinataire}
+fr: Demande de décaler à un autre jour : Bonjour, votre rendez-vous avec le comptable est fixé jeudi à 11 h. Merci de le confirmer.
+fr: Je suis pris, propose un autre moment : salut, dispo pour une visio cet aprem pour régler les derniers détails ? {destinataire}
+fr: Propose une autre date : Madame, Monsieur, notre commercial souhaiterait vous rendre visite le {date}. Salutations distinguées, {destinataire}
+fr: Ça ne m'arrange pas, propose un autre créneau : Bonjour, le client souhaite nous rencontrer dans ses locaux mardi après-midi. Pouvez-vous venir ?
+fr: Propose de reporter à un autre jour : Bonjour, je réunis les fournisseurs mercredi matin et j'aimerais que vous soyez là.
+fr: Propose un autre créneau : Objet : Réunion de lancement. Bonjour, je vous propose de nous réunir le {date} à 9 h 30 dans nos bureaux pour lancer le projet. Merci de me confirmer. Bien cordialement, {destinataire}
+en: Suggest another time: Hello, would you be available on {date} for a meeting at our office? Best regards, {destinataire}
+en: I'm not available, propose another slot: Hi, can we schedule a quick call on Tuesday morning about the project?
+en: Propose another date: Dear Sir or Madam, I would like to meet you on Thursday at 10 am to present our services. {destinataire}
+en: Suggest a different time: hey, coffee on Saturday to talk it over? cheers, {destinataire}
+en: Propose another slot: Subject: Monthly review. Hi, our monthly review will take place on Wednesday at 9 am. Please confirm your attendance.
+en: I can't make it, suggest another time: Hello, our technician can visit on {date} between 8 am and noon. Does that work for you?
+en: Suggest another date: Good morning, I suggest we meet at the agency on Thursday afternoon. Kind regards, {destinataire}
+en: I'm busy then, propose another slot: Hi, I'll be in town next Tuesday, could we meet then?
+en: Suggest another time: Subject: Interview. Hello, we would like to meet you on {date} at 3 pm at our offices.
+en: Propose another time: Hi, do you have half an hour tomorrow afternoon for an introductory call?
+en: I'm not free, suggest another date: Hello, I propose a follow-up meeting on Tuesday at 4 pm. Would that suit you? {destinataire}
+en: Suggest another slot: Hello, could we set up a meeting on Monday morning to prepare the launch?
+en: Suggest another time: Hi, how about a call on Friday at 2 pm to go over the budget? Thanks, {destinataire}
+en: Tell them I can't make it and propose another day: Hello, I'd like to arrange a meeting on {date} to review the contract. Would that be convenient?
+en: Propose a different slot: Subject: Project update. Hi, shall we meet on Monday at 10 am to go through the figures? Best, {destinataire}
+en: I'm tied up then, suggest another time: hi, free for a quick catch-up tomorrow at lunchtime? cheers
+en: Suggest another date: Dear Sir or Madam, our sales representative would like to visit you on {date}. Kind regards, {destinataire}
+en: Ask to move it to another day: Hello, your appointment with the accountant is scheduled for Thursday at 11 am. Could you please confirm?
+en: That time doesn't work, offer another: Hi, could we have a video call this afternoon to sort out the final details? Thanks, {destinataire}
+en: Reschedule and suggest another slot: Good afternoon, I'm organising a meeting with the suppliers on Wednesday morning and would like you to attend.
+en: Suggest another time: Subject: Meeting request. Hello, could we meet on {date} at the café near your office to talk about next steps? Cheers, {destinataire}
+en: I'm away that day, propose another date: hello, can we do the handover meeting monday 9am? let me know
+en: Offer a different time: Hi, the client would like to meet us at their premises on Tuesday afternoon. Can you make it? Best regards, {destinataire}
+en: Propose another slot: Dear colleague, I would like to meet briefly on {date} to discuss your annual review. Kind regards
+en: Suggest another time: Subject: Kick-off meeting. Hello, I suggest we meet at our offices on {date} at 9:30 am to start the project. Please let me know. Best regards, {destinataire}
+--- fr
+Bonjour {destinataire|},
+Merci pour votre proposition de rendez-vous.
+Malheureusement, je ne suis pas disponible le {date}.
+Pourrions-nous plutôt nous voir le [autre date] à [heure] ?
+Je reste à votre disposition pour trouver un créneau qui nous convienne à tous les deux.
+Bien cordialement,
+[Votre nom]
+--- en
+Dear {destinataire|Sir or Madam},
+Thank you for suggesting a meeting.
+Unfortunately, I am not available on {date}.
+Could we meet on [other date] at [time] instead?
+I remain at your disposal to find a time that suits us both.
+Kind regards,
+[Your name]
+
+=== rep.annulation_rdv
+titre: Réponse à une annulation de rendez-vous | Reply to a cancelled appointment
+fr: Bonjour, je suis au regret de devoir annuler notre rendez-vous du {date}, un empêchement de dernière minute. Cordialement, {destinataire}
+fr: Réponds à ce mail : Bonjour, je ne pourrai finalement pas venir à la réunion de jeudi, toutes mes excuses.
+fr: Salut, désolé mais je dois annuler notre appel de demain, j'ai un imprévu. On décale ?
+fr: Objet : Annulation rendez-vous. Madame, Monsieur, pour raisons de santé, je dois annuler le rendez-vous prévu le {date}. Je vous prie de m'en excuser. {destinataire}
+fr: Bonjour, notre réunion de lundi est reportée à une date ultérieure, le directeur étant absent.
+fr: Réponds à ce mail : coucou, je vais pas pouvoir venir au café samedi, mon fils est malade. On remet ça ? bises, {destinataire}
+fr: Bonjour, je dois malheureusement reporter notre entretien du {date}, je suis retenu par un déplacement.
+fr: Objet : Report de la visite. Bonjour, en raison des intempéries, la visite du chantier prévue demain est annulée. Nous reviendrons vers vous.
+fr: bonjour, je doit annuler le rdv de mardi, desolé pour le derangement. merci {destinataire}
+fr: Bonjour, suite à un problème d'agenda, nous sommes contraints d'annuler la démonstration prévue cette semaine. Toutes nos excuses.
+fr: Réponds à ce mail : Bonjour, je vous informe que la réunion du {date} n'aura pas lieu. Une nouvelle date vous sera proposée.
+fr: Salut, petit souci de planning, on peut décaler notre point de demain ? Je suis coincé toute la journée.
+fr: Objet : Annulation. Bonjour Monsieur, le rendez-vous de signature de vendredi doit être reporté, certains documents n'étant pas prêts. Bien à vous, {destinataire}
+fr: Bonjour, notre conseiller étant absent, nous devons annuler votre rendez-vous du {date}. Veuillez nous excuser pour ce contretemps.
+fr: Bonjour, je suis désolée mais je ne pourrai pas assurer notre rendez-vous de cet après-midi, un imprévu familial.
+fr: Réponds à ce mail : Bonjour, je préfère reporter notre réunion de la semaine prochaine, le projet ayant pris du retard. Cordialement, {destinataire}
+fr: Bonjour, le technicien ne pourra pas passer le {date} comme prévu, son intervention précédente ayant duré plus longtemps.
+fr: hello, je dois annuler notre visio de jeudi, trop de boulot en ce moment. on se recale ?
+fr: Objet : Réunion annulée. Bonjour à tous, la réunion d'équipe de mercredi est annulée. Merci de votre compréhension.
+fr: Réponds à ce mail : Bonjour, mon train a été supprimé et je ne pourrai pas être présent au rendez-vous de demain matin. Je vous prie de m'excuser. {destinataire}
+fr: Bonjour, je vous écris pour décommander le rendez-vous de lundi, ma situation a changé.
+fr: Bonjour, je suis contraint d'annuler notre réunion du {date}, je dois partir en déplacement. Merci de votre compréhension, {destinataire}
+fr: Réponds à ce mail : Bonjour, je ne pourrai malheureusement pas honorer notre rendez-vous de cet après-midi, ma voiture est en panne.
+fr: Objet : Rendez-vous annulé. Madame, Monsieur, nous sommes au regret d'annuler votre rendez-vous de lundi, le médecin étant souffrant. Cordialement, {destinataire}
+fr: salut, je dois annuler le déj de demain, désolé ! trop de taf. une autre fois ? {destinataire}
+fr: Bonjour, en raison d'une grève, la formation prévue le {date} est annulée. Nous reviendrons vers vous avec une nouvelle date.
+fr: Réponds à ce mail : Objet : Visite annulée. Bonjour, le passage du technicien prévu mercredi est annulé, la pièce n'étant pas encore arrivée.
+fr: Bonjour, vraiment désolée, j'ai deux rendez-vous en même temps et je dois annuler notre café de cet après-midi. Bien à vous, {destinataire}
+fr: Objet : Entretien reporté. Bonjour, nous devons malheureusement annuler votre entretien prévu jeudi, la responsable étant absente.
+fr: Objet : Report de notre rendez-vous. Bonjour, je suis vraiment navré, mais un déplacement imprévu m'oblige à annuler notre rendez-vous du {date}. Pourrions-nous en convenir d'un autre ? Bien cordialement, {destinataire}
+en: Hello, I'm sorry but I have to cancel our appointment on {date} due to a last-minute issue. Best regards, {destinataire}
+en: Reply to this email: Hi, I won't be able to make Thursday's meeting after all, apologies.
+en: Hey, sorry but I need to cancel our call tomorrow, something came up. Can we reschedule?
+en: Subject: Cancellation. Dear Sir or Madam, for health reasons I must cancel the appointment scheduled for {date}. {destinataire}
+en: Hello, Monday's meeting has been postponed as the director is away.
+en: Reply to this: hi, can't make coffee on Saturday, my son is ill. rain check? {destinataire}
+en: Hello, I unfortunately need to postpone our interview on {date} as I'll be travelling.
+en: Subject: Site visit postponed. Hello, due to bad weather, tomorrow's site visit is cancelled. We will get back to you.
+en: Hello, our advisor is away, so we have to cancel your appointment this Friday. Sorry for the inconvenience. Kind regards, {destinataire}
+en: Hi, small scheduling problem, can we move our catch-up tomorrow? I'm stuck all day.
+en: Reply to this email: Hello, please note that the meeting on {date} will not take place. A new date will be proposed.
+en: Subject: Meeting cancelled. Hi all, Wednesday's team meeting is cancelled. Thanks for understanding.
+en: Hi, I'm afraid I have to cancel our meeting on {date}, I've been called away on business. Thanks for understanding, {destinataire}
+en: Reply to this email: Hello, unfortunately I won't be able to attend our appointment this afternoon, my car has broken down.
+en: Subject: Appointment cancelled. Dear Sir or Madam, we regret to inform you that your appointment on Monday has been cancelled as the doctor is unwell. Kind regards, {destinataire}
+en: hey, gotta cancel lunch tomorrow, sorry! work stuff. another time? cheers, {destinataire}
+en: Hello, due to a strike, the training session planned for {date} is cancelled. We will contact you with a new date.
+en: Reply to this: Hi, I need to call off our call on Friday, my child is sick. Best, {destinataire}
+en: Subject: Visit cancelled. Hello, the technician's visit planned for Wednesday has to be cancelled because the part has not arrived yet.
+en: Hello, I regret that I must withdraw from our meeting on {date}, a family matter requires my attention. Kind regards
+en: Reply to this email: Good morning, the board meeting scheduled for next week is postponed until further notice. Best regards, {destinataire}
+en: Hi, really sorry, I double-booked myself and have to cancel our coffee this afternoon.
+en: Subject: Interview postponed. Hello, we must unfortunately cancel your interview planned for Thursday as the hiring manager is away. Thanks, {destinataire}
+en: Reply to this: Hello, the signing appointment on {date} is cancelled, the bank has not yet sent the documents.
+en: Subject: Rescheduling our appointment. Hello, I'm very sorry, but an unexpected trip means I have to cancel our appointment on {date}. Could we arrange another one? Best regards, {destinataire}
+--- fr
+Bonjour {destinataire|},
+Merci de m'avoir prévenu(e).
+Je prends bonne note de l'annulation de notre rendez-vous du {date}.
+Je vous propose de [fixer une nouvelle date] ; voici mes disponibilités : [disponibilités].
+Dans l'attente de votre retour,
+Bien cordialement,
+[Votre nom]
+--- en
+Dear {destinataire|Sir or Madam},
+Thank you for letting me know.
+I have noted the cancellation of our appointment on {date}.
+I suggest we [set a new date]; here are my availabilities: [availabilities].
+I look forward to hearing from you.
+Kind regards,
+[Your name]
+
+=== rep.invitation_accepter
+titre: Réponse : accepter une invitation | Reply: accept an invitation
+fr: Accepte cette invitation : Bonjour, nous organisons une petite fête le {date} pour célébrer nos dix ans et serions ravis de vous compter parmi nous. Cordialement, {destinataire}
+fr: Dis oui : Coucou ! Je fête mon anniversaire samedi soir à la maison, tu viens ? Bisous, {destinataire}
+fr: Réponds oui à ce mail : Objet : Pot de départ. Bonjour à tous, à l'occasion de mon départ en retraite, je vous invite à un pot le {date} à 18 h en salle de réunion.
+fr: Accepte : Madame, Monsieur, nous avons le plaisir de vous inviter à l'inauguration de notre nouveau magasin. Merci de confirmer votre présence. {destinataire}
+fr: Réponds que je viendrai : Salut, on fait un barbecue dimanche midi chez nous, ça vous dit de venir avec les enfants ?
+fr: Accepte l'invitation : Bonjour, nous serions honorés de vous accueillir sur notre stand lors du salon professionnel du {date}. Une invitation gratuite vous attend à l'accueil.
+fr: Dis oui à ce mail : Objet : Mariage. Chers amis, nous avons la joie de vous annoncer notre mariage et serions heureux de vous avoir à nos côtés. Réponse souhaitée avant la fin du mois. {destinataire}
+fr: Accepte : Bonjour, l'association organise son repas annuel le mois prochain et nous serions contents que vous y participiez.
+fr: Réponds oui : bonjour, on organise une soiree pour les voisins vendredi, vous etes les bienvenus ! {destinataire}
+fr: Accepte cette invitation : Bonjour, vous êtes cordialement invité à la soirée de fin d'année de l'entreprise le {date} au restaurant.
+fr: Dis que j'accepte avec plaisir : Objet : Vernissage. Bonjour, j'expose mes peintures à la galerie et j'aimerais beaucoup que vous veniez au vernissage jeudi soir.
+fr: Accepte : Salut ! Crémaillère chez moi samedi, j'espère que tu pourras passer. A+ {destinataire}
+fr: Réponds oui à ce mail : Bonjour, la mairie a le plaisir de vous convier à la cérémonie des vœux du maire le {date}.
+fr: Accepte l'invitation : Bonjour, pour fêter la naissance de notre fille, nous organisons un goûter dimanche après-midi. Vous êtes les bienvenus !
+fr: Dis oui : Bonjour, nous organisons une conférence sur l'innovation et nous aimerions vous inviter à y assister en tant que partenaire. Cordialement, {destinataire}
+fr: Accepte : Objet : Invitation. Bonjour, le club fête ses vingt ans le {date} et tous les anciens membres sont invités à la soirée.
+fr: Réponds que je viens : coucou, je fais un apéro pour mon nouveau job vendredi après le travail, tu passes ?
+fr: Accepte cette invitation : Bonjour, nous organisons une journée portes ouvertes et serions ravis de vous y accueillir. Bien à vous, {destinataire}
+fr: Dis oui : Bonjour, à l'occasion de nos noces d'or, nos enfants organisent un repas le {date} et nous serions très heureux que vous soyez là.
+fr: Réponds oui : Bonjour, vous êtes invité au séminaire de cohésion d'équipe organisé à la campagne en fin de mois.
+fr: Accepte : Bonjour, nous lançons notre nouveau produit lors d'une soirée privée et vous faites partie de nos invités. Merci de nous dire si vous serez des nôtres.
+fr: Accepte : Coucou ! Je fête mon anniversaire le {date} avec quelques amis, ça me ferait plaisir que tu viennes. Bises, {destinataire}
+fr: Dis oui : Bonjour, l'équipe organise un dîner de Noël au restaurant italien et vous êtes invité.
+fr: Réponds que je serai là : Objet : Départ en retraite. Bonjour à tous, venez fêter le départ de notre collègue vendredi soir. Cordialement, {destinataire}
+fr: Accepte l'invitation : salut, dîner chez nous samedi prochain ? viens avec qui tu veux !
+fr: Accepte cette invitation : Madame, Monsieur, nous avons le plaisir de vous inviter à notre concert caritatif le {date}. Merci de confirmer votre venue. {destinataire}
+fr: Dis que je viens avec plaisir : Bonjour, nous fêtons nos fiançailles par une garden-party en juin et serions ravis de vous y voir.
+fr: Réponds oui : Bonjour les voisins, on organise une fête de rue ce week-end et tout le monde est invité ! Merci, {destinataire}
+fr: Accepte : Objet : Kermesse. Bonjour, l'école organise sa kermesse de fin d'année et les parents sont invités à partager un repas.
+fr: Accepte cette invitation : Objet : Soirée de gala. Bonjour, notre fondation a le plaisir de vous inviter à sa soirée de gala le {date} à partir de 19 h. Nous espérons vivement vous y voir. Bien cordialement, {destinataire}
+en: Accept this invitation: Hello, we are throwing a small party on {date} to celebrate our tenth anniversary and would be delighted if you could join us. Best regards, {destinataire}
+en: Say yes: Hi! It's my birthday on Saturday night, party at my place, are you coming? xx {destinataire}
+en: Reply yes to this: Subject: Farewell drinks. Hi all, as I'm retiring, I'd like to invite you to drinks on {date} at 6 pm in the meeting room.
+en: Accept: Dear Sir or Madam, we are pleased to invite you to the opening of our new shop. Please confirm your attendance. {destinataire}
+en: Say I'll come: Hey, we're having a barbecue on Sunday, would you and the kids like to come?
+en: Accept the invitation: Hello, we would be honoured to welcome you at our stand at the trade fair on {date}. A free pass is waiting for you at reception.
+en: Reply yes: Subject: Wedding. Dear friends, we are delighted to announce our wedding and would love you to be there. Please reply by the end of the month. {destinataire}
+en: Accept: Hello, you are warmly invited to the company's end-of-year party at the restaurant.
+en: Say yes to this: hi, housewarming at mine on Saturday, hope you can make it! {destinataire}
+en: Accept this invitation: Hello, the town hall is pleased to invite you to the mayor's New Year reception on {date}.
+en: Reply yes: Subject: Exhibition opening. Hello, I'm showing my paintings at the gallery and would love you to come to the opening on Thursday evening.
+en: Accept: Hello, we are hosting an open day and would be delighted to welcome you. Kind regards, {destinataire}
+en: Accept this: Hi! We're having a little get-together for my birthday on {date}, would love to see you there. Cheers, {destinataire}
+en: Say yes: Hello, the team is organising a Christmas dinner at the Italian restaurant and you're invited.
+en: Tell them I'll be there: Subject: Retirement party. Dear all, please join us to celebrate our colleague's retirement on Friday evening. Kind regards, {destinataire}
+en: Accept the invitation: hey, dinner at ours next Saturday? bring whoever you like! x
+en: Reply yes to this invitation: Dear Sir or Madam, we are delighted to invite you to our charity concert on {date}. Please RSVP. Best regards, {destinataire}
+en: Say I'd love to come: Hello, we are celebrating our engagement with a garden party in June and would be thrilled if you joined us.
+en: Accept this invitation: Hi, our book club is holding a special anniversary picnic on Sunday, you're very welcome to come. Best, {destinataire}
+en: Say yes to this: Subject: Launch party. Hello, you are invited to the launch party of our new website on {date} at 6 pm. Drinks and snacks will be served.
+en: Accept: Hello neighbours, we're hosting a street party this weekend and everyone is invited! Thanks, {destinataire}
+en: Count me in: Hi, a few of us are going to a concert and then out for dinner on Friday, fancy joining?
+en: Accept this invitation: Subject: Award ceremony. Dear partner, we have the pleasure of inviting you to our annual award ceremony on {date}. Kind regards, {destinataire}
+en: Say yes: Hello, the school is organising a summer fair and parents are invited to come along and share a meal.
+en: Accept this invitation: Subject: Gala evening. Hello, our foundation is pleased to invite you to its gala evening on {date} from 7 pm. We very much hope to see you there. Best regards, {destinataire}
+--- fr
+Bonjour {destinataire|},
+Merci beaucoup pour votre invitation, qui me fait très plaisir.
+C'est avec joie que je l'accepte : je serai présent(e) le {date}.
+[Nombre de personnes ou précisions éventuelles]
+Au plaisir de vous retrouver à cette occasion,
+Bien cordialement,
+[Votre nom]
+--- en
+Dear {destinataire|Sir or Madam},
+Thank you very much for your kind invitation.
+I am delighted to accept and will be there on {date}.
+[Number of guests or any other details]
+I look forward to seeing you then.
+Kind regards,
+[Your name]
+
+=== rep.invitation_decliner
+titre: Réponse : décliner une invitation | Reply: decline an invitation
+fr: Décline cette invitation : Bonjour, nous organisons une petite fête le {date} pour célébrer nos dix ans et serions ravis de vous compter parmi nous. Cordialement, {destinataire}
+fr: Refuse gentiment : Coucou ! Je fête mon anniversaire samedi soir à la maison, tu viens ? Bisous, {destinataire}
+fr: Je ne pourrai pas venir, réponds : Objet : Pot de départ. Bonjour à tous, à l'occasion de mon départ, je vous invite à un pot le {date} à 18 h en salle de réunion.
+fr: Décline poliment : Madame, Monsieur, nous avons le plaisir de vous inviter à l'inauguration de notre nouvelle agence. Merci de confirmer votre présence. {destinataire}
+fr: Dis que je ne pourrai pas venir : Salut, on fait un barbecue dimanche midi chez nous, ça vous dit de venir ?
+fr: Décline l'invitation : Bonjour, nous serions honorés de vous accueillir sur notre stand lors du salon professionnel du {date}.
+fr: Refuse poliment ce mail : Objet : Mariage. Chers amis, nous avons la joie de vous annoncer notre mariage et serions heureux de vous avoir à nos côtés. {destinataire}
+fr: Décline : Bonjour, l'association organise son repas annuel le mois prochain et nous serions contents que vous y participiez.
+fr: Je ne peux pas, décline : bonjour, on organise une soiree pour les voisins vendredi, vous etes les bienvenus ! {destinataire}
+fr: Décline cette invitation : Bonjour, vous êtes cordialement invité à la soirée de fin d'année de l'entreprise le {date} au restaurant.
+fr: Refuse avec regret : Objet : Vernissage. Bonjour, j'expose mes photos à la galerie et j'aimerais beaucoup que vous veniez au vernissage jeudi soir.
+fr: Décline : Salut ! Crémaillère chez moi samedi, j'espère que tu pourras passer. A+ {destinataire}
+fr: Je ne pourrai pas y être, réponds : Bonjour, la mairie a le plaisir de vous convier à la cérémonie des vœux le {date}.
+fr: Décline poliment : Bonjour, pour fêter la naissance de notre fils, nous organisons un goûter dimanche après-midi. Vous êtes les bienvenus !
+fr: Refuse : Bonjour, nous organisons une conférence sur l'innovation et nous aimerions vous inviter à y assister en tant que partenaire. Cordialement, {destinataire}
+fr: Décline l'invitation : Objet : Invitation. Bonjour, le club fête son anniversaire le {date} et tous les anciens membres sont invités à la soirée.
+fr: Dis que je ne peux pas venir : coucou, je fais un apéro pour mon nouveau job vendredi après le travail, tu passes ?
+fr: Décline cette invitation : Bonjour, nous organisons une journée portes ouvertes et serions ravis de vous y accueillir. Bien à vous, {destinataire}
+fr: Refuse gentiment : Bonjour, à l'occasion de nos noces d'or, nos enfants organisent un repas le {date} et nous serions très heureux que vous soyez là.
+fr: Décline : Bonjour, vous êtes invité au séminaire d'équipe organisé à la campagne en fin de mois.
+fr: Je ne serai pas disponible, décline : Bonjour, nous lançons notre nouveau produit lors d'une soirée privée et vous faites partie de nos invités.
+fr: Décline : Coucou ! Je fête mon anniversaire le {date} avec quelques amis, ça me ferait plaisir que tu viennes. Bises, {destinataire}
+fr: Refuse poliment : Bonjour, l'équipe organise un dîner de Noël au restaurant italien et vous êtes invité.
+fr: Dis que je ne pourrai pas venir : Objet : Départ en retraite. Bonjour à tous, venez fêter le départ de notre collègue vendredi soir. Cordialement, {destinataire}
+fr: Décline l'invitation : salut, dîner chez nous samedi prochain ? viens avec qui tu veux !
+fr: Décline poliment cette invitation : Madame, Monsieur, nous avons le plaisir de vous inviter à notre concert caritatif le {date}. Merci de confirmer votre venue. {destinataire}
+fr: Présente mes excuses, je ne viendrai pas : Bonjour, nous fêtons nos fiançailles par une garden-party en juin et serions ravis de vous y voir.
+fr: Je ne peux pas, refuse gentiment : Bonjour les voisins, on organise une fête de rue ce week-end et tout le monde est invité ! Merci, {destinataire}
+fr: Refuse avec regret : Objet : Kermesse. Bonjour, l'école organise sa kermesse de fin d'année et les parents sont invités à partager un repas.
+fr: Décline poliment cette invitation : Objet : Dîner de gala. Bonjour, notre fondation a le plaisir de vous inviter à son dîner de gala le {date} à partir de 19 h. Nous espérons vivement vous y voir. Bien cordialement, {destinataire}
+en: Decline this invitation: Hello, we are throwing a small party on {date} to celebrate our anniversary and would be delighted if you could join us. Best regards, {destinataire}
+en: Say no nicely: Hi! It's my birthday on Saturday night, party at my place, are you coming? xx {destinataire}
+en: I can't make it, reply: Subject: Farewell drinks. Hi all, I'd like to invite you to my leaving drinks on {date} at 6 pm.
+en: Decline politely: Dear Sir or Madam, we are pleased to invite you to the opening of our new branch. Please confirm your attendance. {destinataire}
+en: Say I can't come: Hey, we're having a barbecue on Sunday, would you like to come over?
+en: Decline the invitation: Hello, we would be honoured to welcome you at our stand at the trade fair on {date}.
+en: Politely refuse: Subject: Wedding. Dear friends, we are delighted to announce our wedding and would love you to be there. {destinataire}
+en: Decline: Hello, you are warmly invited to the company's end-of-year party at the restaurant.
+en: Turn this down: hi, housewarming at mine on Saturday, hope you can make it! {destinataire}
+en: Decline this invitation: Hello, the town hall is pleased to invite you to the New Year reception on {date}.
+en: I won't be able to go, reply: Subject: Exhibition opening. Hello, I'm showing my photos at the gallery and would love you to come on Thursday evening.
+en: Decline: Hello, we are hosting an open day and would be delighted to welcome you. Kind regards, {destinataire}
+en: Decline this: Hi! We're having a little get-together for my birthday on {date}, would love to see you there. Cheers, {destinataire}
+en: Say no politely: Hello, the team is organising a Christmas dinner at the Italian restaurant and you're invited.
+en: Tell them I can't make it: Subject: Retirement party. Dear all, please join us to celebrate our colleague's retirement on Friday evening. Kind regards, {destinataire}
+en: Turn down the invitation: hey, dinner at ours next Saturday? bring whoever you like! x
+en: Decline politely: Dear Sir or Madam, we are delighted to invite you to our charity concert on {date}. Please RSVP. Best regards, {destinataire}
+en: Send my regrets: Hello, we are celebrating our engagement with a garden party in June and would be thrilled if you joined us.
+en: I can't go, decline: Hi, our book club is holding a special anniversary picnic on Sunday, you're very welcome to come. Best, {destinataire}
+en: Decline this invitation: Subject: Launch party. Hello, you are invited to the launch party of our new website on {date} at 6 pm. Drinks and snacks will be served.
+en: Say I won't be able to come: Hello neighbours, we're hosting a street party this weekend and everyone is invited! Thanks, {destinataire}
+en: Politely say no: Hi, a few of us are going to a concert and then out for dinner on Friday, fancy joining?
+en: Decline with regret: Subject: Award ceremony. Dear partner, we have the pleasure of inviting you to our annual award ceremony on {date}. Kind regards, {destinataire}
+en: Decline: Hello, the school is organising a summer fair and parents are invited to come along and share a meal.
+en: Politely decline this invitation: Subject: Gala dinner. Hello, our foundation is pleased to invite you to its gala dinner on {date} from 7 pm. We very much hope to see you there. Best regards, {destinataire}
+--- fr
+Bonjour {destinataire|},
+Merci beaucoup pour votre aimable invitation.
+Malheureusement, je ne pourrai pas être présent(e) le {date} [raison facultative].
+Je le regrette sincèrement et vous souhaite un très beau moment.
+J'espère avoir le plaisir de vous voir à une prochaine occasion.
+Bien cordialement,
+[Votre nom]
+--- en
+Dear {destinataire|Sir or Madam},
+Thank you very much for your kind invitation.
+Unfortunately, I will not be able to attend on {date} [optional reason].
+I am truly sorry to miss it and hope you have a wonderful time.
+I hope to see you on another occasion.
+Kind regards,
+[Your name]
+
+=== rep.remerciement
+titre: Réponse à un remerciement | Reply to a thank-you message
+fr: Bonjour, je tenais à vous remercier pour votre aide précieuse sur ce dossier. Cordialement, {destinataire}
+fr: Réponds à ce mail : Merci beaucoup pour le magnifique cadeau, ça m'a vraiment touché !
+fr: Coucou, merci encore pour hier soir, c'était super sympa de nous recevoir. Bises, {destinataire}
+fr: Objet : Merci. Bonjour, un grand merci pour la rapidité de votre intervention, tout fonctionne parfaitement.
+fr: Bonjour, nous avons bien reçu notre commande et nous tenions à vous remercier pour la qualité du service.
+fr: Réponds à ce mail : salut, merci de m'avoir dépanné ce week-end, je te dois une fière chandelle ! {destinataire}
+fr: Madame, Monsieur, je vous adresse mes sincères remerciements pour votre accueil chaleureux lors de ma visite. {destinataire}
+fr: Bonjour, merci pour vos conseils, ils m'ont été très utiles pour mon projet.
+fr: Objet : Remerciements. Bonjour, toute l'équipe se joint à moi pour vous remercier de votre confiance et de votre fidélité.
+fr: merci merci merci pour les fleurs, elles sont superbes !! {destinataire}
+fr: Réponds à ce mail : Bonjour, je voulais simplement vous dire merci pour votre patience et votre gentillesse au téléphone.
+fr: Bonjour, merci d'avoir pris le temps de me recevoir et de répondre à toutes mes questions. Bien à vous, {destinataire}
+fr: Salut, merci pour le coup de main pour le déménagement, sans toi on y serait encore !
+fr: Bonjour, un grand merci pour votre participation à notre événement, votre présence nous a fait très plaisir.
+fr: Objet : Un grand merci. Bonjour, grâce à vous, notre collecte a été un vrai succès. Merci du fond du cœur. {destinataire}
+fr: Réponds à ce mail : Bonjour, merci pour la recommandation, j'ai décroché le poste !
+fr: bonjour, merci bcp pour votre aide avec l'ordinateur, il marche nickel maintenant
+fr: Bonjour, je vous remercie pour votre travail remarquable sur ce chantier, nous sommes ravis du résultat. Cordialement, {destinataire}
+fr: Coucou, merci pour ton petit mot d'anniversaire, ça m'a fait chaud au cœur !
+fr: Réponds à ce mail : Objet : Merci pour la formation. Bonjour, merci pour cette formation claire et passionnante, j'ai beaucoup appris.
+fr: Bonjour, nos enfants ont adoré la sortie, merci pour l'organisation et votre disponibilité.
+fr: Bonjour, un petit mot pour vous remercier d'avoir assuré ma permanence la semaine dernière. Merci encore, {destinataire}
+fr: Réponds à ce mail : Bonjour, merci beaucoup pour le délicieux gâteau apporté au bureau, tout le monde s'est régalé !
+fr: Objet : Remerciements. Madame, Monsieur, je tiens à saluer le professionnalisme de votre équipe pendant les travaux de rénovation. Cordialement, {destinataire}
+fr: merci mille fois d'avoir gardé les enfants vendredi, ils t'ont adorée ! bisous
+fr: Réponds à ce mail : Bonjour, merci d'avoir relu mon rapport, vos remarques étaient très pertinentes. Bien à vous, {destinataire}
+fr: Bonjour, je voulais vous dire merci pour l'accueil chaleureux lors de mon premier jour, je me sens déjà dans l'équipe.
+fr: Bonjour, au nom de toute l'association, merci pour votre don généreux. Bien cordialement, {destinataire}
+fr: Salut, merci pour ta jolie carte et tes gentilles pensées, ça m'a remonté le moral !
+fr: Objet : Merci pour tout. Bonjour, je tenais à vous remercier chaleureusement pour votre soutien tout au long de ces derniers mois, votre aide a beaucoup compté pour moi. Bien amicalement, {destinataire}
+en: Hello, I wanted to thank you for your invaluable help with this file. Best regards, {destinataire}
+en: Reply to this email: Thank you so much for the lovely gift, I was really touched!
+en: Hi, thanks again for last night, it was so kind of you to have us over. Love, {destinataire}
+en: Subject: Thank you. Hello, many thanks for your quick intervention, everything works perfectly now.
+en: Hello, we have received our order and wanted to thank you for the excellent service.
+en: Reply to this: hey, thanks for helping me out this weekend, I owe you one! {destinataire}
+en: Dear Sir or Madam, please accept my sincere thanks for the warm welcome during my visit. {destinataire}
+en: Hello, thank you for your advice, it was really useful for my project.
+en: thanks so much for the flowers, they're gorgeous!! {destinataire}
+en: Hi, thanks for helping with the move, we'd still be there without you!
+en: Reply to this email: Hello, thanks for the recommendation, I got the job!
+en: Subject: Thanks for the training. Hello, thank you for such a clear and engaging course, I learnt a lot.
+en: Hi, just a quick note to say thank you for covering my shift last week. Cheers, {destinataire}
+en: Reply to this email: Hello, thank you very much for the delicious cake you brought to the office, everyone loved it!
+en: Subject: Many thanks. Dear Sir or Madam, I would like to express my gratitude for the professionalism of your team during the renovation. Kind regards, {destinataire}
+en: thank you sooo much for babysitting on friday, the kids adored you! x
+en: Reply to this: Hello, thanks a lot for proofreading my report, your comments were spot on. Best, {destinataire}
+en: Hello, I just wanted to say how grateful I am for your kind words after my presentation.
+en: Subject: Thank you! Hi, thank you for the warm welcome on my first day, I already feel part of the team. Thanks, {destinataire}
+en: Reply to this email: Hi, a big thank you for lending me your car, it really saved the day.
+en: Hello, on behalf of the whole association, thank you for your generous donation. Best regards, {destinataire}
+en: Hi, thanks for the lovely card and the kind thoughts, it really cheered me up.
+en: Subject: Thanks for your help. Hello, thank you for walking me through the new software so patiently, it all makes sense now. Kind regards, {destinataire}
+en: Reply to this: Dear team, thank you for the beautiful farewell present, I will miss you all.
+en: Subject: Thank you for everything. Hello, I wanted to thank you warmly for your support over the past few months, your help meant a lot to me. Kind regards, {destinataire}
+--- fr
+Bonjour {destinataire|},
+Merci beaucoup pour votre message, qui me fait très plaisir.
+Ce fut avec grand plaisir !
+N'hésitez pas à faire de nouveau appel à moi si besoin.
+Bien cordialement,
+[Votre nom]
+--- en
+Dear {destinataire|Sir or Madam},
+Thank you very much for your kind message.
+It was my pleasure!
+Please do not hesitate to get in touch again if you need anything.
+Kind regards,
+[Your name]

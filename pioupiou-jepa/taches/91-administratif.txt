@@ -1,0 +1,622 @@
+# © 2026 Tony dev web. Licence PolyForm Noncommercial 1.0.0 (voir LICENSE).
+# Famille « administratif » : Documents administratifs : attestation, recommandé, réclamation, résiliation, CV, compte rendu, Cerfa, impôts.
+# Format : voir taches/LISEZMOI.txt. « disponible: non » = reconnue mais pas encore faisable.
+
+groupe: Administratif
+
+tache: admin.attestation
+disponible: non
+prevu: court
+fr: Rédige une attestation sur l'honneur.
+fr: Attestation sur l'honneur.
+fr: Fais-moi une attestation sur l'honneur pour {personne}.
+fr: J'ai besoin d'une attestation sur l'honneur de domicile.
+fr: Tu peux me rédiger une attestation sur l'honneur ?
+fr: Peux-tu préparer une attestation concernant {objet} ?
+fr: Écris une attestation sur l'honneur pour {motif}.
+fr: Je voudrais une attestation d'hébergement pour {personne}.
+fr: Modèle d'attestation sur l'honneur.
+fr: Prépare une attestation sur l'honneur signée par {personne}.
+fr: J'aimerais faire une attestation sur l'honneur pour la mairie.
+fr: Génère une attestation sur l'honneur à mon nom.
+fr: Il me faut une attestation sur l'honneur, tu m'aides ?
+fr: Une attestation pour {objet}, s'il te plaît.
+fr: Rédige-moi une attestation sur l'honneur avec ce texte : {texte}
+fr: Fais une attestation de non-condamnation sur l'honneur.
+fr: Je dois fournir une attestation sur l'honneur à {destinataire}, écris-la.
+fr: Attestation de résidence à rédiger.
+fr: Peux-tu m'écrire une attestation sur l'honneur datée du {date} ?
+fr: Prépare une attestation d'hébergement sur l'honneur.
+fr: La crèche me demande un justificatif sur l'honneur, rédige-le.
+fr: J'héberge mon frère et la préfecture veut un papier qui le certifie, écris-le.
+fr: Je certifie sur l'honneur que {fait}, mets ça en forme.
+fr: Rédige une déclaration sur l'honneur pour {destinataire}.
+fr: Établis un certificat d'hébergement au nom de {personne}.
+fr: Mon employeur veut une déclaration écrite sur l'honneur, prépare-la.
+fr: Il me faut un papier attestant que j'habite bien ici.
+fr: J'aimerais un document où je déclare sur l'honneur ne pas avoir de dettes.
+fr: Atteste par écrit que {personne} vit chez moi depuis {duree}.
+fr: Attestation de domicile pour la banque.
+test fr: Aide-moi à rédiger une attestation sur l'honneur pour {destinataire}.
+en: Write a sworn statement.
+en: Draft a statutory declaration for me.
+en: Sworn statement.
+en: I need a sworn declaration for {destinataire}.
+en: Can you draft an affidavit about {objet}?
+en: Could you write a declaration on my honour?
+en: Prepare a signed statement of residence.
+en: I'd like a sworn statement for {motif}.
+en: Write me an attestation for {personne}.
+en: Make a self-declaration form for the town hall.
+en: Draft a sworn statement with this wording: {texte}
+en: Affidavit template.
+en: The nursery wants a signed declaration from me, please draft it.
+en: Tell me how to write a sworn statement.
+en: I'm putting my brother up and the council needs proof, write a statement of residence.
+en: Draft a declaration that {personne} has lived with me for {duree}.
+en: My employer wants a written declaration on my honour, prepare it.
+en: I'd like a self-certification letter for the bank.
+en: Write a solemn declaration stating that I have no debts.
+test en: Help me write a sworn declaration for {personne}.
+
+tache: admin.recommande
+disponible: non
+prevu: court
+fr: Envoie un recommandé à {personne}.
+fr: Prépare un courrier recommandé avec accusé de réception.
+fr: Recommandé avec AR.
+fr: Je veux envoyer une lettre recommandée à {destinataire}.
+fr: Tu peux envoyer ce courrier en recommandé ?
+fr: Peux-tu préparer un recommandé pour {client} ?
+fr: Envoie {document} en recommandé avec accusé de réception.
+fr: J'ai un recommandé à envoyer au sujet de {objet}.
+fr: Fais partir un recommandé électronique via {site}.
+fr: Lettre recommandée à préparer.
+fr: J'aimerais envoyer un recommandé en ligne.
+fr: Expédie ce courrier en recommandé à {destinataire}.
+fr: Il faut envoyer un recommandé avant {jour}.
+fr: Prépare l'envoi en recommandé de {document}.
+fr: Un recommandé avec AR pour {personne}, s'il te plaît.
+fr: Comment j'envoie un recommandé depuis chez moi ?
+fr: Mets ce courrier en recommandé avec accusé de réception.
+fr: Envoie un recommandé électronique à {destinataire} concernant {objet}.
+fr: Recommandé à faire partir aujourd'hui.
+fr: Rédige et envoie un recommandé à {personne}.
+fr: Mon propriétaire ne répond pas, je veux lui écrire avec preuve de dépôt.
+fr: Dis-moi comment envoyer une lettre recommandée en ligne.
+fr: J'ai besoin d'une preuve d'envoi pour ce courrier, passe par La Poste.
+fr: Le délai expire vendredi, envoie le courrier en LRAR.
+fr: Fais partir une LRAR à {destinataire}.
+fr: Poste ce courrier avec avis de réception.
+fr: Je veux une lettre suivie avec signature du destinataire.
+fr: Envoie ce pli en recommandé à {client} pour qu'il ne puisse pas dire qu'il ne l'a pas reçu.
+fr: Il me faut un accusé de réception pour {document}.
+fr: Courrier avec AR, à expédier demain.
+fr: Une lettre recommandée, ça se fait comment depuis l'appli ?
+test fr: Je dois faire partir un courrier recommandé à {client}, tu peux t'en charger ?
+en: Send a registered letter to {personne}.
+en: Send this by recorded delivery.
+en: Registered mail with return receipt.
+en: I need to send certified mail to {destinataire}.
+en: Can you send {document} by registered post?
+en: Could you prepare a registered letter about {objet}?
+en: Send an electronic registered letter via {site}.
+en: Recorded delivery letter.
+en: I'd like to send this by certified mail with proof of delivery.
+en: Post this as a registered letter before {jour}.
+en: Set up a registered mail delivery to {client}.
+en: Send it signed-for to {personne}.
+en: My landlord isn't answering, I want to write with proof of delivery.
+en: Tell me how to send a registered letter online.
+en: Please post this with a signature on delivery.
+en: Send {document} by certified mail, return receipt requested.
+en: I need proof of posting for this letter.
+en: Ship this letter tracked and signed for to {client}.
+en: Could you mail this recorded delivery so they can't deny getting it?
+test en: Please send a registered letter with acknowledgement of receipt to {destinataire}.
+
+tache: admin.reclamation
+disponible: non
+prevu: court
+fr: Écris une réclamation au service client.
+fr: Fais une réclamation pour {objet}.
+fr: Réclamation à envoyer.
+fr: Je veux déposer une réclamation auprès de {client}.
+fr: Tu peux rédiger une réclamation pour {produit} ?
+fr: Peux-tu écrire une réclamation concernant {facture} ?
+fr: Rédige une réclamation au vendeur : {texte}
+fr: J'aimerais faire une réclamation sur {site}.
+fr: Prépare une réclamation pour {objet}, poliment mais fermement.
+fr: Réclamation pour colis jamais reçu.
+fr: Rédige une plainte au service client de {client}.
+fr: Il me faut une réclamation pour un produit défectueux.
+fr: Fais une réclamation pour être remboursé de {montant}.
+fr: Écris une réclamation à {destinataire} au sujet de la facture {facture}.
+fr: Je veux me plaindre auprès du vendeur, écris la réclamation.
+fr: Réclamation SNCF pour retard.
+fr: Prépare un courrier de réclamation pour {produit} abîmé.
+fr: Dépose une réclamation en ligne pour {objet}.
+fr: Rédige une réclamation avec ces éléments : {chiffres}
+fr: Une réclamation pour la facture {facture}, s'il te plaît.
+fr: Mon colis est arrivé cassé, je veux me plaindre au vendeur.
+fr: Ça fait trois semaines que j'attends ma commande, écris au service client.
+fr: On m'a facturé deux fois, rédige un courrier pour contester.
+fr: Dis-moi comment formuler une réclamation efficace.
+fr: Le technicien n'est jamais venu, fais un courrier de mécontentement à {client}.
+fr: Rédige une lettre de plainte pour {produit} qui ne marche plus.
+fr: Je suis très mécontent du service de {client}, écris-leur.
+fr: J'aimerais contester ce prélèvement auprès du fournisseur.
+fr: Signale au marchand que {produit} est défectueux et demande un échange.
+fr: Litige avec un vendeur en ligne, prépare la réclamation.
+fr: Plainte pour un service jamais rendu.
+test fr: Aide-moi à formuler une réclamation auprès du vendeur pour {produit}.
+en: Write a complaint to customer service.
+en: File a complaint about {objet}.
+en: Complaint letter.
+en: I want to make a complaint to {client}.
+en: Can you draft a complaint about {produit}?
+en: Could you write a complaint regarding invoice {facture}?
+en: Lodge a complaint on {site}.
+en: I'd like to complain to the seller, write it up.
+en: Draft a complaint asking for a refund of {montant}.
+en: Formal complaint about a faulty product.
+en: Write a complaint to {destinataire} about the late delivery.
+en: Put together a customer complaint with these details: {texte}
+en: My parcel arrived damaged, I want to complain to the seller.
+en: I've been waiting three weeks for my order, write to customer service.
+en: I was charged twice, draft a letter disputing it.
+en: Tell me how to word an effective complaint.
+en: The engineer never turned up, write a complaint to {client}.
+en: I'm really unhappy with {client}'s service, write to them.
+en: Please raise a dispute with the retailer about {produit}.
+test en: Help me draft a complaint to the seller about {produit}.
+
+tache: admin.resiliation
+disponible: non
+prevu: court
+fr: Résilie {abonnement}.
+fr: Écris une lettre de résiliation pour {abonnement}.
+fr: Résiliation d'abonnement.
+fr: Je veux résilier {abonnement}.
+fr: Tu peux préparer la résiliation de {abonnement} ?
+fr: Peux-tu rédiger une résiliation pour {abonnement} ?
+fr: Fais la résiliation de mon forfait mobile.
+fr: J'aimerais résilier mon contrat d'assurance.
+fr: Rédige une résiliation de {abonnement} à compter du {date}.
+fr: Lettre de résiliation.
+fr: Il faut résilier {abonnement} avant {jour}.
+fr: Prépare la résiliation de mon bail.
+fr: Résilie mon contrat avec {client}.
+fr: Comment je résilie {abonnement} ?
+fr: Je souhaite mettre fin à {abonnement}, rédige la résiliation.
+fr: Résiliation de la box internet.
+fr: Envoie la résiliation de {abonnement} à {destinataire}.
+fr: Rédige une résiliation pour {motif}.
+fr: Je veux arrêter {abonnement}, fais le courrier de résiliation.
+fr: Une résiliation pour {abonnement}, vite.
+fr: Je déménage le mois prochain, il faut arrêter {abonnement}.
+fr: Je ne vais plus à la salle de sport, mets fin à {abonnement}.
+fr: Dis-moi comment résilier {abonnement}.
+fr: Je paie pour rien, désabonne-moi de {abonnement}.
+fr: Rédige un courrier pour stopper mon contrat d'électricité.
+fr: Mon engagement se termine, prépare la lettre pour ne pas reconduire {abonnement}.
+fr: Je veux me désengager de {abonnement}.
+fr: J'aimerais annuler mon contrat avec {client} à l'échéance.
+fr: Préavis de départ pour mon appartement à rédiger.
+fr: Mets un terme à mon abonnement presse.
+fr: Fin de contrat avec {client}, écris le courrier.
+test fr: Aide-moi à écrire la résiliation de {abonnement}.
+en: Cancel {abonnement}.
+en: Write a cancellation letter for {abonnement}.
+en: Subscription cancellation.
+en: I want to cancel {abonnement}.
+en: Can you draft a termination notice for {abonnement}?
+en: Could you help me terminate my phone contract?
+en: End my contract with {client}.
+en: I'd like to cancel {abonnement} from {date}.
+en: Draft a notice to terminate my lease.
+en: Cancellation letter.
+en: Terminate {abonnement} before {jour}.
+en: Write to {destinataire} to cancel {abonnement}.
+en: I'm moving next month, I need to stop {abonnement}.
+en: I never go to the gym anymore, end {abonnement}.
+en: Tell me how to cancel {abonnement}.
+en: I'm paying for nothing, unsubscribe me from {abonnement}.
+en: Write a letter so {abonnement} doesn't auto-renew.
+en: Please give notice on my flat.
+en: I'd like to opt out of my energy contract at the end of the term.
+test en: Help me write a letter cancelling {abonnement}.
+
+tache: admin.mise_en_demeure
+fr: Rédige une mise en demeure.
+fr: Mise en demeure de payer.
+fr: Fais une mise en demeure à {personne}.
+fr: Je veux envoyer une mise en demeure à {client} pour {objet}.
+fr: Tu peux écrire une mise en demeure de livrer ?
+fr: Peux-tu préparer une mise en demeure pour la facture {facture} ?
+fr: Écris une mise en demeure de régler {montant}.
+fr: J'aimerais adresser une mise en demeure à {destinataire}.
+fr: Prépare une mise en demeure avant d'aller au tribunal.
+fr: Mise en demeure pour loyer impayé.
+fr: Il me faut une mise en demeure pour {produit} jamais livré.
+fr: Rédige une mise en demeure de payer sous huit jours.
+fr: Envoie une mise en demeure à {personne} concernant {objet}.
+fr: Mise en demeure à rédiger pour {client}.
+fr: Fais une mise en demeure de rembourser {montant}.
+fr: Comment rédiger une mise en demeure ?
+fr: Écris une mise en demeure avec ces montants : {chiffres}
+fr: Une mise en demeure ferme pour {facture}.
+fr: Mets {personne} en demeure de payer.
+fr: Mise en demeure d'exécuter les travaux.
+fr: Mon locataire ne paie plus depuis trois mois, il faut le sommer de régler.
+fr: L'artisan a encaissé l'acompte et n'est jamais revenu, écris-lui un dernier avertissement avant procès.
+fr: Dis-moi comment mettre quelqu'un en demeure.
+fr: Somme {client} de payer {montant} sous quinze jours.
+fr: Prépare une sommation de payer pour {personne}.
+fr: Dernier courrier avant poursuites pour la facture {facture}.
+fr: J'en ai assez des relances, passe à la mise en demeure.
+fr: J'aimerais menacer d'une action en justice si {client} ne rembourse pas.
+fr: Écris un ultimatum juridique à {destinataire}.
+fr: Exige par écrit que les travaux soient finis avant {date}, sinon tribunal.
+fr: Lettre de mise en demeure avant injonction de payer.
+test fr: Aide-moi à préparer une mise en demeure contre {client}.
+en: Draft a formal notice to pay.
+en: Formal demand letter.
+en: Write a letter before action to {personne}.
+en: I need to send a formal notice to {client} about {objet}.
+en: Can you draft a demand for payment of invoice {facture}?
+en: Could you write a formal notice to deliver {produit}?
+en: Send a final demand for {montant}.
+en: I'd like to put {destinataire} on formal notice.
+en: Letter before action for unpaid rent.
+en: Draft a formal demand to repay {montant}.
+en: Demand letter with these figures: {chiffres}
+en: Formal notice to {client}.
+en: My tenant hasn't paid for three months, I need to formally demand payment.
+en: The builder took the deposit and vanished, send a final warning before court.
+en: Tell me how to put someone on formal notice.
+en: Demand that {client} pays {montant} within fourteen days or face legal action.
+en: Write a last letter before legal proceedings for invoice {facture}.
+en: I'm done chasing, escalate to a formal demand.
+en: Please draft a pre-action letter to {destinataire}.
+test en: Help me write a formal demand letter to {client} for {facture}.
+
+tache: admin.cv
+disponible: non
+prevu: court
+fr: Fais-moi un CV.
+fr: Mets à jour mon CV.
+fr: Mon CV.
+fr: Je veux refaire mon CV.
+fr: Tu peux améliorer mon CV ?
+fr: Peux-tu rédiger un CV pour un poste de comptable ?
+fr: Ajoute cette expérience à mon CV : {texte}
+fr: J'aimerais un CV plus moderne.
+fr: Crée un curriculum vitae.
+fr: Refais mon CV en {langue}.
+fr: Actualise mon CV avec mon dernier poste.
+fr: Il me faut un CV pour {jour}.
+fr: CV d'une page.
+fr: Prépare un CV pour postuler chez {client}.
+fr: Mets en forme mon CV.
+fr: Rajoute mes compétences dans mon CV.
+fr: Rédige un CV à partir de {document}.
+fr: Un CV pour un premier emploi.
+fr: Corrige et modernise mon curriculum vitae.
+fr: Je cherche du travail, aide-moi avec mon CV.
+fr: J'ai un entretien {jour}, mon CV doit être impeccable.
+fr: Je change de métier, réécris mon parcours professionnel.
+fr: Dis-moi ce qui cloche dans mon CV.
+fr: Mets en valeur mes expériences dans un curriculum.
+fr: Je postule pour un stage, prépare mon CV.
+fr: Rends mon CV plus percutant pour les recruteurs.
+fr: Raccourcis mon CV sur une page.
+fr: Ajoute mon diplôme et mes langues au CV.
+fr: J'aimerais un CV qui passe les filtres des recruteurs.
+fr: Mon parcours tient sur trois pages, fais-en un CV clair.
+fr: CV à jour avec ma formation récente.
+test fr: Peux-tu reprendre mon CV pour une candidature chez {client} ?
+en: Make me a CV.
+en: Update my résumé.
+en: My CV.
+en: I need a new resume.
+en: Can you improve my CV?
+en: Could you write a resume for a sales job?
+en: Add this job to my CV: {texte}
+en: I'd like a more modern résumé.
+en: Translate my CV into {langue}.
+en: Create a one-page resume.
+en: Tailor my CV for {client}.
+en: Refresh my curriculum vitae.
+en: I've got an interview on {jour}, my CV needs to be spot on.
+en: I'm changing careers, rewrite my work history as a résumé.
+en: Tell me what's wrong with my resume.
+en: I'm applying for an internship, put together my CV.
+en: Make my résumé stand out to recruiters.
+en: Please trim my CV down to one page.
+en: Add my degree and languages to my resume.
+test en: Help me rewrite my resume for an application at {client}.
+
+tache: admin.compte_rendu
+disponible: non
+prevu: court
+fr: Fais le compte rendu de la réunion.
+fr: Compte rendu de réunion.
+fr: Rédige un compte rendu de la réunion de {jour}.
+fr: Je veux un compte rendu de la réunion avec {personne}.
+fr: Tu peux écrire le compte rendu à partir de mes notes ?
+fr: Peux-tu préparer le compte rendu de la réunion sur {sujet} ?
+fr: Rédige le compte rendu de ce qui s'est dit : {texte}
+fr: J'aimerais un compte rendu clair de la réunion d'équipe.
+fr: Fais un CR de la réunion.
+fr: Compte rendu à envoyer à {destinataire}.
+fr: Prépare le procès-verbal de la réunion.
+fr: Il faut le compte rendu de la réunion de ce matin.
+fr: Rédige le compte rendu avec les décisions prises.
+fr: Écris un compte rendu de la réunion à partir de {document}.
+fr: Compte rendu du conseil d'administration.
+fr: Tu me fais le compte rendu de la visio de {heure} ?
+fr: Mets au propre le compte rendu de réunion.
+fr: Un compte rendu court de la réunion, avec les actions à faire.
+fr: Synthèse et compte rendu de la réunion client.
+fr: Rédige le compte rendu de l'assemblée générale.
+fr: On sort de réunion, mets en forme ce qui a été décidé.
+fr: J'ai pris des notes en vrac pendant la réunion, fais-en un compte rendu.
+fr: Rédige le relevé de décisions de la réunion.
+fr: Envoie à l'équipe un compte rendu écrit de la réunion de {jour}.
+fr: Le PV de l'assemblée de copropriété, tu peux le rédiger ?
+fr: Fais la synthèse écrite de la réunion avec {personne}.
+fr: Mets par écrit les points abordés en réunion.
+fr: J'aimerais garder une trace des décisions prises en réunion.
+fr: Rédige les minutes de la réunion du comité.
+fr: Compte rendu du rendez-vous client de ce matin.
+fr: Dis-moi qui s'est engagé à quoi pendant la réunion, sous forme de compte rendu.
+test fr: Aide-moi à rédiger le compte rendu de la réunion sur {sujet}.
+en: Write up the meeting minutes.
+en: Meeting minutes.
+en: Take the minutes of the meeting on {jour}.
+en: I need a meeting report for {destinataire}.
+en: Can you write minutes from my notes?
+en: Could you draft the minutes of the meeting about {sujet}?
+en: Write up what was said: {texte}
+en: I'd like a summary report of the team meeting.
+en: Minutes of the board meeting.
+en: Draft the minutes with the action points.
+en: Write a meeting report from {document}.
+en: Tidy up the meeting minutes.
+en: We've just come out of the meeting, write up what was decided.
+en: I scribbled notes during the meeting, turn them into minutes.
+en: Tell me who agreed to do what, as meeting minutes.
+en: Draft the record of decisions from the meeting.
+en: Please send the team a write-up of {jour}'s meeting.
+en: Can you take down the minutes of the residents' association meeting?
+en: Put the points discussed in the meeting in writing.
+test en: Help me write the minutes of the meeting with {personne}.
+
+tache: admin.ordre_du_jour
+disponible: non
+prevu: court
+fr: Prépare l'ordre du jour de la réunion.
+fr: Ordre du jour.
+fr: Rédige un ordre du jour pour la réunion de {jour}.
+fr: Je veux un ordre du jour pour la réunion avec {personne}.
+fr: Tu peux faire l'ordre du jour de la réunion d'équipe ?
+fr: Peux-tu préparer un ordre du jour sur {sujet} ?
+fr: Établis l'ordre du jour avec ces points : {texte}
+fr: J'aimerais un ordre du jour pour la réunion de {heure}.
+fr: Ordre du jour de l'assemblée générale.
+fr: Ajoute {sujet} à l'ordre du jour.
+fr: Il faut un ordre du jour pour lundi.
+fr: Fais l'ordre du jour et envoie-le à {destinataire}.
+fr: Ordre du jour de la réunion de chantier.
+fr: Prépare les points à l'ordre du jour du conseil.
+fr: Rédige un ordre du jour de {duree}.
+fr: Un ordre du jour pour la réunion client.
+fr: Quels points mettre à l'ordre du jour ?
+fr: Mets à jour l'ordre du jour de la réunion.
+fr: Ordre du jour à envoyer avant la réunion.
+fr: Construis l'ordre du jour du séminaire.
+fr: J'ai une réunion demain, quels sujets je dois prévoir d'aborder ?
+fr: Liste les points à traiter lors de la prochaine réunion.
+fr: Prépare le déroulé de la réunion de {heure}.
+fr: Dis-moi quoi mettre à l'ordre du jour du comité.
+fr: J'anime la réunion d'équipe lundi, prépare la liste des sujets à aborder.
+fr: Organise les points de discussion de la réunion avec {client}.
+fr: Rajoute un point sur {sujet} pour la prochaine réunion.
+fr: Répartis les sujets de la réunion du conseil, avec le temps pour chacun.
+fr: J'aimerais un plan de réunion avec les questions à débattre.
+fr: Points à l'ordre du jour de l'AG.
+fr: Convocation avec ordre du jour pour les associés.
+fr: De quoi on parle à la réunion de jeudi ? Fais la liste des points.
+test fr: Aide-moi à préparer un ordre du jour pour la réunion sur {sujet}.
+en: Prepare the meeting agenda.
+en: Agenda.
+en: Draw up an agenda for the meeting on {jour}.
+en: I need an agenda for the meeting with {personne}.
+en: Can you put together an agenda for the team meeting?
+en: Could you draft an agenda about {sujet}?
+en: Create an agenda with these points: {texte}
+en: Add {sujet} to the agenda.
+en: Agenda for the annual general meeting.
+en: Send the agenda to {destinataire}.
+en: Write a {duree} meeting agenda.
+en: Update the meeting agenda.
+en: I've got a meeting tomorrow, which topics should we cover?
+en: List the items for discussion at the next meeting.
+en: Tell me what to put on the agenda for the committee meeting.
+en: I'm chairing the team meeting on Monday, draw up the points to discuss.
+en: Add an item on {sujet} for the next meeting.
+en: Please set out the running order for the board meeting.
+en: Draft the meeting outline with time slots for each topic.
+en: Notice of meeting with agenda items for the shareholders.
+test en: Help me set the agenda for the meeting about {sujet}.
+
+tache: admin.cerfa
+disponible: non
+prevu: long
+fr: Remplis ce Cerfa.
+fr: Aide-moi à remplir le formulaire Cerfa.
+fr: Formulaire Cerfa.
+fr: Je dois remplir un Cerfa pour la carte grise.
+fr: Tu peux compléter ce formulaire administratif ?
+fr: Peux-tu remplir {document} à ma place ?
+fr: Remplis le Cerfa avec mes informations.
+fr: J'aimerais qu'on remplisse ensemble le formulaire de la CAF.
+fr: Complète le Cerfa de demande de passeport.
+fr: Quel Cerfa faut-il pour {motif} ?
+fr: Cerfa à remplir avant {jour}.
+fr: Pré-remplis le formulaire officiel avec mes coordonnées.
+fr: Trouve et remplis le bon Cerfa sur {site}.
+fr: Remplis le formulaire administratif pour {personne}.
+fr: Je n'y comprends rien à ce Cerfa, tu m'aides ?
+fr: Coche les bonnes cases du formulaire Cerfa.
+fr: Remplis le formulaire de déclaration de cession du véhicule.
+fr: Complète ce Cerfa avec ces données : {chiffres}
+fr: Formulaire officiel à compléter.
+fr: Remplis le dossier Cerfa pour la mairie de {ville}.
+fr: La préfecture m'a envoyé un formulaire officiel, aide-moi à le compléter.
+fr: Je fais une demande de carte d'identité, remplis la demande officielle.
+fr: Dis-moi quel formulaire administratif il faut pour {motif}.
+fr: Complète la demande d'aide au logement pour la CAF.
+fr: Remplis le formulaire de l'administration pour mon changement d'adresse.
+fr: J'aimerais compléter le dossier officiel de demande de bourse.
+fr: Je vends ma voiture, il faut le Cerfa de cession, remplis-le.
+fr: Renseigne les rubriques de ce document administratif.
+fr: Remplis la demande officielle d'autorisation de travaux pour la mairie.
+fr: Le numéro Cerfa, c'est lequel pour {motif} ?
+fr: Formulaire de la sécu à compléter.
+fr: Complète l'imprimé administratif avec mes coordonnées.
+test fr: Peux-tu m'aider à compléter le Cerfa pour {motif} ?
+en: Fill in this Cerfa form.
+en: Help me fill out the official form.
+en: Official form.
+en: I need to complete a government form for {motif}.
+en: Can you fill out {document} for me?
+en: Could you complete this administrative form?
+en: Fill in the passport application form.
+en: Which form do I need for {motif}?
+en: Pre-fill the form with my details.
+en: Complete the form with this data: {chiffres}
+en: Fill in the vehicle registration form.
+en: Find and fill in the right form on {site}.
+en: The council sent me an official form, help me complete it.
+en: I'm applying for an ID card, fill in the official application.
+en: Tell me which government form I need for {motif}.
+en: Complete the housing benefit application form.
+en: I'm selling my car, fill in the official transfer of ownership form.
+en: Please fill in the administrative paperwork for my change of address.
+en: Fill out the planning permission application for the town hall.
+en: Complete the official application for a grant.
+test en: Could you help me fill out the official form for {personne}?
+
+tache: admin.impots
+disponible: non
+prevu: long
+fr: Prépare ma déclaration d'impôts.
+fr: Déclaration de revenus.
+fr: Aide-moi à faire ma déclaration de revenus.
+fr: Je dois déclarer mes impôts avant {date}.
+fr: Tu peux m'aider avec mes impôts ?
+fr: Peux-tu préparer ma déclaration sur impots.gouv.fr ?
+fr: Remplis ma déclaration d'impôts avec ces revenus : {chiffres}
+fr: J'aimerais vérifier ma déclaration de revenus avant de la valider.
+fr: Calcule combien je vais payer d'impôts.
+fr: Impôts sur le revenu.
+fr: Quelles cases remplir dans ma déclaration d'impôts ?
+fr: Prépare la déclaration de revenus du foyer.
+fr: Il faut faire les impôts cette semaine.
+fr: Ajoute mes frais réels à la déclaration d'impôts.
+fr: Déclare mes revenus de micro-entrepreneur.
+fr: Je n'ai pas encore fait ma déclaration d'impôts, on s'y met ?
+fr: Rassemble les papiers pour ma déclaration de revenus.
+fr: Estime mon impôt avec un salaire de {montant}.
+fr: Déclaration d'impôts à finir.
+fr: Vérifie l'avis d'impôt que j'ai reçu.
+fr: C'est bientôt la date limite, il faut déclarer mes revenus.
+fr: J'ai changé de travail cette année, comment je déclare au fisc ?
+fr: Dis-moi quelles déductions fiscales je peux demander.
+fr: Aide-moi pour l'impôt sur le revenu de cette année.
+fr: Je veux remplir ma déclaration fiscale en ligne.
+fr: Combien je vais devoir au fisc avec {montant} de revenus ?
+fr: J'aimerais réduire mes impôts, quels crédits d'impôt existent ?
+fr: Prépare la déclaration de mes revenus fonciers.
+fr: Le prélèvement à la source, il faut que je le corrige ?
+fr: Remplis la déclaration 2042 avec mes salaires.
+fr: Déclaration fiscale du foyer à préparer.
+test fr: On peut préparer ensemble ma déclaration d'impôts de cette année ?
+en: Prepare my tax return.
+en: Income tax return.
+en: Help me file my taxes.
+en: I need to do my tax return before {date}.
+en: Can you help me with my taxes?
+en: Could you fill in my tax return with these figures: {chiffres}
+en: Work out how much income tax I'll owe.
+en: Which boxes do I fill in on my tax return?
+en: Estimate my tax on a salary of {montant}.
+en: Gather the documents for my tax return.
+en: Tax return to finish.
+en: Check my tax assessment notice.
+en: The deadline's coming up, I need to declare my income.
+en: I changed jobs this year, how do I file with the tax office?
+en: Tell me which tax deductions I can claim.
+en: Please do my self-assessment.
+en: How much will I owe the IRS on {montant}?
+en: I'd like to lower my tax bill, what credits can I claim?
+en: Help me file my federal tax return.
+test en: Can we go through my income tax return together?
+
+tache: admin.demarche_suivi
+disponible: non
+prevu: long
+fr: Où en est mon dossier CAF ?
+fr: Suis ma démarche administrative.
+fr: Suivi de dossier.
+fr: Je veux savoir où en est ma demande de passeport.
+fr: Tu peux vérifier l'avancement de ma carte grise ?
+fr: Peux-tu suivre mon dossier sur {site} ?
+fr: Où en est le dossier {document} ?
+fr: J'aimerais connaître l'état de ma demande de carte d'identité.
+fr: Mon dossier de retraite avance ?
+fr: Surveille l'avancement de mon dossier à la préfecture.
+fr: Statut de ma demande de carte grise.
+fr: Préviens-moi quand mon dossier CAF bouge.
+fr: Ça en est où, ma demande de logement social ?
+fr: Vérifie l'état de mon dossier à la mairie de {ville}.
+fr: Suis l'avancement de ma démarche auprès de la sécu.
+fr: Mon passeport est-il prêt ?
+fr: Fais le point sur mes démarches administratives en cours.
+fr: Regarde si mon dossier ANTS a été validé.
+fr: Où en est ma demande d'allocation ?
+fr: Dossier CAF : du nouveau ?
+fr: J'ai déposé ma demande de passeport il y a un mois et toujours rien.
+fr: Ça fait des semaines que j'attends ma carte grise, ça avance ?
+fr: Dis-moi où en est ma demande à la préfecture.
+fr: Est-ce que l'administration a traité mon dossier ?
+fr: J'aimerais savoir si ma demande de bourse a été acceptée.
+fr: Renseigne-toi sur l'avancée de mon dossier de naturalisation.
+fr: Toujours pas de réponse de la CAF, regarde où ça en est.
+fr: Mon dossier est-il encore en cours d'instruction ?
+fr: Tiens-moi au courant de l'évolution de ma demande de permis.
+fr: Où en est le traitement de ma demande sur {site} ?
+fr: État d'avancement de mon dossier de retraite.
+test fr: Est-ce que tu peux regarder où en est mon dossier de carte grise ?
+en: Where is my benefits claim at?
+en: Track my application.
+en: Application status.
+en: I want to know how my passport application is going.
+en: Can you check the status of my vehicle registration?
+en: Could you follow up my file on {site}?
+en: Is my ID card ready yet?
+en: Keep an eye on my visa application.
+en: Let me know when my case file is updated.
+en: What's the progress on my housing application?
+en: Check where my file stands at the town hall in {ville}.
+en: Any news on my pension application?
+en: I applied for my passport a month ago and still nothing.
+en: I've been waiting weeks for my registration document, is it moving?
+en: Tell me where my application at the prefecture stands.
+en: Has the authority processed my file yet?
+en: Please keep me posted on my permit application.
+en: Is my case still being processed?
+en: I'd like to know whether my grant application was approved.
+test en: Could you find out where my passport application stands?

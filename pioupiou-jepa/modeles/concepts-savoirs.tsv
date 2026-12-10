@@ -1,0 +1,131 @@
+# © 2026 Tony dev web. Licence PolyForm Noncommercial 1.0.0 (voir LICENSE).
+# Concepts 3, 4, 5, 8 (08/12), écrits à la main, rien des bancs. concept | langue | clé | réponse.
+# echelle : la clé est le nom de l'échelle, la réponse les mots du plus petit au plus grand, séparés par « , ».
+cause	fr	il pleut	Le sol est mouillé.
+cause	fr	il gèle	L'eau devient de la glace.
+cause	fr	on chauffe de la glace	Elle fond et devient de l'eau.
+cause	fr	on lâche un verre	Il tombe et peut se casser.
+cause	fr	on oublie d'arroser une plante	Elle se dessèche et peut mourir.
+cause	fr	on ne dort pas assez	On est fatigué.
+cause	fr	on court longtemps	On a chaud, on transpire et on est essoufflé.
+cause	fr	le soleil se couche	Il fait nuit.
+cause	fr	on met du sel sur la route gelée	La glace fond.
+cause	fr	on laisse le lait hors du frigo	Il tourne et devient aigre.
+cause	fr	on appuie sur l'interrupteur	La lumière s'allume.
+cause	fr	on mange trop	On a mal au ventre.
+cause	en	it rains	The ground gets wet.
+cause	en	it freezes	Water turns into ice.
+cause	en	you heat ice	It melts into water.
+cause	en	you drop a glass	It falls and may break.
+cause	en	you forget to water a plant	It dries out and may die.
+cause	en	you do not sleep enough	You feel tired.
+cause	en	you run for a long time	You get hot, sweaty and out of breath.
+cause	en	the sun sets	It gets dark.
+cause	en	you put salt on an icy road	The ice melts.
+cause	en	you leave milk out of the fridge	It goes sour.
+cause	en	you flip the switch	The light turns on.
+cause	en	you eat too much	You get a stomach ache.
+echelle	fr	température	glacial, froid, frais, tiède, chaud, brûlant
+echelle	fr	taille	minuscule, petit, moyen, grand, énorme, gigantesque
+echelle	fr	temps	seconde, minute, heure, jour, semaine, mois, année, siècle
+echelle	fr	vitesse	immobile, lent, rapide, très rapide
+echelle	fr	âge	bébé, enfant, adolescent, adulte, vieillard
+echelle	fr	longueur	millimètre, centimètre, mètre, kilomètre
+echelle	fr	masse	milligramme, gramme, kilogramme, tonne
+echelle	fr	note	mauvais, passable, bien, très bien, excellent
+echelle	en	temperature	freezing, cold, cool, warm, hot, boiling
+echelle	en	size	tiny, small, medium, large, huge, gigantic
+echelle	en	time	second, minute, hour, day, week, month, year, century
+echelle	en	speed	still, slow, fast, very fast
+echelle	en	age	baby, child, teenager, adult, elderly
+echelle	en	length	millimetre, centimetre, metre, kilometre
+echelle	en	mass	milligram, gram, kilogram, tonne
+echelle	en	grade	poor, fair, good, very good, excellent
+usage	fr	marteau	À enfoncer des clous.
+usage	fr	scie	À couper du bois.
+usage	fr	tournevis	À visser et dévisser des vis.
+usage	fr	ciseaux	À couper du papier ou du tissu.
+usage	fr	parapluie	À se protéger de la pluie.
+usage	fr	thermomètre	À mesurer la température.
+usage	fr	balance	À peser.
+usage	fr	clé	À ouvrir ou fermer une serrure.
+usage	fr	stylo	À écrire.
+usage	fr	réfrigérateur	À garder les aliments au froid.
+usage	fr	boussole	À trouver le nord et s'orienter.
+usage	fr	règle	À tracer des traits droits et mesurer.
+usage	fr	casserole	À faire cuire des aliments.
+usage	fr	brosse à dents	À se laver les dents.
+usage	en	hammer	For driving in nails.
+usage	en	saw	For cutting wood.
+usage	en	screwdriver	For turning screws.
+usage	en	scissors	For cutting paper or cloth.
+usage	en	umbrella	For keeping off the rain.
+usage	en	thermometer	For measuring temperature.
+usage	en	scale	For weighing things.
+usage	en	key	For opening or locking a lock.
+usage	en	pen	For writing.
+usage	en	fridge	For keeping food cold.
+usage	en	compass	For finding north and your way.
+usage	en	ruler	For drawing straight lines and measuring.
+usage	en	saucepan	For cooking food.
+usage	en	toothbrush	For brushing your teeth.
+metaphore	fr	le temps, c'est de l'argent	Le temps est précieux : il ne faut pas le gaspiller.
+metaphore	fr	avoir un coeur de pierre	Être insensible, sans pitié.
+metaphore	fr	avoir la tête dans les nuages	Être distrait, rêveur.
+metaphore	fr	une mer de nuages	Une grande étendue de nuages vue d'en haut.
+metaphore	fr	poser un lapin	Ne pas venir à un rendez-vous.
+metaphore	fr	coûter les yeux de la tête	Coûter très cher.
+metaphore	fr	avoir le cafard	Être triste, déprimé.
+metaphore	fr	tomber des cordes	Pleuvoir très fort.
+metaphore	fr	la vie est un long fleuve tranquille	La vie s'écoule sans surprise (souvent dit par ironie).
+metaphore	fr	casser les pieds	Ennuyer, agacer quelqu'un.
+metaphore	en	time is money	Time is valuable: do not waste it.
+metaphore	en	a heart of stone	Being cold and without pity.
+metaphore	en	head in the clouds	Being distracted and dreamy.
+metaphore	en	break the ice	To start a conversation and ease tension.
+metaphore	en	costs an arm and a leg	Costs a lot of money.
+metaphore	en	raining cats and dogs	Raining very heavily.
+metaphore	en	feeling blue	Feeling sad.
+metaphore	en	the world is a stage	Life is like a play where everyone has a role.
+metaphore	en	a piece of cake	Something very easy.
+metaphore	en	spill the beans	To reveal a secret.
+synonyme	fr	content	heureux
+synonyme	fr	triste	malheureux
+synonyme	fr	rapide	vite
+synonyme	fr	grand	immense
+synonyme	fr	petit	minuscule
+synonyme	fr	beau	joli
+synonyme	fr	commencer	débuter
+synonyme	fr	finir	terminer
+synonyme	fr	aider	soutenir
+synonyme	fr	acheter	se procurer
+synonyme	fr	maison	logement
+synonyme	fr	voiture	automobile
+synonyme	fr	travail	emploi
+synonyme	fr	difficile	compliqué
+synonyme	fr	facile	simple
+synonyme	fr	important	essentiel
+synonyme	fr	souvent	fréquemment
+synonyme	fr	très	vraiment
+synonyme	fr	regarder	observer
+synonyme	fr	parler	discuter
+synonyme	en	happy	glad
+synonyme	en	sad	unhappy
+synonyme	en	fast	quick
+synonyme	en	big	large
+synonyme	en	small	little
+synonyme	en	beautiful	lovely
+synonyme	en	start	begin
+synonyme	en	finish	complete
+synonyme	en	help	assist
+synonyme	en	buy	purchase
+synonyme	en	house	home
+synonyme	en	car	vehicle
+synonyme	en	job	work
+synonyme	en	difficult	hard
+synonyme	en	easy	simple
+synonyme	en	important	essential
+synonyme	en	often	frequently
+synonyme	en	very	really
+synonyme	en	look	watch
+synonyme	en	talk	speak

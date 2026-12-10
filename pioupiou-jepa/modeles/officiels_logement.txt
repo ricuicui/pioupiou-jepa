@@ -1,0 +1,802 @@
+# © 2026 Tony dev web. Licence PolyForm Noncommercial 1.0.0 (voir LICENSE).
+# Modèles adaptés des modèles de lettres de service-public.gouv.fr (DILA), licence ouverte Etalab 2.0.
+
+# Source : service-public.gouv.fr, modèle R31939 (licence ouverte)
+=== off.contester_revision_loyer
+titre: Contester une révision de loyer en cours de bail (IRL) | Disputing an annual rent revision during the lease (IRL)
+fr: Rédige une lettre pour contester la révision annuelle de mon loyer, elle dépasse l'IRL.
+fr: Mon propriétaire augmente mon loyer de {montant} à la date anniversaire du bail, c'est plus que l'indice IRL, écris-lui.
+fr: Je suis locataire et la révision de loyer est trop forte par rapport à l'indice de référence des loyers, aide-moi à contester.
+fr: contester revision loyer IRL stp
+fr: Prépare un courrier à {destinataire} : l'augmentation annuelle de {montant} ne respecte pas la variation de l'IRL.
+fr: Locataire, je refuse la hausse de loyer de l'anniversaire du bail car elle est supérieure à l'IRL de l'Insee
+fr: Écris à mon bailleur que sa révision annuelle est mal calculée selon l'IRL
+fr: Modèle de lettre de locataire pour contester une révision de loyer en cours de bail
+fr: mon proprio veut monter le loyer de {montant} cette annee, ca depasse l indice IRL, fais moi la lettre
+fr: Comment contester une augmentation de loyer annuelle trop élevée pendant le bail ? Rédige le courrier.
+fr: La révision de mon loyer ne correspond pas à l'indice de référence des loyers, écris au propriétaire pour recalculer
+fr: Aide-moi à répondre à mon bailleur : la hausse annuelle excède la variation de l'IRL prévue au bail
+fr: J'ai reçu un avis de révision de loyer de {destinataire}, le montant est trop haut au regard de l'IRL
+fr: Lettre du locataire au propriétaire pour demander un loyer révisé conforme à l'IRL
+fr: Fais-moi un courrier pour contester l'indexation de mon loyer, l'IRL n'a pas augmenté autant
+fr: Je conteste la révision de loyer de {montant} demandée par mon bailleur, prépare la lettre
+fr: Besoin d'une lettre : mon loyer révisé dépasse l'indice IRL du trimestre de référence du bail
+fr: Écris à l'agence que la révision annuelle de mon loyer est supérieure à ce que permet l'IRL
+fr: Locataire : contestation d'une hausse de loyer annuelle non conforme à l'indice de référence des loyers
+fr: chaque année à la même date mon proprio m'augmente, mais cette fois c'est bien plus que l'indice, je veux lui répondre
+fr: Le bail court encore deux ans et le bailleur vient d'appliquer une indexation bien supérieure à l'indice des loyers, aide-moi à refuser
+fr: mon loyer a pris beaucoup plus que l'indice insee cette annee alors que le bail n est pas fini, comment je lui dis que c est faux
+fr: Je pense que l'agence s'est trompée dans le calcul de l'indexation annuelle de mon loyer, rédige ma contestation
+fr: Mon propriétaire n'a pas pris le bon trimestre de référence pour réviser mon loyer cette année, écris-lui pour corriger
+fr: Peux-tu m'aider à dire à ma bailleresse que la revalorisation annuelle prévue par la clause d'indexation est mal appliquée ?
+fr: En plein milieu du bail, la propriétaire m'annonce une augmentation de {montant} au titre de l'indexation, c'est trop par rapport à l'indice, prépare la réponse
+fr: on m'applique une révision annuelle de loyer qui ne colle pas avec l'indice publié, je veux le faire savoir par écrit
+fr: Je viens de faire le calcul avec l'indice de référence, ma hausse annuelle devrait être bien plus faible, écris au propriétaire
+fr: La clause de révision de mon contrat de location a été appliquée avec un mauvais indice, aide-moi à contester
+fr: faut que j envoie un courrier a mon bailleur, l augmentation de cette annee sur mon loyer depasse l IRL
+fr: Ma régie a revu mon loyer à la hausse pour l'anniversaire du contrat, bien au-delà de l'évolution de l'indice, rédige un courrier de désaccord
+fr: Comment je dis à mon propriétaire que son indexation annuelle est trop élevée alors que le bail continue ?
+fr: Le bailleur a appliqué une révision rétroactive supérieure à l'indice de référence des loyers, écris pour la contester
+fr: Pas d'accord avec le nouveau montant après indexation annuelle de mon loyer, l'indice n'a pas bougé autant, rédige une lettre polie
+fr: Le logeur réclame chaque année une somme qui grimpe plus vite que l'indice officiel prévu dans mon contrat, aide-moi à lui répondre
+en: Write a letter disputing my annual rent revision, it exceeds the IRL index.
+en: My landlord wants to raise my rent by {montant} on the lease anniversary, more than the IRL allows, write to them.
+en: I'm a tenant and the yearly rent revision is higher than the French rent reference index, help me challenge it.
+en: Draft a letter to {destinataire}: the annual increase of {montant} does not follow the IRL variation.
+en: Tenant letter disputing a rent revision during the lease
+en: The rent indexation is miscalculated compared with the IRL, write to my landlord
+en: Help me reply to my landlord, the yearly rent rise goes beyond the reference rent index in my lease
+en: Can you write to my letting agent that my revised rent is above what the IRL permits?
+en: contest annual rent revision IRL please
+en: I received a rent revision notice from {destinataire}, it's too high given the IRL
+en: Prepare a letter asking my landlord to recalculate my rent according to the IRL
+en: Every year on the same date my landlord raises the rent, but this time it's way above the index, help me push back
+en: The lease still has two years to run and the landlord applied an indexation far higher than the rent index, write my objection
+en: I think the agency got the yearly rent indexation calculation wrong, draft my dispute
+en: My landlord used the wrong reference quarter for this year's rent revision, write to have it corrected
+en: My rent went up much more than the Insee index this year mid-lease, how do I tell them it's wrong?
+en: Help me tell my landlady the annual indexation clause was applied incorrectly
+en: Mid-tenancy my landlord announced a {montant} increase as indexation, which is more than the index allows, prepare my reply
+en: I did the maths with the reference rent index and my yearly increase should be much lower, write to the owner
+en: not ok with the new rent after the yearly indexation, the IRL didn't go up that much, write a polite letter
+en: The property manager applied the annual revision with the wrong index, help me contest it
+en: The person I rent from bumps the payment every year by more than the official index in the contract, help me answer
+--- fr
+[Vos nom et prénom]
+[Votre adresse]
+[Lieu], le [date du courrier]
+{destinataire|Madame, Monsieur},
+Vous souhaitez augmenter mon loyer de la somme de {montant} en raison de la révision annuelle.
+Je tiens à vous préciser que le bail indique qu'à chaque anniversaire du contrat, la hausse de loyer ne peut pas dépasser la variation de l'indice de référence des loyers (IRL) de l'Insee pour [période de référence indiquée sur le bail]. Cette variation étant de [variation de l'IRL], mon nouveau loyer devrait donc être de [montant recalculé].
+Je vous prie d'agréer l'expression de mes salutations distinguées.
+[Signature]
+--- en
+[Your full name]
+[Your address]
+[Place], [date of letter]
+{destinataire|Dear Sir or Madam},
+You wish to increase my rent by {montant} on account of the annual revision.
+I would like to point out that the lease states that on each anniversary of the contract, the rent increase may not exceed the variation of the rent reference index (IRL, "indice de référence des loyers") published by INSEE for [reference period stated in the lease]. As this variation is [IRL variation], my new rent should therefore be [recalculated amount].
+Yours faithfully,
+[Signature]
+
+# Source : service-public.gouv.fr, modèle R31943 (licence ouverte)
+=== off.contester_hausse_renouvellement
+titre: Contester une hausse de loyer au renouvellement du bail | Disputing a rent increase at lease renewal
+fr: Rédige une lettre pour contester l'augmentation de loyer proposée au renouvellement de mon bail.
+fr: Mon propriétaire me propose une hausse de {montant} pour le renouvellement du bail, je la trouve excessive, écris-lui.
+fr: Je suis locataire et au renouvellement du bail le nouveau loyer est trop cher par rapport aux loyers du voisinage
+fr: contester hausse loyer renouvellement bail stp
+fr: Prépare un courrier à {destinataire} : je refuse l'augmentation de loyer prévue au renouvellement, article 17-2
+fr: Le bailleur veut augmenter le loyer à la fin du bail lors du renouvellement, aide-moi à contester
+fr: Écris une lettre de contestation de la proposition de nouveau loyer au renouvellement, sinon commission de conciliation
+fr: Modèle de lettre locataire contre une hausse de loyer au renouvellement du bail (loi de 1989 article 17-2)
+fr: mon bail se renouvelle et le proprio veut {montant} de plus, les loyers du quartier sont moins chers, fais la lettre
+fr: Comment refuser une augmentation de loyer lors du renouvellement du bail ? Rédige le courrier.
+fr: Je veux saisir la commission départementale de conciliation si le bailleur maintient sa hausse au renouvellement, écris-lui d'abord
+fr: Lettre au propriétaire : le loyer proposé pour le bail renouvelé n'est pas conforme aux logements comparables du voisinage
+fr: Aide-moi à contester la proposition d'augmentation de {montant} faite par {destinataire} pour le renouvellement
+fr: Le nouveau loyer proposé à l'échéance du bail est trop élevé, prépare ma réponse
+fr: Fais-moi un courrier pour dire que je conteste la réévaluation du loyer au renouvellement du contrat de location
+fr: Locataire, renouvellement de bail : je refuse la hausse et je mentionne la commission de conciliation
+fr: Écris à l'agence que l'augmentation demandée pour renouveler mon bail dépasse les loyers pratiqués dans le quartier
+fr: Rédige une contestation de l'offre de renouvellement avec hausse de loyer
+fr: Besoin d'une lettre pour m'opposer au loyer réévalué à la fin de mon bail de trois ans
+fr: Mon bail arrive à son terme et le propriétaire m'a envoyé une proposition de nouveau loyer bien plus cher pour la suite, je ne suis pas d'accord
+fr: Le proprio veut profiter de la fin de mes trois ans pour réévaluer le loyer, il dit qu'il est sous-évalué, aide-moi à répondre
+fr: j ai recu une offre de renouvellement avec un loyer qui grimpe, les apparts du coin sont moins chers, comment je refuse
+fr: Le bailleur m'a fait parvenir six mois avant l'échéance une proposition de loyer réévalué, rédige mon refus
+fr: Comment dire à ma propriétaire que les références de loyers qu'elle cite pour le renouvellement ne sont pas comparables ?
+fr: Mon contrat de location se termine bientôt et on me demande de payer {montant} de plus pour le reconduire, prépare une contestation
+fr: Ils veulent augmenter mon loyer pour le prochain bail en disant qu'il est trop bas, je veux leur écrire que je refuse
+fr: Le loyer qu'on me propose pour continuer après l'échéance est hors de prix par rapport aux logements voisins, écris au bailleur
+fr: aide moi a repondre a l agence, a la fin du bail ils veulent un loyer reevalue et je trouve ca abusif
+fr: Je souhaite rester dans mon logement mais pas au nouveau loyer proposé pour la reconduction, rédige le courrier
+fr: Mon propriétaire justifie une hausse au terme du bail avec des exemples de loyers qui ne ressemblent pas à mon appart, écris-lui
+fr: Il faut que j'envoie un courrier pour m'opposer à la réévaluation du loyer à l'échéance de mon contrat, avant de saisir la commission
+fr: Le bailleur estime mon loyer manifestement sous-évalué et veut le relever au renouvellement, prépare ma contestation
+fr: Peux-tu écrire à mon propriétaire que je refuse le loyer proposé pour le nouveau bail et que je préfère passer par la conciliation ?
+fr: fin de bail : on m'annonce un loyer bien plus cher pour rester, je veux contester par écrit
+fr: À l'échéance de mon contrat de location, le logeur veut un prix bien supérieur aux appartements semblables du coin, aide-moi à lui répondre
+en: Write a letter disputing the rent increase proposed when my lease is renewed.
+en: My landlord proposes a {montant} increase for the lease renewal, I find it excessive, write to them.
+en: I'm a tenant and the new rent offered at renewal is higher than rents for similar homes in the neighbourhood
+en: Draft a letter to {destinataire}: I dispute the renewal rent increase under article 17-2 of the 1989 Act.
+en: The landlord wants to raise the rent when renewing my lease, help me challenge it
+en: Tenant letter contesting a rent rise at lease renewal, mentioning the conciliation commission
+en: contest rent increase at lease renewal please
+en: If my landlord keeps the renewal increase I'll go to the departmental conciliation commission, write to them first
+en: Help me refuse the {montant} increase offered by {destinataire} for renewing my lease
+en: Can you write to the letting agent that the renewal rent is out of line with local rents?
+en: Prepare my answer to a lease renewal offer with a rent rise
+en: My lease is coming to an end and the landlord sent a proposal for a much higher rent going forward, I disagree
+en: The owner wants to use the end of my three years to reset the rent, saying it's undervalued, help me reply
+en: got a renewal offer with a rent hike, flats nearby are cheaper, how do I say no
+en: Six months before the lease ends the landlord proposed a revalued rent, draft my refusal
+en: How do I tell my landlady the comparable rents she cites for the renewal aren't comparable at all?
+en: My tenancy ends soon and they want {montant} more to renew it, prepare a challenge
+en: They want to raise my rent for the next lease term claiming it's too low, write that I refuse
+en: I want to stay in my flat but not at the new rent proposed for the renewal, draft the letter
+en: Write to my landlord that I reject the rent proposed for the new lease and prefer conciliation
+en: end of lease: they're asking a much higher rent if I stay, I want to dispute it in writing
+en: When my tenancy comes up again the owner wants far more than comparable flats nearby, help me reply
+--- fr
+[Vos nom et prénom]
+[Votre adresse]
+[Lieu], le [date du courrier]
+{destinataire|Madame, Monsieur},
+Dans le cadre du renouvellement du bail, vous m'avez proposé une augmentation de loyer de {montant}.
+Conformément à l'article 17-2 de la loi du 6 juillet 1989, je conteste cette augmentation. En effet, j'estime que le nouveau montant de mon loyer, soit [montant du nouveau loyer], est trop élevé et n'est pas conforme aux loyers habituellement constatés dans le voisinage pour des logements comparables.
+Dans le cas où vous souhaiteriez maintenir votre proposition d'augmentation, je me réserverais la possibilité de saisir la Commission départementale de conciliation.
+Cordialement,
+[Signature]
+--- en
+[Your full name]
+[Your address]
+[Place], [date of letter]
+{destinataire|Dear Sir or Madam},
+As part of the renewal of the lease, you have proposed a rent increase of {montant}.
+In accordance with Article 17-2 of the French Act of 6 July 1989, I dispute this increase. I consider that the new amount of my rent, namely [amount of the new rent], is too high and is not in line with the rents usually charged in the neighbourhood for comparable housing.
+Should you wish to maintain your proposed increase, I reserve the right to refer the matter to the Departmental Conciliation Commission (Commission départementale de conciliation).
+Kind regards,
+[Signature]
+
+# Source : service-public.gouv.fr, modèle R31948 (licence ouverte)
+=== off.antenne_parabolique
+titre: Informer le propriétaire de la pose d'une antenne parabolique | Informing the landlord of a satellite dish installation
+fr: Rédige une lettre pour informer mon propriétaire que je vais installer une antenne parabolique.
+fr: Je suis locataire et je veux poser une parabole sur le toit, écris à {destinataire}.
+fr: parabole locataire lettre proprio stp
+fr: Prépare un courrier au bailleur pour annoncer la pose d'une antenne satellite avec le schéma technique
+fr: Comment prévenir mon propriétaire que je fais installer une parabole ? Fais-moi la lettre.
+fr: Écris au propriétaire de ma maison que je vais mettre une antenne parabolique à mes frais
+fr: Modèle de lettre d'information au bailleur pour l'installation d'une parabole (loi du 2 juillet 1966)
+fr: je veux une parabole sur mon balcon, faut prevenir le proprio par courrier, tu peux l ecrire
+fr: Aide-moi à informer {destinataire} de mon projet d'antenne parabolique, avec la liste des programmes
+fr: Lettre locataire : intention de poser une antenne parabolique, sauf refus motivé dans un mois
+fr: Il me faut un courrier pour dire à mon bailleur que j'installe une antenne satellite sur l'immeuble
+fr: Rédige la lettre au propriétaire avec description des travaux de la parabole et chaînes souhaitées
+fr: Fais un courrier pour avertir mon propriétaire de la pose d'une parabole sur le toit de l'appartement
+fr: Je loue un appartement et je voudrais capter des chaînes étrangères avec une parabole, écris au bailleur
+fr: Préviens par écrit mon propriétaire que je fais poser une antenne parabolique, décret de 1967
+fr: Courrier pour informer le bailleur de travaux d'installation d'une antenne de réception satellite
+fr: Écris une lettre pour annoncer la pose de ma parabole à {destinataire}, il a un mois pour refuser
+fr: Lettre d'information sur l'installation d'une antenne parabolique par un locataire
+fr: Aide-moi à rédiger le courrier qui accompagne le schéma technique de ma future parabole
+fr: Je veux regarder les chaînes de mon pays d'origine, il me faut une parabole et je dois prévenir le bailleur
+fr: j aimerais mettre une soucoupe satellite sur ma terrasse, comment je l annonce a mon proprio
+fr: Avant de faire venir l'installateur pour la parabole, il faut que j'écrive à mon propriétaire, aide-moi
+fr: Le propriétaire de mon logement doit être averti que je fixe une antenne satellite sur la façade, rédige la lettre
+fr: Je loue une maison et je veux une parabole dans le jardin, prépare le courrier d'information au bailleur
+fr: Mon immeuble n'a pas d'antenne collective satellite, je veux en poser une individuelle, écris à l'office HLM
+fr: Comment je dis à ma propriétaire que je vais faire installer une parabole à mes frais ?
+fr: Il faut informer le bailleur par recommandé avant de poser une antenne satellite, écris-moi ce courrier
+fr: Je voudrais recevoir des chaînes en langue arabe par satellite, prépare la lettre pour prévenir mon propriétaire
+fr: fais moi le courrier pour le proprio, je compte accrocher une parabole au garde-corps du balcon
+fr: Écris à l'agence qui gère mon appartement que je vais faire fixer une antenne de réception satellite
+fr: Mon installateur me demande d'abord de prévenir le propriétaire pour la parabole, rédige le courrier avec la description technique
+fr: Aide-moi à annoncer à mon bailleur que j'installe une parabole, il pourra s'y opposer s'il a un motif sérieux
+fr: Je suis locataire, j'aimerais capter la télé par satellite, comment l'écrire proprement au bailleur ?
+fr: Peux-tu préparer la lettre qui prévient mon propriétaire de la pose d'une antenne satellite sur la cheminée ?
+fr: J'aimerais fixer une grande coupelle sur le toit pour recevoir la télé par satellite, comment l'annoncer à celui qui me loue la maison ?
+en: Write a letter informing my landlord that I will install a satellite dish.
+en: I'm a tenant and want to put a satellite dish on the roof, write to {destinataire}.
+en: Prepare a letter telling the landlord about the dish installation, with the technical diagram attached
+en: satellite dish tenant letter to landlord please
+en: How do I notify my landlord that I'm having a satellite dish fitted? Draft the letter.
+en: Template letter to a landlord about installing a satellite dish under the 1966 Act
+en: Help me inform {destinataire} of my satellite dish plan, with the list of channels I want
+en: Tenant letter: I intend to fit a dish unless you object with reasons within one month
+en: I rent a flat and want foreign TV channels via a dish, write to my landlord
+en: Write to the owner that I'll install a satellite antenna at my own expense
+en: Draft the cover letter for the works description and dish diagram
+en: I want to watch channels from my home country, I need a dish and must let the landlord know
+en: I'd like to put a satellite dish on my terrace, how do I announce it to the owner?
+en: Before the installer comes to fit the dish I have to write to my landlord, help me
+en: I rent a house and want a dish in the garden, prepare the notice to the landlord
+en: There's no communal satellite antenna in my building, I want my own, write to the housing office
+en: write to the agency managing my flat that I'm getting a satellite antenna fixed to the wall
+en: My installer says I must tell the landlord about the dish first, draft the letter with the technical description
+en: I'm a tenant and want satellite TV, how do I put it nicely in writing to the owner?
+en: can you prepare the letter warning my landlord I'm putting a dish on the chimney
+en: I want Arabic-language channels by satellite, write to let my landlord know about the dish
+en: I'd like to mount a big receiver bowl on the roof to get TV from space, how do I tell the person I rent from?
+--- fr
+[Vos nom et prénom]
+[Votre adresse]
+[Lieu], le [date du courrier]
+{destinataire|Madame, Monsieur},
+Locataire [d'une maison / d'un appartement] situé [votre adresse], je souhaiterais installer une parabole sur le toit de mon domicile.
+Conformément à la loi n° 66-457 du 2 juillet 1966 et au décret n° 67-1171 du 22 décembre 1967, je vous joins une description des travaux et le schéma technique de l'antenne parabolique.
+Je vous joins également la liste des programmes que je souhaite recevoir.
+Sauf refus motivé et saisie du juge dans le délai d'un mois à partir de la réception de la présente, je ferai procéder à mes frais aux travaux listés.
+Cordialement,
+[Signature]
+Pièces jointes : description des travaux, schéma technique de l'antenne parabolique, liste des programmes souhaités
+--- en
+[Your full name]
+[Your address]
+[Place], [date of letter]
+{destinataire|Dear Sir or Madam},
+As the tenant of [a house / a flat] located at [your address], I would like to install a satellite dish on the roof of my home.
+In accordance with French Act no. 66-457 of 2 July 1966 and Decree no. 67-1171 of 22 December 1967, please find enclosed a description of the works and the technical diagram of the satellite dish.
+I also enclose the list of programmes I wish to receive.
+Unless you give a reasoned refusal and refer the matter to the court within one month of receiving this letter, I will have the listed works carried out at my own expense.
+Kind regards,
+[Signature]
+Enclosures: description of the works, technical diagram of the satellite dish, list of the programmes requested
+
+# Source : service-public.gouv.fr, modèle R63239 (licence ouverte)
+=== off.preavis_bail_mobilite
+titre: Congé du locataire en bail mobilité (préavis d'un mois) | Notice to leave under a "bail mobilité" (one month)
+fr: Rédige mon préavis d'un mois pour quitter un logement loué en bail mobilité.
+fr: J'ai un bail mobilité et je déménage le {date}, écris le congé à {destinataire}.
+fr: preavis bail mobilite stp
+fr: Prépare une lettre de congé pour un bail mobilité, article 25-15 de la loi de 1989
+fr: Ma mission se termine plus tôt, je veux résilier mon bail mobilité, fais-moi la lettre
+fr: Je suis en bail mobilité pour un stage et je pars avant la fin, écris au propriétaire
+fr: Modèle de notification de congé pour locataire en bail mobilité
+fr: bail mobilite, je m en vais le {date}, faut prevenir le proprio un mois avant, ecris le courrier
+fr: Comment donner congé quand on a un bail mobilité ? Rédige la lettre recommandée.
+fr: Écris à l'agence que je quitte mon logement en bail mobilité et propose l'état des lieux le {date}
+fr: Résiliation anticipée d'un bail mobilité par le locataire, aide-moi à écrire
+fr: Lettre de congé bail mobilité avec un mois de préavis
+fr: Je loue en bail mobilité pendant ma formation, prépare le courrier pour partir
+fr: Aide-moi à informer {destinataire} que je mets fin à mon bail mobilité
+fr: Fais une lettre de départ pour un logement en bail mobilité, remise des clés à convenir
+fr: Étudiant en bail mobilité, je veux rendre l'appartement avant la date prévue, écris le préavis
+fr: Rédige le congé de mon bail mobilité à envoyer en recommandé avec accusé de réception
+fr: Préavis locataire bail mobilité : déménagement prévu le {date}
+fr: Il me faut une lettre pour quitter mon meublé en bail mobilité, je suis muté ailleurs
+fr: J'ai signé un bail mobilité de 10 mois pour mon CDD mais il s'arrête avant, comment je préviens le propriétaire ?
+fr: mon stage finit plus tot que prevu, je suis en bail mobilite, faut que je rende l appart, ecris au bailleur
+fr: Je loue un meublé en bail mobilité pour une formation et je veux partir le mois prochain, rédige le congé
+fr: Peux-tu écrire à ma propriétaire que je libère le logement loué en bail mobilité, avec un mois de préavis ?
+fr: Mon bail mobilité, la location courte sans dépôt de garantie, je veux y mettre fin plus tôt, aide-moi
+fr: Je suis en service civique avec un bail mobilité et je rentre chez mes parents, prépare la lettre de départ
+fr: On m'a muté avant la fin de mon bail mobilité, il faut prévenir l'agence un mois avant par écrit
+fr: bail mobilite : comment je dis au proprio que je pars avant la date du contrat ?
+fr: Ma mission d'intérim s'arrête, je quitte le studio loué en bail mobilité, écris le courrier de congé
+fr: Il faut que j'envoie au bailleur mon départ anticipé du bail mobilité, je veux partir le {date}
+fr: Je n'ai plus besoin du logement de mon bail mobilité, j'ai trouvé un CDI ailleurs, prépare le préavis d'un mois
+fr: Rédige un mot au propriétaire : je rends les clés de mon bail mobilité avant le terme prévu
+fr: Étudiant en échange avec un bail mobilité, mon semestre se termine plus tôt, aide-moi à prévenir le loueur
+fr: Comment rompre un bail mobilité quand ma formation professionnelle est terminée ? Écris la lettre.
+fr: je veux quitter la location en bail mobilite, mon employeur me rapatrie, fais le courrier au bailleur
+fr: J'occupe un meublé avec ce contrat court réservé aux missions temporaires et je dois partir plus tôt, comment le dire au loueur ?
+en: Draft my one-month notice to leave a flat rented under a "bail mobilité".
+en: I have a bail mobilité and I'm moving out on {date}, write the notice to {destinataire}.
+en: notice letter bail mobilite please
+en: Prepare a notice to quit under a mobility lease, article 25-15 of the 1989 Act
+en: My work assignment ends early, I want to terminate my mobility lease, write the letter
+en: I'm on a bail mobilité for an internship and leaving early, write to the landlord
+en: How do I give notice on a French mobility lease? Draft the registered letter.
+en: Write to the agency that I'm leaving my mobility-lease flat and suggest the inventory on {date}
+en: Help me tell {destinataire} I'm ending my bail mobilité with one month's notice
+en: Student on a mobility lease, I want to hand back the flat before the planned end, write the notice
+en: Mobility lease tenant notice letter, keys to be returned at a date to agree
+en: I signed a 10-month bail mobilité for my fixed-term job but it ends early, how do I tell the landlord?
+en: my internship ends sooner than planned, I'm on a mobility lease and must give the flat back, write to the landlord
+en: I rent a furnished place on a bail mobilité for a training course and want to leave next month, draft the notice
+en: Can you write to my landlady that I'm vacating the mobility-lease flat with one month's notice?
+en: I've been transferred before my bail mobilité ends, the agency needs a month's notice in writing
+en: My temp assignment is over, I'm leaving the studio rented under a bail mobilité, write the notice
+en: I don't need my mobility-lease flat anymore, I found a permanent job elsewhere, prepare the one-month notice
+en: Exchange student on a bail mobilité, my semester ends early, help me tell the owner I'm leaving
+en: How do I end a mobility lease once my training is over? Write the letter.
+en: I need to send the landlord my early departure from the bail mobilité, I'm leaving on {date}
+en: I live in a furnished place on that short contract meant for temporary assignments and need to go sooner, how do I tell the owner?
+--- fr
+[Prénom et nom du ou des locataires]
+[Adresse du logement]
+[Code postal et commune du logement]
+Objet : notification de congé de logement
+{destinataire|Madame, Monsieur},
+Je vais prochainement quitter le logement dont je suis locataire.
+L'article 25-15 de la loi du 6 juillet 1989 relative à l'amélioration des rapports locatifs précise :
+« Le locataire peut résilier le contrat à tout moment, sous réserve de respecter un délai de préavis d'un mois.
+Le congé doit être notifié par lettre recommandée avec demande d'avis de réception ou signifié par acte d'huissier ou remis en main propre contre récépissé ou émargement. Le délai de préavis court à compter du jour de la réception de la lettre recommandée ou de la signification de l'acte d'huissier ou de la remise en main propre. »
+Afin de convenir ensemble d'une date pour vous remettre les clés du logement et réaliser ensemble l'état des lieux, je vous informe que le déménagement est prévu le {date}.
+Veuillez agréer l'expression de mes salutations distinguées.
+À [lieu], le [date du courrier]
+[Signature du ou des locataires]
+--- en
+[First name and surname of the tenant(s)]
+[Address of the property]
+[Postcode and town of the property]
+Subject: Notice to vacate the property
+{destinataire|Dear Sir or Madam},
+I will shortly be leaving the property of which I am the tenant.
+Article 25-15 of the French Act of 6 July 1989 on the improvement of landlord-tenant relations states:
+"The tenant may terminate the contract at any time, subject to a notice period of one month.
+Notice must be given by registered letter with acknowledgement of receipt, served by a bailiff's writ, or delivered by hand against a receipt or signature. The notice period runs from the day the registered letter is received, the bailiff's writ is served, or the notice is handed over."
+So that we can agree on a date to return the keys and carry out the inventory of fixtures together, I inform you that my move is scheduled for {date}.
+Yours faithfully,
+[Place], [date of letter]
+[Signature of the tenant(s)]
+
+# Source : service-public.gouv.fr, modèle R49237 (licence ouverte)
+=== off.representants_locataires
+titre: Association de locataires : désignation de ses représentants au bailleur | Tenants' association: appointing its representatives to the landlord
+fr: Rédige la lettre par laquelle notre association de locataires désigne ses représentants auprès du bailleur.
+fr: Je préside une association de locataires, écris à {destinataire} pour lui donner le nom de nos représentants.
+fr: designation representants association locataires stp
+fr: Prépare un courrier au syndic de copropriété pour lui notifier les représentants des locataires de l'immeuble
+fr: Notre amicale de locataires doit communiquer ses trois représentants au bailleur social, fais-moi la lettre
+fr: Modèle de lettre de désignation des représentants d'une association de locataires (article 44 loi 86-1290)
+fr: Comment informer le bailleur des représentants de notre association de locataires ? Rédige le courrier.
+fr: l asso des locataires de la residence doit envoyer ses representants au bailleur, ecris la lettre
+fr: Écris au nom de la présidente de l'association pour désigner les représentants des locataires auprès de {destinataire}
+fr: Lettre recommandée d'une association de locataires au bailleur : liste des représentants
+fr: Aide-moi à notifier au syndic les locataires choisis pour représenter notre association
+fr: Nous avons élu nos représentants à l'assemblée de l'association de locataires, il faut prévenir le bailleur par écrit
+fr: Courrier de l'association des locataires du groupe d'immeubles pour présenter ses représentants à l'office HLM
+fr: Rédige la désignation des représentants des locataires à envoyer au propriétaire de l'immeuble
+fr: Fais une lettre pour que le bailleur reconnaisse les représentants de notre association de locataires
+fr: Association de locataires : notifier au bailleur jusqu'à trois représentants, prépare le courrier
+fr: Le président de notre collectif de locataires doit écrire au syndic pour nommer ses délégués, aide-moi
+fr: Écris la lettre officielle qui présente nos représentants des locataires à {destinataire}
+fr: Besoin d'un modèle de courrier pour désigner les représentants d'une association de locataires
+fr: On vient de créer une amicale dans notre résidence HLM et on doit dire au bailleur qui nous représente, aide-moi
+fr: Notre association de locataires a changé de délégués, il faut prévenir l'office par écrit, prépare la lettre
+fr: je suis secretaire de l asso des locataires, on doit donner au proprio les noms de nos 3 representants
+fr: Comment présenter officiellement au bailleur social les locataires qui parleront au nom de notre association ?
+fr: Le bailleur ne reconnaît pas encore nos porte-parole, notre association de locataires doit lui écrire, rédige le courrier
+fr: Rédige pour notre association de locataires la lettre qui nomme les personnes chargées de la représenter auprès du syndic
+fr: Après notre assemblée générale, l'association des habitants locataires doit communiquer ses représentants au propriétaire, écris-la
+fr: Il faut que notre collectif de locataires, constitué en association, informe le gestionnaire de l'immeuble de ses représentants
+fr: Écris de la part de notre association de locataires au bailleur pour lui indiquer les trois personnes qui nous représentent
+fr: Notre asso de locataires veut être consultée par le bailleur, il faut d'abord lui notifier nos représentants, aide-moi
+fr: La présidente de l'amicale des locataires me demande de préparer le courrier désignant nos représentants au bailleur
+fr: Nouveaux représentants élus dans l'association de locataires : comment l'annoncer au propriétaire de la résidence ?
+fr: nous sommes une association de locataires affiliée, on doit dire au syndic qui nous represente, ecris le courrier
+fr: Prépare une lettre recommandée de notre association de locataires indiquant au bailleur le nom de ses délégués
+fr: Notre association de locataires remplace un représentant qui a déménagé, il faut en informer le bailleur, rédige-la
+fr: Notre groupement d'habitants de la résidence veut faire connaître au gestionnaire les personnes qui parleront en son nom, comment le formuler ?
+en: Draft the letter in which our tenants' association appoints its representatives to the landlord.
+en: I chair a tenants' association, write to {destinataire} with the names of our representatives.
+en: Prepare a letter to the building's managing agent naming the tenants' representatives
+en: tenants association representatives letter please
+en: Our tenants' group must notify its three representatives to the social landlord, write the letter
+en: Template letter appointing tenant representatives under article 44 of Act 86-1290
+en: How does a tenants' association inform the landlord of its representatives? Draft it.
+en: Write on behalf of the association's president to name our tenant representatives to {destinataire}
+en: Registered letter from a tenants' association to the landlord listing its representatives
+en: We elected our representatives at the tenants' association meeting, the landlord must be told in writing
+en: Help me notify the managing agent of the tenants chosen to represent our association
+en: We just set up a tenants' association in our social housing block and must tell the landlord who represents us
+en: Our tenants' association changed its delegates, the housing office must be told in writing, prepare the letter
+en: I'm secretary of the tenants' association, we need to give the landlord our 3 representatives' names
+en: How do we officially introduce to the social landlord the tenants who'll speak for our association?
+en: After our AGM the tenants' association must inform the owner of its representatives, write it
+en: Our tenants' association wants to be consulted by the landlord, first we must notify our representatives, help me
+en: The chair of our tenants' association asked me to draft the letter naming our representatives to the landlord
+en: Newly elected representatives in the tenants' association: how do we announce them to the building's owner?
+en: Registered letter from our tenants' association telling the managing agent the names of its delegates
+en: Our tenants' association is replacing a representative who moved away, the landlord must be informed, draft it
+en: Our residents' group wants to tell the property manager who will speak on its behalf, how do we put it?
+--- fr
+[Nom de l'association]
+[Adresse de l'association]
+[Ville], le [date du courrier]
+Lettre recommandée avec accusé de réception
+[Coordonnées du bailleur / du syndic de copropriété]
+{destinataire|Madame, Monsieur},
+En application de l'article 44 de la loi n° 86-1290, je vous indique que les représentants des locataires appelés à exercer les droits que la loi leur reconnaît auprès de vous en votre qualité de [bailleur / syndic de copropriété] sont :
+[Madame / Monsieur] [Prénom Nom], demeurant [adresse],
+[Madame / Monsieur] [Prénom Nom], demeurant [adresse],
+[Madame / Monsieur] [Prénom Nom], demeurant [adresse].
+Je vous prie d'agréer, {destinataire|Madame, Monsieur}, l'expression de mes salutations distinguées.
+[Le Président / La Présidente] de l'association,
+[Prénom Nom]
+[Signature]
+--- en
+[Name of the association]
+[Address of the association]
+[Town], [date of letter]
+Registered letter with acknowledgement of receipt
+[Details of the landlord / of the managing agent of the co-ownership]
+{destinataire|Dear Sir or Madam},
+Pursuant to Article 44 of French Act no. 86-1290, I hereby inform you that the tenants' representatives called upon to exercise the rights granted to them by law in their dealings with you, in your capacity as [landlord / managing agent of the co-ownership], are:
+[Mrs / Mr] [First name Surname], residing at [address],
+[Mrs / Mr] [First name Surname], residing at [address],
+[Mrs / Mr] [First name Surname], residing at [address].
+Yours faithfully,
+[The President] of the association,
+[First name Surname]
+[Signature]
+
+# Source : service-public.gouv.fr, modèle R18553 (licence ouverte)
+=== off.resiliation_tele_programme
+titre: Résilier un abonnement télé câble ou satellite après un changement de programmes | Cancelling a cable or satellite TV subscription after a programme change
+fr: Rédige une lettre pour résilier mon abonnement télé par satellite car ils ont changé les chaînes.
+fr: Mon bouquet câble a supprimé des chaînes, je veux résilier l'abonnement n° {reference}, écris à {destinataire}.
+fr: resiliation abonnement tele satellite changement de chaines stp
+fr: Prépare un courrier pour résilier mon abonnement TV par câble suite à la modification des programmes
+fr: L'opérateur satellite a modifié unilatéralement les programmes du bouquet, fais-moi la lettre de résiliation
+fr: Écris une résiliation pour modification unilatérale du contrat télé, article L.121-84 du code de la consommation
+fr: Modèle de lettre pour résilier un abonnement télévision câble ou satellite après un changement de programme
+fr: ils ont enleve mes chaines du bouquet satellite, je veux arreter l abonnement {reference}, ecris la lettre
+fr: Comment résilier sans frais mon abonnement télé quand la chaîne de sport disparaît du bouquet ? Rédige le courrier.
+fr: Je reçois moins de chaînes qu'avant sur le câble, écris pour résilier et arrêter le prélèvement
+fr: Aide-moi à résilier mon abonnement télé satellite après leur courrier annonçant la modification des programmes
+fr: Lettre de résiliation d'abonnement TV câble pour changement de la grille de chaînes
+fr: Écris à {destinataire} : changement de programmes = motif de résiliation, abonnement n° {reference}
+fr: Fais un courrier pour mettre fin à mon abonnement de télévision par satellite et stopper les prélèvements
+fr: Mon distributeur câble a retiré plusieurs chaînes, il me faut une lettre de résiliation
+fr: Rédige la résiliation de mon bouquet télé satellite suite à la modification unilatérale de l'offre de chaînes
+fr: Résilier abonnement télé câble car le contenu du bouquet a changé, prépare la lettre
+fr: Je veux résilier mon abonnement satellite n° {reference} parce que les programmes ont été modifiés
+fr: Il me faut un courrier qui invoque la modification de programme pour quitter mon abonnement télé
+fr: Ma chaîne de foot préférée n'est plus dans mon offre satellite, je veux arrêter mon abonnement sans payer de frais
+fr: ils ont change le contenu de mon pack tele cable sans me demander, je veux partir, ecris leur
+fr: Le câblo-opérateur a retiré des chaînes de mon forfait télé, aide-moi à résilier en invoquant ce changement
+fr: J'ai reçu un courrier m'annonçant que mon bouquet satellite perd plusieurs chaînes, comment j'en profite pour résilier ?
+fr: Je payais pour les chaînes jeunesse et elles ont disparu de mon abonnement télé, prépare ma résiliation
+fr: Écris à mon fournisseur de télévision par satellite que je mets fin au contrat puisque la liste des chaînes a changé
+fr: L'offre de chaînes de mon abonnement câble n'est plus celle que j'ai signée, rédige le courrier pour arrêter
+fr: Peux-tu m'aider à dire à mon opérateur télé que je résilie parce qu'ils ont modifié les programmes de mon pack ?
+fr: Plus de chaînes cinéma dans mon bouquet satellite alors que c'était la raison de mon abonnement, je veux résilier, écris-leur
+fr: Mon abonnement télé câble n° {reference} ne contient plus les mêmes chaînes, prépare la lettre pour y mettre fin
+fr: La télé par satellite a changé sa grille sans mon accord, il faut que j'envoie ma résiliation
+fr: comment arreter mon abonnement tv satellite vu qu ils ont vire des chaines
+fr: Ils ont remplacé des chaînes de mon bouquet câble par d'autres qui ne m'intéressent pas, rédige ma résiliation
+fr: Mon distributeur de télévision par satellite a supprimé un pack de chaînes de mon offre, aide-moi à résilier
+fr: Fais un courrier à l'opérateur câble : la modification des chaînes me permet de résilier sans pénalité
+fr: Le fournisseur de ma box de chaînes par antenne a chamboulé son offre sans me demander, je veux partir, écris pour moi
+en: Write a letter cancelling my satellite TV subscription because they changed the channels.
+en: My cable package dropped channels, I want to cancel subscription no. {reference}, write to {destinataire}.
+en: Prepare a letter cancelling my cable TV subscription after the programme change
+en: cancel satellite tv subscription channel change letter please
+en: The satellite provider unilaterally changed the package line-up, draft the cancellation letter
+en: Template letter to cancel a cable or satellite TV subscription following a programme change
+en: I get fewer channels than before on cable, write to cancel and stop the direct debit
+en: Help me cancel my satellite TV after their letter announcing the programme changes
+en: Write to {destinataire}: the programme change is grounds for cancelling subscription no. {reference}
+en: Draft a cancellation citing a unilateral change to my TV contract, article L.121-84 of the Consumer Code
+en: The sports channel vanished from my cable bundle, write the letter to end my subscription
+en: My favourite football channel is no longer in my satellite package, I want to stop the subscription without fees
+en: they changed what's in my cable TV pack without asking, I want out, write to them
+en: The cable operator removed channels from my TV plan, help me cancel citing that change
+en: I got a letter saying my satellite bundle is losing several channels, how do I use that to cancel?
+en: I paid for the kids' channels and they've disappeared from my TV subscription, prepare my cancellation
+en: Write to my satellite TV provider that I'm ending the contract since the channel list has changed
+en: No more movie channels in my satellite bundle although that's why I subscribed, write to cancel
+en: My cable TV subscription no. {reference} no longer has the same channels, prepare the letter to end it
+en: how do I stop my satellite tv sub now they've dropped channels
+en: They swapped channels in my cable package for ones I don't care about, draft my cancellation
+en: The company behind my dish-fed channel bundle reshuffled its offer without asking me, I want out, write it for me
+--- fr
+[Vos nom et prénom]
+[Vos coordonnées]
+[Lieu], le [date du courrier]
+{destinataire|Madame, Monsieur},
+Par un courrier en date du [date de leur courrier], vous nous informez que [modification annoncée des programmes].
+Ce changement est une modification unilatérale de contrat, ce qui constitue un motif de résiliation en application de l'article L.121-84 du Code de la consommation. Je vous informe donc de ma décision de résilier mon abonnement n° {reference}.
+J'avais opté pour le règlement par [mode de paiement]. Je vous demande donc de faire le nécessaire afin que mon compte ne soit plus prélevé à compter de la résiliation.
+Cordialement,
+[Signature]
+--- en
+[Your full name]
+[Your contact details]
+[Place], [date of letter]
+{destinataire|Dear Sir or Madam},
+By a letter dated [date of their letter], you informed us that [announced change to the programmes].
+This change is a unilateral modification of the contract, which constitutes grounds for termination under Article L.121-84 of the French Consumer Code. I therefore inform you of my decision to cancel my subscription no. {reference}.
+I had opted to pay by [payment method]. I therefore ask you to take the necessary steps so that my account is no longer debited from the date of cancellation.
+Kind regards,
+[Signature]
+
+# Source : service-public.gouv.fr, modèle R38397 (licence ouverte)
+=== off.retractation_achat_distance
+titre: Rétractation d'un achat à distance (internet, téléphone, correspondance) | Withdrawal from a distance purchase (online, phone, mail order)
+fr: Rédige une lettre de rétractation pour un achat fait sur internet, je suis dans les 14 jours.
+fr: J'ai commandé en ligne et je change d'avis, écris à {destinataire} pour exercer mon droit de rétractation et récupérer {montant}.
+fr: retractation achat internet 14 jours stp
+fr: Prépare un courrier de rétractation pour un achat par téléphone, article L. 221-18 du code de la consommation
+fr: Je veux annuler un achat par correspondance dans le délai de rétractation, fais-moi la lettre
+fr: Modèle de lettre pour exercer le droit de rétractation après un achat à distance
+fr: j ai achete un truc sur un site et je le veux plus, j ai encore le droit de me retracter, ecris la lettre
+fr: Comment se rétracter d'une commande sur internet ? Rédige le courrier au vendeur.
+fr: Écris au vendeur en ligne que j'exerce mon droit de rétractation et qu'il doit me rendre {montant} sous 14 jours
+fr: Achat en téléachat : je me rétracte, prépare la lettre avec retour du produit
+fr: Aide-moi à me rétracter d'un achat à distance et à demander la restitution de la somme versée
+fr: J'ai reçu le fauteuil commandé sur internet, je ne le garde pas, lettre de rétractation stp
+fr: Lettre de rétractation dans le délai de 14 jours pour une commande à distance, article L. 221-24
+fr: Fais un courrier pour annuler ma commande internet en utilisant le droit de rétractation, remboursement de {montant}
+fr: Je renvoie l'article acheté par correspondance et j'exerce ma rétractation, écris à {destinataire}
+fr: Rédige l'exercice du droit de rétractation pour un achat sur un site marchand
+fr: Un démarcheur m'a vendu un abonnement par téléphone, je veux me rétracter dans les quatorze jours
+fr: Rétractation commande en ligne, le vendeur doit rembourser sous 14 jours, prépare la lettre
+fr: Écris une lettre pour renoncer à mon achat sur internet pendant le délai légal de réflexion
+fr: J'ai craqué sur une robe en ligne hier, finalement je n'en veux plus, je suis encore dans les délais pour annuler
+fr: commande passee sur un site il y a 5 jours, j ai change d avis, comment je leur dis que j annule
+fr: Un vendeur m'a appelé et j'ai accepté une offre au téléphone, je regrette, aide-moi à revenir dessus dans le délai légal
+fr: Je viens de recevoir mon colis commandé sur internet et je veux le renvoyer sans donner de raison, rédige le courrier
+fr: Le produit est très bien mais je n'en ai plus besoin, je l'ai acheté en ligne la semaine dernière, écris pour annuler la vente
+fr: Comment renoncer à un achat fait sur catalogue par la poste ? Je suis encore dans les quatorze jours
+fr: J'ai souscrit un service sur un site marchand avant-hier et je préfère annuler sans motif, prépare la lettre
+fr: Il faut que j'envoie au site de vente que je renonce à ma commande et que je veux être remboursé de {montant}
+fr: j ai achete des chaussures sur une appli, elles me plaisent pas, je peux encore annuler, fais la lettre
+fr: Je regrette ma commande d'électroménager passée sur internet, aide-moi à dire au vendeur que je reviens sur mon achat
+fr: Achat sur un site il y a dix jours, je ne le garderai pas, rédige la lettre pour faire marche arrière sans justification
+fr: Le service client ne répond pas, je veux annuler par écrit ma commande en ligne pendant le délai de réflexion
+fr: Écris au marchand en ligne que je renvoie le colis non utilisé et que j'annule l'achat dans le délai légal
+fr: J'ai acheté une formation en ligne sur un coup de tête, je veux me désengager dans les 14 jours, aide-moi
+fr: Peux-tu rédiger le courrier pour annuler un achat par téléphone que je regrette, sans pénalité ?
+fr: J'ai payé un objet sur un site web la semaine dernière et finalement je n'en veux plus, comment revenir sur ma décision par écrit ?
+en: Write a withdrawal letter for an online purchase, I'm within the 14 days.
+en: I ordered online and changed my mind, write to {destinataire} to exercise my right of withdrawal and get back {montant}.
+en: Prepare a withdrawal letter for a phone purchase, article L. 221-18 of the French Consumer Code
+en: right of withdrawal online purchase 14 days letter please
+en: I want to cancel a mail-order purchase within the cooling-off period, write the letter
+en: Template letter to exercise the right of withdrawal after a distance purchase
+en: How do I withdraw from an internet order? Draft the letter to the seller.
+en: Write to the online seller that I withdraw and they must refund {montant} within 14 days
+en: I'm returning the item bought by mail order and exercising my withdrawal right, write to {destinataire}
+en: A telesales caller sold me something, I want to back out within fourteen days, draft it
+en: Help me withdraw from a distance purchase and ask for the money I paid back
+en: I bought a dress online yesterday on impulse, I don't want it anymore and I'm still within the time limit
+en: ordered from a website 5 days ago, changed my mind, how do I tell them I'm cancelling
+en: A salesperson phoned and I agreed to an offer, I regret it, help me back out within the legal period
+en: I just received my online order and want to send it back without giving a reason, draft the letter
+en: How do I cancel something I bought from a mail-order catalogue? I'm still within fourteen days
+en: I need to tell the website I'm cancelling my order and want my {montant} refunded
+en: bought shoes in an app, don't like them, I can still cancel, write the letter
+en: I regret the appliance I ordered online, help me tell the seller I'm going back on the purchase
+en: Write to the online shop that I'm returning the unused parcel and cancelling within the legal deadline
+en: I bought an online course on a whim, I want out within 14 days, help me
+en: I paid for something on a website last week and no longer want it, how do I reverse that in writing?
+--- fr
+[Vos nom et prénom]
+[Votre adresse]
+[Code postal - Ville]
+Destinataire : [Prénom et nom du professionnel vendeur]
+[Adresse du vendeur]
+[Code postal - Ville]
+À [lieu], le [date du courrier]
+{destinataire|Madame, Monsieur},
+Le [date figurant sur le bon de commande], j'ai commandé [désignation de l'objet] que vous m'avez livré (ou que j'ai reçu) le [date de livraison].
+Conformément à l'article L. 221-18 du code de la consommation, j'exerce mon droit de rétractation.
+En conséquence, je vous prie de bien vouloir me restituer au plus vite et au plus tard dans les 14 jours suivant la réception de la présente la somme de {montant} que je vous ai versée lors de ma commande, ceci conformément aux dispositions de l'article L. 221-24 du code de la consommation.
+Veuillez trouver ci-joint [objet retourné] que je vous retourne.
+[À défaut, je me verrais contraint(e) d'engager des poursuites pénales contre votre société.]
+Je vous prie de croire, {destinataire|Madame, Monsieur}, à l'expression de mes sentiments distingués.
+[Signature]
+--- en
+[Your full name]
+[Your address]
+[Postcode - Town]
+To: [First name and surname of the seller]
+[Seller's address]
+[Postcode - Town]
+[Place], [date of letter]
+{destinataire|Dear Sir or Madam},
+On [date shown on the order form], I ordered [description of the item], which you delivered to me (or which I received) on [delivery date].
+In accordance with Article L. 221-18 of the French Consumer Code, I am exercising my right of withdrawal.
+I therefore ask you to refund to me as soon as possible, and at the latest within 14 days of receiving this letter, the sum of {montant} that I paid when placing my order, in accordance with Article L. 221-24 of the French Consumer Code.
+Please find enclosed [item returned], which I am sending back to you.
+[Failing this, I will be compelled to bring criminal proceedings against your company.]
+Yours faithfully,
+[Signature]
+
+# Source : service-public.gouv.fr, modèle R45773 (licence ouverte)
+=== off.vice_cache
+titre: Demande d'indemnisation pour vice caché | Claim for compensation for a hidden defect
+fr: Rédige une lettre au vendeur pour faire jouer la garantie des vices cachés, article 1641 du Code civil.
+fr: J'ai acheté un produit à {montant} et il a un vice caché qui existait avant l'achat, écris à {destinataire}.
+fr: vice cache lettre vendeur stp
+fr: Prépare un courrier de demande d'indemnisation pour vice caché avec remboursement intégral
+fr: Le défaut était caché au moment de l'achat et rend l'objet inutilisable, fais-moi la lettre de garantie des vices cachés
+fr: Modèle de lettre pour vice caché : rendre le produit ou obtenir une réduction de prix
+fr: le vendeur savait que c etait defectueux, vice cache, je veux des dommages et interets, ecris la lettre
+fr: Comment réclamer au vendeur pour un vice caché ? Rédige le courrier avec les articles 1641 et 1645.
+fr: Écris au vendeur : vice caché découvert après l'achat, je demande la restitution des {montant}
+fr: Aide-moi à invoquer la garantie légale des vices cachés pour une voiture d'occasion achetée à un particulier
+fr: Lettre de réclamation pour un défaut caché qui diminue tellement l'usage que je ne l'aurais pas acheté à ce prix
+fr: Je garde l'objet mais je veux une réduction de prix pour vice caché, prépare la lettre
+fr: Rédige une demande d'indemnisation pour vice caché, le vendeur connaissait le défaut (article 1645)
+fr: Fais un courrier pour vice caché sur un meuble acheté {montant} à {destinataire}
+fr: Défaut non apparent existant au moment de la vente, je veux faire jouer l'article 1641, écris la lettre
+fr: Besoin d'une lettre garantie vices cachés avec remboursement des frais occasionnés
+fr: Le bateau d'occasion avait un vice caché dans la coque, écris pour être indemnisé
+fr: Écris une lettre pour obtenir remboursement ou baisse de prix à cause d'un vice caché
+fr: Vice caché constaté sur mon achat, aide-moi à réclamer l'annulation de la vente et une indemnité
+fr: La maison que j'ai achetée a une charpente pourrie que le vendeur avait cachée, je veux lui écrire
+fr: deux mois apres l achat de ma voiture d occasion le moteur lache, c etait deja la avant, le vendeur doit payer
+fr: Après l'achat, on a découvert des termites invisibles lors de la visite, aide-moi à réclamer au vendeur
+fr: Le lave-vaisselle acheté chez un particulier avait un défaut interne qu'on ne pouvait pas voir, écris pour obtenir réparation
+fr: Le vendeur m'a caché que la moto avait été accidentée et ça la rend dangereuse, prépare ma réclamation
+fr: Comment réclamer de l'argent au vendeur pour un défaut que personne ne pouvait voir au moment de l'achat ?
+fr: Le cheval que j'ai acheté avait une maladie cachée avant la vente, il faut que j'écrive au vendeur
+fr: Infiltrations d'eau découvertes après l'achat de l'appartement, le vendeur les avait masquées, rédige la lettre
+fr: j ai paye {montant} un objet qui avait un probleme cache des le depart, je veux qu on me rembourse
+fr: Le mécanicien a trouvé un défaut ancien dissimulé sur mon camping-car acheté récemment, aide-moi à demander une indemnité au vendeur
+fr: Je veux annuler la vente : le bien avait un défaut non visible qui le rend inutilisable, écris au vendeur
+fr: Peux-tu écrire au vendeur que je veux une baisse du prix payé à cause d'un défaut que je n'ai découvert qu'après ?
+fr: L'ancien propriétaire savait que la chaudière était défaillante et ne m'a rien dit, prépare la demande de dédommagement
+fr: Les fissures étaient cachées sous la peinture, je viens de les voir après l'achat, aide-moi à faire valoir mes droits
+fr: Il faut que j'envoie un courrier au vendeur pour un défaut caché découvert sur ma voiture, je veux être indemnisé
+fr: Ce que j'ai acheté avait un défaut invisible dès le départ qui le rend inutilisable et le marchand le savait sûrement, aide-moi à réclamer
+en: Write a letter to the seller invoking the hidden defects warranty, article 1641 of the French Civil Code.
+en: I bought a product for {montant} and it has a hidden defect that existed before the sale, write to {destinataire}.
+en: Prepare a claim for compensation for a hidden defect with a full refund
+en: hidden defect letter to seller please
+en: The defect was concealed at purchase and makes the item unusable, write the hidden defects claim
+en: Template letter for a latent defect: return the item or get a price reduction
+en: The seller knew it was faulty, hidden defect, I want damages, draft the letter citing article 1645
+en: Write to the seller: hidden defect found after purchase, I want the {montant} back
+en: Help me invoke the legal warranty against hidden defects for a used car bought from a private seller
+en: I'm keeping the item but want a price reduction for a latent defect, prepare the letter
+en: Draft a hidden defect claim asking for a refund of the costs incurred as well
+en: The house I bought has rotten beams the seller had hidden, I want to write to him
+en: two months after buying my used car the engine died, the problem was already there, the seller must pay
+en: After the purchase we found termites that weren't visible at the viewing, help me claim from the seller
+en: The seller hid that the motorbike had been in a crash and it makes it unsafe, prepare my claim
+en: How do I claim money from a seller for a defect no one could see at the time of sale?
+en: Water leaks discovered after buying the flat, the seller had covered them up, draft the letter
+en: I paid {montant} for something that had a concealed problem from the start, I want my money back
+en: I want to undo the sale: the item had a non-visible flaw that makes it unusable, write to the seller
+en: The previous owner knew the boiler was faulty and said nothing, prepare the compensation claim
+en: Cracks were hidden under the paint, I only saw them after buying, help me assert my rights
+en: What I bought had an invisible flaw from day one that makes it useless and the merchant surely knew, help me claim
+--- fr
+[Vos nom et prénom]
+[Vos coordonnées]
+[Lieu], le [date du courrier]
+{destinataire|Madame, Monsieur},
+Je vous ai acheté [nom et type de produit] le [date d'achat et, éventuellement, de livraison], pour la somme de {montant}.
+Or, le [date d'apparition du défaut], j'ai pu constater les défauts suivants : [description des défauts].
+Ces défauts rendent mon produit impropre à l'usage / diminuent tellement son usage que je ne l'aurais pas acheté à ce prix.
+J'estime que ces défauts sont des vices cachés et existaient au moment de l'achat.
+C'est pourquoi je souhaite que vous appliquiez la garantie dont tout acheteur bénéficie au titre des vices cachés et décrite à l'article 1641 du Code civil.
+Je souhaite en cela : [rendre le produit et être intégralement remboursé / bénéficier d'une réduction de [montant de la réduction] car je décide de le garder].
+Je vous rappelle aussi que d'après l'article 1645 du Code civil, si le vendeur connaissait les vices de son produit, il est tenu, outre la restitution du prix qu'il en a reçu, de tous les dommages et intérêts envers l'acheteur.
+Par conséquent, je souhaite également recevoir une indemnisation de [montant de l'indemnisation] pour les frais occasionnés.
+Au total, je demande le versement de [somme totale remboursement ou réduction + indemnisation] dans les meilleurs délais.
+Je vous prie d'agréer l'expression de mes salutations distinguées.
+[Signature]
+--- en
+[Your full name]
+[Your contact details]
+[Place], [date of letter]
+{destinataire|Dear Sir or Madam},
+I purchased [name and type of product] from you on [date of purchase and, if applicable, of delivery], for the sum of {montant}.
+However, on [date the defect appeared], I noticed the following defects: [description of the defects].
+These defects make my product unfit for use / reduce its use to such an extent that I would not have bought it at this price.
+I consider that these defects are hidden defects that existed at the time of purchase.
+I therefore ask you to apply the warranty against hidden defects to which every buyer is entitled, as set out in Article 1641 of the French Civil Code.
+Accordingly, I wish to: [return the product and receive a full refund / receive a reduction of [amount of the reduction] as I have decided to keep it].
+I would also remind you that, under Article 1645 of the French Civil Code, if the seller knew of the defects in the product, they are liable, in addition to refunding the price received, for all damages to the buyer.
+I therefore also wish to receive compensation of [amount of compensation] for the costs incurred.
+In total, I request payment of [total sum: refund or reduction + compensation] as soon as possible.
+Yours faithfully,
+[Signature]
+
+# Source : service-public.gouv.fr, modèle R2509 (licence ouverte)
+=== off.indemnisation_accident_pieton
+titre: Indemnisation après avoir été renversé par une voiture (loi du 5 juillet 1985) | Compensation after being hit by a car (Act of 5 July 1985)
+fr: Rédige une lettre à l'assurance du conducteur qui m'a renversé à pied pour demander mon indemnisation.
+fr: J'ai été renversé par une voiture le {date} en traversant, écris à {destinataire} pour être indemnisé.
+fr: pieton renverse indemnisation assurance stp
+fr: Prépare un courrier à l'assureur du responsable : je suis cycliste et une voiture immatriculée {reference} m'a fauché
+fr: Demande d'indemnisation au titre de la loi du 5 juillet 1985 pour un accident corporel de la circulation, fais la lettre
+fr: Modèle de lettre de victime renversée par un véhicule pour réclamer l'indemnisation de mes blessures
+fr: une voiture m a renverse a velo le {date}, l assurance du chauffeur traine pour m indemniser, ecris leur
+fr: Comment relancer l'assureur de l'automobiliste qui m'a percuté sur le passage piéton ? Rédige le courrier.
+fr: Écris au service indemnisation de l'assurance du véhicule {reference} qui m'a renversé, avec certificats médicaux
+fr: Passager blessé dans un accident de la route, je demande l'indemnisation à l'assureur du responsable, aide-moi
+fr: Lettre de piéton victime d'un accident de voiture pour obtenir une offre d'indemnisation
+fr: J'ai été heurté par une auto en trottinette et je suis blessé, prépare la demande à son assurance
+fr: Rédige la demande d'indemnisation des victimes d'accident de la circulation (loi Badinter) pour moi, piéton
+fr: Fais un courrier à {destinataire} : renversé par leur assuré le {date}, je joins le constat et les justificatifs de frais
+fr: L'assurance du conducteur responsable ne m'a toujours pas indemnisé après m'avoir renversé, écris une relance
+fr: Cycliste percuté par une voiture, il me faut une lettre pour l'assureur adverse avec mes blessures
+fr: Écris à la compagnie d'assurance de la voiture qui m'a fauché pour connaître les délais de leur offre d'indemnisation
+fr: Victime corporelle d'un accident de la circulation à pied, aide-moi à écrire à l'assureur
+fr: Je me suis fait renverser en sortant de l'école par une voiture, rédige la demande d'indemnisation
+fr: Une voiture m'a percuté alors que je traversais au feu vert, j'ai des fractures, il faut écrire à son assureur
+fr: je me suis fait faucher en trottinette par un automobiliste, j ai des frais medicaux, comment je reclame a son assurance
+fr: Ma fille a été heurtée par une voiture devant l'école, aide-moi à demander l'indemnisation de ses blessures à l'assureur du conducteur
+fr: Un chauffard m'a renversé sur le trottoir, je veux être dédommagé de mes soins et de mon arrêt de travail
+fr: L'assurance de l'automobiliste qui m'a heurté à vélo ne m'a fait aucune proposition, rédige le courrier
+fr: Comment obtenir réparation de mes blessures après avoir été percuté par un véhicule en marchant ?
+fr: J'étais passagère d'une voiture accidentée et je suis blessée, écris à l'assurance du véhicule responsable
+fr: Il faut que j'envoie à l'assureur du conducteur mes certificats médicaux, il m'a renversé en traversant
+fr: je marchais sur le bord de la route et une camionnette m a touche, je veux une indemnisation, ecris a son assurance
+fr: Peux-tu écrire à la compagnie qui assure la voiture qui m'a heurté pour réclamer réparation de mon préjudice corporel ?
+fr: Renversé par une moto en traversant, j'ai des séquelles, prépare la demande d'indemnisation à son assurance
+fr: Écris à l'assureur pour qu'il m'indemnise, une voiture m'a percuté le {date} alors que j'étais à pied
+fr: Mon père âgé a été heurté par un véhicule en reculant sur un parking, aide-moi à saisir l'assurance du conducteur
+fr: L'automobiliste a reconnu sa faute après m'avoir renversé à vélo, je veux maintenant être indemnisé par son assureur
+fr: Accident : un véhicule m'a percuté et je suis resté hospitalisé, rédige la demande à l'assurance adverse
+fr: Un automobiliste m'a heurté alors que je marchais sur la chaussée et j'ai été blessé, comment obtenir réparation auprès de sa compagnie ?
+en: Write a letter to the insurer of the driver who knocked me down as a pedestrian, asking for compensation.
+en: I was hit by a car on {date} while crossing the road, write to {destinataire} to claim compensation.
+en: Prepare a letter to the at-fault driver's insurer: I'm a cyclist and the car registered {reference} hit me
+en: pedestrian hit by car compensation claim letter please
+en: Compensation request under the French Act of 5 July 1985 for a road accident injury, draft the letter
+en: The driver's insurance is slow to compensate me after I was run over, write a reminder
+en: Write to the claims department of the insurer of vehicle {reference} that knocked me over, with medical certificates
+en: Injured passenger in a road accident, I'm claiming from the at-fault party's insurer, help me
+en: I was struck by a car on my scooter and injured, prepare the claim to their insurance
+en: Write to {destinataire}: their policyholder ran me over on {date}, I enclose the accident report and receipts
+en: Cyclist knocked down by a car, I need a letter for the other side's insurer about my injuries
+en: A car hit me while I was crossing on the green light, I have fractures, I need to write to their insurer
+en: got knocked over on my scooter by a driver, I have medical costs, how do I claim from their insurance
+en: My daughter was hit by a car outside school, help me claim compensation for her injuries from the driver's insurer
+en: A reckless driver ran me over on the pavement, I want my treatment and time off work covered
+en: The insurer of the motorist who hit me on my bike hasn't made any offer, draft the letter
+en: How do I get compensation for my injuries after being struck by a vehicle while walking?
+en: I was a passenger in a crashed car and got hurt, write to the at-fault vehicle's insurance
+en: can you write to the company insuring the car that hit me to claim for my bodily injury
+en: Knocked down by a motorbike while crossing, I have lasting after-effects, prepare the claim to their insurer
+en: My elderly father was hit by a reversing car in a car park, help me claim from the driver's insurer
+en: A motorist struck me while I was walking in the street and I got hurt, how do I get his insurance company to pay up?
+--- fr
+[Vos nom et prénom]
+[Votre adresse]
+[Code postal – Ville]
+[Téléphone / courriel]
+[Nom de la compagnie d'assurance du responsable]
+À l'attention du service indemnisation
+[Adresse]
+[Code postal – Ville]
+[Lieu], le [date du courrier]
+Objet : Demande d'indemnisation au titre de la loi du 5 juillet 1985 (accident corporel de la circulation)
+{destinataire|Madame, Monsieur},
+Je vous informe avoir été victime d'un accident de la circulation survenu le {date}, au [lieu de l'accident], au cours duquel j'ai été renversé(e) par le véhicule assuré auprès de votre compagnie, immatriculé {reference} et conduit par [nom du conducteur, s'il est connu].
+Conformément aux dispositions de la loi du 5 juillet 1985 relatives à l'indemnisation des victimes d'accidents de la circulation, je vous demande de bien vouloir instruire mon dossier et de procéder à l'examen de ma demande d'indemnisation.
+Je joins à ce courrier :
+- une copie du constat / de la déclaration d'accident,
+- mes certificats médicaux et documents établissant la nature de mes blessures,
+- les justificatifs des frais engagés,
+- tout autre élément utile à l'étude de mon préjudice.
+Je vous remercie de bien vouloir m'indiquer les démarches complémentaires nécessaires, ainsi que les délais prévus pour la présentation de votre offre d'indemnisation, conformément à vos obligations légales et contractuelles.
+Je reste à votre disposition pour tout renseignement ou document supplémentaire.
+Dans l'attente de votre réponse, je vous prie d'agréer, {destinataire|Madame, Monsieur}, l'expression de mes salutations distinguées.
+[Signature]
+--- en
+[Your full name]
+[Your address]
+[Postcode – Town]
+[Telephone / email]
+[Name of the at-fault party's insurance company]
+For the attention of the claims department
+[Address]
+[Postcode – Town]
+[Place], [date of letter]
+Subject: Claim for compensation under the French Act of 5 July 1985 (road traffic personal injury)
+{destinataire|Dear Sir or Madam},
+I wish to inform you that I was the victim of a road traffic accident on {date}, at [place of the accident], in which I was knocked down by the vehicle insured with your company, registration number {reference}, driven by [name of the driver, if known].
+In accordance with the provisions of the French Act of 5 July 1985 on compensation for victims of road traffic accidents, I ask you to process my file and examine my claim for compensation.
+I enclose with this letter:
+- a copy of the accident report / accident declaration,
+- my medical certificates and documents establishing the nature of my injuries,
+- receipts for the expenses incurred,
+- any other information relevant to the assessment of my loss.
+Please let me know of any further steps required, as well as the time limits for presenting your compensation offer, in accordance with your legal and contractual obligations.
+I remain at your disposal for any further information or documents.
+I look forward to your reply.
+Yours faithfully,
+[Signature]

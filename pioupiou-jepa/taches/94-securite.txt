@@ -1,0 +1,405 @@
+# © 2026 Tony dev web. Licence PolyForm Noncommercial 1.0.0 (voir LICENSE).
+# Famille « securite » : Pare-feu, cookies, sites dangereux, traqueurs, hameçonnage, mots de passe, vie privée.
+# Format : voir taches/LISEZMOI.txt. « disponible: non » = reconnue mais pas encore faisable.
+
+groupe: Sécurité
+
+tache: securite.pare_feu
+disponible: non
+prevu: court
+fr: Le pare-feu est-il activé ?
+fr: État du pare-feu.
+fr: Pare-feu.
+fr: Vérifie mon pare-feu.
+fr: Est-ce que mon pare-feu marche ?
+fr: Tu peux vérifier si le pare-feu est actif ?
+fr: Peux-tu me dire si mon pare-feu est allumé ?
+fr: Je veux savoir si le pare-feu est activé.
+fr: J'aimerais contrôler l'état du pare-feu.
+fr: Mon pare-feu est-il en marche ?
+fr: Le pare-feu du Mac est-il actif ?
+fr: Montre-moi l'état du pare-feu.
+fr: Pare-feu activé ou pas ?
+fr: Est-ce que je suis protégé par le pare-feu ?
+fr: Contrôle le pare-feu stp.
+fr: Le pare-feu bloque-t-il bien les connexions entrantes ?
+fr: Dis-moi si le pare-feu est désactivé.
+fr: Statut du pare-feu, s'il te plaît.
+fr: Mon ordinateur a-t-il un pare-feu qui tourne ?
+fr: J'ai un doute, le pare-feu est bien en route ?
+fr: J'ai peur qu'on entre dans mon ordi par le réseau, le pare-feu me protège ?
+fr: Le Wi-Fi du café est public, mon pare-feu est-il bien actif ?
+fr: Dis-moi si les connexions entrantes sont bloquées.
+fr: J'aimerais m'assurer que le firewall est en route.
+fr: Firewall activé ?
+fr: Le coupe-feu du système fonctionne ?
+fr: Une appli demande à accepter des connexions entrantes, mon pare-feu est-il actif ?
+fr: S'il te plaît, regarde si le pare-feu est allumé.
+fr: Est-ce que le pare-feu filtre bien le réseau ?
+fr: Mon Mac est-il bien barricadé côté réseau ?
+fr: Je suis sur un réseau d'hôtel, vérifie que le pare-feu tourne.
+fr: Où en est le pare-feu ?
+test fr: Tu peux me dire si le pare-feu de l'ordinateur est bien activé ?
+en: Is the firewall on?
+en: Firewall status.
+en: Check my firewall.
+en: Is my firewall working?
+en: Could you check whether the firewall is enabled?
+en: Can you tell me if my firewall is active?
+en: I need to know if the firewall is turned on.
+en: Show me the firewall status.
+en: Firewall on or off?
+en: Is the Mac's firewall running?
+en: Am I protected by the firewall?
+en: Is the firewall blocking incoming connections?
+en: I'm on public café Wi-Fi, is my firewall actually on?
+en: Tell me whether incoming connections are blocked.
+en: I'd like to make sure the firewall is running.
+en: Please check that the firewall is switched on.
+en: I'm on hotel Wi-Fi, is my firewall up?
+en: Is my computer shielded from incoming network traffic?
+en: What's the state of the firewall?
+test en: Could you tell me whether the computer's firewall is switched on?
+
+tache: cookies.effacer
+disponible: non
+prevu: court
+fr: Efface les cookies.
+fr: Supprime les cookies.
+fr: Vide les cookies.
+fr: Supprime les cookies de {site}.
+fr: Efface tous mes cookies.
+fr: Tu peux supprimer les cookies du navigateur ?
+fr: Peux-tu effacer les cookies de {site} ?
+fr: Je veux vider tous les cookies.
+fr: J'aimerais supprimer les cookies de ce site.
+fr: Nettoie les cookies.
+fr: Suppression des cookies stp.
+fr: Débarrasse-moi des cookies.
+fr: Efface les cookies et les données de site.
+fr: Vire les cookies de ce site.
+fr: Fais le ménage dans les cookies.
+fr: Supprime les cookies sauf ceux de {site}.
+fr: Efface les cookies de la dernière heure.
+fr: Je ne veux plus de cookies, supprime-les tous.
+fr: Cookies à effacer.
+fr: Retire tous les cookies enregistrés.
+fr: Les pubs me suivent partout depuis que j'ai regardé un produit, efface les cookies.
+fr: {site} se souvient de moi alors que je ne veux pas, supprime ses cookies.
+fr: Dis, tu peux vider les cookies du navigateur ?
+fr: J'aimerais repartir de zéro côté cookies.
+fr: Ce site plante, essaie de supprimer ses cookies.
+fr: Efface les témoins de connexion.
+fr: Vide les données de navigation de ce site.
+fr: S'il te plaît, nettoie tous les cookies.
+fr: Je prête mon ordi, efface mes cookies avant.
+fr: Purge les cookies stockés par {site}.
+fr: Je veux que les sites oublient mes sessions, efface les cookies.
+fr: Supprime les cookies tiers.
+test fr: Tu peux faire le ménage et supprimer tous les cookies de {site} ?
+en: Clear the cookies.
+en: Delete cookies.
+en: Delete the cookies for {site}.
+en: Wipe all my cookies.
+en: Could you clear the browser cookies?
+en: Can you remove the cookies from {site}?
+en: I need to get rid of all cookies.
+en: Clear cookies and site data.
+en: Purge the cookies from this site.
+en: Clear cookies from the last hour.
+en: Remove every stored cookie.
+en: Clean out my cookies, please.
+en: {site} keeps remembering me and I don't want it to, delete its cookies.
+en: This site keeps glitching, try clearing its cookies.
+en: I'd like a fresh start, clear all cookies.
+en: Please wipe the cookies before I lend my laptop.
+en: Delete third-party cookies.
+en: Get rid of the cookies stored by {site}.
+en: Empty the browser's cookie jar.
+test en: Could you wipe all the cookies stored by {site}?
+
+tache: securite.site
+disponible: non
+prevu: court
+fr: Ce site est-il dangereux ?
+fr: Ce site est-il sûr ?
+fr: Est-ce que {site} est une arnaque ?
+fr: Ce site est-il sécurisé ?
+fr: Est-ce que {site} contient des virus ?
+fr: Tu peux vérifier si ce site est dangereux ?
+fr: Peux-tu me dire si {site} est sécurisé en HTTPS ?
+fr: Je veux savoir si ce site est une arnaque.
+fr: J'aimerais vérifier que {site} n'est pas piraté.
+fr: Site dangereux ?
+fr: Arnaque ou pas ?
+fr: Y a-t-il un risque de virus sur cette page ?
+fr: La connexion à {site} est-elle chiffrée ?
+fr: Est-ce que je risque quelque chose en allant sur {site} ?
+fr: Ce site a-t-il été piraté ?
+fr: Je peux taper ma carte bancaire sur ce site sans danger ?
+fr: Analyse la sécurité de {site}.
+fr: Le certificat de ce site est-il valide ?
+fr: Est-ce un faux site ?
+fr: Sécurité de ce site, stp.
+fr: Les prix de ce site sont trop beaux pour être vrais, je peux lui faire confiance ?
+fr: Avant de payer sur {site}, dis-moi s'il est fiable.
+fr: J'aimerais savoir si cette boutique en ligne est honnête.
+fr: Ce site me paraît louche.
+fr: Le cadenas n'apparaît pas sur cette page, c'est grave ?
+fr: Mon antivirus m'a alerté en ouvrant {site}, il est malveillant ?
+fr: {site}, fiable ou pas ?
+fr: S'il te plaît, vérifie la réputation de ce site.
+fr: Je peux faire confiance à cette page pour commander ?
+fr: Cette boutique existe vraiment ou c'est bidon ?
+fr: Est-ce que {site} est un site frauduleux ?
+fr: Une pub m'a envoyé sur ce site, il est sain ?
+test fr: Tu peux regarder si {site} est une arnaque ou un site piraté ?
+en: Is this site dangerous?
+en: Is this website safe?
+en: Is {site} a scam?
+en: Is this site secure?
+en: Does {site} have malware?
+en: Could you check if this site is dangerous?
+en: Can you tell me if {site} uses HTTPS?
+en: I need to know if this website is a scam.
+en: Has this site been hacked?
+en: Is it safe to enter my card details here?
+en: Is the certificate on this site valid?
+en: Is this a fake website?
+en: These prices look too good to be true, can I trust this site?
+en: Before I pay on {site}, tell me if it's legit.
+en: I'd like to know whether this online shop is genuine.
+en: There's no padlock on this page, should I worry?
+en: My antivirus flagged {site}, is it malicious?
+en: Please check this website's reputation.
+en: Is this store real or a con?
+test en: Could you check whether {site} is a scam or has been hacked?
+
+tache: traqueurs.bloquer
+disponible: non
+prevu: court
+fr: Bloque les traqueurs.
+fr: Bloque les pubs.
+fr: Bloque les traqueurs sur {site}.
+fr: Active le bloqueur de pubs.
+fr: Empêche les sites de me pister.
+fr: Tu peux bloquer les traqueurs ?
+fr: Peux-tu bloquer les pubs sur ce site ?
+fr: Je veux bloquer tous les traqueurs.
+fr: J'aimerais ne plus être pisté par les sites.
+fr: Bloqueur de pubs stp.
+fr: Plus de pubs ni de traqueurs.
+fr: Coupe les traqueurs de cette page.
+fr: Active la protection contre le pistage.
+fr: Bloque les publicités partout.
+fr: Interdis les traqueurs publicitaires.
+fr: Empêche {site} de me suivre.
+fr: Stoppe les pubs sur {site}.
+fr: Anti-pistage activé, s'il te plaît.
+fr: Je ne veux plus voir de pub, bloque-les.
+fr: Bloque les mouchards de ce site.
+fr: J'en ai marre d'être suivi de site en site par les pubs.
+fr: Dis, tu peux empêcher les régies pub de me suivre ?
+fr: J'aimerais naviguer sans être espionné par les traqueurs.
+fr: Ces bannières publicitaires me rendent fou, bloque-les.
+fr: Active l'anti-traçage.
+fr: Filtre les scripts de pistage.
+fr: S'il te plaît, bloque les pubs de cette page.
+fr: Je ne veux pas que les réseaux sociaux sachent ce que je regarde, bloque les traqueurs.
+fr: Empêche le suivi publicitaire sur tous les sites.
+fr: Mets un bloqueur sur {site}.
+fr: Protège-moi du traçage en ligne.
+fr: Coupe les pixels espions et les pubs.
+test fr: Tu peux empêcher les traqueurs et les pubs de ce site ?
+en: Block trackers.
+en: Block ads.
+en: Block trackers on {site}.
+en: Turn on the ad blocker.
+en: Stop websites from tracking me.
+en: Could you block the trackers?
+en: Can you block ads on this site?
+en: I need all trackers blocked.
+en: Enable tracking protection.
+en: No more ads or trackers, please.
+en: Stop {site} from following me around.
+en: Block advertising trackers everywhere.
+en: I'm sick of ads following me from site to site.
+en: I'd like to browse without trackers spying on me.
+en: Please block the ads on this page.
+en: These banner ads are driving me mad, block them.
+en: Filter out tracking scripts.
+en: Turn on anti-tracking for {site}.
+en: Stop ad networks from following me.
+test en: Could you stop this site's ads and trackers?
+
+tache: securite.hameconnage
+disponible: non
+prevu: long
+fr: Ce mail est-il une arnaque ?
+fr: Est-ce du hameçonnage ?
+fr: C'est du phishing ?
+fr: Vérifie si ce mail est une tentative d'hameçonnage.
+fr: Ce message de {personne} est-il frauduleux ?
+fr: Tu peux me dire si ce courriel est une arnaque ?
+fr: Peux-tu vérifier que ce mail vient vraiment de {site} ?
+fr: Je veux savoir si ce mail est du phishing.
+fr: J'aimerais que tu analyses ce mail suspect.
+fr: Mail suspect.
+fr: Arnaque par mail ?
+fr: On me demande de cliquer sur un lien pour {objet}, c'est une arnaque ?
+fr: Ce mail me demande mes identifiants, c'est louche ?
+fr: Préviens-moi si je reçois des mails d'hameçonnage.
+fr: Analyse les mails reçus et signale les arnaques.
+fr: Ce faux mail de la banque, c'est du phishing ?
+fr: Ce lien dans le mail est-il piégé ?
+fr: Alerte-moi quand un mail ressemble à une escroquerie.
+fr: Vérifie l'expéditeur de ce mail, il me paraît bizarre.
+fr: Ce courriel m'annonce un colis bloqué, est-ce une fraude ?
+fr: J'ai reçu un SMS qui me dit de payer une amende, c'est une arnaque ?
+fr: Un texto me demande de suivre mon colis via un lien, c'est louche ?
+fr: Ce SMS soi-disant de ma banque me paraît bizarre, c'est du hameçonnage ?
+fr: L'expéditeur prétend être les impôts, mais son adresse mail est étrange.
+fr: Dis-moi si ce mail qui m'annonce un gain est une escroquerie.
+fr: J'aimerais savoir si ce message m'a vraiment été envoyé par {site}.
+fr: On m'écrit par mail pour réclamer mes coordonnées bancaires, je me méfie.
+fr: Ce courriel urgent de mon « patron » qui demande un virement, c'est une arnaque ?
+fr: Faux expéditeur ?
+fr: S'il te plaît, vérifie si ce SMS est une tentative de fraude.
+fr: Un message prétend venir de la CAF et me demande de cliquer, c'est sérieux ?
+fr: C'est un SMS piège ?
+fr: J'ai un mail qui imite {site} à la perfection, il est authentique ?
+test fr: Tu peux regarder si ce mail suspect est une tentative de phishing ?
+en: Is this email a scam?
+en: Is this phishing?
+en: Check if this email is a phishing attempt.
+en: Is this message from {personne} fraudulent?
+en: Could you tell me if this email is a scam?
+en: Can you check this email really comes from {site}?
+en: I need to know if this mail is phishing.
+en: Suspicious email.
+en: This email asks for my login, is it dodgy?
+en: Warn me when I get phishing emails.
+en: Is the link in this email safe to click?
+en: Scan my inbox and flag scam emails.
+en: I got a text saying I owe a fine, is it a scam?
+en: A text wants me to track my parcel through a link, is that dodgy?
+en: The sender claims to be the tax office but the email address looks odd.
+en: I'd like to know if this email offering a prize is a con.
+en: Is this text message a phishing attempt?
+en: Someone emailed asking for my bank details, should I be worried?
+en: My "boss" emailed asking for an urgent wire transfer, is it fake?
+test en: Could you look at this suspicious email and tell me if it's phishing?
+
+tache: securite.mots_de_passe
+disponible: non
+prevu: long
+fr: Vérifie mes mots de passe.
+fr: Audit de mes mots de passe.
+fr: Mes mots de passe sont-ils sûrs ?
+fr: Lesquels de mes mots de passe sont faibles ?
+fr: Ai-je des mots de passe réutilisés ?
+fr: Tu peux contrôler la solidité de mes mots de passe ?
+fr: Peux-tu vérifier si mes mots de passe ont fuité ?
+fr: Je veux savoir quels mots de passe changer.
+fr: J'aimerais un bilan de sécurité de mes mots de passe.
+fr: Mots de passe faibles ?
+fr: Mots de passe fuités.
+fr: Mes mots de passe sont-ils apparus dans une fuite de données ?
+fr: Trouve les mots de passe que j'utilise sur plusieurs sites.
+fr: Liste les comptes dont le mot de passe est trop simple.
+fr: Fais le point sur la sécurité de mes mots de passe.
+fr: Est-ce que mon mot de passe de {site} a été compromis ?
+fr: Analyse les mots de passe enregistrés dans le trousseau.
+fr: Quels mots de passe devrais-je renouveler en priorité ?
+fr: Repère les doublons parmi mes mots de passe.
+fr: Contrôle mes identifiants enregistrés et signale les risques.
+fr: J'utilise le même mot de passe partout depuis des années, c'est grave ?
+fr: On parle d'une grosse fuite chez {site}, mes mots de passe sont-ils concernés ?
+fr: Dis-moi lesquels de mes mots de passe sont trop courts.
+fr: J'aimerais savoir si mes codes d'accès sont assez robustes.
+fr: Bilan des mots de passe.
+fr: Repère les mots de passe trop vieux que je n'ai jamais changés.
+fr: Mes comptes sont-ils bien protégés côté mot de passe ?
+fr: S'il te plaît, passe en revue mes mots de passe enregistrés.
+fr: J'ai peur qu'on devine mes mots de passe, vérifie-les.
+fr: Est-ce que mes identifiants traînent sur internet après une fuite ?
+fr: Évalue la robustesse de mes mots de passe.
+fr: C'est la nouvelle année, dis-moi quels mots de passe renouveler.
+test fr: Tu peux regarder si certains de mes mots de passe sont trop faibles ou ont fuité ?
+en: Check my passwords.
+en: Password audit.
+en: Are my passwords secure?
+en: Which of my passwords are weak?
+en: Am I reusing any passwords?
+en: Could you check how strong my passwords are?
+en: Can you see if any of my passwords have leaked?
+en: I need to know which passwords to change.
+en: Have my passwords shown up in a data breach?
+en: Has my {site} password been compromised?
+en: Find passwords I use on more than one site.
+en: Review the passwords saved in my keychain.
+en: I've used the same password everywhere for years, is that bad?
+en: There's been a big breach at {site}, are my passwords affected?
+en: Tell me which of my passwords are too short.
+en: I'd like to know if my logins are strong enough.
+en: Please go through my saved passwords.
+en: Flag any old passwords I've never changed.
+en: Have my credentials been leaked online?
+test en: Could you find out if any of my passwords are weak or have been leaked?
+
+tache: vie_privee.rapport
+disponible: non
+prevu: long
+fr: Rapport de vie privée du mois.
+fr: Qui m'a pisté ce mois-ci ?
+fr: Fais-moi un bilan de ma vie privée.
+fr: Rapport mensuel de vie privée.
+fr: Combien de traqueurs ont été bloqués ce mois-ci ?
+fr: Tu peux me faire le rapport de vie privée du mois ?
+fr: Peux-tu résumer ce qui m'a suivi en ligne ce mois-ci ?
+fr: Je veux un bilan mensuel de mon pistage.
+fr: J'aimerais savoir quels sites m'ont le plus pisté ce mois.
+fr: Bilan vie privée.
+fr: Récap du pistage du mois.
+fr: Envoie-moi chaque mois un rapport sur les traqueurs rencontrés.
+fr: Quelles entreprises ont collecté mes données ce mois-ci ?
+fr: Fais le point sur ma confidentialité en ligne depuis le début du mois.
+fr: Statistiques de pistage du mois dernier.
+fr: Montre-moi le résumé mensuel de ma vie privée.
+fr: Qui a essayé de me suivre sur internet ces 30 derniers jours ?
+fr: Rapport sur les cookies et traqueurs du mois.
+fr: Chaque fin de mois, dis-moi qui m'a pisté.
+fr: Classement des sites les plus intrusifs ce mois-ci.
+fr: C'est la fin du mois, fais-moi le point sur qui a collecté mes données.
+fr: Dis-moi combien de mouchards ont tenté de me suivre ce mois-ci.
+fr: J'aimerais un résumé de ma confidentialité sur le mois écoulé.
+fr: Bilan mensuel de pistage.
+fr: Qu'est-ce qui m'a espionné en ligne ces dernières semaines, en résumé ?
+fr: Ce mois-ci, quels sites ont été les plus gourmands en données ?
+fr: Sors-moi les chiffres de vie privée du mois.
+fr: S'il te plaît, envoie-moi le compte rendu mensuel des traqueurs bloqués.
+fr: Mon bulletin de vie privée de novembre.
+fr: Combien de fois ai-je été tracé en ligne ce mois ?
+fr: Synthèse du mois : traqueurs, cookies, sites intrusifs.
+fr: Tous les 1er du mois, fais-moi un bilan de ma vie privée en ligne.
+test fr: Tu peux me dire qui m'a pisté en ligne ces 30 derniers jours ?
+en: Monthly privacy report.
+en: Who tracked me this month?
+en: Give me a privacy summary.
+en: How many trackers were blocked this month?
+en: Could you put together this month's privacy report?
+en: Can you sum up who followed me online this month?
+en: I need a monthly tracking report.
+en: Which sites tracked me the most this month?
+en: Privacy recap for last month.
+en: Send me a privacy report every month.
+en: Which companies collected my data this month?
+en: Tracking stats for the past 30 days.
+en: It's the end of the month, sum up who collected my data.
+en: Tell me how many trackers tried to follow me this month.
+en: I'd like a recap of my privacy over the past month.
+en: Which sites were the most data-hungry this month?
+en: Please send me the monthly report on blocked trackers.
+en: My privacy round-up for November.
+en: How often was I tracked online this month?
+test en: Could you tell me who has been tracking me over the last 30 days?

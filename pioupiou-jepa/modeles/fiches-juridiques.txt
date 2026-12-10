@@ -1,0 +1,261 @@
+# © 2026 Tony dev web. Licence PolyForm Noncommercial 1.0.0 (voir LICENSE).
+# Fiches juridiques de Pioupiou (02/12/2026), vérifiées sur service-public.gouv.fr et Légifrance.
+# Chiffré à la compilation (coffre) : jamais en clair dans l'appli. Une fiche par bloc, qui commence par une ligne de titre entre trois signes égal.
+=== AVERTISSEMENT_FR ===
+
+
+> [!NOTE]
+> Information générale sur le droit français, pas un avis d'avocat. Pour un cas précis : un conciliateur de justice (gratuit), une maison de justice et du droit, ou un avocat.
+=== AVERTISSEMENT_EN ===
+
+
+> [!NOTE]
+> General information about French law, not legal advice. For a specific case: a conciliateur de justice (free), a maison de justice et du droit, or a lawyer.
+=== DEPOT_FR ===
+**Dépôt de garantie (la caution du logement)**
+
+- **Plafond** : 1 mois de loyer hors charges pour un logement vide, 2 mois pour un meublé. Interdit en bail mobilité.
+- **Délai de restitution**, à partir de la remise des clés : **1 mois** si l'état des lieux de sortie est conforme à celui d'entrée, **2 mois** sinon.
+- Le propriétaire ne peut garder que ce qui est justifié : dégradations (devis, factures), loyers ou charges impayés.
+- **En retard**, il doit 10 % du loyer mensuel hors charges par mois de retard commencé (si vous lui avez donné votre nouvelle adresse).
+
+**Que faire**
+1. Écrire au propriétaire une mise en demeure, en recommandé avec accusé de réception — [écrire la mise en demeure](demande:Écris une mise en demeure à mon propriétaire pour la restitution de mon dépôt de garantie).
+2. Sous 5 000 € : passer d'abord par un conciliateur de justice ou la commission départementale de conciliation (gratuits).
+3. Puis le juge des contentieux de la protection, dans les 3 ans.
+
+Source : [service-public.gouv.fr, F31269](https://www.service-public.gouv.fr/particuliers/vosdroits/F31269) — loi n° 89-462, art. 22.
+=== DEPOT_EN ===
+**Tenancy deposit (dépôt de garantie) in France**
+
+- **Cap**: 1 month's rent excluding charges for an unfurnished home, 2 months for a furnished one. Not allowed for a bail mobilité.
+- **Return deadline**, from when you hand back the keys: **1 month** if the check-out inventory matches the check-in one, **2 months** otherwise.
+- The landlord may only keep what is justified: damage (quotes, invoices), unpaid rent or charges.
+- **If late**, they owe 10% of the monthly rent excluding charges for each month of delay begun (if you gave them your new address).
+
+**What to do**
+1. Send the landlord a formal notice by recorded delivery (lettre recommandée avec accusé de réception).
+2. Under €5,000: first go to a conciliateur de justice or the commission départementale de conciliation (both free).
+3. Then the juge des contentieux de la protection, within 3 years.
+
+Source: [service-public.gouv.fr, F31269](https://www.service-public.gouv.fr/particuliers/vosdroits/F31269) — law no. 89-462, art. 22.
+=== PREAVIS_VIDE_FR ===
+**Préavis pour un logement loué vide**
+
+- **Vous partez** : **3 mois**. Réduit à **1 mois** en zone tendue (dites-le dans la lettre, avec l'adresse du logement), ou avec un justificatif : mutation, perte d'emploi ou fin de CDD, nouvel emploi après une perte d'emploi, premier emploi, état de santé, RSA ou AAH, logement social obtenu, violences conjugales.
+- **Le propriétaire vous donne congé** : au moins **6 mois** avant la fin du bail, et seulement pour vendre, reprendre le logement, ou un motif légitime et sérieux.
+- La lettre part en recommandé avec accusé de réception, par commissaire de justice, ou en main propre contre récépissé ; un simple e-mail ne suffit pas. Le préavis court à partir de sa réception.
+
+[Écrire la lettre de congé](demande:Écris une lettre de résiliation de bail à mon propriétaire)
+
+Source : [service-public.gouv.fr, F1168](https://www.service-public.gouv.fr/particuliers/vosdroits/F1168) — loi n° 89-462, art. 15.
+=== PREAVIS_MEUBLE_FR ===
+**Préavis pour un logement meublé**
+
+- **Vous partez** : **1 mois**, sans avoir à donner de motif.
+- **Le propriétaire vous donne congé** : au moins **3 mois** avant la fin du bail, et seulement pour vendre, reprendre le logement, ou un motif légitime et sérieux.
+- La lettre part en recommandé avec accusé de réception, par commissaire de justice, ou en main propre contre récépissé ; un simple e-mail ne suffit pas. Le préavis court à partir de sa réception.
+
+[Écrire la lettre de congé](demande:Écris une lettre de résiliation de bail à mon propriétaire)
+
+Source : [service-public.gouv.fr, F1168](https://www.service-public.gouv.fr/particuliers/vosdroits/F1168) — loi n° 89-462, art. 25-8.
+=== PREAVIS_VIDE_EN ===
+**Notice period for an unfurnished rental in France**
+
+- **You leave**: **3 months**. Cut to **1 month** in a high-demand area (zone tendue; say so in the letter, with the address), or with proof of: a job transfer, job loss or end of a fixed-term contract, a new job after losing one, a first job, health reasons, RSA or AAH benefits, a social housing offer, domestic violence.
+- **The landlord ends the lease**: at least **6 months** before it ends, and only to sell, to live there, or for a legitimate and serious reason.
+- Send the letter by recorded delivery, through a commissaire de justice, or by hand against a receipt; a plain email is not enough. Notice starts when it is received.
+
+Source: [service-public.gouv.fr, F1168](https://www.service-public.gouv.fr/particuliers/vosdroits/F1168) — law no. 89-462, art. 15.
+=== PREAVIS_MEUBLE_EN ===
+**Notice period for a furnished rental in France**
+
+- **You leave**: **1 month**, with no reason needed.
+- **The landlord ends the lease**: at least **3 months** before it ends, and only to sell, to live there, or for a legitimate and serious reason.
+- Send the letter by recorded delivery, through a commissaire de justice, or by hand against a receipt; a plain email is not enough. Notice starts when it is received.
+
+Source: [service-public.gouv.fr, F1168](https://www.service-public.gouv.fr/particuliers/vosdroits/F1168) — law no. 89-462, art. 25-8.
+=== MALADIE_FR ===
+**Licenciement pendant un arrêt maladie**
+
+- **Maladie ordinaire** : l'employeur ne peut pas vous licencier *parce que* vous êtes malade (c'est une discrimination). Il le peut pour un autre motif réel et sérieux : une faute, un motif économique, une inaptitude constatée par le médecin du travail, ou des absences qui désorganisent l'entreprise et l'obligent à vous remplacer définitivement en CDI. Votre convention collective peut vous protéger plus longtemps.
+- **Accident du travail ou maladie professionnelle** : protection renforcée. Licenciement possible seulement pour **faute grave**, ou s'il est impossible de maintenir le contrat pour un motif sans lien avec l'accident ou la maladie ; sinon il est nul.
+
+**Que faire** : demander par écrit le motif exact, garder vos arrêts et échanges, et contester devant le conseil de prud'hommes si le motif ne tient pas.
+
+Sources : [service-public.gouv.fr, F133](https://www.service-public.gouv.fr/particuliers/vosdroits/F133) — code du travail, L1132-1 et L1226-9.
+=== MALADIE_EN ===
+**Dismissal during sick leave in France**
+
+- **Ordinary illness**: your employer cannot dismiss you *because* you are ill (that is discrimination). They can for another real and serious reason: misconduct, economic grounds, unfitness confirmed by the occupational doctor, or absences that disrupt the business and force a permanent replacement on a permanent contract. Your collective agreement may protect you for longer.
+- **Work accident or occupational illness**: stronger protection. Dismissal only for **serious misconduct**, or if keeping the contract is impossible for a reason unrelated to the accident or illness; otherwise it is void.
+
+**What to do**: ask in writing for the exact reason, keep your sick notes and messages, and challenge it before the conseil de prud'hommes if the reason does not hold.
+
+Sources: [service-public.gouv.fr, F133](https://www.service-public.gouv.fr/particuliers/vosdroits/F133) — Labour Code, L1132-1 and L1226-9.
+=== AMENDE_FR ===
+**Contester une amende (avis de contravention)**
+
+- **Amende forfaitaire** : **45 jours** pour la contester, à partir de l'envoi de l'avis (ou de la constatation).
+- **Amende majorée** : réclamation dans les **30 jours** après l'envoi de l'avis.
+- **Ne payez pas si vous contestez** : une amende payée ne peut plus être contestée. Pour contester l'infraction elle-même, il faut verser une consignation du montant de l'amende.
+- Exemple de montants (3e classe) : 68 € forfaitaire, 45 € minorée, 180 € majorée.
+
+**Que faire** : contester en ligne sur le site de l'ANTAI, ou avec le formulaire joint à l'avis, en recommandé avec accusé de réception à l'officier du ministère public, avec vos justificatifs.
+
+Source : [service-public.gouv.fr, F18509](https://www.service-public.gouv.fr/particuliers/vosdroits/F18509) — code de procédure pénale, art. 530.
+=== AMENDE_EN ===
+**Challenging a fine (avis de contravention) in France**
+
+- **Standard fixed fine**: **45 days** to challenge it, from when the notice was sent (or the offence recorded).
+- **Increased fine** (majorée): a claim within **30 days** of the notice being sent.
+- **Do not pay if you challenge**: a paid fine can no longer be contested. To dispute the offence itself, you must pay a deposit equal to the fine.
+- Example amounts (3rd class): €68 standard, €45 reduced, €180 increased.
+
+**What to do**: challenge it online on the ANTAI website, or with the form attached to the notice, by recorded delivery to the officier du ministère public, with your evidence.
+
+Source: [service-public.gouv.fr, F18509](https://www.service-public.gouv.fr/particuliers/vosdroits/F18509) — Code of Criminal Procedure, art. 530.
+=== COLIS_FR ===
+**Colis jamais arrivé (achat à un professionnel)**
+
+- Sans date convenue, le vendeur doit livrer **au plus tard 30 jours** après la commande.
+- Si le transporteur est celui proposé par le vendeur, **le vendeur est seul responsable** jusqu'à ce que vous ayez le colis en main : c'est à lui de régler le problème, pas à vous de voir avec le transporteur.
+- Si vous avez choisi vous-même le transporteur, c'est contre lui qu'il faut agir (sous 3 jours après la livraison).
+
+**Que faire**
+1. Mettre le vendeur en demeure de livrer dans un délai supplémentaire raisonnable, par écrit (recommandé ou e-mail) — [écrire la mise en demeure](demande:Écris une mise en demeure au vendeur pour un colis jamais livré).
+2. Sans livraison dans ce délai : annuler la commande, par écrit.
+3. Le vendeur doit vous rembourser **sous 14 jours** ; en retard, la somme est majorée (10 % puis 20 %, puis 50 %).
+
+Source : [service-public.gouv.fr, F10037](https://www.service-public.gouv.fr/particuliers/vosdroits/F10037) — code de la consommation, L216-1 à L216-8.
+=== COLIS_EN ===
+**Parcel never arrived (bought from a business, France)**
+
+- With no agreed date, the seller must deliver **within 30 days** of the order.
+- If the carrier is the one offered by the seller, **the seller alone is responsible** until you have the parcel in hand: it is up to them to fix it, not you to deal with the carrier.
+- If you chose the carrier yourself, you must act against the carrier (within 3 days of delivery).
+
+**What to do**
+1. Give the seller formal notice in writing (recorded letter or email) to deliver within a reasonable extra period.
+2. If still not delivered: cancel the order, in writing.
+3. The seller must refund you **within 14 days**; if late, the sum is increased (10%, then 20%, then 50%).
+
+Source: [service-public.gouv.fr, F10037](https://www.service-public.gouv.fr/particuliers/vosdroits/F10037) — Consumer Code, L216-1 to L216-8.
+=== RETRACTATION_FR ===
+**Droit de rétractation (achat à distance ou à domicile)**
+
+- **14 jours** pour changer d'avis, sans motif, à partir de la **réception** du bien (de la signature pour un service). Si le délai finit un samedi, un dimanche ou un jour férié, il va au jour ouvrable suivant.
+- Si le vendeur ne vous a pas informé de ce droit, le délai est prolongé jusqu'à 12 mois.
+- Il faut **déclarer** la rétractation (formulaire ou lettre) : renvoyer le colis ne suffit pas. Puis renvoyer le bien dans les 14 jours.
+- Remboursement, frais de livraison compris, **sous 14 jours**. Les frais de retour sont pour vous, sauf si le vendeur ne vous l'a pas dit.
+- **Pas de rétractation** pour : un bien sur mesure ou personnalisé, un produit périssable, un produit d'hygiène descellé, un séjour, un transport, une location ou un loisir à date fixe, un journal hors abonnement.
+- En magasin, il n'y a pas de droit de rétractation (sauf geste commercial).
+
+Source : [service-public.gouv.fr, F10485](https://www.service-public.gouv.fr/particuliers/vosdroits/F10485) — code de la consommation, L221-18 à L221-28.
+=== RETRACTATION_EN ===
+**Right of withdrawal (distance or doorstep purchase, France)**
+
+- **14 days** to change your mind, with no reason, from **receipt** of the goods (from signing for a service). If it ends on a weekend or public holiday, it moves to the next working day.
+- If the seller did not tell you about this right, it is extended by up to 12 months.
+- You must **declare** the withdrawal (form or letter): just sending the parcel back is not enough. Then return the goods within 14 days.
+- Refund, delivery costs included, **within 14 days**. Return costs are yours unless the seller did not tell you.
+- **No withdrawal** for: made-to-measure or personalised goods, perishables, unsealed hygiene products, stays, transport, rentals or leisure on a fixed date, newspapers outside a subscription.
+- In a shop there is no right of withdrawal (only goodwill).
+
+Source: [service-public.gouv.fr, F10485](https://www.service-public.gouv.fr/particuliers/vosdroits/F10485) — Consumer Code, L221-18 to L221-28.
+=== CONFORMITE_FR ===
+**Garantie légale de conformité (produit en panne ou défectueux)**
+
+- Le **vendeur professionnel** doit un bien conforme pendant **2 ans** après la livraison. Le défaut est présumé exister dès l'achat pendant 24 mois pour un bien neuf ou reconditionné (12 mois d'occasion) : vous n'avez pas à le prouver.
+- Vous choisissez **réparation ou remplacement** (le vendeur peut imposer le moins coûteux s'il y a un écart évident), sans frais, **dans les 30 jours**.
+- Sinon : réduction du prix ou annulation de la vente, remboursement sous 14 jours.
+- C'est au vendeur de l'assurer. Elle ne vaut pas entre particuliers.
+
+**Que faire** : écrire au vendeur avec la facture — [écrire la réclamation](demande:Écris une réclamation au vendeur pour un produit en panne sous garantie) ; puis SignalConso, un médiateur ou un conciliateur ; puis le tribunal.
+
+Source : [service-public.gouv.fr, F11094](https://www.service-public.gouv.fr/particuliers/vosdroits/F11094) — code de la consommation, L217-3 à L217-20.
+=== CONFORMITE_EN ===
+**Legal guarantee of conformity (faulty product, France)**
+
+- A **business seller** must provide conforming goods for **2 years** after delivery. The fault is presumed to exist from the purchase for 24 months for new or refurbished goods (12 months second-hand): you do not have to prove it.
+- You choose **repair or replacement** (the seller can impose the cheaper one if the cost gap is obvious), free of charge, **within 30 days**.
+- Otherwise: a price reduction or cancellation of the sale, refunded within 14 days.
+- The seller owes this guarantee. It does not apply between private individuals.
+
+**What to do**: write to the seller with the invoice; then SignalConso, a mediator or a conciliateur; then the court.
+
+Source: [service-public.gouv.fr, F11094](https://www.service-public.gouv.fr/particuliers/vosdroits/F11094) — Consumer Code, L217-3 to L217-20.
+=== RUPTURE_FR ===
+**Rupture conventionnelle (CDI)**
+
+- Un accord entre vous et l'employeur pour finir un **CDI** ; personne ne peut l'imposer.
+1. Au moins un entretien.
+2. La convention, remplie sur TéléRC, signée en 3 exemplaires.
+3. **15 jours calendaires** de rétractation à partir du lendemain de la signature, pour chacun.
+4. Homologation par l'administration (DDETSPP) en **15 jours ouvrables** ; sans réponse, elle est acquise.
+5. Fin du contrat au plus tôt le lendemain de l'homologation.
+- **Indemnité** au moins égale à l'indemnité légale (ou conventionnelle) de licenciement.
+- Vous avez droit au **chômage** (ARE) si vous remplissez les conditions.
+- Contestation possible aux prud'hommes dans les 12 mois.
+
+Source : [service-public.gouv.fr, F19030](https://www.service-public.gouv.fr/particuliers/vosdroits/F19030) — code du travail, L1237-11 à L1237-16.
+=== RUPTURE_EN ===
+**Rupture conventionnelle (mutual termination of a permanent contract, France)**
+
+- An agreement between you and your employer to end a **permanent contract (CDI)**; neither side can impose it.
+1. At least one meeting.
+2. The agreement, filled in on TéléRC, signed in 3 copies.
+3. **15 calendar days** for either side to withdraw, from the day after signing.
+4. Approval by the administration (DDETSPP) within **15 working days**; no answer means it is approved.
+5. The contract ends at the earliest the day after approval.
+- **Payment** at least equal to the legal (or collective-agreement) severance pay.
+- You are entitled to **unemployment benefit** (ARE) if you meet the conditions.
+- It can be challenged before the conseil de prud'hommes within 12 months.
+
+Source: [service-public.gouv.fr, F19030](https://www.service-public.gouv.fr/particuliers/vosdroits/F19030) — Labour Code, L1237-11 to L1237-16.
+=== ESSAI_FR ===
+**Période d'essai**
+
+- **CDI**, durée maximale : **2 mois** pour les ouvriers et employés, **3 mois** pour les agents de maîtrise et techniciens, **4 mois** pour les cadres. Renouvelable une fois (4, 6 ou 8 mois au total) seulement si un accord de branche le prévoit, si le contrat le dit et si vous l'acceptez par écrit.
+- **CDD** : 1 jour par semaine de contrat, au plus 2 semaines (CDD de 6 mois ou moins) ou 1 mois (plus long) ; pas de renouvellement.
+- **Délai de prévenance pour arrêter** — employeur : 24 h (moins de 8 jours de présence), 48 h (8 jours à 1 mois), 2 semaines (après 1 mois), 1 mois (après 3 mois). Salarié : 24 h (moins de 8 jours), 48 h ensuite.
+- Pendant l'essai, chacun peut arrêter sans motif, mais pas pour une raison discriminatoire.
+
+Source : [service-public.gouv.fr, F1643](https://www.service-public.gouv.fr/particuliers/vosdroits/F1643) — code du travail, L1221-19 à L1221-26.
+=== ESSAI_EN ===
+**Probation period (France)**
+
+- **Permanent contract (CDI)**, maximum: **2 months** for workers and employees, **3 months** for supervisors and technicians, **4 months** for managers. Renewable once (4, 6 or 8 months in total) only if a sector agreement allows it, the contract says so and you agree in writing.
+- **Fixed-term contract (CDD)**: 1 day per week of contract, at most 2 weeks (contracts of 6 months or less) or 1 month (longer); no renewal.
+- **Notice to end it** — employer: 24 h (under 8 days of presence), 48 h (8 days to 1 month), 2 weeks (after 1 month), 1 month (after 3 months). Employee: 24 h (under 8 days), 48 h after.
+- During probation either side can end it without a reason, but never for a discriminatory one.
+
+Source: [service-public.gouv.fr, F1643](https://www.service-public.gouv.fr/particuliers/vosdroits/F1643) — Labour Code, L1221-19 to L1221-26.
+=== BRUIT_FR ===
+**Bruit d'un voisin**
+
+- Un bruit est un **trouble anormal de voisinage** de jour comme de nuit, selon son intensité, sa durée ou sa répétition (code civil, art. 1253).
+- **Tapage nocturne**, entre 22 h et 7 h : amende forfaitaire de **68 €** (180 € après 45 jours), jusqu'à 450 €.
+
+**Que faire, dans l'ordre**
+1. En parler calmement au voisin.
+2. Une lettre simple, puis une lettre recommandée avec accusé de réception (copie au propriétaire s'il est locataire, au syndic en copropriété) — [écrire la lettre](demande:Écris une lettre à mon voisin au sujet du bruit).
+3. La nuit, la police ou la gendarmerie peut constater et verbaliser ; un commissaire de justice peut faire un constat.
+4. Avant le tribunal, une démarche amiable est obligatoire : un **conciliateur de justice**, gratuit.
+5. Puis le tribunal (de proximité jusqu'à 10 000 €).
+
+Source : [service-public.gouv.fr, F612](https://www.service-public.gouv.fr/particuliers/vosdroits/F612) — code civil, art. 1253 ; code pénal, R623-2.
+=== BRUIT_EN ===
+**Noisy neighbour (France)**
+
+- Noise is an **abnormal neighbourhood disturbance** by day or night, depending on its intensity, length or repetition (Civil Code, art. 1253).
+- **Night-time noise**, between 10 pm and 7 am: a fixed fine of **€68** (€180 after 45 days), up to €450.
+
+**What to do, in order**
+1. Talk calmly to the neighbour.
+2. A plain letter, then a recorded-delivery letter (copy to the landlord if they rent, to the managing agent in a co-ownership).
+3. At night, the police or gendarmerie can record it and fine; a commissaire de justice can draw up a report.
+4. Before going to court, an amicable step is compulsory: a **conciliateur de justice**, free.
+5. Then the court (tribunal de proximité up to €10,000).
+
+Source: [service-public.gouv.fr, F612](https://www.service-public.gouv.fr/particuliers/vosdroits/F612) — Civil Code, art. 1253; Criminal Code, R623-2.

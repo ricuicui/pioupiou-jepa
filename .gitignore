@@ -1,0 +1,7 @@
+# © 2026 Tony dev web. Licence PolyForm Noncommercial 1.0.0 (voir LICENSE).
+# Les poids vont dans la « Release » GitHub, pas dans le dépôt (plus de 100 Mo).
+*.gguf
+pioupiou-jepa-1.8.poids/
+pioupiou-jepa/target/
+.DS_Store
+.env*

@@ -1,0 +1,489 @@
+# © 2026 Tony dev web. Licence PolyForm Noncommercial 1.0.0 (voir LICENSE).
+# Famille « apprendre » : Expliquer un mot, quiz, fiches, exposés, cours, devoirs, présentations, vidéo, musique.
+# Format : voir taches/LISEZMOI.txt. « disponible: non » = reconnue mais pas encore faisable.
+
+groupe: Apprendre et créer
+
+tache: apprendre.expliquer_mot
+disponible: non
+prevu: court
+fr: Que veut dire {mot} ?
+fr: Que signifie le mot {mot} ?
+fr: Définition de {mot}.
+fr: Donne-moi la définition de {mot}.
+fr: Explique-moi le mot {mot}.
+fr: C'est quoi, {mot} ?
+fr: Tu peux m'expliquer ce que veut dire {mot} ?
+fr: Peux-tu me donner le sens du mot {mot} ?
+fr: Je ne connais pas le mot {mot}, ça veut dire quoi ?
+fr: J'aimerais comprendre l'expression {mot}.
+fr: Le sens de {mot}, s'il te plaît.
+fr: Qu'est-ce que ça veut dire, {mot} ?
+fr: Explique cette expression avec un exemple.
+fr: D'où vient le mot {mot} ?
+fr: Donne le sens de ce mot en termes simples.
+fr: Ça veut dire quoi ce mot ?
+fr: Un synonyme et la définition de {mot}.
+fr: Je veux savoir ce que signifie {mot}.
+fr: Mot inconnu : {mot}, explique-le.
+fr: Je suis tombé sur le mot {mot} dans un article, c'est quoi ?
+fr: Dis-moi ce que veut dire {mot}.
+fr: J'aimerais connaître la signification de {mot}.
+fr: Dans ce texte il y a {mot}, je ne comprends pas.
+fr: Mon fils me demande ce que signifie {mot}, explique simplement.
+fr: Que voulait dire l'auteur par {mot} ?
+fr: Sens du mot {mot}.
+fr: {mot}, ça veut dire quoi au juste ?
+fr: Définis-moi {mot}, s'il te plaît.
+fr: Quelle est l'étymologie de {mot} ?
+test fr: Je suis tombé sur le mot {mot}, tu peux me dire ce qu'il signifie ?
+en: What does {mot} mean?
+en: Define {mot}.
+en: Definition of {mot}.
+en: What's the meaning of the word {mot}?
+en: Can you explain the word {mot}?
+en: Could you tell me what this expression means?
+en: I don't know the word {mot}, what does it mean?
+en: Explain this word in simple terms.
+en: Where does the word {mot} come from?
+en: I'd like the definition of {mot} with an example.
+en: Meaning of this phrase?
+en: I'd like to know the meaning of {mot}.
+en: My son is asking what {mot} means, explain it simply.
+en: Please define {mot} for me.
+en: {mot}? What does that even mean?
+test en: I came across the word {mot}, could you tell me what it means?
+
+tache: apprendre.quiz
+disponible: non
+prevu: court
+fr: Fais-moi un quiz.
+fr: Quiz sur ce texte : {texte}
+fr: Pose-moi des questions sur ce texte : {texte}
+fr: Interroge-moi sur {sujet}.
+fr: Fais un QCM sur ce texte : {texte}
+fr: Teste mes connaissances sur {sujet}.
+fr: Tu peux me faire un quiz sur ce que je viens de lire ?
+fr: Peux-tu me poser dix questions sur ce texte : {texte}
+fr: Je veux réviser avec un quiz.
+fr: J'aimerais un petit questionnaire pour vérifier si j'ai compris.
+fr: Prépare un quiz de cinq questions sur {sujet}.
+fr: QCM sur {sujet}.
+fr: Fais un test de compréhension sur ce texte : {texte}
+fr: Questions-réponses pour réviser {sujet}.
+fr: Interroge-moi comme un prof sur ce chapitre.
+fr: Fais un quiz à choix multiples pour mon fils.
+fr: Vérifie que j'ai bien retenu le texte en me posant des questions.
+fr: Un quiz rapide, s'il te plaît.
+fr: Crée des questions vrai ou faux sur ce texte : {texte}
+fr: J'ai un contrôle demain sur {sujet}, interroge-moi.
+fr: J'ai fini de lire le chapitre, pose-moi des questions.
+fr: Dis-moi si j'ai bien retenu {sujet} en me questionnant.
+fr: J'aimerais m'entraîner avec un QCM sur {sujet}.
+fr: Fais une interro surprise sur {sujet}.
+fr: Questionne-moi sur les dates à connaître.
+fr: Teste-moi sur ce texte : {texte}
+fr: Petit questionnaire de révision sur {sujet}.
+fr: Joue au jeu des questions avec moi sur {sujet}.
+fr: Fais-moi passer un test de connaissances sur {sujet}.
+test fr: Peux-tu m'interroger avec quelques questions pour voir si j'ai retenu ce texte : {texte}
+en: Give me a quiz.
+en: Quiz me on this text: {texte}
+en: Ask me questions about this text: {texte}
+en: Test my knowledge of {sujet}.
+en: Make a multiple-choice quiz on {sujet}.
+en: Can you quiz me on what I just read?
+en: Could you write ten questions about this text: {texte}
+en: I want to revise with a quiz.
+en: Create true or false questions on {sujet}.
+en: Quick quiz, please.
+en: Check I understood this chapter by asking me questions.
+en: I've got a test tomorrow on {sujet}, quiz me.
+en: I've finished the chapter, fire some questions at me.
+en: Tell me if I've remembered {sujet} by quizzing me.
+en: I'd like to practise with a multiple-choice test on {sujet}.
+en: Give me a pop quiz on {sujet}.
+en: Please test me on this text: {texte}
+en: Run a quick trivia round on {sujet}.
+test en: Could you test me with a few questions to see if I remember this text: {texte}
+
+tache: apprendre.fiche
+disponible: non
+prevu: court
+fr: Fais une fiche de révision sur {sujet}.
+fr: Fiche de révision.
+fr: Fiche sur {sujet}.
+fr: Crée une fiche de révision à partir de ce texte : {texte}
+fr: Tu peux me préparer une fiche pour réviser {sujet} ?
+fr: Peux-tu résumer ce cours en fiche de révision ?
+fr: Je veux une fiche mémo sur {sujet}.
+fr: J'aimerais une fiche avec les points essentiels à retenir sur {sujet}.
+fr: Prépare une fiche pour mon examen sur {sujet}.
+fr: Fais des fiches bristol pour réviser {sujet}.
+fr: Mets ce chapitre en fiche de révision : {texte}
+fr: Fiche synthèse pour le bac sur {sujet}.
+fr: Fais-moi une antisèche sur {sujet}.
+fr: Rédige une fiche avec les dates et définitions clés.
+fr: Une fiche de révision claire pour demain, s'il te plaît.
+fr: Je dois réviser {sujet}, fais-moi une fiche.
+fr: Transforme mes notes en fiche de révision.
+fr: Crée des cartes mémoire sur {sujet}.
+fr: Fiche récapitulative du chapitre.
+fr: J'ai un partiel la semaine prochaine, fais-moi une fiche sur {sujet}.
+fr: Résume ce chapitre en une fiche pour réviser.
+fr: Dis-moi l'essentiel de {sujet} sous forme de fiche.
+fr: J'aimerais un mémo d'une page sur {sujet}.
+fr: Condense mon cours en une fiche : {texte}
+fr: Fiche mémo.
+fr: Fais des flashcards sur {sujet}.
+fr: Mets les formules à retenir sur une fiche.
+fr: Fais-moi un aide-mémoire pour le contrôle de {sujet}.
+fr: Prépare des cartes de révision recto verso.
+test fr: J'ai un contrôle demain, tu peux me faire une fiche qui résume l'essentiel de {sujet} ?
+en: Make a revision sheet on {sujet}.
+en: Study sheet.
+en: Create a cheat sheet for {sujet}.
+en: Turn this text into revision notes: {texte}
+en: Can you make me a study guide on {sujet}?
+en: Could you put the key points of this chapter on one sheet?
+en: I want flashcards on {sujet}.
+en: I'd like a summary sheet to revise for my exam.
+en: Turn my notes into a revision sheet.
+en: Revision card for {sujet}, please.
+en: Prepare a fact sheet with the key dates and definitions.
+en: I've got an exam next week, make me a revision sheet on {sujet}.
+en: Boil this chapter down to one page I can revise from.
+en: Tell me the essentials of {sujet} as a study sheet.
+en: I'd like a one-page crib sheet on {sujet}.
+en: Condense my lecture notes into a revision sheet: {texte}
+en: Please make two-sided revision cards.
+en: Put the key formulas on a cheat sheet.
+test en: I've got a test tomorrow, could you make a study sheet covering {sujet}?
+
+tache: apprendre.plan_expose
+disponible: non
+prevu: court
+fr: Fais le plan d'un exposé sur {sujet}.
+fr: Plan d'exposé sur {sujet}.
+fr: Plan de présentation orale.
+fr: Propose-moi un plan pour mon exposé.
+fr: Tu peux m'aider à faire le plan de mon exposé sur {sujet} ?
+fr: Peux-tu me proposer un plan en trois parties sur {sujet} ?
+fr: Je dois faire un exposé sur {sujet}, donne-moi un plan.
+fr: J'aimerais un plan détaillé pour mon oral sur {sujet}.
+fr: Structure mon exposé sur {sujet}.
+fr: Quelles parties pour mon exposé sur {sujet} ?
+fr: Fais un plan pour un oral de dix minutes.
+fr: Plan pour mon grand oral.
+fr: Organise les idées de mon exposé en grandes parties.
+fr: Prépare le plan de mon intervention orale sur {sujet}.
+fr: Donne une intro, deux parties et une conclusion pour mon exposé.
+fr: Je veux un plan clair pour présenter {sujet} à l'oral.
+fr: Aide-moi à structurer ma présentation orale.
+fr: Plan d'exposé pour l'école, s'il te plaît.
+fr: Comment organiser mon exposé sur {sujet} ?
+fr: Quelles sont les parties principales de mon exposé sur {sujet} ?
+fr: Mon exposé est vendredi, aide-moi à trouver les grandes parties.
+fr: Dis-moi comment découper mon exposé sur {sujet}.
+fr: J'aimerais le squelette de mon oral sur {sujet}.
+fr: Découpe mon intervention sur {sujet} en sections.
+fr: Je passe à l'oral lundi, il me faut une problématique et un plan.
+fr: Quel plan pour un exposé de quinze minutes sur {sujet} ?
+fr: Trouve un plan en deux parties pour mon exposé.
+fr: Ordre des parties pour mon oral.
+fr: Propose des titres de parties pour mon exposé sur {sujet}.
+test fr: Mon oral est vendredi, tu peux me proposer les grandes parties pour parler de {sujet} ?
+en: Outline a presentation on {sujet}.
+en: Talk outline.
+en: Plan for my oral presentation.
+en: Can you help me outline my presentation on {sujet}?
+en: Could you suggest a three-part structure for my talk?
+en: I have to give a talk on {sujet}, give me a plan.
+en: I'd like a detailed outline for a ten-minute speech.
+en: Structure my school presentation on {sujet}.
+en: What sections should my talk on {sujet} have?
+en: Plan my speech with an intro, two parts and a conclusion.
+en: Help me organise the ideas for my presentation.
+en: What are the main parts of my talk on {sujet}?
+en: My talk is on Friday, help me work out the main sections.
+en: Tell me how to break down my presentation on {sujet}.
+en: I'd like a skeleton outline for my speech on {sujet}.
+en: Split my talk on {sujet} into sections.
+en: What should the structure of a fifteen-minute talk be?
+en: Please suggest section headings for my presentation.
+test en: My talk is on Friday, could you suggest the main sections for speaking about {sujet}?
+
+tache: apprendre.cours
+disponible: non
+prevu: long
+fr: Apprends-moi {sujet}.
+fr: Fais-moi un cours sur {sujet}.
+fr: Cours personnalisé sur {sujet}.
+fr: Je veux apprendre {sujet} pas à pas.
+fr: Explique-moi {sujet} étape par étape, comme un prof.
+fr: Tu peux me donner des leçons de {sujet} ?
+fr: Peux-tu m'enseigner les bases de {sujet} ?
+fr: J'aimerais apprendre l'espagnol, fais-moi un programme.
+fr: Donne-moi une leçon par jour sur {sujet}.
+fr: Cours de {sujet} pour débutant.
+fr: Prépare-moi un parcours d'apprentissage sur {sujet}.
+fr: Sois mon professeur de {sujet}.
+fr: Initie-moi à {sujet}.
+fr: Je débute en {sujet}, guide-moi leçon après leçon.
+fr: Apprends-moi à coder en Python petit à petit.
+fr: Fais-moi progresser en {sujet} avec des exercices.
+fr: Un cours adapté à mon niveau sur {sujet}.
+fr: Leçon suivante, s'il te plaît.
+fr: Je voudrais suivre un cours complet sur {sujet}.
+fr: Apprends-moi {sujet} pas à pas.
+fr: Je pars de zéro en {sujet}, enseigne-moi.
+fr: Je n'y connais rien en {sujet}, apprends-moi depuis le début.
+fr: Dis-moi par où commencer pour apprendre {sujet}, et guide-moi.
+fr: J'aimerais me former à {sujet} progressivement.
+fr: Enseigne-moi {sujet} doucement, sans aller trop vite.
+fr: J'ai du temps cet été, donne-moi des cours de {sujet}.
+fr: Formation à {sujet} pour grand débutant.
+fr: Accompagne-moi dans l'apprentissage de {sujet}.
+fr: Fais-moi monter en compétence sur {sujet}.
+test fr: J'aimerais découvrir {sujet} depuis zéro, tu peux me l'enseigner progressivement ?
+en: Teach me {sujet}.
+en: Give me a lesson on {sujet}.
+en: Personalised course on {sujet}.
+en: I want to learn {sujet} step by step.
+en: Can you be my {sujet} tutor?
+en: Could you teach me the basics of {sujet}?
+en: I'd like a beginner's course in {sujet}.
+en: Give me one lesson a day on {sujet}.
+en: Build me a learning path for {sujet}.
+en: Teach me to code in Python bit by bit.
+en: Next lesson, please.
+en: Guide me through {sujet} lesson by lesson.
+en: Teach me {sujet} gradually.
+en: Teach me {sujet} from scratch.
+en: I know nothing about {sujet}, start from the very beginning.
+en: Tell me where to start with {sujet} and walk me through it.
+en: I'd like to get to grips with {sujet} a little at a time.
+en: I've got time this summer, tutor me in {sujet}.
+en: Please coach me in {sujet} at my own pace.
+test en: I'd like to pick up {sujet} from scratch, could you teach it to me gradually?
+
+tache: apprendre.corriger_devoir
+disponible: non
+prevu: long
+fr: Corrige le devoir de mon fils.
+fr: Corrige mes exercices de maths.
+fr: Correction du devoir.
+fr: Vérifie les exercices de ma fille.
+fr: Tu peux corriger ce devoir de maths ?
+fr: Peux-tu vérifier les réponses de mon exercice ?
+fr: Je veux savoir si mes exercices sont justes.
+fr: J'aimerais que tu corriges la copie de mon enfant.
+fr: Corrige ce devoir et explique les erreurs.
+fr: Regarde les devoirs de physique et dis-moi ce qui est faux.
+fr: Vérifie ses calculs dans l'exercice 3.
+fr: Mets une note à cette copie.
+fr: Corrige la dissertation de mon fils.
+fr: Est-ce que mon exercice de géométrie est bon ?
+fr: Corrige les exercices du cahier de mon fils.
+fr: Devoir de maths à corriger.
+fr: Aide-moi à corriger les devoirs des enfants ce soir.
+fr: Vérifie le problème de maths et montre la bonne méthode.
+fr: Annote la copie avec les fautes de raisonnement.
+fr: Ma fille a fini ses devoirs, tu peux vérifier ?
+fr: Je ne me souviens plus des maths de collège, corrige l'exercice de mon fils.
+fr: Dis-moi s'il y a des fautes dans les devoirs de ma fille.
+fr: J'aimerais une correction détaillée de cet exercice.
+fr: Relis la rédaction de mon fils et corrige-la.
+fr: Évalue cette copie et donne une note sur 20.
+fr: Contrôle les réponses de son exercice d'anglais.
+fr: Devoirs corrigés, s'il te plaît.
+fr: Repère les erreurs dans l'exercice de chimie.
+fr: Est-ce que ses résultats au problème 2 sont justes ?
+test fr: Ma fille a fini ses exercices, tu peux regarder si ses réponses sont justes ?
+en: Mark my son's homework.
+en: Correct my maths exercises.
+en: Check my daughter's homework.
+en: Can you mark this math homework?
+en: Could you check the answers to my exercise?
+en: I want to know if my exercises are right.
+en: Grade this paper and explain the mistakes.
+en: Check the calculations in exercise 3.
+en: Homework to correct.
+en: Go through the kids' homework and tell me what's wrong.
+en: Is my geometry exercise correct?
+en: Correct this worksheet and show the right method.
+en: My daughter's finished her homework, can you check it?
+en: I can't remember school maths, mark my son's exercise.
+en: Tell me if there are mistakes in my daughter's homework.
+en: I'd like a detailed correction of this exercise.
+en: Grade this essay out of 20.
+en: Please go over his English homework and correct it.
+en: Spot the errors in this chemistry assignment.
+test en: My son finished his maths homework, could you check whether his answers are right?
+
+tache: creer.presentation
+disponible: non
+prevu: long
+fr: Fais une présentation sur {sujet}.
+fr: Crée des diapos sur {sujet}.
+fr: Diaporama sur {sujet}.
+fr: Prépare un diaporama pour la réunion.
+fr: Tu peux me faire des diapositives sur {sujet} ?
+fr: Peux-tu créer une présentation de dix diapos sur {sujet} ?
+fr: Je veux un diaporama pour présenter {sujet} à {client}.
+fr: J'aimerais une présentation façon PowerPoint sur {sujet}.
+fr: Transforme ce document en diapos : {document}.
+fr: Génère des slides pour mon exposé.
+fr: Monte un diaporama avec des images sur {sujet}.
+fr: Des diapos pour lundi, s'il te plaît.
+fr: Crée un support de présentation pour {sujet}.
+fr: Fais un Keynote sur les résultats du trimestre.
+fr: Ajoute une diapo de conclusion à ma présentation.
+fr: Prépare les slides de la réunion de {jour}.
+fr: Présentation en diapositives sur {sujet}.
+fr: Mets ce texte en diapos : {texte}
+fr: Fais-moi une jolie présentation pour le client.
+fr: J'ai un rendez-vous client jeudi, fais un diaporama de présentation.
+fr: Dis-moi comment illustrer mes slides et crée-les.
+fr: J'aimerais un deck pour présenter le projet à la direction.
+fr: Réalise une présentation PowerPoint de cinq diapositives.
+fr: C'est la fin du trimestre, fais des diapos avec les chiffres : {chiffres}
+fr: Prépare le support visuel de ma soutenance.
+fr: Construis un deck commercial pour {client}.
+fr: Ajoute trois diapositives sur le budget.
+fr: Diapos pour la réunion d'équipe.
+test fr: J'ai une réunion demain, tu peux me préparer quelques diapositives sur {sujet} ?
+en: Make a presentation on {sujet}.
+en: Create slides about {sujet}.
+en: Slideshow on {sujet}.
+en: Can you build a slide deck for the meeting?
+en: Could you make a ten-slide presentation on {sujet}?
+en: I want a PowerPoint about {sujet}.
+en: I'd like some slides to pitch {sujet} to {client}.
+en: Turn this document into slides: {document}.
+en: Add a conclusion slide to my deck.
+en: Slides for Monday, please.
+en: Prepare the slides for {jour}'s meeting.
+en: Put this text into slides: {texte}
+en: Make me a deck for the board on {sujet}.
+en: I'd like a PowerPoint deck to pitch to {client}.
+en: Please build a sales deck with five slides.
+en: It's the end of the quarter, make slides from these figures: {chiffres}
+en: Add three slides on the budget to my deck.
+en: Prepare the slide deck for my thesis defence.
+test en: I've got a meeting tomorrow, could you put together a few slides on {sujet}?
+
+tache: creer.video
+disponible: non
+prevu: long
+fr: Monte une vidéo.
+fr: Fais un montage vidéo.
+fr: Coupe le début de la vidéo.
+fr: Ajoute de la musique à cette vidéo.
+fr: Montage vidéo simple.
+fr: Tu peux monter mes vidéos de vacances ?
+fr: Peux-tu couper les passages ratés de la vidéo ?
+fr: Je veux faire un petit film avec mes vidéos.
+fr: J'aimerais ajouter une musique de fond à ma vidéo.
+fr: Assemble ces clips en une seule vidéo.
+fr: Raccourcis la vidéo à une minute.
+fr: Mets des sous-titres sur la vidéo.
+fr: Ajoute un titre au début de la vidéo.
+fr: Fais un clip avec les photos et les vidéos du mariage.
+fr: Enlève le son de la vidéo et mets de la musique.
+fr: Coupe la vidéo entre 2 et 5 minutes.
+fr: Fais une vidéo courte pour Instagram.
+fr: Monte la vidéo de l'anniversaire avec des transitions.
+fr: Vidéo à monter, s'il te plaît.
+fr: J'ai filmé tout le week-end, fais-en une vidéo de deux minutes.
+fr: Dis-moi quels passages garder et monte la vidéo.
+fr: J'aimerais un petit film souvenir avec mes rushs.
+fr: Cale la musique sur les images de la vidéo.
+fr: Recadre la vidéo en format vertical.
+fr: Supprime les blancs et les hésitations de la vidéo.
+fr: Fais un résumé vidéo des meilleurs moments du match.
+fr: Ajoute un générique de fin à mon film.
+fr: Montage des rushs de vacances.
+fr: Accélère le passage du milieu de la vidéo.
+test fr: J'ai filmé plein de bouts de vidéo, tu peux les assembler avec une musique ?
+en: Edit a video.
+en: Make a video montage.
+en: Trim the start of the video.
+en: Add music to this video.
+en: Can you edit my holiday videos?
+en: Could you cut out the bad bits of the video?
+en: I want to make a short film from my clips.
+en: I'd like background music on my video.
+en: Stitch these clips into one video.
+en: Shorten the video to one minute.
+en: Add subtitles to the video.
+en: Simple video editing, please.
+en: I filmed the whole weekend, cut it into a two-minute video.
+en: Tell me which bits to keep and edit the video.
+en: I'd like a short highlight reel from my footage.
+en: Crop the video to portrait for TikTok.
+en: Please add end credits to my film.
+en: Put together a highlights video of the match.
+en: Cut the dead air out of this clip.
+fr: Assemble mes petites séquences filmées en un seul film avec du son.
+fr: Colle bout à bout mes vidéos de vacances avec une bande-son.
+fr: Mets mes rushes ensemble et ajoute une chanson par-dessus.
+fr: Fais un petit film avec mes clips et de la musique.
+en: Stitch my short videos together with a soundtrack.
+en: Combine my phone footage into one movie with music.
+en: Turn my holiday clips into a single video with a song.
+test en: I shot loads of short clips, could you put them together with some music?
+
+tache: creer.musique
+disponible: non
+prevu: long
+fr: Compose une musique.
+fr: Écris une chanson.
+fr: Compose une chanson sur {sujet}.
+fr: Crée une mélodie.
+fr: Musique originale.
+fr: Tu peux composer une petite musique pour ma vidéo ?
+fr: Peux-tu écrire les paroles et la musique d'une chanson ?
+fr: Je veux une chanson d'anniversaire pour {personne}.
+fr: J'aimerais composer un morceau de piano.
+fr: Fais un jingle pour ma boutique.
+fr: Crée une musique d'ambiance calme.
+fr: Compose un air joyeux à la guitare.
+fr: Écris une chanson pour le mariage de {personne}.
+fr: Génère une musique de fond pour un podcast.
+fr: Fais-moi un morceau électro.
+fr: Invente une berceuse pour mon bébé.
+fr: Compose un refrain entraînant.
+fr: Crée une bande sonore pour un court métrage.
+fr: Une chanson rigolote sur {sujet}, s'il te plaît.
+fr: J'ai besoin d'un fond sonore pour ma vidéo, compose-le.
+fr: Dis-moi des idées de mélodie et compose-la.
+fr: J'aimerais une chanson personnalisée pour les 60 ans de {personne}.
+fr: Écris des paroles et un air pour un générique.
+fr: Trouve-moi un riff de guitare original.
+fr: Crée un thème musical pour mon jeu vidéo.
+fr: Compose un morceau dans le style jazz.
+fr: Une petite ritournelle pour ma chaîne YouTube.
+fr: Fais une chanson à chanter pour le pot de départ de {personne}.
+fr: Composition musicale originale, s'il te plaît.
+test fr: J'ai besoin d'un petit air de musique pour mon spectacle, tu peux le composer ?
+en: Compose some music.
+en: Write a song.
+en: Write a song about {sujet}.
+en: Create a melody.
+en: Can you compose a short tune for my video?
+en: Could you write lyrics and music for a song?
+en: I want a birthday song for {personne}.
+en: I'd like to compose a piano piece.
+en: Make a jingle for my shop.
+en: Create some calm background music.
+en: Compose a lullaby for my baby.
+en: Original soundtrack for a short film.
+en: I need a backing track for my video, compose one.
+en: Tell me some melody ideas and write the tune.
+en: I'd like a custom song for {personne}'s 60th birthday.
+en: Please compose a theme tune for my game.
+en: Write an original guitar riff.
+en: Come up with a catchy jingle for my podcast intro.
+en: Compose a jazzy piece for the piano.
+test en: I need a little tune for my show, could you compose one?

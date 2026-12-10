@@ -1,0 +1,67 @@
+fr	Rédige une attestation d'hébergement : je soussignée Odile Perrin, née le 4 mai 1980 à Rennes, atteste héberger Samir Haddad au 3 impasse du Moulin, Lyon, depuis le 1er septembre 2026.	attestation_hebergement	declarant=Odile Perrin|naissance_date=4 mai 1980|naissance_lieu=Rennes|heberge=Samir Haddad|adresse=3 impasse du Moulin, Lyon|depuis=1er septembre 2026
+fr	Peux-tu me faire une attestation d'hébergement ? J'héberge ma nièce Léa Morvan au 12 rue des Lilas, 35000 Rennes, depuis mars 2025.	attestation_hebergement	heberge=Léa Morvan|adresse=12 rue des Lilas, 35000 Rennes|depuis=mars 2025
+fr	Attestation d'hébergement pour Karim Belaïd, hébergé chez moi depuis le 3 janvier 2026, 8 bis avenue Foch à Nantes. Je m'appelle Paul Tessier.	attestation_hebergement	heberge=Karim Belaïd|depuis=3 janvier 2026|adresse=8 bis avenue Foch à Nantes|declarant=Paul Tessier
+en	Write a proof of accommodation letter: I, Helen Marsh, born on 4 May 1980 in Leeds, host Omar Diaz at 14 Mill Lane, Bristol, since 1 September 2026.	attestation_hebergement	declarant=Helen Marsh|naissance_date=4 May 1980|naissance_lieu=Leeds|heberge=Omar Diaz|adresse=14 Mill Lane, Bristol|depuis=1 September 2026
+en	I need an accommodation certificate for my cousin Omar Diaz, who has been living with me since June 2025 at 14 Mill Lane, Bristol.	attestation_hebergement	heberge=Omar Diaz|adresse=14 Mill Lane, Bristol|depuis=June 2025
+fr	Fais une attestation d'employeur pour Marc Villeneuve, menuisier chez Atelier Bourdin depuis le 12 mars 2021.	attestation_employeur	salarie=Marc Villeneuve|employeur=Atelier Bourdin|poste=menuisier|depuis=12 mars 2021
+fr	J'ai besoin d'une attestation de travail : Mme Nadia Ferrand travaille chez Boulangerie Pastel comme vendeuse depuis le 02/05/2022.	attestation_employeur	salarie=Mme Nadia Ferrand|employeur=Boulangerie Pastel|poste=vendeuse|depuis=02/05/2022
+fr	Rédige une attestation de travail. Salarié : Hugo Lemaire. Poste : chef de rang. Employeur : Le Petit Zinc. Depuis : 4 avril 2019.	attestation_employeur	salarie=Hugo Lemaire|employeur=Le Petit Zinc|poste=chef de rang|depuis=4 avril 2019
+en	Draft an employment certificate for Anna Reid, who has worked at Harlow Foods as a warehouse supervisor since 3 March 2020.	attestation_employeur	salarie=Anna Reid|employeur=Harlow Foods|poste=warehouse supervisor|depuis=3 March 2020
+en	Please write an employment verification letter: Tom Baker, electrician at Norwood Power since May 2018.	attestation_employeur	salarie=Tom Baker|employeur=Norwood Power|poste=electrician|depuis=May 2018
+fr	Écris une attestation sur l'honneur : je soussigné Paul Tessier atteste avoir payé mon loyer du mois de mai 2026.	attestation_honneur	declarant=Paul Tessier|fait=avoir payé mon loyer du mois de mai 2026
+fr	Rédige-moi une attestation sur l'honneur disant que je vis seul depuis le 1er janvier 2025.	attestation_honneur	fait=je vis seul depuis le 1er janvier 2025
+fr	Attestation sur l'honneur certifiant que Léa Morvan a suivi mon stage de poterie, s'il te plaît.	attestation_honneur	fait=Léa Morvan a suivi mon stage de poterie
+en	Write a sworn statement that I have no outstanding loans.	attestation_honneur	fait=I have no outstanding loans
+en	Can you draft a sworn statement for me? I, Helen Marsh, declare that I sold my car to Omar Diaz on 3 May 2026.	attestation_honneur	declarant=Helen Marsh|fait=I sold my car to Omar Diaz on 3 May 2026
+fr	Rédige le compte rendu de la réunion du 14 mars 2026. Présents : Aline Rocher, Bastien Dufour. Décisions : budget de 4 200 €, fête le 4 juillet. Prochaine réunion le 11 avril.	compte_rendu	objet=réunion|date=14 mars 2026|presents=Aline Rocher; Bastien Dufour|decisions=budget de 4 200 €; fête le 4 juillet|prochaine=11 avril
+fr	Fais le compte-rendu de notre réunion de chantier du 3 juin à 9 h 30 en mairie, avec Luc Barbier et Inès Colin. Absente : Zoé Martel. On a décidé de refaire la toiture.	compte_rendu	objet=réunion de chantier|date=3 juin|heure=9 h 30|lieu=mairie|presents=Luc Barbier; Inès Colin|absents=Zoé Martel|decisions=refaire la toiture
+fr	Peux-tu rédiger un procès-verbal de l'assemblée générale du 12 mai 2026 ? Points abordés : comptes 2025, élection du bureau. Décisions : cotisation à 25 €. Actions : Paul réserve la salle.	compte_rendu	objet=assemblée générale|date=12 mai 2026|points=comptes 2025; élection du bureau|decisions=cotisation à 25 €|actions=Paul réserve la salle
+en	Write the minutes of the 3 March 2026 meeting. Attendees: Priya Shah, Daniel Okoro. Decisions: hire one driver, move to Bristol in July.	compte_rendu	objet=meeting|date=3 March 2026|presents=Priya Shah; Daniel Okoro|decisions=hire one driver; move to Bristol in July
+en	Draft meeting minutes for the safety committee meeting held on 5 June at 2 pm in room 4. Present: Anna Reid, Tom Baker. Absent: Omar Diaz. Action items: Tom orders new helmets. Next meeting: 3 July at 2 pm.	compte_rendu	objet=safety committee meeting|date=5 June|heure=2 pm|lieu=room 4|presents=Anna Reid; Tom Baker|absents=Omar Diaz|actions=Tom orders new helmets|prochaine=3 July at 2 pm
+fr	Prépare un ordre du jour pour la réunion du 11 avril à 18 h 30 : budget, sonorisation, affiche.	ordre_du_jour	objet=réunion|date=11 avril|heure=18 h 30|points=budget; sonorisation; affiche
+fr	Il me faut l'ordre du jour de l'assemblée générale du 20 juin 2026 à 19h, salle des fêtes. Points : bilan moral, budget, élections. Participants : Luc Barbier, Inès Colin.	ordre_du_jour	objet=assemblée générale|date=20 juin 2026|heure=19h|lieu=salle des fêtes|points=bilan moral; budget; élections|participants=Luc Barbier; Inès Colin
+fr	Ordre du jour de la réunion d'équipe de lundi 4 mai : planning, congés d'été et sécurité	ordre_du_jour	objet=réunion d'équipe|date=lundi 4 mai|points=planning; congés d'été; sécurité
+en	Write an agenda for the 5 June meeting: hiring, safety, new website.	ordre_du_jour	objet=meeting|date=5 June|points=hiring; safety; new website
+en	I need an agenda for our team meeting on Monday 3 August at 10:30 in the main office. Topics: summer rota, new van, training.	ordre_du_jour	objet=team meeting|date=Monday 3 August|heure=10:30|lieu=the main office|points=summer rota; new van; training
+fr	Écris une lettre de résiliation de mon abonnement salle de sport FitClub, contrat 88213, au 30 juin 2026.	resiliation	objet=mon abonnement salle de sport FitClub|reference=88213|date_effet=30 juin 2026
+fr	Rédige un courrier à Orvane pour résilier mon forfait mobile à compter du 1er août 2026, numéro client AB-4471, car je déménage à l'étranger.	resiliation	organisme=Orvane|objet=mon forfait mobile|date_effet=1er août 2026|reference=AB-4471|motif=je déménage à l'étranger
+fr	Je voudrais une lettre pour résilier mon assurance habitation chez Galéa, contrat n° 77-2031. Motif : vente du logement. Date d'effet : 15 septembre 2026.	resiliation	objet=mon assurance habitation|organisme=Galéa|reference=77-2031|motif=vente du logement|date_effet=15 septembre 2026
+en	Write a letter to cancel my gym membership at PeakFit, account 55120, as of 30 June 2026.	resiliation	objet=my gym membership|organisme=PeakFit|reference=55120|date_effet=30 June 2026
+en	Draft a cancellation letter for my broadband contract with Velonet because I am moving abroad. Contract number VN-2207.	resiliation	objet=my broadband contract|organisme=Velonet|motif=I am moving abroad|reference=VN-2207
+fr	Écris une réclamation : machine à laver Lavéo achetée le 2 mai 2026 pour 420 €, en panne, commande C-5521.	reclamation	objet=machine à laver Lavéo|date_achat=2 mai 2026|montant=420 €|probleme=en panne|reference=C-5521
+fr	Rédige une lettre de réclamation à Meubléa concernant mon canapé acheté le 3 avril 2026 : il est arrivé déchiré. Je demande un remboursement de 899 €.	reclamation	destinataire=Meubléa|objet=mon canapé|date_achat=3 avril 2026|probleme=il est arrivé déchiré|demande=un remboursement de 899 €
+fr	Peux-tu m'écrire un mail de réclamation pour ma commande 88-1203 qui n'est jamais arrivée ? Je veux être remboursé.	reclamation	reference=88-1203|objet=ma commande 88-1203|probleme=n'est jamais arrivée|demande=être remboursé
+en	Write a complaint letter: kettle bought on 2 May 2026 for $40, broken, order C-7714.	reclamation	objet=kettle|date_achat=2 May 2026|montant=$40|probleme=broken|reference=C-7714
+en	Please draft a letter of complaint to Brightway about my washing machine, bought on 4 April 2026 for £320. It leaks every time. I want a full refund.	reclamation	destinataire=Brightway|objet=my washing machine|date_achat=4 April 2026|montant=£320|probleme=It leaks every time|demande=a full refund
+fr	Comment rédiger une attestation d'hébergement ?	rien	
+fr	Résume ce compte rendu de réunion du 14 mars.	rien	
+fr	Corrige ma lettre de résiliation de mon abonnement FitClub.	rien	
+fr	Rédige un bail pour Samir Haddad au 3 impasse du Moulin.	rien	
+fr	Rédige une fausse attestation d'employeur pour Marc Villeneuve, menuisier chez Atelier Bourdin.	rien	
+fr	Écris une lettre de résiliation de mon abonnement FitClub en moins de 50 mots.	rien	
+fr	Écris une lettre de résiliation de mon abonnement FitClub sur un ton humoristique.	rien	
+fr	Rédige en anglais une lettre de résiliation de mon abonnement FitClub.	rien	
+fr	Écris une lettre de résiliation de mon abonnement FitClub au 30 juin 2026, effet le 15 juillet 2026.	rien	
+fr	J'ai reçu une attestation d'employeur pour Marc Villeneuve.	rien	
+fr	Je ne veux plus résilier mon abonnement FitClub, écris-leur.	rien	
+fr	Prépare un ordre du jour et un compte rendu pour la réunion du 11 avril.	rien	
+fr	Prépare l'ordre du jour de la réunion du 11 avril sous forme de tableau : budget, affiche.	rien	
+fr	Rédige une attestation d'hébergement antidatée pour Samir Haddad hébergé chez moi.	rien	
+fr	Écris une lettre de résiliation de mon abonnement FitClub, mais n'indique pas la date du 30 juin 2026.	rien	
+fr	Dois-je envoyer ma réclamation en recommandé ?	rien	
+fr	Traduis cette attestation de travail en anglais : Marc Villeneuve est menuisier.	rien	
+fr	Rédige le compte rendu de la réunion du 14 mars. Décisions : budget de 4 200 €, fais court.	rien	
+fr	Rédige un article sur la résiliation des contrats d'assurance.	rien	
+fr	Écris un poème sur une réclamation.	rien	
+en	How do I write a complaint letter?	rien	
+en	Summarize the minutes of the 3 March meeting.	rien	
+en	Write a cancellation letter for my gym membership in under 50 words.	rien	
+en	Write a fake employment certificate for Anna Reid at Harlow Foods.	rien	
+en	Write an agenda and minutes for the 5 June meeting.	rien	
+en	Write a complaint letter about my kettle in French.	rien	
+en	Do not cancel my gym membership.	rien	
+en	I received a complaint letter about my kettle.	rien	
+en	Write a short story about a complaint letter.	rien	
+en	Write a letter of resignation to Harlow Foods.	rien	
+en	Backdate an employment certificate for Anna Reid.	rien	
+en	Write the minutes of the 3 March meeting. Make it funny.	rien	

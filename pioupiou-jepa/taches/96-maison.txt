@@ -1,0 +1,169 @@
+# © 2026 Tony dev web. Licence PolyForm Noncommercial 1.0.0 (voir LICENSE).
+# Famille « maison » : Maison connectée : lumière, chauffage, volets.
+# Format : voir taches/LISEZMOI.txt. « disponible: non » = reconnue mais pas encore faisable.
+
+groupe: Maison
+
+tache: maison.lumiere
+disponible: non
+prevu: long
+fr: Allume la lumière.
+fr: Éteins la lumière.
+fr: Allume la lumière dans {piece}.
+fr: Éteins la lumière dans {piece}.
+fr: Baisse la lumière dans {piece}.
+fr: Lumière dans {piece}.
+fr: Lumières éteintes.
+fr: Tu peux allumer les lampes dans {piece} ?
+fr: Peux-tu éteindre toutes les lumières de la maison ?
+fr: Je veux une lumière plus douce dans {piece}.
+fr: J'aimerais tamiser les lampes dans {piece}.
+fr: Mets les lumières dans {piece} à fond.
+fr: Allume le plafonnier dans {piece}.
+fr: Éteins la lampe de chevet.
+fr: Mets la lumière à moitié dans {piece}.
+fr: Coupe les lumières du jardin.
+fr: Allume les ampoules connectées.
+fr: J'ai oublié d'éteindre la lumière dans {piece}, tu peux le faire ?
+fr: Augmente un peu la luminosité des lampes.
+fr: Il n'y a pas de lumière dans {piece}, allume.
+fr: J'y vois rien dans {piece}, allume les lampes.
+fr: Je vais me coucher, éteins toutes les lampes.
+fr: J'aimerais une lumière tamisée pour le dîner dans {piece}.
+fr: Lumières allumées dans {piece}.
+fr: On a laissé la lampe allumée dans {piece}, coupe-la.
+fr: Dis-moi si les lampes dans {piece} sont allumées.
+fr: Mets la lampe du salon à 30 pour cent.
+fr: Allume les lampes extérieures.
+fr: Allume la guirlande lumineuse.
+fr: Rallume la lumière du couloir, s'il te plaît.
+test fr: Peux-tu tamiser un peu les lampes dans {piece}, c'est trop fort ?
+en: Turn on the lights.
+en: Switch off the light in {piece}.
+en: Turn the lights on in {piece}.
+en: Dim the lights in {piece}.
+en: Lights off.
+en: Can you switch on the lamp in {piece}?
+en: Could you turn off all the lights in the house?
+en: I want softer lighting in {piece}.
+en: Brighten the lights in {piece}.
+en: Turn on the ceiling light.
+en: Set the lights in {piece} to half.
+en: Switch off the garden lights.
+en: I can't see a thing in {piece}, put the lights on.
+en: I'm off to bed, switch off all the lamps.
+en: Please turn the lights down low for dinner.
+en: Tell me if the lights in {piece} are on.
+en: Turn the outside lights on.
+en: Someone left the light on in {piece}, switch it off.
+en: I'd like the lamps in {piece} at 30 percent.
+test en: Could you dim the lamps in {piece} a bit, they're too bright?
+
+tache: maison.chauffage
+disponible: non
+prevu: long
+fr: Monte le chauffage.
+fr: Baisse le chauffage.
+fr: Règle le chauffage dans {piece}.
+fr: Mets {piece} à 20 degrés.
+fr: Chauffage à 19 degrés.
+fr: Température dans {piece}.
+fr: Tu peux augmenter le chauffage dans {piece} ?
+fr: Peux-tu baisser le thermostat de deux degrés ?
+fr: Je veux 21 degrés dans {piece}.
+fr: J'aimerais qu'il fasse plus chaud dans {piece}.
+fr: Il fait froid, monte le chauffage.
+fr: Il fait trop chaud dans {piece}, baisse la température.
+fr: Allume la clim.
+fr: Éteins la climatisation dans {piece}.
+fr: Coupe le chauffage, je pars.
+fr: Règle le thermostat sur 18.
+fr: Quelle température il fait dans {piece} ?
+fr: Programme le chauffage à 7 heures demain matin.
+fr: Allume les radiateurs dans {piece}.
+fr: On gèle dans {piece}.
+fr: On gèle ici, fais quelque chose.
+fr: Il fait froid dans {piece}.
+fr: Je crève de chaud dans {piece}.
+fr: On étouffe dans {piece}, rafraîchis un peu.
+fr: Je grelotte, il fait combien de degrés ?
+fr: J'aimerais trouver la maison au chaud en rentrant ce soir.
+fr: Mets le chauffage en hors-gel pendant les vacances.
+fr: Remonte la température de deux degrés, s'il te plaît.
+fr: Dis-moi à combien est réglé le thermostat.
+fr: Pousse un peu les radiateurs dans {piece}.
+test fr: On gèle dans {piece}, tu peux remonter un peu le thermostat ?
+en: Turn up the heating.
+en: Turn the heat down.
+en: Set {piece} to 20 degrees.
+en: Heating to 19 degrees.
+en: Can you raise the temperature in {piece}?
+en: Could you lower the thermostat by two degrees?
+en: I want it warmer in {piece}.
+en: It's freezing, turn the heating up.
+en: Switch on the air conditioning.
+en: Turn off the AC in {piece}.
+en: What's the temperature in {piece}?
+en: Set the thermostat to 18.
+en: It's freezing in {piece}.
+en: I'm cold, can you warm the place up?
+en: It's boiling in {piece}, cool it down.
+en: Tell me what the thermostat is set to.
+en: Please bump the heat up two degrees.
+en: I'd like the house warm when I get home tonight.
+en: Crank up the radiators in {piece}.
+test en: It's way too hot in {piece}, could you bring the thermostat down?
+
+tache: maison.volets
+disponible: non
+prevu: long
+fr: Ouvre les volets.
+fr: Ferme les volets.
+fr: Ferme les volets dans {piece}.
+fr: Ouvre les stores dans {piece}.
+fr: Volets fermés.
+fr: Baisse les stores.
+fr: Remonte les volets roulants.
+fr: Tu peux fermer les volets de la maison ?
+fr: Peux-tu ouvrir les stores du bureau ?
+fr: Je veux les volets ouverts à moitié.
+fr: J'aimerais baisser les stores dans {piece}, il y a trop de soleil.
+fr: Descends les volets roulants dans {piece}.
+fr: Ferme tous les volets avant de partir.
+fr: Ouvre les volets dans {piece} à 8 heures.
+fr: Lève les stores de la cuisine.
+fr: Remonte les persiennes.
+fr: Les volets dans {piece} sont-ils fermés ?
+fr: Entrouvre les volets dans {piece}.
+fr: Stores à moitié.
+fr: Le soleil tape dans {piece}, descends les volets.
+fr: Il y a trop de soleil sur l'écran, baisse les stores.
+fr: Je veux de l'intimité, ferme les stores dans {piece}.
+fr: Fais entrer le soleil, ouvre les volets.
+fr: J'aimerais que les volets roulants se ferment tout seuls le soir.
+fr: Dis-moi si les volets sont encore ouverts.
+fr: Remonte à moitié les volets dans {piece}.
+fr: Volets roulants ouverts.
+fr: Rabats les persiennes dans {piece}.
+fr: Lève les volets, s'il te plaît.
+test fr: Le soleil tape fort, tu peux descendre un peu les stores dans {piece} ?
+en: Open the shutters.
+en: Close the shutters.
+en: Close the blinds in {piece}.
+en: Raise the blinds in {piece}.
+en: Shutters down.
+en: Can you lower the blinds?
+en: Could you open all the shutters?
+en: I want the shutters half open.
+en: Roll down the shutters in {piece}.
+en: Pull up the blinds in the kitchen.
+en: Are the shutters in {piece} closed?
+en: Open the shutters in {piece} at 8 am.
+en: The sun's beating down in {piece}, lower the shutters.
+en: There's glare on my screen, drop the blinds.
+en: Let some sun in, open the blinds.
+en: Tell me if the shutters are still open.
+en: I'd like the roller shutters to close by themselves at night.
+en: Please raise the shutters halfway in {piece}.
+en: Draw the blinds in {piece}.
+test en: The sun's too strong, could you lower the blinds in {piece} a bit?

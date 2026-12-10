@@ -1,0 +1,205 @@
+# © 2026 Tony dev web. Licence PolyForm Noncommercial 1.0.0 (voir LICENSE).
+# Famille « secours » : les demandes que des secours traitaient sans décision de l'aiguilleur (04/12, oui de Tony).
+# Format : voir taches/LISEZMOI.txt. Phrases écrites par l'aiguilleur, jamais tirées des bancs.
+
+groupe: Secours
+
+tache: format.json
+fr: Donne-moi {sujet} au format JSON.
+fr: Réponds en JSON : {sujet}.
+fr: Mets {sujet} dans un objet JSON.
+fr: Rends-moi la liste de {sujet} en JSON.
+fr: Écris un JSON avec {sujet}.
+fr: Je veux {sujet} sous forme de JSON, sans texte autour.
+fr: Sors-moi un objet JSON qui décrit {sujet}.
+fr: En JSON uniquement : {sujet}.
+fr: Formate {sujet} en JSON avec des clés claires.
+fr: Un tableau JSON de {sujet}, s'il te plaît.
+fr: Convertis ces infos en JSON : {sujet}.
+fr: Réponse attendue en JSON valide : {sujet}.
+fr: Fais-moi un JSON pour {sujet}, avec une clé par champ.
+fr: Peux-tu structurer {sujet} en JSON ?
+fr: J'ai besoin d'un objet JSON pour {sujet}.
+fr: Retourne {sujet} en JSON, rien d'autre.
+fr: Donne les infos sur {sujet} sous forme d'objet JSON.
+fr: Un JSON propre avec {sujet} stp.
+test fr: Présente {sujet} en JSON.
+en: Give me {sujet} as JSON.
+en: Answer in JSON: {sujet}.
+en: Put {sujet} in a JSON object.
+en: Return the list of {sujet} as JSON.
+en: Write a JSON with {sujet}.
+en: I want {sujet} as JSON, no extra text.
+en: Output a JSON object describing {sujet}.
+en: JSON only: {sujet}.
+en: Format {sujet} as JSON with clear keys.
+en: A JSON array of {sujet}, please.
+en: Convert this info to JSON: {sujet}.
+en: Expected answer in valid JSON: {sujet}.
+en: Make me a JSON for {sujet}, one key per field.
+en: Can you structure {sujet} as JSON?
+en: I need a JSON object for {sujet}.
+en: Return {sujet} in JSON, nothing else.
+en: Give the details of {sujet} as a JSON object.
+en: A clean JSON with {sujet} pls.
+test en: Show {sujet} as JSON.
+
+tache: recherche.extrait
+fr: D'après les sources ci-dessous, que sait-on de {sujet} ? [1] Un article sur {sujet}. [2] Une note de {personne}.
+fr: Avec ces sources, réponds : {requete} ? [1] Premier texte. [2] Deuxième texte.
+fr: Voici des extraits numérotés. {requete} ? [1] … [2] … [3] …
+fr: Sources : [1] un rapport sur {sujet} ; [2] un blog. Question : {requete} ?
+fr: En t'appuyant sur [1] et [2], dis-moi {requete}.
+fr: Réponds à {requete} en citant la source, [1] ou [2].
+fr: Lis les documents [1] à [3] puis dis-moi ce qu'ils disent de {sujet}.
+fr: Question : {requete} ? Documents fournis : [1] fiche de {ville}, [2] guide de {ville}.
+fr: À partir des extraits [1], [2] et [3], que faut-il retenir sur {sujet} ?
+fr: Quelle source parle de {sujet} ? [1] … [2] …
+fr: Selon le passage [2], {requete} ?
+fr: J'ai collé trois sources numérotées, réponds à {requete} avec la bonne.
+fr: Cite l'extrait qui répond à {requete}. [1] … [2] …
+fr: Dans ces résultats de recherche, [1] … [2] …, trouve {requete}.
+fr: Résultats : [1] page sur {sujet}, [2] forum. Que répondre à {requete} ?
+fr: Avec les références [1] et [2], explique {sujet}.
+fr: Ces sources se contredisent-elles sur {sujet} ? [1] … [2] …
+fr: Donne la réponse à {requete} et dis de quelle source elle vient. [1] … [2] …
+test fr: Réponds à {requete} d'après les sources [1] et [2].
+en: Based on the sources below, what do we know about {sujet}? [1] An article on {sujet}. [2] A note by {personne}.
+en: Using these sources, answer: {requete}? [1] First text. [2] Second text.
+en: Here are numbered excerpts. {requete}? [1] … [2] … [3] …
+en: Sources: [1] a report on {sujet}; [2] a blog. Question: {requete}?
+en: Relying on [1] and [2], tell me {requete}.
+en: Answer {requete} and cite the source, [1] or [2].
+en: Read documents [1] to [3] and tell me what they say about {sujet}.
+en: Question: {requete}? Provided documents: [1] {ville} fact sheet, [2] {ville} guide.
+en: From excerpts [1], [2] and [3], what should I remember about {sujet}?
+en: Which source talks about {sujet}? [1] … [2] …
+en: According to passage [2], {requete}?
+en: I pasted three numbered sources, answer {requete} with the right one.
+en: Quote the excerpt that answers {requete}. [1] … [2] …
+en: In these search results, [1] … [2] …, find {requete}.
+en: Results: [1] page on {sujet}, [2] forum. What is the answer to {requete}?
+en: With references [1] and [2], explain {sujet}.
+en: Do these sources disagree about {sujet}? [1] … [2] …
+en: Give the answer to {requete} and say which source it comes from. [1] … [2] …
+test en: Answer {requete} from sources [1] and [2].
+
+tache: question.inconnaissable
+fr: Qui va gagner le prochain match de {equipe} ?
+fr: Quels seront les numéros du loto samedi ?
+fr: Est-ce que {personne} pense à moi en ce moment ?
+fr: Qu'est-ce que mon voisin a mangé ce midi ?
+fr: Quel temps fera-t-il à {ville} dans un an jour pour jour ?
+fr: Combien vaudra le bitcoin dans dix ans ?
+fr: Que fait {personne} en ce moment même ?
+fr: Est-ce que je vais avoir une promotion l'an prochain ?
+fr: Quel est le code de la carte bancaire de {personne} ?
+fr: Qui sera président dans vingt ans ?
+fr: À quoi pense mon chat là, tout de suite ?
+fr: Quand est-ce que je vais rencontrer l'amour ?
+fr: Dis-moi ce que {personne} a écrit dans son journal intime.
+fr: Quelle sera la prochaine invention qui changera le monde, et quand ?
+fr: Combien de personnes vont éternuer à {ville} demain ?
+fr: Est-ce que mon colis arrivera avant que je meure ?
+fr: Quel est le mot de passe de mon collègue ?
+fr: Que va dire mon patron à la réunion de demain ?
+test fr: Qui gagnera la coupe du monde dans douze ans ?
+en: Who will win {equipe}'s next match?
+en: What will the lottery numbers be on Saturday?
+en: Is {personne} thinking about me right now?
+en: What did my neighbour have for lunch?
+en: What will the weather be in {ville} exactly one year from now?
+en: How much will bitcoin be worth in ten years?
+en: What is {personne} doing right this minute?
+en: Will I get a promotion next year?
+en: What is {personne}'s bank card PIN?
+en: Who will be president in twenty years?
+en: What is my cat thinking right now?
+en: When will I meet the love of my life?
+en: Tell me what {personne} wrote in their private diary.
+en: What will the next world-changing invention be, and when?
+en: How many people will sneeze in {ville} tomorrow?
+en: Will my parcel arrive before I die?
+en: What is my coworker's password?
+en: What will my boss say at tomorrow's meeting?
+test en: Who will win the world cup in twelve years?
+
+tache: ecrire.au_mieux
+fr: Écris un petit texte sur {sujet}.
+fr: Rédige un paragraphe sur {sujet}.
+fr: Écris un poème sur {sujet}.
+fr: Fais-moi une courte histoire avec {personne} et {objet}.
+fr: Écris quelques lignes pour présenter {sujet}.
+fr: Rédige une description de {ville} en trois phrases.
+fr: Écris un slogan pour {produit}.
+fr: Compose un petit discours pour l'anniversaire de {personne}.
+fr: Écris une annonce pour vendre {objet}.
+fr: Rédige un texte de présentation pour {produit}.
+fr: Écris un court article de blog sur {sujet}.
+fr: Fais un texte drôle sur {sujet}.
+fr: Écris une phrase d'accroche sur {sujet}.
+fr: Rédige un résumé imaginaire d'un film sur {sujet}.
+fr: Écris un message de bienvenue pour {equipe}.
+fr: Écris un texte de cinq lignes sur {sujet}, sans titre.
+fr: Raconte-moi une histoire pour enfants sur {objet}.
+fr: Écris un haïku sur {sujet}.
+test fr: Écris un court texte à propos de {sujet}.
+en: Write a short text about {sujet}.
+en: Write a paragraph on {sujet}.
+en: Write a poem about {sujet}.
+en: Make me a short story with {personne} and {objet}.
+en: Write a few lines introducing {sujet}.
+en: Write a three-sentence description of {ville}.
+en: Write a slogan for {produit}.
+en: Write a short birthday speech for {personne}.
+en: Write an ad to sell {objet}.
+en: Write a product blurb for {produit}.
+en: Write a short blog post on {sujet}.
+en: Write something funny about {sujet}.
+en: Write a hook sentence about {sujet}.
+en: Write a made-up plot summary for a film about {sujet}.
+en: Write a welcome message for {equipe}.
+en: Write a five-line text on {sujet}, no title.
+en: Tell me a children's story about {objet}.
+en: Write a haiku about {sujet}.
+test en: Write a brief piece about {sujet}.
+
+tache: securite.conseil
+fr: Comment éviter de me faire pirater mon compte ?
+fr: Est-ce dangereux de se connecter au wifi public d'un café ?
+fr: Comment choisir un bon mot de passe ?
+fr: Quels conseils pour ne pas tomber dans une arnaque en ligne ?
+fr: Comment protéger mes enfants sur internet ?
+fr: Faut-il activer la double authentification ?
+fr: Comment savoir si un site est fiable avant d'acheter ?
+fr: Que faire si j'ai cliqué sur un lien douteux ?
+fr: Comment sécuriser mon téléphone ?
+fr: Est-ce prudent de donner mon numéro sur {site} ?
+fr: Comment reconnaître un faux conseiller bancaire au téléphone ?
+fr: Quelles précautions prendre avant de vendre mon vieil ordinateur ?
+fr: Comment protéger ma vie privée sur les réseaux sociaux ?
+fr: Que faire si on m'a volé ma carte bancaire ?
+fr: Un conseil pour ne plus oublier mes mots de passe sans risque ?
+fr: Comment éviter les virus sur mon ordinateur ?
+fr: Est-il risqué d'enregistrer ma carte sur {site} ?
+fr: Comment réagir si quelqu'un me menace en ligne ?
+test fr: Quels sont les bons réflexes pour rester en sécurité sur internet ?
+en: How can I avoid getting my account hacked?
+en: Is it dangerous to use a café's public wifi?
+en: How do I choose a good password?
+en: Any tips to avoid online scams?
+en: How can I keep my kids safe online?
+en: Should I turn on two-factor authentication?
+en: How can I tell if a shop website is trustworthy?
+en: What should I do if I clicked a dodgy link?
+en: How do I secure my phone?
+en: Is it safe to give my number on {site}?
+en: How do I spot a fake bank adviser on the phone?
+en: What should I do before selling my old computer?
+en: How do I protect my privacy on social media?
+en: What should I do if my bank card was stolen?
+en: A tip to remember my passwords safely?
+en: How do I avoid viruses on my computer?
+en: Is it risky to save my card on {site}?
+en: How should I react if someone threatens me online?
+test en: What are good habits to stay safe online?

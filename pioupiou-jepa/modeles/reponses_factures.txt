@@ -1,0 +1,424 @@
+# © 2026 Tony dev web. Licence PolyForm Noncommercial 1.0.0 (voir LICENSE).
+# Modèles de réponses à des e-mails reçus (lot 3).
+
+=== rep.relance_facture_payee
+titre: Réponse à une relance de facture déjà payée | Reply to a reminder for an invoice already paid
+fr: Dis que c'est payé : Bonjour, sauf erreur de notre part, la facture {reference} reste impayée à ce jour. Merci de régulariser rapidement. Cordialement, {destinataire}
+fr: Réponds que c'est réglé : Objet : Relance facture impayée. Madame, Monsieur, nous n'avons pas reçu le règlement de notre facture échue. Merci de procéder au paiement.
+fr: Dis-lui qu'on a déjà payé : Bonjour, petit rappel, ta facture du mois dernier n'est toujours pas réglée, tu peux regarder ? Merci
+fr: Indique que la facture est réglée : Bonjour, nous vous rappelons que la facture d'un montant de {montant} est arrivée à échéance. Merci de nous adresser votre règlement.
+fr: Réponds que c'est payé : Relance n°2 : votre facture reste impayée malgré notre premier rappel. Sans paiement sous huitaine, des pénalités de retard seront appliquées. De : {destinataire}
+fr: Dis que c'est réglé depuis longtemps : Bonjour, notre service comptable constate un solde impayé sur votre compte client. Pouvez-vous nous indiquer la date de règlement prévue ?
+fr: Dis que c'est payé : bonjour, la facture n'a toujours pas ete payee, merci de faire le necessaire rapidement
+fr: Réponds qu'on a payé par virement : Madame, Monsieur, l'échéance du {date} est dépassée et nous n'avons reçu aucun paiement pour votre facture. Merci de régulariser. Bien à vous, {destinataire}
+fr: Confirme que la facture est payée : Objet : Facture {reference} en attente de paiement. Bonjour, cette facture apparaît toujours comme non réglée dans nos livres. Merci de vérifier.
+fr: Dis que c'est payé : Bonjour, sauf erreur, nous restons dans l'attente du règlement de notre prestation. Pourriez-vous faire le point avec votre comptabilité ?
+fr: Réponds que le paiement a déjà été fait : Rappel amiable : votre facture est échue depuis plusieurs semaines. Si le règlement a été effectué entre-temps, merci de ne pas tenir compte de ce message.
+fr: Dis que c'est réglé : Salut, je me permets de te relancer pour la facture, je n'ai rien vu passer sur mon compte. Tu me dis ? {destinataire}
+fr: Indique qu'on a payé par chèque : Bonjour, notre facture de {montant} n'a pas encore été honorée. Nous vous remercions de bien vouloir procéder à son paiement dans les meilleurs délais.
+fr: Dis que c'est payé : Dernier rappel avant mise en demeure : la facture citée en objet demeure impayée. Merci de régulariser votre situation sans délai.
+fr: Réponds que c'est payé : Bonjour, je reviens vers vous concernant notre facture échue le {date}, toujours en attente de règlement. Merci d'avance pour votre retour.
+fr: Réponds que la facture a été réglée : Objet : Impayé. Bonjour, notre relevé de compte fait apparaître une facture non payée à votre nom. Merci de nous contacter.
+fr: Dis que c'est payé : Bonjour, nous n'avons toujours pas reçu le paiement de la facture n° {reference}. Pouvez-vous nous confirmer la date d'envoi du virement ? Cordialement, {destinataire}
+fr: Dis qu'on a déjà réglé : Madame, Monsieur, malgré nos précédents courriers, votre facture reste impayée. Nous vous invitons à procéder au règlement par retour.
+fr: Confirme le paiement : bonjour, la compta me signale que votre facture est toujours ouverte, vous pouvez checker svp ? merci
+fr: Dis que c'est réglé : Bonjour, une facture de notre société reste à régler de votre côté. Merci de nous transmettre la preuve de paiement si elle a déjà été payée.
+fr: Réponds qu'on l'a déjà payée : Bonjour, votre compte présente un retard de paiement sur notre dernière facture. Merci de nous faire un retour rapidement. Bien cordialement, {destinataire}
+fr: Dis-leur que c'est réglé : Objet : Rappel de paiement. Madame, Monsieur, la somme de {montant} reste due sur votre compte. Nous vous remercions de régulariser.
+fr: Explique que le virement est parti : salut, sauf erreur la facture n'est pas encore payee de ton cote, tu peux verifier ?
+fr: Réponds que le règlement a été fait : Bonjour, notre facture n° {reference} est toujours en attente de paiement. Merci de faire le nécessaire. {destinataire}
+fr: Signale que c'est déjà payé : Madame, Monsieur, à défaut de règlement sous quinze jours, votre dossier sera transmis à notre service contentieux.
+fr: Indique qu'on a réglé par carte : Bonjour, la facture arrivée à échéance le {date} n'apparaît pas comme réglée chez nous. Pourriez-vous vérifier ? Merci, {destinataire}
+fr: Dis que c'est payé, preuve à l'appui : Bonjour, je me permets de vous relancer : nous n'avons rien reçu pour notre dernière facture. Bonne journée
+fr: Réponds que la facture est soldée : Objet : Facture en retard. Bonjour, malgré notre rappel, le paiement n'est toujours pas arrivé. Cordialement, {destinataire}
+fr: Réponds que la facture est déjà payée : Objet : Relance facture {reference}. Bonjour, sauf erreur de notre part, notre facture d'un montant de {montant}, arrivée à échéance le {date}, n'a pas encore été réglée. Merci de procéder au paiement rapidement. Cordialement, {destinataire}
+en: Say it's paid: Hello, our records show that invoice {reference} is still unpaid. Please settle it at your earliest convenience. Best regards, {destinataire}
+en: Reply that it's been paid: Subject: Overdue invoice. Dear customer, we have not yet received payment for our invoice, which is now past due.
+en: Tell them we already paid: Hi, just a quick reminder that last month's invoice is still outstanding, could you take a look?
+en: Say the invoice is settled: Dear Sir or Madam, the invoice for {montant} is now overdue. Kindly arrange payment as soon as possible.
+en: Say it's paid: Second reminder: your invoice remains unpaid despite our previous notice. Late fees may apply if payment is not received. From: {destinataire}
+en: Reply that we paid by bank transfer: Hello, the payment due on {date} has not been received. Please let us know when we can expect it.
+en: Confirm the invoice was paid: Final notice: the invoice referenced above is still outstanding. Please pay immediately to avoid further action.
+en: Say it's been settled: hi, accounting says your invoice is still open, can you check please? thanks, {destinataire}
+en: Say it's paid: Dear client, our statement shows an unpaid balance on your account. If you have already paid, please send us the proof of payment.
+en: Reply that payment was made: Friendly reminder: we are still waiting for payment of invoice no. {reference}. Thank you in advance.
+en: Say it's already paid: Hello, I'm following up on our invoice, which is several weeks overdue. Could you check with your accounts department?
+en: Tell them it's already paid: Dear customer, according to our ledger, your account still shows an outstanding invoice. Please arrange payment within seven days. Thanks, {destinataire}
+en: Let them know we paid last week: Hi there, we still haven't seen your payment come through for our latest invoice. Can you look into it?
+en: Answer that this invoice is settled: Subject: Unpaid invoice {reference}. Hello, this invoice is still marked as open on our side. Could you confirm when it will be paid?
+en: Respond that we've already paid it: Dear Sir or Madam, we are writing to remind you that the amount of {montant} remains due on your account. Kind regards, {destinataire}
+en: Write back saying the payment went out: hey, the invoice from last month still isn't paid on our end, any update?
+en: Say we paid by card: Hello, our finance team flagged your invoice as overdue since {date}. Please send payment or let us know if there is an issue. Best, {destinataire}
+en: Tell them the invoice was paid by cheque: Third reminder: despite several emails, your invoice remains outstanding. Please contact us urgently.
+en: Reply that we settled it already: Hi, sorry to chase, but our invoice is now overdue and I can't see any transfer. Could you check? Cheers, {destinataire}
+en: Point out that the payment was made: Dear client, we kindly ask you to pay the outstanding balance of {montant} without further delay.
+en: Say this one is paid, check your records: Subject: Account overdue. Hello, our accounts receivable team notes that invoice no. {reference} is past due. Thanks, {destinataire}
+en: Answer that it's been paid in full: Hello, before we pass this to our collections department, we would like to remind you that your invoice is still unpaid.
+en: Reply that we paid on time: Hi, our records show no payment for the invoice due on {date}. Could you send us the transfer details? Kind regards, {destinataire}
+en: Reply that the invoice has been paid: Subject: Payment reminder for invoice {reference}. Dear customer, our invoice for {montant}, due on {date}, has not been paid yet. Please arrange payment promptly. Kind regards, {destinataire}
+--- fr
+Bonjour {destinataire|},
+Merci pour votre message concernant la facture {reference} d'un montant de {montant}, arrivée à échéance le {date}.
+Après vérification, cette facture a bien été réglée le [date du paiement] par [moyen de paiement].
+Vous trouverez [ci-joint le justificatif de paiement]. Pourriez-vous vérifier de votre côté et mettre à jour votre relance ?
+Cordialement,
+[Votre nom]
+--- en
+Dear {destinataire|Sir or Madam},
+Thank you for your message regarding invoice {reference} for {montant}, due on {date}.
+After checking, this invoice was paid on [payment date] by [payment method].
+Please find [attached the proof of payment]. Could you check on your side and update your records?
+Kind regards,
+[Your name]
+
+=== rep.relance_facture_delai
+titre: Réponse à une relance de facture : délai de paiement | Reply to an invoice reminder: payment delay
+fr: Demande un délai : Bonjour, sauf erreur de notre part, la facture {reference} reste impayée à ce jour. Merci de régulariser rapidement. Cordialement, {destinataire}
+fr: Dis que le paiement est en cours : Objet : Relance facture impayée. Madame, Monsieur, nous n'avons pas reçu le règlement de notre facture échue. Merci de procéder au paiement.
+fr: Excuse-toi et dis qu'on paie bientôt : Bonjour, petit rappel, ta facture du mois dernier n'est toujours pas réglée, tu peux regarder ? Merci
+fr: Demande un délai de paiement : Bonjour, nous vous rappelons que la facture d'un montant de {montant} est arrivée à échéance. Merci de nous adresser votre règlement.
+fr: Réponds que le virement part la semaine prochaine : Relance n°2 : votre facture reste impayée malgré notre premier rappel. Sans paiement sous huitaine, des pénalités seront appliquées. De : {destinataire}
+fr: Demande un report : Bonjour, notre service comptable constate un solde impayé sur votre compte client. Pouvez-vous nous indiquer la date de règlement prévue ?
+fr: Dis que le paiement est en cours : bonjour, la facture n'a toujours pas ete payee, merci de faire le necessaire rapidement
+fr: Demande un échelonnement : Madame, Monsieur, l'échéance du {date} est dépassée et nous n'avons reçu aucun paiement pour votre facture. Merci de régulariser. Bien à vous, {destinataire}
+fr: Excuse-toi pour le retard de paiement : Objet : Facture {reference} en attente de paiement. Bonjour, cette facture apparaît toujours comme non réglée dans nos livres. Merci de vérifier.
+fr: Demande un délai : Bonjour, sauf erreur, nous restons dans l'attente du règlement de notre prestation. Pourriez-vous faire le point avec votre comptabilité ?
+fr: Dis qu'on va payer très vite : Rappel amiable : votre facture est échue depuis plusieurs semaines. Si le règlement a été effectué entre-temps, merci de ne pas tenir compte de ce message.
+fr: Dis que le paiement arrive : Salut, je me permets de te relancer pour la facture, je n'ai rien vu passer sur mon compte. Tu me dis ? {destinataire}
+fr: Demande quelques jours de plus : Bonjour, notre facture de {montant} n'a pas encore été honorée. Nous vous remercions de bien vouloir procéder à son paiement dans les meilleurs délais.
+fr: Demande un délai : Dernier rappel avant mise en demeure : la facture citée en objet demeure impayée. Merci de régulariser votre situation sans délai.
+fr: Réponds que le règlement est en cours : Bonjour, je reviens vers vous concernant notre facture échue le {date}, toujours en attente de règlement. Merci d'avance pour votre retour.
+fr: Excuse-toi et propose une date de paiement : Objet : Impayé. Bonjour, notre relevé de compte fait apparaître une facture non payée à votre nom. Merci de nous contacter.
+fr: Dis que le paiement est en cours : Bonjour, nous n'avons toujours pas reçu le paiement de la facture n° {reference}. Pouvez-vous nous confirmer la date d'envoi du virement ? Cordialement, {destinataire}
+fr: Demande un délai supplémentaire : Madame, Monsieur, malgré nos précédents courriers, votre facture reste impayée. Nous vous invitons à procéder au règlement par retour.
+fr: Dis qu'on paie en fin de mois : bonjour, la compta me signale que votre facture est toujours ouverte, vous pouvez checker svp ? merci
+fr: Demande un délai : Bonjour, une facture de notre société reste à régler de votre côté. Merci de nous indiquer quand le paiement sera effectué.
+fr: Demande-leur un peu plus de temps : Bonjour, votre dernière facture est en retard de paiement. Merci de régulariser cette semaine. Cordialement, {destinataire}
+fr: Dis qu'on paiera la semaine prochaine : Objet : Solde dû. Madame, Monsieur, la somme de {montant} reste à régler sur votre compte client.
+fr: Propose un paiement en plusieurs fois : salut, toujours rien recu pour la derniere facture, tu peux t'en occuper ?
+fr: Demande un report d'échéance : Bonjour, la facture {reference} est échue depuis un moment. Quand pensez-vous la régler ? {destinataire}
+fr: Excuse-toi, la trésorerie est tendue : Madame, Monsieur, sans règlement de votre part, nous serons contraints de suspendre nos prestations.
+fr: Dis que le virement sera fait en fin de mois : Bonjour, la facture qui arrivait à échéance le {date} n'est toujours pas payée. Merci de nous dire ce qui bloque. Bien à vous, {destinataire}
+fr: Demande un délai de quinze jours : Bonjour, simple rappel de courtoisie : votre compte présente une facture en retard. Bonne journée
+fr: Réponds qu'on va payer sous peu : Objet : Retard de paiement. Bonjour, notre comptabilité nous interroge sur votre facture échue. Pouvez-vous nous donner une date ? Cordialement, {destinataire}
+fr: Excuse-toi et demande un délai de paiement : Objet : Relance facture {reference}. Bonjour, notre facture d'un montant de {montant}, arrivée à échéance le {date}, n'a toujours pas été réglée. Merci de nous indiquer la date à laquelle le paiement sera effectué. Cordialement, {destinataire}
+en: Ask for more time: Hello, our records show that invoice {reference} is still unpaid. Please settle it at your earliest convenience. Best regards, {destinataire}
+en: Say payment is on its way: Subject: Overdue invoice. Dear customer, we have not yet received payment for our invoice, which is now past due.
+en: Apologise and say we'll pay soon: Hi, just a quick reminder that last month's invoice is still outstanding, could you take a look?
+en: Ask for a payment extension: Dear Sir or Madam, the invoice for {montant} is now overdue. Kindly arrange payment as soon as possible.
+en: Say payment is in progress: Second reminder: your invoice remains unpaid despite our previous notice. Late fees may apply if payment is not received. From: {destinataire}
+en: Ask for a delay: Hello, the payment due on {date} has not been received. Please let us know when we can expect it.
+en: Request an extension: Final notice: the invoice referenced above is still outstanding. Please pay immediately to avoid further action.
+en: Say we'll pay by the end of the month: hi, accounting says your invoice is still open, can you check please? thanks, {destinataire}
+en: Apologise for the late payment: Dear client, our statement shows an unpaid balance on your account. Please let us know when payment will be made.
+en: Ask for more time to pay: Friendly reminder: we are still waiting for payment of invoice no. {reference}. Thank you in advance.
+en: Say the payment is being processed: Hello, I'm following up on our invoice, which is several weeks overdue. Could you check with your accounts department?
+en: Ask them for a few more days: Hello, we notice that your latest invoice is past due. Please arrange payment this week. Thanks, {destinataire}
+en: Say we'll pay next week: Subject: Outstanding balance. Dear Sir or Madam, an amount of {montant} is still owed on your account. We would appreciate prompt payment.
+en: Request a payment plan: Hi, our invoice {reference} is now well overdue. Could you tell us when you plan to pay? Best, {destinataire}
+en: Apologise and promise payment soon: hey, still waiting on payment for the last invoice, can you sort it out?
+en: Ask for an extension until month end: Dear client, the invoice due on {date} is still unpaid. Please let us know what is causing the delay.
+en: Tell them the transfer is being prepared: Hello, this is a courtesy reminder that your account has an overdue balance. Cheers, {destinataire}
+en: Ask for more time, cash flow is tight: Third reminder: your invoice is still outstanding. Without payment, we will have to suspend your account.
+en: Say we need two more weeks: Hi, our accounts team is asking me about your overdue invoice. When can we expect the money? Kind regards, {destinataire}
+en: Request a short delay: Subject: Late payment. Hello, we have not received the payment of {montant} that was due. Please pay without further delay.
+en: Say payment is scheduled: Dear Sir or Madam, invoice no. {reference} remains open in our books. Please advise on the expected payment date. From: {destinataire}
+en: Ask if we can pay in instalments: Hello, before passing this to our collections team, we would like to give you one last chance to settle your invoice.
+en: Apologise and say it will be paid shortly: Hi, just checking in on the invoice that fell due on {date}, nothing has come through yet. Thanks, {destinataire}
+en: Apologise and ask for a payment delay: Subject: Reminder for invoice {reference}. Dear customer, our invoice for {montant}, which was due on {date}, is still outstanding. Please tell us when we can expect payment. Kind regards, {destinataire}
+--- fr
+Bonjour {destinataire|},
+Merci pour votre relance concernant la facture {reference} d'un montant de {montant}, dont l'échéance était fixée au {date}.
+Nous vous prions de nous excuser pour ce retard. Le paiement est en cours et sera effectué au plus tard le [date de paiement prévue].
+Si cela vous pose difficulté, pourriez-vous nous accorder un délai jusqu'au [date souhaitée] ?
+Merci de votre compréhension.
+Cordialement,
+[Votre nom]
+--- en
+Dear {destinataire|Sir or Madam},
+Thank you for your reminder regarding invoice {reference} for {montant}, which was due on {date}.
+Please accept our apologies for the delay. Payment is in progress and will be made by [planned payment date] at the latest.
+If this is a problem, could you grant us an extension until [requested date]?
+Thank you for your understanding.
+Kind regards,
+[Your name]
+
+=== rep.candidature_recue
+titre: Réponse à une candidature : accusé de réception | Reply to a job application: acknowledgement
+fr: Bonjour, je vous adresse ma candidature pour le poste de comptable. Vous trouverez ci-joint mon CV et ma lettre de motivation. Cordialement, {destinataire}
+fr: Madame, Monsieur, suite à votre annonce référence {reference}, je souhaite vous proposer ma candidature. Je reste à votre disposition pour un entretien.
+fr: Réponds à ce mail : Bonjour, avez-vous bien reçu mon CV ? Je suis très motivé par le poste. Merci, {destinataire}
+fr: Objet : Candidature spontanée. Bonjour, passionnée par votre secteur, je me permets de vous envoyer ma candidature spontanée. Mon CV est en pièce jointe.
+fr: Bonjour, je postule à votre offre de développeur web. Je suis disponible à partir du {date}. Bien à vous
+fr: Accuse réception de cette candidature : Madame, Monsieur, titulaire d'un BTS, je souhaite intégrer votre équipe en tant qu'assistant commercial. Ci-joint mon CV. De : {destinataire}
+fr: bonjour je vous envoie mon cv pour le poste de vendeur, j'ai deja de l'experience en magasin. merci de me recontacter
+fr: Réponds à ce mail : Objet : Candidature au poste réf. {reference}. Bonjour, je vous prie de trouver ci-joint mon dossier de candidature. Cordialement
+fr: Bonjour, je vous ai envoyé ma lettre de motivation la semaine dernière et je voulais savoir si ma candidature avait bien été prise en compte. {destinataire}
+fr: Madame, Monsieur, actuellement en recherche d'un stage de fin d'études, je vous adresse ma candidature. Je serais disponible pour un entretien le {date}.
+fr: Bonjour, votre offre d'emploi a retenu toute mon attention. Fort de plusieurs années d'expérience, je vous soumets mon CV et ma lettre de motivation.
+fr: Réponds à ce mail : Salut, je suis intéressé par le job d'animateur dont m'a parlé un ami, je t'envoie mon CV en pièce jointe. A plus, {destinataire}
+fr: Objet : Candidature alternance. Bonjour, je recherche une entreprise pour mon alternance et je vous transmets mon CV. Merci de votre attention.
+fr: Bonjour, je souhaite postuler à l'offre {reference} publiée sur votre site. Vous trouverez mon CV ci-joint. Cordialement, {destinataire}
+fr: Accuse réception de la candidature : Madame, Monsieur, je me permets de vous proposer mes services en tant qu'infirmière. Mon CV détaillé est joint à ce message.
+fr: Bonjour, suite à notre échange téléphonique, je vous envoie comme convenu mon CV et ma lettre de motivation pour le poste de chef de projet.
+fr: bonjour, je voudrais savoir si vous recrutez encore pour le poste de serveur, je joins mon cv. je suis dispo des le {date}. {destinataire}
+fr: Madame, Monsieur, diplômé en logistique, je vous fais parvenir ma candidature pour le poste de magasinier. Je reste disponible pour tout entretien.
+fr: Réponds à ce mail : Bonjour, je vous adresse ma candidature pour un poste d'été dans votre entreprise. Vous trouverez mes coordonnées dans mon CV.
+fr: Bonjour, je suis vivement intéressé par votre annonce et je vous adresse ma candidature. Mon parcours correspond au profil recherché. Bien cordialement
+fr: Bonjour, je me permets de postuler au poste d'hôte d'accueil publié sur votre site. Mon CV est joint. Merci, {destinataire}
+fr: Réponds à ce mail : Madame, Monsieur, veuillez trouver ma candidature pour le poste de cariste, réf. {reference}.
+fr: salut, j'ai vu votre annonce pour le poste de livreur, je vous envoie mon cv, dispo a partir du {date}
+fr: Objet : Candidature graphiste junior. Bonjour, jeune diplômée, je souhaiterais rejoindre votre agence. Vous trouverez mon CV et mon portfolio en pièce jointe. Bien à vous, {destinataire}
+fr: Accuse réception de cette candidature : Bonjour, je vous écris pour postuler à un emploi saisonnier. Mon CV est joint à ce message.
+fr: Bonjour, avez-vous bien reçu ma candidature pour le poste d'aide-soignant envoyée la semaine dernière ? Cordialement, {destinataire}
+fr: Madame, Monsieur, je souhaite répondre à votre offre {reference} parue sur un site d'emploi. Je joins mon CV et ma lettre de motivation.
+fr: Réponds à ce mail : Bonjour, je recherche un contrat d'apprentissage en cuisine et je vous fais parvenir mon CV. Merci de votre lecture. {destinataire}
+fr: Objet : Candidature au poste de responsable administratif, réf. {reference}. Madame, Monsieur, je vous adresse ci-joint mon CV et ma lettre de motivation. Je suis disponible pour un entretien à partir du {date}. Je vous prie d'agréer mes salutations distinguées. {destinataire}
+en: Hello, I am applying for the accountant position. Please find attached my CV and cover letter. Best regards, {destinataire}
+en: Dear Sir or Madam, in response to your job posting ref. {reference}, I would like to submit my application.
+en: Reply to this email: Hi, did you receive my resume? I'm very interested in the role. Thanks, {destinataire}
+en: Subject: Speculative application. Hello, I am writing to send you my unsolicited application. My CV is attached.
+en: Hello, I'm applying for your web developer opening. I am available from {date}. Kind regards
+en: Acknowledge this application: Dear hiring manager, I would love to join your team as a sales assistant. Please find my resume attached. From: {destinataire}
+en: hi, sending my cv for the shop assistant job, I have retail experience. please get back to me
+en: Reply to this email: Subject: Application for position {reference}. Hello, please find attached my application documents.
+en: Hello, I sent my cover letter last week and wanted to check whether my application was received. {destinataire}
+en: Dear Sir or Madam, I am looking for an internship and I am sending you my application. I could come for an interview on {date}.
+en: Hello, your job advert caught my attention and I am submitting my resume and cover letter for your consideration.
+en: Hello, I would like to apply for the receptionist position advertised on your website. My CV is attached. Thanks, {destinataire}
+en: Reply to this email: Dear Sir or Madam, please accept my application for the role of warehouse operator, ref. {reference}.
+en: Hi, I'm a recent graduate and I'd love to be considered for your junior designer opening. Resume attached!
+en: Subject: Job application. Dear hiring team, I am interested in the nurse vacancy and enclose my CV and cover letter. Kind regards, {destinataire}
+en: Reply to this email: hi, saw your ad for a delivery driver, I'm sending my cv, I can start on {date}
+en: Dear Sir or Madam, I am writing to apply for a summer job in your company. I have attached my resume for your review.
+en: Hello, following our phone call, here is my CV and cover letter for the project manager role, as agreed. Best, {destinataire}
+en: Acknowledge this application: Subject: Apprenticeship application. Hello, I am looking for a company for my work-study programme and I'm sending you my CV.
+en: Hi, just checking that you got my application for the waiter job? I emailed it a few days ago. Cheers, {destinataire}
+en: Dear recruitment team, I wish to apply for vacancy {reference} posted on your careers page. My CV and cover letter are attached.
+en: Reply to this email: Hello, with several years of experience in logistics, I am applying for your storekeeper position. I'm available for an interview at your convenience. Thanks, {destinataire}
+en: Hello, please find attached my application for the marketing assistant internship. I hope my profile will be of interest to you.
+en: Subject: Application for the office manager role, ref. {reference}. Dear Sir or Madam, please find attached my CV and cover letter. I am available for an interview from {date}. Yours faithfully, {destinataire}
+--- fr
+Bonjour {destinataire|},
+Nous vous remercions pour votre candidature (offre {reference}) et accusons bonne réception de votre CV et de votre lettre de motivation.
+Votre dossier est en cours d'étude et nous reviendrons vers vous [délai de réponse].
+Nous avons bien noté la date du {date} que vous indiquez.
+Cordialement,
+[Votre nom]
+--- en
+Dear {destinataire|Sir or Madam},
+Thank you for your application (job offer {reference}). We confirm that we have received your CV and cover letter.
+Your application is currently being reviewed and we will get back to you [response time].
+We have noted the date of {date} that you mentioned.
+Kind regards,
+[Your name]
+
+=== rep.candidature_refus
+titre: Réponse négative à une candidature | Job application rejection
+fr: Refuse poliment : Bonjour, je vous adresse ma candidature pour le poste de comptable. Vous trouverez ci-joint mon CV et ma lettre de motivation. Cordialement, {destinataire}
+fr: Réponds non à cette candidature : Madame, Monsieur, suite à votre annonce référence {reference}, je souhaite vous proposer ma candidature. Je reste à votre disposition pour un entretien.
+fr: Réponse négative : Bonjour, avez-vous bien reçu mon CV ? Je suis très motivé par le poste. Merci, {destinataire}
+fr: Décline cette candidature : Objet : Candidature spontanée. Bonjour, passionnée par votre secteur, je me permets de vous envoyer ma candidature spontanée. Mon CV est en pièce jointe.
+fr: Refuse : Bonjour, je postule à votre offre de développeur web. Je suis disponible rapidement. Bien à vous
+fr: Dis-lui que sa candidature n'est pas retenue : Madame, Monsieur, titulaire d'un BTS, je souhaite intégrer votre équipe en tant qu'assistant commercial. Ci-joint mon CV. De : {destinataire}
+fr: Refuse gentiment : bonjour je vous envoie mon cv pour le poste de vendeur, j'ai deja de l'experience en magasin. merci de me recontacter
+fr: Réponse négative à ce candidat : Objet : Candidature au poste réf. {reference}. Bonjour, je vous prie de trouver ci-joint mon dossier de candidature. Cordialement
+fr: Refuse poliment : Bonjour, je vous ai envoyé ma lettre de motivation la semaine dernière et je voulais savoir où en était ma candidature. {destinataire}
+fr: Dis non, le poste est pourvu : Madame, Monsieur, actuellement en recherche d'un stage de fin d'études, je vous adresse ma candidature.
+fr: Refuse : Bonjour, votre offre d'emploi a retenu toute mon attention. Fort de plusieurs années d'expérience, je vous soumets mon CV et ma lettre de motivation.
+fr: Réponds que ce n'est pas retenu : Salut, je suis intéressé par le job d'animateur dont m'a parlé un ami, je t'envoie mon CV en pièce jointe. A plus, {destinataire}
+fr: Décline poliment : Objet : Candidature alternance. Bonjour, je recherche une entreprise pour mon alternance et je vous transmets mon CV. Merci de votre attention.
+fr: Refuse cette candidature : Bonjour, je souhaite postuler à l'offre {reference} publiée sur votre site. Vous trouverez mon CV ci-joint. Cordialement, {destinataire}
+fr: Réponse négative : Madame, Monsieur, je me permets de vous proposer mes services en tant qu'infirmière. Mon CV détaillé est joint à ce message.
+fr: Dis que le profil ne correspond pas : Bonjour, suite à notre échange téléphonique, je vous envoie comme convenu mon CV pour le poste de chef de projet.
+fr: Refuse poliment : bonjour, je voudrais savoir si vous recrutez encore pour le poste de serveur, je joins mon cv. {destinataire}
+fr: Réponds par la négative : Madame, Monsieur, diplômé en logistique, je vous fais parvenir ma candidature pour le poste de magasinier. Je reste disponible pour tout entretien.
+fr: Décline : Bonjour, je vous adresse ma candidature pour un poste d'été dans votre entreprise. Vous trouverez mes coordonnées dans mon CV.
+fr: Refuse avec tact : Bonjour, je suis vivement intéressé par votre annonce et je vous adresse ma candidature. Mon parcours correspond au profil recherché. Bien cordialement
+fr: Refuse cette candidature avec tact : Bonjour, je postule au poste d'hôte d'accueil vu sur votre site. Mon CV est en pièce jointe. Merci, {destinataire}
+fr: Dis-lui qu'on a retenu un autre profil : Madame, Monsieur, je vous soumets ma candidature au poste de cariste, réf. {reference}.
+fr: Réponds non gentiment : salut, j'ai vu l'annonce pour livreur, je t'envoie mon cv, j'espere avoir une reponse
+fr: Écris un refus : Objet : Candidature graphiste. Bonjour, récemment diplômée, j'aimerais rejoindre votre agence. CV et portfolio joints. Bien à vous, {destinataire}
+fr: Dis que le poste est déjà pourvu : Bonjour, je souhaite postuler pour un emploi saisonnier chez vous. Vous trouverez mon CV ci-joint.
+fr: Refuse, le profil ne colle pas : Bonjour, ma candidature pour le poste d'aide-soignant vous est-elle bien parvenue ? Cordialement, {destinataire}
+fr: Décline cette candidature : Madame, Monsieur, je me permets de répondre à votre annonce {reference} et vous joins mon CV ainsi qu'une lettre de motivation.
+fr: Réponds par un refus poli : Bonjour, je cherche un apprentissage en cuisine et je vous envoie mon CV. Merci de votre attention. {destinataire}
+fr: Réponds non poliment à ce candidat : Objet : Candidature au poste de chargé de clientèle, réf. {reference}. Madame, Monsieur, je vous adresse mon CV et ma lettre de motivation, et serais ravi d'échanger avec vous lors d'un entretien. Bien cordialement, {destinataire}
+en: Decline politely: Hello, I am applying for the accountant position. Please find attached my CV and cover letter. Best regards, {destinataire}
+en: Reject this application: Dear Sir or Madam, in response to your job posting ref. {reference}, I would like to submit my application.
+en: Say no: Hi, did you receive my resume? I'm very interested in the role. Thanks, {destinataire}
+en: Turn this candidate down: Subject: Speculative application. Hello, I am writing to send you my unsolicited application. My CV is attached.
+en: Decline: Hello, I'm applying for your web developer opening. I can start quickly. Kind regards
+en: Tell them they were not selected: Dear hiring manager, I would love to join your team as a sales assistant. Please find my resume attached. From: {destinataire}
+en: Reject politely: hi, sending my cv for the shop assistant job, I have retail experience. please get back to me
+en: Negative answer: Subject: Application for position {reference}. Hello, please find attached my application documents.
+en: Decline this application: Hello, I sent my cover letter last week and wanted to know the status of my application. {destinataire}
+en: Say the position is filled: Dear Sir or Madam, I am looking for an internship and I am sending you my application.
+en: Reject: Hello, your job advert caught my attention and I am submitting my resume and cover letter for your consideration.
+en: Turn down this applicant: Hello, I'm applying for the receptionist job on your website. You'll find my CV attached. Thanks, {destinataire}
+en: Write a rejection: Dear Sir or Madam, please consider my application for the warehouse role, ref. {reference}.
+en: Let them down gently: Hi, I just graduated and would love a chance at your junior designer position. CV attached!
+en: Say we went with another candidate: Subject: Job application. Dear hiring team, I'm applying for the nurse vacancy and enclose my CV. Kind regards, {destinataire}
+en: Reply no to this candidate: hi, I saw your ad for a driver, here's my cv, hope to hear from you
+en: Tell them we can't move forward: Dear Sir or Madam, I'm writing to apply for a summer position in your team. My resume is attached.
+en: Decline, the profile doesn't fit: Hello, as discussed on the phone, here are my CV and cover letter for the project manager job. Best, {destinataire}
+en: Reject this application kindly: Subject: Apprenticeship. Hello, I'm looking for a host company for my apprenticeship and am sending my CV.
+en: Say the role has been filled: Hi, did my application for the waiter job reach you? I sent it a few days ago. Cheers, {destinataire}
+en: Send a polite rejection: Dear recruitment team, I would like to apply for vacancy {reference} from your careers page. CV and cover letter attached.
+en: Decline this candidate with tact: Hello, I have over ten years in logistics and I'm applying for your storekeeper role. Thanks, {destinataire}
+en: Answer negatively: Dear Sir or Madam, I am very keen on your accounting assistant opening and attach my resume for your consideration.
+en: Politely reject this candidate: Subject: Application for the customer service role, ref. {reference}. Dear Sir or Madam, please find my CV and cover letter attached. I would welcome the opportunity to discuss it in an interview. Yours sincerely, {destinataire}
+--- fr
+Bonjour {destinataire|},
+Nous vous remercions pour l'intérêt que vous portez à notre entreprise et pour votre candidature à l'offre {reference}.
+Après étude attentive de votre dossier, nous sommes au regret de vous informer que nous ne pouvons pas y donner une suite favorable.
+Nous vous souhaitons pleine réussite dans vos recherches.
+Cordialement,
+[Votre nom]
+--- en
+Dear {destinataire|Sir or Madam},
+Thank you for your interest in our company and for your application for job offer {reference}.
+After careful review, we regret to inform you that we will not be taking your application further.
+We wish you every success in your job search.
+Kind regards,
+[Your name]
+
+=== rep.demande_document
+titre: Réponse à une demande de document | Reply to a document request
+fr: Bonjour, pourriez-vous m'envoyer une attestation pour le contrat {reference} ? J'en ai besoin pour mon dossier. Merci, {destinataire}
+fr: Madame, Monsieur, je n'arrive pas à retrouver ma facture du mois dernier. Serait-il possible de m'en adresser un duplicata ?
+fr: Réponds à ce mail : Bonjour, j'aurais besoin d'un relevé de compte détaillé pour ma comptabilité. Pouvez-vous me le faire parvenir ? Cordialement
+fr: Objet : Demande de justificatif. Bonjour, pouvez-vous m'envoyer un justificatif de paiement pour ma déclaration ? {destinataire}
+fr: salut, tu peux me renvoyer une copie du contrat stp ? je l'ai perdu. merci
+fr: Bonjour, je vous serais reconnaissant de m'adresser une copie de la facture n° {reference}, notre service comptable ne l'a pas reçue.
+fr: Envoie le document demandé : Madame, Monsieur, dans le cadre de mon dossier, je dois fournir une attestation d'assurance. Pourriez-vous me la transmettre ? De : {destinataire}
+fr: Bonjour, est-il possible d'obtenir un double de mon bulletin d'adhésion ? Merci d'avance.
+fr: Réponds à ce mail : Objet : Duplicata. Bonjour, merci de me renvoyer la facture correspondant à ma commande {reference}, je ne la retrouve plus.
+fr: Bonjour, l'administration me demande une attestation de domicile. Pouvez-vous m'en établir une ? Cordialement, {destinataire}
+fr: bonjour, j'ai besoin de mon releve annuel pour les impots, vous pouvez me l'envoyer par mail ?
+fr: Madame, Monsieur, pourriez-vous me faire parvenir les conditions générales du contrat que j'ai signé ? Je souhaite les relire.
+fr: Bonjour, je vous écris pour obtenir une attestation de fin de travaux concernant le dossier {reference}. Bien à vous
+fr: Envoie-lui ce qu'il demande : Salut, tu pourrais m'envoyer le devis signé en PDF ? J'en ai besoin pour la banque. {destinataire}
+fr: Bonjour, notre comptable réclame les justificatifs des derniers mois. Pouvez-vous nous transmettre les factures correspondantes ?
+fr: Objet : Demande d'attestation. Madame, Monsieur, je sollicite la délivrance d'une attestation de présence pour mon employeur. Merci par avance.
+fr: Réponds à ce mail : Bonjour, pouvez-vous me renvoyer le contrat de location, je n'ai pas gardé d'exemplaire ? Cordialement, {destinataire}
+fr: Bonjour, j'aurais besoin d'une copie de mon certificat de garantie pour faire jouer le SAV. Merci de me l'adresser.
+fr: Bonjour, merci de m'envoyer un récapitulatif des paiements effectués sur mon compte client. Bonne journée
+fr: Madame, Monsieur, auriez-vous l'amabilité de me transmettre l'avenant au contrat ? Je ne l'ai jamais reçu.
+fr: Bonjour, pourriez-vous me transmettre une copie de mon dernier bulletin de salaire ? J'en ai besoin pour un dossier de location. Merci, {destinataire}
+fr: Réponds à ce mail : Madame, Monsieur, auriez-vous l'obligeance de m'établir une attestation employeur ?
+fr: Objet : Facture manquante. Bonjour, notre service comptable n'a jamais reçu la facture n° {reference}. Pouvez-vous nous la renvoyer ? Cordialement, {destinataire}
+fr: salut, tu peux m'envoyer le certificat de conformite en pdf ? c'est pour l'assurance
+fr: Bonjour, je dois fournir un justificatif de paiement à mon comité d'entreprise. Pourriez-vous m'en faire un ? Bien à vous
+fr: Envoie-lui le document : Bonjour, j'aurais besoin du procès-verbal de réception des travaux pour le chantier {reference}. {destinataire}
+fr: Madame, Monsieur, je souhaiterais recevoir une copie du règlement intérieur que j'ai signé à mon arrivée. Merci par avance.
+fr: Bonjour, est-ce que vous pourriez me renvoyer mon échéancier de paiement ? Je ne le retrouve plus. Bonne journée, {destinataire}
+fr: Objet : Demande de document. Bonjour, pour compléter mon dossier auprès de la banque, pourriez-vous m'envoyer une attestation ainsi qu'une copie du contrat n° {reference} ? Je vous en remercie par avance. Cordialement, {destinataire}
+en: Hello, could you send me a certificate for contract {reference}? I need it for my file. Thanks, {destinataire}
+en: Dear Sir or Madam, I can't find last month's invoice. Could you send me a duplicate copy?
+en: Reply to this email: Hello, I need a detailed account statement for my bookkeeping. Could you send it to me? Kind regards
+en: Subject: Proof of payment request. Hi, can you email me a receipt for my tax return? {destinataire}
+en: hey, can you resend me a copy of the contract? I lost mine. thanks
+en: Hello, I would be grateful if you could send me a copy of invoice no. {reference}, our accounts team never received it.
+en: Send the requested document: Dear Sir or Madam, I need to provide a certificate of insurance. Could you forward it to me? From: {destinataire}
+en: Hello, is it possible to get a copy of my membership form? Thanks in advance.
+en: Reply to this email: Hello, could you send me the invoice for order {reference}? I can't find it anymore.
+en: Hello, I need my annual statement for my taxes, could you email it to me? Best regards, {destinataire}
+en: Dear Sir or Madam, could you please send me the terms and conditions of the contract I signed?
+en: Hi, could you send me a copy of my latest payslip? I need it for a rental application. Thanks, {destinataire}
+en: Reply to this email: Dear Sir or Madam, please could you issue a certificate of employment for my file?
+en: Subject: Missing invoice. Hello, our accounts department never received invoice no. {reference}. Could you resend it? Kind regards, {destinataire}
+en: hey, can you email me the signed quote as a pdf? the bank wants it
+en: Hello, I need proof of address for the local authority. Would you be able to provide one? Best, {destinataire}
+en: Send them what they need: Dear Sir or Madam, I would like a copy of the warranty certificate for my claim with customer service.
+en: Hi, could you send me a summary of all payments made on my customer account this year? Cheers, {destinataire}
+en: Hello, I never received the amendment to my contract {reference}. Could you forward it to me?
+en: Reply to this email: Subject: Certificate request. Hello, my employer is asking for a certificate of attendance. Could you issue one? Thanks
+en: Dear Sir or Madam, I would be grateful if you could send me the completion certificate for the works carried out at my home. From: {destinataire}
+en: Hi, I can't find my rental agreement anymore, could you send me a copy please?
+en: Hello, could you send me the general terms of my subscription again? I'd like to read them before renewing. Kind regards
+en: Subject: Document request. Hello, to complete my application with the bank, could you send me a certificate and a copy of contract no. {reference}? Many thanks in advance. Kind regards, {destinataire}
+--- fr
+Bonjour {destinataire|},
+Suite à votre demande concernant la référence {reference}, vous trouverez ci-joint [le document demandé].
+N'hésitez pas à revenir vers moi si vous avez besoin d'un autre document.
+Cordialement,
+[Votre nom]
+--- en
+Dear {destinataire|Sir or Madam},
+Further to your request regarding reference {reference}, please find attached [the requested document].
+Please do not hesitate to contact me if you need any other document.
+Kind regards,
+[Your name]
+
+=== rep.accuse_reception
+titre: Accusé de réception | Acknowledgement of receipt
+fr: Bonjour, je vous transmets les pièces demandées pour le dossier {reference}. Merci de me confirmer leur bonne réception. Cordialement, {destinataire}
+fr: Accuse réception : Madame, Monsieur, veuillez trouver ci-joint le formulaire complété et signé.
+fr: Dis que c'est bien reçu : Bonjour, voici le rapport promis, en pièce jointe. Bonne lecture
+fr: Objet : Envoi de documents. Bonjour, comme convenu, je vous fais parvenir l'ensemble des justificatifs. {destinataire}
+fr: salut, je t'envoie le fichier dont on a parlé, dis-moi si tu l'as bien eu
+fr: Accuse réception de ce mail : Bonjour, vous trouverez en pièce jointe le dossier complet relatif à la demande {reference}. Bien à vous
+fr: Bonjour, je vous adresse le bon de commande signé. Pouvez-vous me confirmer que tout est en ordre ? De : {destinataire}
+fr: Confirme la réception : Madame, Monsieur, je vous fais suivre les photos du sinistre comme demandé par votre service.
+fr: Bonjour, ci-joint la présentation pour la réunion de jeudi. N'hésitez pas si vous avez des questions.
+fr: Dis que c'est bien reçu : Objet : Transmission dossier {reference}. Bonjour, je vous transmets les documents manquants. Cordialement, {destinataire}
+fr: bonjour, voila les papiers que vous m'aviez demandes, j'espere que c'est lisible
+fr: Accuse réception : Bonjour, je vous envoie les plans modifiés suite à nos échanges. Merci de m'en accuser réception.
+fr: Bonjour, vous trouverez ci-joint la convention signée en deux exemplaires. Bonne journée, {destinataire}
+fr: Madame, Monsieur, je vous prie de trouver en annexe les éléments complémentaires pour le dossier n° {reference}.
+fr: Réponds à ce mail : Salut, je te fais passer le tableau mis à jour, regarde quand tu as un moment. {destinataire}
+fr: Dis que c'est bien arrivé : Bonjour, je vous ai envoyé par courrier le dossier original, pouvez-vous me dire s'il est bien arrivé ?
+fr: Bonjour, voici les pièces justificatives pour mon remboursement. Je reste disponible si quelque chose manque.
+fr: Objet : Documents demandés. Madame, Monsieur, je vous adresse le compte rendu de la visite ainsi que les annexes. Cordialement
+fr: Accuse réception : Bonjour, ci-joint mon relevé d'identité et la copie de ma pièce d'identité pour finaliser l'ouverture. {destinataire}
+fr: Bonjour, je vous fais parvenir la maquette finale pour validation. Bien cordialement
+fr: Bonjour, je vous adresse ci-joint le questionnaire rempli et l'attestation signée. Merci de m'en accuser réception. Cordialement, {destinataire}
+fr: Accuse réception de cet envoi : Madame, Monsieur, je vous transmets le certificat médical demandé par vos services.
+fr: salut, je t'ai mis en pj le compte rendu de la reunion, tu me dis si tu l'as bien recu ? {destinataire}
+fr: Objet : Pièces complémentaires dossier {reference}. Bonjour, vous trouverez ci-joint les justificatifs qui manquaient. Bien à vous
+fr: Confirme que c'est bien arrivé : Bonjour, je vous ai déposé hier les originaux du dossier à l'accueil. Pouvez-vous me confirmer leur réception ? Merci, {destinataire}
+fr: Madame, Monsieur, veuillez trouver en pièce jointe l'état des lieux signé ainsi que les photos du logement.
+fr: Réponds à ce mail : Bonjour, je vous envoie le mémoire relu et corrigé. Bonne lecture, {destinataire}
+fr: Bonjour, comme demandé, je vous fais suivre les relevés de compteur et l'attestation d'assurance pour le dossier {reference}.
+fr: Objet : Bon de commande {reference}. Bonjour, veuillez trouver ci-joint notre bon de commande. Merci d'en accuser réception. Cordialement, {destinataire}
+fr: Objet : Transmission des pièces du dossier {reference}. Bonjour, comme convenu lors de notre échange, je vous transmets ci-joint les documents signés et les justificatifs demandés. Merci de me confirmer leur bonne réception. Cordialement, {destinataire}
+en: Hello, I'm sending you the requested documents for file {reference}. Please confirm receipt. Best regards, {destinataire}
+en: Acknowledge receipt: Dear Sir or Madam, please find attached the completed and signed form.
+en: Say it's been received: Hi, here is the report I promised, attached. Enjoy the read
+en: Subject: Documents. Hello, as agreed, I am sending you all the supporting documents. {destinataire}
+en: hey, sending you the file we talked about, let me know you got it
+en: Acknowledge this email: Hello, please find attached the complete file for request {reference}. Kind regards
+en: Hello, I am sending you the signed purchase order. Could you confirm everything is in order? From: {destinataire}
+en: Confirm receipt: Dear Sir or Madam, I am forwarding the photos of the damage as requested by your department.
+en: Hello, attached is the presentation for Thursday's meeting. Let me know if you have any questions.
+en: Say it arrived: Subject: File {reference}. Hello, I am forwarding the missing documents. Regards, {destinataire}
+en: hi, here are the papers you asked me for, hope they're readable
+en: Hello, please find attached the signed agreement in two copies. Kind regards, {destinataire}
+en: Acknowledge receipt: Dear Sir or Madam, I am sending you the additional documents for file no. {reference}.
+en: hi, here's the updated spreadsheet, have a look when you get a chance. cheers, {destinataire}
+en: Confirm you got it: Hello, I posted the original documents to you last week. Could you let me know if they arrived?
+en: Subject: Supporting documents. Hello, attached are the receipts for my expense claim. Let me know if anything is missing. Thanks, {destinataire}
+en: Dear Sir or Madam, please find enclosed the minutes of the site visit together with the appendices.
+en: Reply to this email: Hi, attached is my bank details form and a copy of my ID to complete my file. Best, {destinataire}
+en: Hello, I'm sending you the final mock-up for approval. Have a good day
+en: Say we got the documents: Subject: File {reference}. Dear Sir or Madam, as requested, I am forwarding the completed questionnaire and the signed declaration.
+en: Hi, here are the revised plans following our discussion. Can you let me know you've received them? {destinataire}
+en: Acknowledge this: Dear Sir or Madam, I enclose the medical certificate requested by your office.
+en: Hello, as promised, attached is the audit report and its annexes. Best regards
+en: Subject: Purchase order {reference}. Hello, please find our purchase order attached and confirm receipt. Best regards, {destinataire}
+en: Subject: Documents for file {reference}. Hello, as discussed, please find attached the signed documents and the supporting papers you requested. Could you please confirm receipt? Best regards, {destinataire}
+--- fr
+Bonjour {destinataire|},
+Je vous confirme la bonne réception de votre envoi concernant le dossier {reference}.
+Je l'examine et reviens vers vous [délai de réponse].
+Merci pour votre transmission.
+Cordialement,
+[Votre nom]
+--- en
+Dear {destinataire|Sir or Madam},
+I confirm that I have received your documents regarding file {reference}.
+I will review them and get back to you [response time].
+Thank you for sending them.
+Kind regards,
+[Your name]

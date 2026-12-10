@@ -1,0 +1,213 @@
+# © 2026 Tony dev web. Licence PolyForm Noncommercial 1.0.0 (voir LICENSE).
+# Famille « reglages » : Réglages de l'appli : thème, plein écran, son, nouvelle conversation.
+# Format : voir taches/LISEZMOI.txt. « test » = phrase réservée au test (jamais vue à l'entraînement).
+
+groupe: Le reste de l'appli
+
+tache: apparence.sombre
+fr: Passe en mode sombre.
+fr: Passe l'écran en sombre.
+fr: Mets l'écran en sombre.
+fr: Passe l'affichage en sombre.
+fr: Assombris l'écran.
+fr: Mets le thème sombre.
+fr: Active le mode nuit.
+fr: Thème foncé stp.
+fr: Bascule en sombre.
+fr: Mode sombre.
+fr: J'ai mal aux yeux, mets le fond noir.
+fr: Désactive le mode clair.
+fr: Enlève le thème clair.
+fr: Coupe le mode jour.
+fr: Mode nuit stp.
+fr: Mets l'application en sombre.
+fr: Passe toute l'application en thème sombre.
+fr: L'appli en mode nuit stp.
+test fr: Passe l'appli en sombre.
+en: Switch to dark mode.
+en: Turn on the dark theme.
+en: Dark mode please.
+en: Turn on night mode.
+en: Night mode please.
+en: Turn off light mode.
+en: Disable the light theme.
+en: Switch off light mode.
+en: Put the app in dark mode.
+en: Make the whole app dark.
+test en: Enable night mode.
+
+tache: apparence.claire
+fr: Passe en mode clair.
+fr: Mets le thème clair.
+fr: Reviens au mode jour.
+fr: Thème clair stp.
+fr: Bascule en clair.
+fr: Mode clair.
+fr: Enlève le mode sombre.
+fr: Désactive le mode sombre.
+fr: Coupe le mode nuit.
+fr: Enlève le thème foncé.
+fr: Mode jour stp.
+fr: Remets le mode clair.
+fr: Fond blanc stp.
+fr: Repasse en mode clair.
+fr: Remets l'appli en clair.
+fr: Repasse l'affichage en clair.
+fr: Mets l'application en clair.
+fr: Passe toute l'application en thème clair.
+test fr: Repasse l'appli en clair.
+en: Switch to light mode.
+en: Turn on the light theme.
+en: Light mode please.
+en: Turn off night mode.
+en: Disable dark mode.
+en: Switch off the dark theme.
+en: Day mode please.
+en: Enable light mode.
+en: Go back to light mode.
+en: White background please.
+en: Switch the app back to light.
+en: Put the app in light mode.
+en: Make the whole app light.
+test en: Turn off dark mode.
+
+tache: plein_ecran
+fr: Passe en plein écran.
+fr: Mets en grand écran.
+fr: Agrandis la fenêtre en plein écran.
+fr: Plein écran stp.
+fr: Affiche en plein écran.
+fr: Mode plein écran.
+fr: Sors du plein écran.
+test fr: Passe en grand écran.
+en: Go full screen.
+en: Make the window full screen.
+en: Full screen please.
+test en: Toggle full screen.
+
+tache: haut_parleur.activer
+fr: Active le haut-parleur.
+fr: Allume le son.
+fr: Mets le son.
+fr: Remets le son stp.
+fr: Active les haut-parleurs.
+fr: Lance le haut-parleur.
+fr: Je veux entendre les réponses.
+fr: Démarre le son.
+fr: Allume les haut-parleurs.
+fr: Lance le son.
+fr: Parle à voix haute.
+test fr: Démarre les haut-parleurs.
+en: Turn on the speaker.
+en: Unmute.
+en: Switch the sound on.
+en: Start the sound.
+en: Switch on the speakers.
+test en: Start the speakers.
+
+tache: haut_parleur.couper
+fr: Coupe le haut-parleur.
+fr: Coupe le son.
+fr: Mets en sourdine.
+fr: Éteins le son stp.
+fr: Silence.
+fr: Désactive les haut-parleurs.
+fr: Plus de son.
+fr: Arrête le son.
+fr: Stoppe le haut-parleur.
+fr: Éteins les haut-parleurs.
+fr: Arrête de parler.
+test fr: Arrête le haut-parleur.
+en: Turn off the speaker.
+en: Mute.
+en: Switch the sound off.
+en: Stop the sound.
+en: Switch off the speakers.
+test en: Stop the speaker.
+
+tache: conversation.nouvelle
+fr: Nouvelle conversation.
+fr: On repart de zéro.
+fr: Nouvelle discussion.
+fr: Ouvre une nouvelle conversation.
+fr: On recommence à zéro.
+fr: Efface et repars de zéro.
+fr: Démarre une nouvelle conversation.
+fr: Nouveau fil de discussion.
+fr: On recommence une conversation.
+test fr: Commence une nouvelle discussion.
+en: New conversation.
+en: Open a new conversation.
+en: Start over.
+en: Start a new chat.
+en: Begin a new conversation.
+en: Let's begin a fresh chat.
+test en: Let's start a new chat.
+
+tache: volume.monter
+fr: Monte le volume.
+fr: Augmente le volume.
+fr: Plus fort.
+fr: Parle plus fort.
+fr: Monte un peu le volume.
+fr: Le volume est trop bas, monte-le.
+fr: Mets le volume plus fort.
+fr: Augmente le volume du haut-parleur.
+fr: Volume plus fort stp.
+fr: Pousse le volume.
+fr: Tu peux monter le volume ?
+fr: Peux-tu parler plus fort ?
+fr: Mets plus fort.
+fr: Monte le son un peu.
+fr: Monte le son.
+fr: Augmente le son.
+fr: Monte le son stp.
+fr: Mets le son plus fort.
+fr: Le son est trop bas.
+test fr: Tu peux mettre le volume un peu plus fort ?
+en: Turn the volume up.
+en: Volume up.
+en: Louder.
+en: Speak louder.
+en: Increase the volume.
+en: It's too quiet, turn it up.
+en: Raise the volume a bit.
+en: Can you turn the volume up?
+en: Could you speak louder?
+en: Make it louder.
+en: Make the volume higher.
+en: Can you make it a bit louder?
+test en: Could you make the volume a bit louder?
+
+tache: volume.baisser
+fr: Baisse le volume.
+fr: Baisse le son.
+fr: Baisse le son stp.
+fr: Le son est trop fort.
+fr: Diminue le volume.
+fr: Moins fort.
+fr: Parle moins fort.
+fr: Baisse un peu le volume.
+fr: Le volume est trop fort, baisse-le.
+fr: Mets le volume moins fort.
+fr: Diminue le volume du haut-parleur.
+fr: Volume moins fort stp.
+fr: Réduis le volume.
+fr: Tu peux baisser le volume ?
+fr: Peux-tu parler moins fort ?
+fr: Mets moins fort.
+fr: Baisse le son un peu.
+test fr: Tu peux mettre le volume un peu moins fort ?
+en: Turn the volume down.
+en: Volume down.
+en: Quieter.
+en: Speak more quietly.
+en: Decrease the volume.
+en: It's too loud, turn it down.
+en: Lower the volume a bit.
+en: Can you turn the volume down?
+en: Could you speak more quietly?
+en: Make it quieter.
+en: Make the volume lower.
+en: Can you make it a bit quieter?
+test en: Could you make the volume a bit quieter?

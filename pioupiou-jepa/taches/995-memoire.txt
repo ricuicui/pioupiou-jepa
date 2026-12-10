@@ -1,0 +1,87 @@
+# © 2026 Tony dev web. Licence PolyForm Noncommercial 1.0.0 (voir LICENSE).
+# Famille « memoire » : se souvenir de ce que la personne a dit plus tôt dans la conversation.
+# Phrases inventées (session « mémoire », 26/11), aucune tirée d'un banc.
+# Fichier mis après 99-outils : les exemples déjà tirés des autres familles ne changent pas.
+
+groupe: Pioupiou
+
+tache: conversation.rappel
+fr: Comment s'appelle mon lapin, tu te rappelles ?
+fr: Tu te rappelles le prénom de mon neveu ?
+fr: Ma tortue, tu te rappelles son nom ?
+fr: Redis-moi comment s'appelle mon cousin.
+fr: J'ai oublié, comment s'appelle ma voisine ?
+fr: Comment je m'appelle, déjà ?
+fr: Mon prénom, tu l'as retenu ?
+fr: Rappelle-moi le prénom de ma collègue.
+fr: Quel jour est ma réunion avec le banquier ?
+fr: Rappelle-moi quel jour tombe mon entretien.
+fr: Le piano, je t'avais dit que c'était quel jour ?
+fr: Le match de mon fils, c'est quel jour déjà ?
+fr: Redis-moi le jour de ma visite chez l'ostéopathe.
+fr: Quelle date t'ai-je donnée pour mon mariage ?
+fr: Mon examen, je t'ai dit qu'il tombait à quelle date ?
+fr: C'était quelle date, mon retour de vacances ?
+fr: À quelle heure est ma séance de kiné, déjà ?
+fr: Tu te souviens de l'heure de mon train ?
+fr: Rappelle-moi l'heure de mon dîner avec Paul.
+fr: Mon cours de danse, c'est à quelle heure ?
+fr: Tu as gardé en tête la combinaison de mon cadenas ?
+fr: Redis-moi le numéro de ma chambre d'hôtel.
+fr: J'ai oublié le digicode de mon immeuble, tu l'as noté ?
+fr: Quel numéro de place t'ai-je donné pour ma voiture ?
+fr: Dans quelle ville je t'ai dit que j'habitais ?
+fr: Tu te rappelles où j'habite ?
+fr: Ma formation, je t'ai dit qu'elle se passait dans quelle salle ?
+fr: Redis-moi la salle de ma conférence.
+fr: Qu'est-ce que je t'ai dit tout à l'heure sur mon dentiste ?
+fr: Tu te souviens de ce que je t'ai dit sur ma voiture ?
+fr: Je t'en ai parlé il y a deux minutes, tu te rappelles ?
+fr: Rappelle-moi ce que je viens de te dire.
+fr: Tu as retenu le nom de mon hamster ?
+fr: Tu peux me redire le prénom de ma fille ?
+fr: Tu te souviens quel jour je pars en voyage ?
+fr: Mon rendez-vous chez le garagiste, c'était à quelle heure ?
+fr: Je t'ai donné le code de la boîte à clés, c'est lequel ?
+fr: Quel était le nom du restaurant dont je t'ai parlé ?
+fr: Mon prof de guitare, tu te rappelles son nom ?
+fr: Tu peux me rappeler ce que je t'ai raconté au début ?
+test fr: Tu te rappelles comment s'appelle mon poisson rouge ?
+en: My rabbit, do you recall what I named him?
+en: Do you remember my nephew's name?
+en: What did I say my tortoise was called?
+en: Remind me of my cousin's name.
+en: I forgot, what's my neighbour called?
+en: Do you remember my name?
+en: What did I tell you my name was?
+en: Remind me of my colleague's first name.
+en: Which day is my meeting with the bank?
+en: That interview I mentioned, which day did I say?
+en: What day is my piano lesson again?
+en: My son's match, which day was it?
+en: What date did I give you for my wedding?
+en: Remind me of the date of my exam.
+en: What time is my physio session again?
+en: Do you remember the time of my train?
+en: Remind me what time my dinner with Paul is.
+en: What's the code for my padlock again?
+en: Tell me my hotel room number again.
+en: I forgot the door code of my building, did you note it?
+en: Which city did I say I live in?
+en: Do you remember where I live?
+en: Which room is my training in?
+en: What did I tell you earlier about my dentist?
+en: Do you remember what I said about my car?
+en: I mentioned it a minute ago, do you remember?
+en: Remind me what I just told you.
+en: Did you catch my hamster's name?
+en: Can you tell me my daughter's name again?
+en: Do you remember which day I'm leaving on my trip?
+en: What time was my appointment at the garage?
+en: I gave you the key box code, what was it?
+en: What was the name of the restaurant I told you about?
+en: Remind me of my guitar teacher's name.
+en: Can you remind me what I told you at the start?
+en: What was the parking spot number I gave you?
+en: Which day did I say the party was?
+test en: Do you remember what my goldfish is called?

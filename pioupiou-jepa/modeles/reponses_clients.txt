@@ -1,0 +1,442 @@
+# © 2026 Tony dev web. Licence PolyForm Noncommercial 1.0.0 (voir LICENSE).
+# Modèles de réponses à des e-mails reçus (lot 1).
+
+=== rep.demande_devis
+titre: Réponse à une demande de devis | Reply to a quote request
+fr: Bonjour, pourriez-vous m'établir un devis pour la rénovation de ma salle de bain ? Cordialement, {destinataire}
+fr: Objet : Demande de devis. Bonjour, nous souhaitons repeindre les bureaux de notre agence, pouvez-vous nous faire une proposition chiffrée ? Merci d'avance.
+fr: Réponds à ce mail : Bonjour, j'aurais besoin d'un devis pour l'entretien de mon jardin, environ deux fois par mois. Bien à vous, {destinataire}
+fr: Salut, tu pourrais me faire un devis pour refaire le site de mon resto ? Mon budget tourne autour de {montant}. Merci !
+fr: Bonjour, combien me coûterait la pose d'un parquet dans un salon ? J'aimerais un devis détaillé. {destinataire}
+fr: Objet : Devis déménagement. Bonjour, je déménage le {date} et je voudrais connaître le prix pour un trois pièces. Merci de m'envoyer un devis.
+fr: Réponds à ce mail : Madame, Monsieur, notre association organise un repas et souhaite un devis pour un traiteur. Pouvez-vous nous chiffrer la prestation ? Cordialement, {destinataire}
+fr: bonjour, je voudrais un devis pour changer ma chaudiere, c est urgent. merci
+fr: Bonjour, nous recherchons un prestataire pour imprimer des flyers et des affiches. Quel serait votre tarif pour notre commande ? Pouvez-vous nous adresser un devis ?
+fr: Bonjour, je souhaite faire installer des panneaux solaires sur ma toiture. Pourriez-vous passer pour établir un devis ? De : {destinataire}
+fr: Objet : Demande de prix. Bonjour, nous voudrions une offre chiffrée pour la maintenance informatique de notre cabinet, pour un budget de {montant} par an maximum.
+fr: Réponds à ce mail : Coucou, tu peux me dire combien tu prendrais pour les photos de notre mariage ? Il me faudrait un devis. Bises
+fr: Bonjour, merci de me faire parvenir un devis pour la fabrication d'une cuisine sur mesure, livraison souhaitée pour le {date}. Cordialement, {destinataire}
+fr: Bonjour, quel prix pour le nettoyage de vitres d'un immeuble de bureaux ? Merci de nous envoyer votre meilleure offre.
+fr: Bonjour, j'ai vu vos réalisations en ligne et j'aimerais un devis pour une terrasse en bois. Bonne journée.
+fr: Objet : Devis formation. Bonjour, nous souhaitons former notre équipe à la bureautique. Pourriez-vous nous transmettre un devis ? Bien cordialement, {destinataire}
+fr: Réponds à ce mail : Bonjour, combien coûterait la traduction d'un dossier technique d'une cinquantaine de pages ? J'attends votre devis.
+fr: Bonjour, nous voudrions louer du matériel de sonorisation pour un concert le {date}. Pouvez-vous nous faire un devis ? Merci.
+fr: Bonjour, pouvez-vous chiffrer la réfection de la toiture de notre grange ? Notre enveloppe est de {montant}. {destinataire}
+fr: Bonjour, j'aimerais recevoir un devis pour la création d'un logo et d'une charte graphique pour ma boutique. Merci par avance.
+fr: Réponds à ce mail : Bonjour, je dois faire isoler mes combles, pouvez-vous me proposer un tarif ?
+fr: Bonjour, pourriez-vous me chiffrer la pose d'une clôture autour de mon terrain ? Merci, {destinataire}
+fr: Bonsoir, combien prendriez-vous pour repeindre une chambre et un couloir ? J'attends votre devis.
+fr: Réponds à ce mail : Bonjour, nous aimerions un devis pour des tenues brodées au logo du club. Budget : {montant}. {destinataire}
+fr: Objet : Devis élagage. Bonjour, j'ai trois grands arbres à tailler dans mon jardin, pouvez-vous m'envoyer un prix ?
+fr: Bonjour, je voudrais un devis pour un buffet de cinquante personnes le {date}. Bien à vous, {destinataire}
+fr: Salut, tu me fais un devis pour la vidange et les pneus de ma voiture ? Merci
+fr: Madame, Monsieur, nous sollicitons un devis pour le désamiantage d'un hangar. Cordialement, {destinataire}
+fr: bonjour, combien pour poser une porte d entree blindee ? un devis svp
+fr: Objet : Demande de devis pour travaux. Bonjour, nous aimerions faire refaire l'électricité de notre maison avant le {date}, avec un budget d'environ {montant}. Pourriez-vous nous envoyer un devis détaillé ? Merci beaucoup, {destinataire}
+en: Hello, could you send me a quote for redecorating my living room? Best regards, {destinataire}
+en: Subject: Quote request. Hi, we need a price for cleaning our offices every week. Can you send us a quote?
+en: Reply to this email: Hello, how much would you charge to build a website for my bakery? My budget is about {montant}. Thanks, {destinataire}
+en: Hi, I'd like a quote for moving house on {date}, it's a two-bedroom flat.
+en: Good morning, could you provide an estimate for replacing the windows in our house? Kind regards
+en: Subject: Catering quote. Hello, our company is planning a dinner and would like a quote for catering. Regards, {destinataire}
+en: Reply to this email: hi can u give me a price for fixing my roof? thx
+en: Hello, we are looking for a printer for our brochures. Could you send us your best quote?
+en: Dear Sir or Madam, please send me a detailed estimate for a fitted kitchen, delivery by {date}. {destinataire}
+en: Hi, what would it cost to hire you to photograph our wedding? I'd love a quote.
+en: Reply to this email: Hello, we would like a quote for IT support for our small office, budget {montant} per year.
+en: Hello, could you give us a quote for translating a technical manual? Thank you.
+en: Hi, could you quote me for painting the outside of my house? Thanks, {destinataire}
+en: Dear team, we would like a quote for supplying office furniture for twelve desks. Kind regards, {destinataire}
+en: Good morning, how much would a full garden makeover cost? Please send me an estimate.
+en: Reply to this email: Hi, I need a quote for laying new carpet in three bedrooms, ideally before {date}. Cheers, {destinataire}
+en: Hello, can I get a price estimate for a custom wardrobe? Best, {destinataire}
+en: Hi there, what would you charge to service our boiler and radiators? A written quote would be great.
+en: Dear team, please quote us for a company logo and business cards. Our budget is {montant}.
+en: Hello, we're planning a party for sixty guests on {date}. Could you quote for the DJ and lighting? Thanks
+en: Reply to this email: Good morning, I would like an estimate for tiling my kitchen floor. Kind regards, {destinataire}
+en: Hi, how much for weekly window cleaning at our shop? Send me a quote please. Cheers
+en: Hello, could you put together a quote for insulating our loft? We have about {montant} to spend. Best regards, {destinataire}
+en: Dear team, we need pricing for a three-day spreadsheet training course for our staff. Could you send a quote?
+en: Subject: Quote for renovation. Hello, we would like to renovate our bathroom before {date} and our budget is around {montant}. Could you send us a detailed quote? Best regards, {destinataire}
+--- fr
+Bonjour {destinataire|},
+Merci pour votre demande de devis et pour l'intérêt que vous portez à nos services.
+Vous trouverez [notre devis ci-joint / notre devis sous délai], établi d'après les éléments que vous nous avez transmis.
+Nous avons bien noté la date souhaitée du {date} et votre budget de {montant}.
+N'hésitez pas à revenir vers nous pour toute question ou pour ajuster la proposition.
+Cordialement,
+[Votre nom]
+--- en
+Dear {destinataire|Sir or Madam},
+Thank you for your quote request and for your interest in our services.
+Please find [our quote attached / our quote, which will follow shortly], based on the information you provided.
+We have noted your preferred date of {date} and your budget of {montant}.
+Please do not hesitate to contact us with any questions or if you would like to adjust the proposal.
+Kind regards,
+[Your name]
+
+=== rep.reclamation
+titre: Réponse à une réclamation | Reply to a complaint
+fr: Bonjour, j'ai reçu mon colis ce matin et le vase était cassé. Je suis très déçue. Cordialement, {destinataire}
+fr: Objet : Réclamation. Bonjour, la commande n° {reference} est arrivée incomplète, il manque deux articles. Merci de faire le nécessaire.
+fr: Réponds à ce mail : Bonjour, le technicien devait passer hier et personne n'est venu, j'ai posé une journée pour rien. C'est inadmissible. {destinataire}
+fr: Bonjour, vous m'avez facturé deux fois le même article sur ma commande du {date}. Je demande un remboursement. Merci.
+fr: bonjour, le produit que j ai recu ne marche pas du tout, il s allume pas. je veux une solution rapidement
+fr: Objet : Mécontentement. Madame, Monsieur, le repas livré samedi était froid et incomplet. Je ne suis pas satisfait du service. Cordialement, {destinataire}
+fr: Bonjour, j'ai commandé un pull en taille M et j'ai reçu un L. Commande {reference}. Comment faire pour l'échanger ?
+fr: Réponds à ce mail : Bonjour, la machine à laver livrée le {date} fuit déjà. Je suis vraiment mécontent. De : {destinataire}
+fr: Bonjour, votre conseiller a été très désagréable au téléphone et mon problème n'est toujours pas réglé. Je souhaite déposer une réclamation.
+fr: Bonjour, le meuble est arrivé rayé et une porte est abîmée. Je joins des photos. Merci de me proposer une solution. {destinataire}
+fr: Objet : Erreur sur ma commande. Bonjour, je n'ai pas reçu le bon modèle de chaussures, dossier {reference}. Je suis déçue.
+fr: Réponds à ce mail : Salut, le gâteau commandé pour l'anniversaire était pas du tout celui qu'on avait choisi, franchement pas cool.
+fr: Bonjour, les travaux réalisés chez moi ont laissé des traces de peinture partout sur le sol. Je ne suis pas content du résultat. Cordialement, {destinataire}
+fr: Bonjour, mon abonnement a été prélevé alors que je l'avais résilié. Je conteste ce prélèvement.
+fr: Bonjour, le colis a été livré ouvert et la moitié du contenu est abîmée, commande passée le {date}. Que proposez-vous ?
+fr: Objet : Produit défectueux. Bonjour, l'aspirateur acheté chez vous est tombé en panne au bout d'une semaine. Merci de me répondre rapidement. {destinataire}
+fr: Réponds à ce mail : Madame, Monsieur, je constate une erreur sur ma facture de la commande n° {reference}, le montant ne correspond pas au devis. Je vous remercie de corriger.
+fr: Bonjour, le service de nettoyage n'a pas été fait correctement, plusieurs pièces ont été oubliées. Je suis déçu.
+fr: Bonjour, la livraison est arrivée avec des produits périmés. C'est inacceptable. Bien à vous, {destinataire}
+fr: Bonjour, j'ai reçu des fleurs fanées alors que c'était pour un cadeau. Très déçue de votre service.
+fr: Réponds à ce mail : bonjour, le telephone repare chez vous a de nouveau l ecran qui clignote, je suis pas satisfait
+fr: Bonjour, la lampe achetée chez vous ne s'allume plus au bout de trois jours. Je suis mécontente. Merci, {destinataire}
+fr: Objet : Livraison abîmée. Bonjour, le canapé livré le {date} a un accoudoir déchiré. Je demande un geste commercial.
+fr: Réponds à ce mail : Bonjour, on m'a facturé deux fois la commande n° {reference}. Merci de me rembourser. {destinataire}
+fr: Bonjour, votre livreur a laissé mon colis sous la pluie et tout est mouillé. Inacceptable.
+fr: Salut, la peinture que tu m'as vendue n'est pas la bonne teinte, du coup mon chantier est bloqué. Pas content. {destinataire}
+fr: Madame, Monsieur, le chauffage de la chambre ne fonctionnait pas pendant mon séjour. Je souhaite un dédommagement. Cordialement, {destinataire}
+fr: bonjour, la commande {reference} est arrivee avec un article casse, c est la deuxieme fois
+fr: Bonjour, le repas livré était froid et il manquait le dessert. Très déçu de votre service. Bien à vous, {destinataire}
+fr: Objet : Réclamation commande {reference}. Bonjour, j'ai reçu ma commande du {date} et le téléviseur a l'écran fêlé. Je suis très mécontent et j'attends un remplacement ou un remboursement. Cordialement, {destinataire}
+en: Hello, my parcel arrived this morning and the mug inside was broken. Very disappointed. Regards, {destinataire}
+en: Subject: Complaint. Hi, order {reference} arrived with two items missing. Please sort this out.
+en: Reply to this email: Hello, the engineer was supposed to come yesterday and nobody showed up. This is unacceptable. {destinataire}
+en: Hi, I was charged twice for my order from {date}. I want a refund.
+en: hi the product i received doesnt work at all, wont turn on. need a fix asap
+en: Subject: Wrong item. Hello, I ordered a size M and got an L, order number {reference}. How can I exchange it?
+en: Reply to this email: Dear Sir or Madam, the food delivered on Saturday was cold and incomplete. I am not happy with your service. {destinataire}
+en: Hello, the table arrived scratched and one leg is damaged. Please suggest a solution.
+en: Hi, the dishwasher delivered on {date} is already leaking. I'm really unhappy. Best, {destinataire}
+en: Hello, your agent was rude on the phone and my issue is still not resolved. I want to file a complaint.
+en: Reply to this email: Hello, I was billed for my subscription even though I cancelled it. I dispute this charge.
+en: Hello, the flowers I ordered as a gift arrived wilted. Very disappointed with your service.
+en: Hi, the coffee machine I bought stopped working after a week. Not happy at all. Thanks, {destinataire}
+en: Dear team, I am writing to complain about the damaged sofa delivered on {date}. The fabric is torn. Kind regards, {destinataire}
+en: Good morning, order {reference} arrived late and the box was crushed. This is not acceptable.
+en: Reply to this email: Hello, the plumber left a mess and the leak is still there. I'm very dissatisfied. Cheers, {destinataire}
+en: Hi, you sent me the wrong colour of paint and now my work is delayed. Please fix this mistake. Best, {destinataire}
+en: Hello, my hotel room was dirty and the heating was broken during my stay. I expect compensation.
+en: Dear team, the jacket from order {reference} has a broken zip. I want a replacement. Best regards, {destinataire}
+en: Hi, I've been overcharged on my invoice from {date}, the amount is wrong. Please correct it.
+en: Reply to this email: Good morning, the taxi you booked for me never arrived and I missed my train. Very disappointed.
+en: hello the shoes fell apart after two days, poor quality, i want my money back. Cheers, {destinataire}
+en: Hello, the cake I collected on {date} was stale and the decoration was ruined. I'm very unhappy. Kind regards, {destinataire}
+en: Dear team, three plates from order {reference} arrived chipped. This is the second time. Please do something.
+en: Subject: Complaint about order {reference}. Hello, I received my order of {date} and the laptop screen is cracked. I am very unhappy and expect a replacement or a refund. Best regards, {destinataire}
+--- fr
+Bonjour {destinataire|},
+Nous vous remercions de nous avoir signalé ce problème et vous prions de nous excuser pour la gêne occasionnée.
+Concernant votre commande {reference} du {date}, nous vous proposons [solution proposée : remplacement, remboursement, nouveau passage].
+[Précisions sur la marche à suivre.]
+Nous restons à votre disposition et faisons le nécessaire pour que cela ne se reproduise pas.
+Cordialement,
+[Votre nom]
+--- en
+Dear {destinataire|Sir or Madam},
+Thank you for letting us know about this problem, and please accept our apologies for the inconvenience.
+Regarding your order {reference} of {date}, we would like to offer you [proposed solution: replacement, refund, new visit].
+[Details of the next steps.]
+We remain at your disposal and will do our best to make sure this does not happen again.
+Kind regards,
+[Your name]
+
+=== rep.confirmation_commande
+titre: Confirmation de commande | Order confirmation
+fr: Bonjour, je souhaite commander trois boîtes de thé vert. Merci de me confirmer. Cordialement, {destinataire}
+fr: Objet : Commande. Bonjour, nous voudrions passer commande de cinquante stylos personnalisés pour notre entreprise.
+fr: Réponds à ce mail : Bonjour, suite à votre devis, je vous confirme ma commande pour un montant de {montant}. {destinataire}
+fr: Bonjour, je vous passe commande de deux chaises de jardin et d'une table, livraison souhaitée le {date}. Merci.
+fr: salut, je prends le panier de légumes de la semaine prochaine, tu me le mets de côté ? merci
+fr: Bonjour, je voudrais commander le gâteau au chocolat pour huit personnes pour samedi. Est-ce possible ?
+fr: Réponds à ce mail : Bonjour, nous validons la commande de papier pour l'imprimante, total {montant}. Bien à vous.
+fr: Bonjour, je souhaite acheter le canapé gris vu sur votre site, merci de prendre ma commande. De : {destinataire}
+fr: Bonjour, merci d'enregistrer notre commande de cartouches d'encre, référence {reference}, à livrer pour le {date}.
+fr: Objet : Nouvelle commande. Bonjour, nous souhaitons recommander les mêmes produits que le mois dernier. Merci de confirmer. {destinataire}
+fr: Bonjour, je vous commande dix bouteilles de votre cuvée rouge. Comment se passe le paiement ?
+fr: Réponds à ce mail : Coucou, je te commande deux bracelets comme celui de ta vitrine, un doré et un argenté. Bisous, {destinataire}
+fr: Bonjour, pouvez-vous me réserver et m'envoyer le livre dont nous avons parlé ? Je le commande. Merci.
+fr: Bonjour, nous passons commande de vingt repas pour notre réunion du {date}, montant convenu {montant}. Cordialement, {destinataire}
+fr: Objet : Commande de fournitures. Bonjour, merci de nous livrer les fournitures listées en pièce jointe. Bonne journée.
+fr: bonjour je voudrais commander le velo electrique en promo, merci de me dire quand je peux l avoir
+fr: Réponds à ce mail : Bonjour, je confirme la commande n° {reference} passée par téléphone ce matin. Merci. {destinataire}
+fr: Bonjour, je souhaite commander un bouquet de roses pour une livraison le {date}. Merci de me confirmer.
+fr: Bonjour, nous aimerions commander quatre cartons de café en grains pour le bureau. Bien cordialement, {destinataire}
+fr: Bonjour, je vous adresse ma commande pour les rideaux sur mesure, d'un total de {montant}. Merci de la prendre en compte.
+fr: Bonjour, je vous commande trois pots de miel et un savon. Merci de confirmer. {destinataire}
+fr: Objet : Commande. Bonjour, nous passons commande de vingt chaises pliantes, livraison le {date}.
+fr: Réponds à ce mail : Bonjour, j'accepte votre devis et je passe commande pour {montant}. Bien à vous, {destinataire}
+fr: Salut, je te prends le tableau bleu qu'on a vu ensemble, tu me confirmes la commande ? Merci
+fr: Madame, Monsieur, veuillez enregistrer notre bon de commande n° {reference}. Cordialement, {destinataire}
+fr: Bonjour, je voudrais commander le gâteau aux fraises pour dix personnes, pour samedi. Pouvez-vous confirmer ?
+fr: bonjour je commande les deux pneus neige vus sur votre site, merci de confirmer {destinataire}
+fr: Bonjour, nous validons l'achat des cartouches d'encre au prix convenu de {montant}. Merci de confirmer la commande.
+fr: Objet : Commande {reference}. Bonjour, je vous confirme ma commande de deux fauteuils en cuir pour un total de {montant}, avec une livraison souhaitée le {date}. Pouvez-vous me confirmer sa prise en compte ? Cordialement, {destinataire}
+en: Hello, I would like to order three boxes of green tea. Please confirm. Regards, {destinataire}
+en: Subject: Order. Hi, we would like to place an order for fifty branded pens for our company.
+en: Reply to this email: Hello, following your quote, I confirm my order for {montant}. {destinataire}
+en: Hi, I'd like to order two garden chairs and a table, delivery on {date} if possible.
+en: Hello, I'd like to order the chocolate cake for eight people for Saturday. Is that possible?
+en: Reply to this email: Hi, please book me the grey sofa from your website, I want to buy it. Thanks, {destinataire}
+en: Hello, please process our order of printer cartridges, reference {reference}.
+en: hi i want to order the electric bike on sale, when can i get it?
+en: Hello, we are ordering twenty lunches for our meeting on {date}, agreed price {montant}. Kind regards, {destinataire}
+en: Reply to this email: Hello, I'd like to reorder the same products as last month. Please confirm.
+en: Hello, I am ordering a bouquet of roses for delivery. Please confirm.
+en: Hi, please put me down for two bags of potting soil and a watering can. Thanks, {destinataire}
+en: Dear team, we confirm our order for the conference badges, total {montant}. Kind regards, {destinataire}
+en: Good morning, I'd like to buy the blue armchair you showed me. Can you confirm my order?
+en: Reply to this email: Hello, I accept your quote and place the order for the new kitchen worktop. Cheers, {destinataire}
+en: Hi, I'm ordering six bottles of olive oil, delivery on {date} please. Best, {destinataire}
+en: Hello, we would like to go ahead with purchase order {reference}. Please confirm the order.
+en: Dear team, please confirm our order of forty T-shirts with our logo for {montant}. Best regards, {destinataire}
+en: Hi, I want to order the birthday cake for {date}, chocolate with strawberries. Cheers
+en: Reply to this email: Good morning, we are placing an order for ten reams of paper and toner. Kind regards, {destinataire}
+en: hello i'd like to buy the vintage lamp from your shop, please confirm my order. Thanks
+en: Hello, I've just placed order {reference} online. Could you confirm it went through? Best, {destinataire}
+en: Dear team, we wish to order three office chairs as agreed by phone. Please confirm the order and delivery.
+en: Subject: Order {reference}. Hello, I confirm my order of two leather armchairs for a total of {montant}, with delivery requested on {date}. Could you confirm you have received it? Best regards, {destinataire}
+--- fr
+Bonjour {destinataire|},
+Merci pour votre commande, que nous avons bien enregistrée.
+Nous vous confirmons la commande {reference} d'un montant de {montant}.
+Elle sera [préparée et expédiée sous délai], pour une livraison souhaitée le {date}.
+Nous vous tiendrons informé(e) de son expédition.
+Cordialement,
+[Votre nom]
+--- en
+Dear {destinataire|Sir or Madam},
+Thank you for your order, which we have recorded.
+We confirm order {reference} for a total of {montant}.
+It will be [prepared and shipped within the stated time], for your requested delivery date of {date}.
+We will keep you informed when it ships.
+Kind regards,
+[Your name]
+
+=== rep.suivi_commande
+titre: Réponse sur le suivi d'une commande | Reply about order tracking
+fr: Bonjour, je n'ai toujours pas reçu ma commande, pouvez-vous me dire où elle en est ? Cordialement, {destinataire}
+fr: Objet : Suivi de commande. Bonjour, où en est ma commande n° {reference} ? Merci.
+fr: Réponds à ce mail : Bonjour, j'ai commandé le {date} et je n'ai aucune nouvelle de mon colis. Est-il parti ? {destinataire}
+fr: salut, mon colis est toujours pas arrivé, tu sais quand il sera livré ?
+fr: Bonjour, pourriez-vous m'envoyer le numéro de suivi de mon colis ? Merci d'avance. {destinataire}
+fr: Objet : Colis non reçu. Bonjour, le site indique que ma commande est expédiée mais je ne l'ai pas reçue. Pouvez-vous vérifier ?
+fr: Bonjour, ma commande {reference} est-elle bien partie ? Je n'ai reçu aucun mail d'expédition.
+fr: Réponds à ce mail : Bonjour, je voulais savoir quand ma commande serait livrée, j'en ai besoin pour la fin de la semaine. Merci, {destinataire}
+fr: Bonjour, j'ai passé commande le {date} et le suivi n'a pas bougé depuis plusieurs jours. Que se passe-t-il ?
+fr: bonjour, ou en est ma commande svp ? ca fait longtemps que j attends
+fr: Objet : Date de livraison. Bonjour, pouvez-vous me donner une date de livraison pour ma commande ? Bien à vous, {destinataire}
+fr: Bonjour, le transporteur n'a pas l'air d'avoir mon colis, commande {reference}. Pouvez-vous vous renseigner ?
+fr: Réponds à ce mail : Bonjour, le lien de suivi que vous m'avez envoyé ne fonctionne pas. Où se trouve mon colis ?
+fr: Bonjour, je n'ai rien reçu depuis ma commande, est-ce qu'il y a un retard ? De : {destinataire}
+fr: Bonjour, pouvez-vous me dire si mon colis est en cours de livraison ? Je dois m'absenter demain.
+fr: Objet : Où est mon colis ? Bonjour, j'attends toujours ma commande passée le {date}. Merci de me tenir au courant. {destinataire}
+fr: Bonjour, la commande {reference} apparaît comme livrée mais je ne l'ai pas dans ma boîte aux lettres. Pouvez-vous voir avec le transporteur ?
+fr: Réponds à ce mail : Coucou, tu as pu envoyer ma commande ? Je ne l'ai pas encore reçue. Bises, {destinataire}
+fr: Bonjour, quel est le délai de livraison restant pour ma commande en cours ? Merci.
+fr: Bonjour, ma commande est-elle toujours en préparation ou déjà expédiée ? Cordialement, {destinataire}
+fr: Réponds à ce mail : Bonjour, je n'ai pas de nouvelles du suivi de mon colis, pouvez-vous me renseigner ?
+fr: Bonjour, où en est ma commande ? Cela fait dix jours que j'attends. Merci, {destinataire}
+fr: Objet : Suivi colis. Bonjour, pouvez-vous me donner le numéro de suivi de la commande {reference} ?
+fr: Réponds à ce mail : Bonjour, mon colis devait arriver le {date} et toujours rien. Il est parti ? {destinataire}
+fr: Salut, t'as des nouvelles de mon colis ? J'attends toujours. Bises
+fr: Madame, Monsieur, le transporteur indique que mon colis est perdu, pouvez-vous le retrouver ? Cordialement, {destinataire}
+fr: Bonjour, la commande n° {reference} est toujours « en préparation », quand sera-t-elle expédiée ?
+fr: bonjour j ai rate le livreur hier, comment recevoir mon colis ? merci {destinataire}
+fr: Bonjour, quel transporteur livre ma commande et quand dois-je la recevoir ? Bien à vous
+fr: Objet : Suivi de la commande {reference}. Bonjour, j'ai passé commande le {date} et je n'ai toujours rien reçu. Pourriez-vous me dire où en est l'expédition et me donner le numéro de suivi ? Merci, {destinataire}
+en: Hello, I still haven't received my order, could you tell me where it is? Regards, {destinataire}
+en: Subject: Order tracking. Hi, what is the status of order {reference}?
+en: Reply to this email: Hello, I ordered on {date} and have no news about my parcel. Has it shipped? {destinataire}
+en: hi my package still hasnt arrived, any idea when it will be delivered?
+en: Hello, could you send me the tracking number for my parcel? Thanks, {destinataire}
+en: Subject: Parcel not received. Hello, the website says my order has shipped but I haven't received it.
+en: Hi, has order {reference} been dispatched? I didn't get a shipping email.
+en: Reply to this email: Hello, when will my order be delivered? I need it by the end of the week. {destinataire}
+en: Hello, I placed my order on {date} and the tracking hasn't moved for days. What is happening?
+en: Hello, the tracking link you sent me doesn't work. Where is my parcel?
+en: Reply to this email: Hi, order {reference} shows as delivered but it's not in my mailbox. Can you check with the courier?
+en: Hello, is my order still being prepared or already on its way? Best, {destinataire}
+en: Hi, where is my order? It's been ten days. Thanks, {destinataire}
+en: Dear team, could you check the delivery status of order {reference}? Kind regards, {destinataire}
+en: Good morning, my parcel was due on {date} but still nothing. Has it been shipped?
+en: Reply to this email: Hello, can you give me an update on my delivery? Cheers, {destinataire}
+en: Hi, the courier says my package is lost. Can you track it down? Best, {destinataire}
+en: Hello, I ordered a lamp on {date} and haven't had any shipping confirmation yet. Is it on its way?
+en: Dear team, order {reference} still shows as processing. When will it be dispatched? Best regards, {destinataire}
+en: hi, any news on my parcel? still waiting. Cheers
+en: Reply to this email: Good morning, which courier is delivering my order and when should I expect it? Kind regards, {destinataire}
+en: Hi, the delivery was missed yesterday. How can I rearrange delivery of my parcel? Thanks
+en: Hello, can you tell me when order {reference} will reach me? Best, {destinataire}
+en: Dear team, I placed an order on {date} and the tracking page shows no update. Could you look into it?
+en: Subject: Tracking for order {reference}. Hello, I placed an order on {date} and still haven't received anything. Could you tell me where the shipment is and give me the tracking number? Thanks, {destinataire}
+--- fr
+Bonjour {destinataire|},
+Merci pour votre message concernant votre commande {reference} passée le {date}.
+Après vérification, votre commande est [état de la commande : en préparation, expédiée, en cours de livraison].
+[Numéro de suivi et lien du transporteur.]
+La livraison est prévue [date ou délai de livraison]. Nous restons à votre disposition si vous ne la recevez pas.
+Cordialement,
+[Votre nom]
+--- en
+Dear {destinataire|Sir or Madam},
+Thank you for your message about your order {reference} placed on {date}.
+We have checked, and your order is [order status: being prepared, shipped, out for delivery].
+[Tracking number and courier link.]
+Delivery is expected [delivery date or time frame]. Please let us know if it does not arrive.
+Kind regards,
+[Your name]
+
+=== rep.demande_information
+titre: Réponse à une demande d'information | Reply to an information request
+fr: Bonjour, quels sont vos horaires d'ouverture le samedi ? Merci, {destinataire}
+fr: Objet : Renseignement. Bonjour, est-ce que vous avez encore la lampe de bureau noire en stock ?
+fr: Réponds à ce mail : Bonjour, acceptez-vous les paiements par chèque ? Cordialement, {destinataire}
+fr: salut, vous êtes ouverts pendant les vacances de noël ?
+fr: Bonjour, livrez-vous dans les villages autour de la ville ou seulement en centre-ville ? Merci.
+fr: Objet : Question sur vos conditions. Bonjour, quelles sont vos conditions de retour et d'échange ? Bien à vous, {destinataire}
+fr: Bonjour, proposez-vous des cours le soir pour les adultes débutants ? J'aimerais avoir des renseignements.
+fr: Réponds à ce mail : Bonjour, est-il possible de se garer près de votre magasin ? Merci par avance.
+fr: Bonjour, auriez-vous une brochure avec vos tarifs généraux ? Je voudrais me faire une idée. De : {destinataire}
+fr: bonjour, est ce que le restaurant est accessible aux personnes en fauteuil ? merci
+fr: Objet : Disponibilité. Bonjour, le modèle de vélo enfant de votre catalogue est-il disponible en bleu ? Cordialement, {destinataire}
+fr: Bonjour, faut-il prendre rendez-vous ou peut-on venir sans réservation ? Merci de votre réponse.
+fr: Réponds à ce mail : Bonjour, vos produits sont-ils fabriqués en France ? Je me renseigne avant d'acheter. {destinataire}
+fr: Bonjour, quels moyens de paiement acceptez-vous sur votre site ? Bonne journée.
+fr: Bonjour, j'aimerais savoir si vous proposez une garantie sur vos appareils reconditionnés. {destinataire}
+fr: Objet : Information. Bonjour, est-ce que vous faites aussi la vente à emporter ? Merci.
+fr: Coucou, tu sais si la boutique sera ouverte le dimanche matin ? Bisous, {destinataire}
+fr: Réponds à ce mail : Bonjour, organisez-vous des visites de votre atelier pour les groupes scolaires ?
+fr: Bonjour, quelles sont les conditions pour ouvrir un compte professionnel chez vous ? Cordialement, {destinataire}
+fr: Bonjour, vos ateliers sont-ils ouverts aux enfants à partir de quel âge ? Merci pour l'information.
+fr: Bonjour, combien coûte en général une séance chez vous ? C'est juste pour me renseigner.
+fr: Bonjour, êtes-vous ouverts le dimanche matin ? Merci, {destinataire}
+fr: Bonjour, à quelle heure fermez-vous le samedi ? Bien à vous
+fr: Réponds à ce mail : Bonjour, livrez-vous à domicile dans les villages voisins ? Cordialement, {destinataire}
+fr: Salut, vous avez des plats sans gluten ? Merci !
+fr: Madame, Monsieur, proposez-vous des cours de yoga pour débutants le soir ? Cordialement, {destinataire}
+fr: bonjour, les chiens sont ils acceptes dans votre boutique ?
+fr: Bonjour, vendez-vous des cartes cadeaux ? Bonne journée, {destinataire}
+fr: Objet : Renseignement. Bonjour, êtes-vous ouverts les jours fériés et faut-il réserver ?
+fr: Objet : Demande de renseignements. Bonjour, je souhaiterais connaître vos horaires d'ouverture et savoir si le modèle de table présenté sur votre site est toujours disponible. Merci d'avance pour votre réponse. Cordialement, {destinataire}
+en: Hello, what are your opening hours on Saturdays? Thanks, {destinataire}
+en: Subject: Enquiry. Hi, do you still have the black desk lamp in stock?
+en: Reply to this email: Hello, do you accept payment by card on delivery? Regards, {destinataire}
+en: hi are you open over the christmas holidays?
+en: Hello, what is your returns and exchange policy? Kind regards, {destinataire}
+en: Hello, do you offer evening classes for adult beginners?
+en: Reply to this email: Hello, is there parking near your shop? Thank you.
+en: Subject: Availability. Hello, is the children's bike in your catalogue available in blue? Best, {destinataire}
+en: Hello, do I need to book or can I just walk in?
+en: Hello, are your products made locally? I'm asking before I buy.
+en: Reply to this email: Hi, is your restaurant wheelchair accessible? Thanks, {destinataire}
+en: Hello, do you have a leaflet with your general prices? Just looking for information.
+en: Hi, are you open on Sunday afternoons? Thanks, {destinataire}
+en: Hello, do you open early on weekdays? Kind regards, {destinataire}
+en: Dear team, do you deliver to the countryside, and which areas do you cover? Best regards, {destinataire}
+en: Good morning, do you have gluten-free options on your menu? Cheers, {destinataire}
+en: Reply to this email: Hi, what time do you close on Fridays? Best, {destinataire}
+en: Hello, can I pay by bank transfer? Just wondering.
+en: Hi, does anyone in your shop speak Spanish? Thanks
+en: Dear team, I'd like some information about your yoga classes: which levels do you offer and how long is each session? Kind regards, {destinataire}
+en: Good morning, are dogs allowed inside? Cheers
+en: Reply to this email: Hello, where exactly is your office and is it close to the train station? Kind regards
+en: Hi, is the museum open on public holidays? Best, {destinataire}
+en: Hello, quick question: do you sell gift vouchers? Thank you, {destinataire}
+en: Subject: Information request. Hello, I would like to know your opening hours and whether the oak table shown on your website is still available. Thank you in advance for your reply. Best regards, {destinataire}
+--- fr
+Bonjour {destinataire|},
+Merci pour votre message et pour l'intérêt que vous nous portez.
+[Réponse à la question posée.]
+[Informations complémentaires utiles, si besoin.]
+Nous restons à votre disposition pour tout autre renseignement.
+Cordialement,
+[Votre nom]
+--- en
+Dear {destinataire|Sir or Madam},
+Thank you for your message and for your interest.
+[Answer to the question asked.]
+[Any useful additional information.]
+Please do not hesitate to contact us if you need anything else.
+Kind regards,
+[Your name]
+
+=== rep.prospection_decliner
+titre: Refus poli d'une offre commerciale | Polite decline of a sales offer
+fr: Décline poliment ce mail : Bonjour, notre agence propose d'améliorer la visibilité de votre site sur les moteurs de recherche. Seriez-vous disponible pour un appel ? Cordialement, {destinataire}
+fr: Réponds à ce mail : Objet : Offre spéciale. Bonjour, nous proposons des solutions de téléphonie pour les entreprises à prix réduit. Puis-je vous présenter notre offre ?
+fr: Décline : Bonjour, je suis consultant en marketing digital et je pense pouvoir doubler vos ventes. Quand pouvons-nous échanger ? {destinataire}
+fr: Décline poliment ce mail : Bonjour, nous sommes une société de nettoyage et nous aimerions vous proposer nos services pour vos locaux.
+fr: Réponds à ce mail : Bonjour, découvrez notre logiciel de comptabilité, essai gratuit d'un mois ! Je vous appelle demain ? De : {destinataire}
+fr: Décline : Objet : Partenariat. Bonjour, nous souhaitons vous proposer un partenariat publicitaire sur notre plateforme. Êtes-vous intéressé ?
+fr: Décline poliment ce mail : Bonjour, notre cabinet de recrutement peut vous aider à trouver vos futurs talents. Puis-je vous envoyer notre plaquette ? Bien cordialement, {destinataire}
+fr: Réponds à ce mail : Bonjour, je me permets de vous contacter pour vous présenter nos solutions d'énergie verte pour votre entreprise.
+fr: Décline : Bonjour, nous fabriquons des goodies personnalisés et nous serions ravis de travailler avec vous. Voici notre catalogue. {destinataire}
+fr: Décline poliment ce mail : Objet : Refonte de votre site. Bonjour, votre site web mérite un coup de jeune ! Notre agence peut s'en charger, parlons-en.
+fr: Réponds à ce mail : Bonjour, je suis courtier en assurances et je peux vous faire économiser sur vos contrats professionnels. Un rendez-vous vous conviendrait-il ? Cordialement, {destinataire}
+fr: Décline : bonjour, on propose de la gestion de reseaux sociaux pour les petites entreprises, ca vous tente ?
+fr: Décline poliment ce mail : Bonjour, nous organisons un salon professionnel et vous proposons un stand à tarif préférentiel. {destinataire}
+fr: Réponds à ce mail : Objet : Votre flotte de véhicules. Bonjour, notre offre de location longue durée pourrait réduire vos coûts. Puis-je vous rappeler ?
+fr: Décline : Bonjour, je vous propose une formation en développement personnel pour vos équipes. Seriez-vous intéressés ? Bien à vous, {destinataire}
+fr: Décline poliment ce mail : Bonjour, nous sommes spécialisés dans la vidéosurveillance et souhaitons vous présenter nos équipements.
+fr: Réponds à ce mail : Bonjour, notre start-up a développé une application de prise de rendez-vous. Puis-je vous faire une démonstration ? {destinataire}
+fr: Décline : Objet : Proposition commerciale. Bonjour, nous rachetons vos anciens équipements informatiques au meilleur prix. Contactez-nous !
+fr: Décline poliment ce mail : Bonjour, je représente une entreprise de distributeurs de boissons et je voudrais en installer un dans vos locaux. Cordialement, {destinataire}
+fr: Réponds à ce mail : Bonjour, nous proposons des solutions de cybersécurité adaptées aux PME. Avez-vous un moment cette semaine pour en discuter ?
+fr: Décline : Bonjour, nous serions heureux de vous proposer nos services de traduction pour développer votre activité à l'international.
+fr: Décline : Bonjour, nous vendons des emballages écologiques pour les entreprises. Puis-je vous envoyer des échantillons ? Merci, {destinataire}
+fr: Décline poliment ce mail : Bonjour, notre cabinet aide les entreprises à réduire leur facture d'énergie. Un audit gratuit vous intéresse ?
+fr: Réponds à ce mail : Bonjour, je souhaiterais vous présenter notre nouveau logiciel de gestion clients. Avez-vous vingt minutes cette semaine ? {destinataire}
+fr: Décline : Bonjour, nous installons des machines à café dans les bureaux, installation offerte. Intéressé ? Bien à vous
+fr: Décline poliment ce mail : Madame, Monsieur, notre agence réalise des vidéos d'entreprise à petit prix. Pouvons-nous en parler ? Cordialement, {destinataire}
+fr: Décline : salut, on fait des campagnes d emailing qui rapportent des clients, ca te dit ?
+fr: Décline poliment ce mail : Bonjour, nous organisons des séminaires de cohésion d'équipe avec une offre spéciale cette saison. {destinataire}
+fr: Réponds à ce mail : Objet : Hébergement web. Bonjour, notre hébergement est moins cher que votre prestataire actuel. Je peux vous appeler ?
+fr: Décline poliment ce mail : Objet : Nouvelle offre pour votre entreprise. Bonjour, je me permets de vous contacter pour vous présenter notre solution de gestion des paies, qui fait déjà gagner du temps à de nombreuses entreprises. Seriez-vous disponible pour un rendez-vous de présentation ? Bien cordialement, {destinataire}
+en: Decline this email: Hello, our agency can improve your website's ranking on search engines. Are you available for a quick call? Best regards, {destinataire}
+en: Reply to this email: Subject: Special offer. Hi, we provide business phone solutions at reduced prices. Can I present our offer?
+en: Decline politely: Hello, I'm a digital marketing consultant and I believe I can double your sales. When can we talk? {destinataire}
+en: Decline this email: Hello, we are a cleaning company and would like to offer our services for your premises.
+en: Reply to this email: Hi, try our accounting software free for a month! Shall I call you tomorrow? {destinataire}
+en: Decline politely: Subject: Partnership. Hello, we would like to offer you an advertising partnership on our platform. Interested?
+en: Decline this email: Hello, our recruitment firm can help you find your next hires. May I send you our brochure? Kind regards, {destinataire}
+en: Reply to this email: Hello, I'm reaching out to introduce our green energy solutions for your business.
+en: Decline politely: hi we do social media management for small businesses, would you be interested?
+en: Decline this email: Hello, we are organising a trade fair and can offer you a stand at a special rate. {destinataire}
+en: Reply to this email: Hello, I'm an insurance broker and could save you money on your business policies. Would a meeting suit you?
+en: Decline politely: Hello, our startup has built a booking app. Could I give you a demo?
+en: Decline this email: Hi, we sell eco-friendly packaging for businesses. Can I send you some samples? Thanks, {destinataire}
+en: Decline politely: Dear team, our consultancy helps companies cut their energy bills. Would you like a free audit? Kind regards, {destinataire}
+en: Decline this email: Good morning, I'd love to show you our new CRM software. Do you have twenty minutes this week?
+en: Decline politely: Hello, we offer coffee machines for offices with free installation. Interested? Cheers, {destinataire}
+en: Reply to this email: Hi, our agency produces corporate videos at great prices. Shall we set up a call? Best, {destinataire}
+en: Decline this email: Hello, we buy and recycle old office furniture. Can we make you an offer?
+en: Decline politely: Dear team, we are launching a loyalty card platform for shops and would like to partner with you. Best regards, {destinataire}
+en: Decline this email: Hi, want more leads? Our email marketing service guarantees results. Let me know!
+en: Reply to this email: Good morning, I represent a translation agency and would like to offer our services to your company. Kind regards
+en: Decline politely: hello we do professional photography for websites, can i send you our rates? cheers
+en: Decline this email: Hello, our web hosting is cheaper than your current provider. Can I call you to explain? Best, {destinataire}
+en: Decline politely: Dear team, we organise team-building events and have a special offer this season. Would your staff be interested? Thanks, {destinataire}
+en: Decline this email: Subject: A new offer for your company. Hello, I'm getting in touch to introduce our payroll management solution, which already saves time for many businesses. Would you be available for a short presentation meeting? Best regards, {destinataire}
+--- fr
+Bonjour {destinataire|},
+Merci pour votre message et pour la présentation de votre offre.
+Nous ne sommes pas intéressés pour le moment et ne donnerons donc pas suite.
+Nous vous souhaitons une bonne continuation dans vos projets.
+Cordialement,
+[Votre nom]
+--- en
+Dear {destinataire|Sir or Madam},
+Thank you for your message and for presenting your offer.
+We are not interested at this time, so we will not be taking this further.
+We wish you every success with your business.
+Kind regards,
+[Your name]

@@ -1,0 +1,507 @@
+# © 2026 Tony dev web. Licence PolyForm Noncommercial 1.0.0 (voir LICENSE).
+# Écrivain de scène (08/12) : scènes écrites à la main, jamais reprises d'un banc.
+# famille	langue	sorte	texte
+# sorte : D = demande (apprentissage du classeur), P = phrase de récit, R = réplique du personnage principal, Q = question de l'autre.
+# {A} = le personnage principal (« l'inspectrice », « the detective ») ; {P} = son pronom (il/elle) ; {e} = accord au féminin.
+enquete	fr	D	Pour mon polar, écris deux phrases où le commissaire comprend que le suspect lui ment.
+enquete	fr	D	Pour un roman, raconte comment le détective démasque le faux témoin.
+enquete	fr	D	Écris une scène où l'enquêtrice prouve que l'alibi du mari ne tient pas.
+enquete	fr	D	Pour une nouvelle, décris l'interrogatoire où le lieutenant piège le suspect sur l'heure.
+enquete	fr	D	Écris trois phrases où la policière remarque une contradiction dans la déposition.
+enquete	en	D	For my crime novel, write two sentences where the detective realises the suspect is lying.
+enquete	en	D	Write a scene in which the inspector breaks the suspect's alibi.
+enquete	en	D	For a story, describe how the investigator catches the witness in a lie about the time.
+enquete	en	D	Write three sentences where the sergeant notices a contradiction in the statement.
+enquete	fr	P	{A} repasse la vidéo de la caméra de surveillance et voit le suspect entrer dans l'immeuble à 22 h 40, bien après l'heure de son alibi.
+enquete	fr	P	{A} compare l'heure de la déposition avec le relevé du téléphone, qui place le suspect à l'autre bout de la ville.
+enquete	fr	P	Sur le reçu retrouvé dans la poche du manteau, {A} lit un horaire qui contredit tout ce que le suspect a raconté.
+enquete	fr	P	{A} interroge le voisin, seul témoin du palier, qui affirme n'avoir vu personne rentrer avant minuit.
+enquete	fr	P	{A} pose la photo de l'horodatage sur la table et laisse le silence s'installer.
+enquete	en	P	{A} rewinds the security camera footage and sees the suspect walking into the building at 10:40 pm, long after the time of the alibi.
+enquete	en	P	{A} checks the phone records against the statement, and they place the suspect on the other side of town.
+enquete	en	P	The receipt found in the coat pocket shows a time stamp that contradicts every word of the suspect's story.
+enquete	en	P	{A} talks to the neighbour, the only witness on the landing, who swears nobody came home before midnight.
+enquete	fr	R	La caméra du hall vous filme à 22 h 40, et votre téléphone borne à l'autre bout de la ville à l'heure où vous dites être chez vous.
+enquete	fr	R	Votre témoin a vu la voiture repartir bien plus tard : l'horaire que vous donnez est faux.
+enquete	en	R	The lobby camera has you at 10:40 pm, and your phone was pinging across town when you say you were at home.
+enquete	en	R	Your own witness saw the car leave much later: the time you gave us is wrong.
+enquete	fr	Q	Qu'est-ce qui vous permet de dire ça ?
+enquete	en	Q	What makes you so sure?
+vol	fr	D	Pour un roman, écris deux phrases où une voleuse subtilise une montre dans un train bondé.
+vol	fr	D	Pour ma nouvelle, raconte comment le cambrioleur entre dans la villa sans réveiller personne.
+vol	fr	D	Écris une scène où un gamin chipe une pomme au marché sous le nez du marchand.
+vol	fr	D	Pour un polar, décris le moment où le voleur s'enfuit avec la mallette.
+vol	en	D	For my novel, write two sentences in which a thief lifts a wallet in a crowded bus.
+vol	en	D	Write a scene where a burglar slips into the mansion while the owners sleep.
+vol	en	D	For a story, describe how the pickpocket takes a phone at the train station without being noticed.
+vol	en	D	Write three sentences where a con artist steals a ring during a party.
+vol	fr	P	Dans la foule serrée du quai, {A} se colle à un voyageur distrait et laisse ses doigts glisser dans la poche de sa veste.
+vol	fr	P	{A} profite d'un coup de frein de la rame pour bousculer sa cible en s'excusant.
+vol	fr	P	{A} attend que les portes s'ouvrent à la station suivante et se fond dans la foule sans se retourner.
+vol	fr	P	Sous le manteau plié sur son bras, la main de {A} travaille pendant que son regard fixe ailleurs.
+vol	fr	P	{A} longe le mur du jardin, pousse la fenêtre restée entrouverte et retient son souffle à chaque craquement du parquet.
+vol	en	P	In the packed crowd on the platform, {A} presses close to a distracted passenger and lets nimble fingers slide into the jacket pocket.
+vol	en	P	{A} waits for the train to brake, bumps into the target and mutters an apology.
+vol	en	P	When the doors open at the next station, {A} melts into the crowd without looking back.
+vol	en	P	Under the coat folded over one arm, the hand of {A} does the work while the eyes look elsewhere.
+vol	fr	R	Il suffit d'un coup de coude dans la foule : pendant qu'il cherche l'équilibre, la poche est déjà vide.
+vol	en	R	One nudge in the crowd is all it takes: while he grabs the rail, his pocket is already empty.
+vol	fr	Q	Et personne n'a rien vu ?
+vol	en	Q	And nobody saw a thing?
+legiste	fr	D	Pour un polar, écris un dialogue où le médecin légiste annonce l'heure de la mort au capitaine.
+legiste	fr	D	Pour mon roman, écris deux phrases où la légiste découvre que le corps a été déplacé.
+legiste	fr	D	Écris une scène d'autopsie où le docteur comprend que la mort n'est pas naturelle.
+legiste	fr	D	Pour une série, raconte comment l'experte prouve que l'homme est mort la veille.
+legiste	en	D	For my crime novel, write a dialogue where the coroner tells the detective the time of death.
+legiste	en	D	Write two sentences in which the pathologist realises the body was moved.
+legiste	en	D	For a story, describe how the medical examiner proves the man died the day before.
+legiste	en	D	Write an autopsy scene where the doctor finds the death was not natural.
+legiste	fr	P	{A} tâte la mâchoire du mort : la rigidité est déjà installée dans tout le corps, ce qui prend des heures.
+legiste	fr	P	{A} lit la température du corps sur le thermomètre et refait le calcul deux fois.
+legiste	fr	P	{A} soulève le drap et montre les lividités, fixées dans le dos alors que l'homme a été trouvé sur le ventre.
+legiste	fr	P	L'estomac presque vide dit à {A} que la victime n'a jamais pris le repas décrit par les témoins.
+legiste	en	P	{A} presses the dead man's jaw: rigor mortis has already set in through the whole body, which takes hours.
+legiste	en	P	{A} reads the body temperature on the thermometer and runs the numbers twice.
+legiste	en	P	{A} lifts the sheet and points at the lividity, fixed along the back although the man was found face down.
+legiste	en	P	The almost empty stomach tells {A} that the victim never ate the dinner the witnesses described.
+legiste	fr	R	Regardez la rigidité et la température du corps : il est mort des heures plus tôt, et l'estomac le confirme.
+legiste	fr	R	Les lividités sont fixées dans le dos : on l'a retourné bien après sa mort.
+legiste	en	R	Look at the rigor and the body temperature: he died hours earlier, and the stomach contents agree.
+legiste	en	R	The lividity is fixed along his back: someone turned him over long after he died.
+legiste	fr	Q	Vous en êtes sûr{e} ?
+legiste	en	Q	Are you sure?
+piratage	fr	D	Pour mon thriller, écris deux phrases où une informaticienne découvre que les fichiers clients ont fuité.
+piratage	fr	D	Pour un roman, raconte comment le pirate entre dans le serveur de la banque.
+piratage	fr	D	Écris une scène où l'ingénieur comprend que les mots de passe étaient lisibles par tous.
+piratage	fr	D	Pour une nouvelle, décris le moment où la hackeuse trouve la faille.
+piratage	en	D	For my techno-thriller, write two sentences where an analyst finds out the customer database leaked.
+piratage	en	D	Write a scene in which a hacker breaks into the hospital's server.
+piratage	en	D	For a story, describe how the engineer realises the passwords were readable by anyone.
+piratage	en	D	Write three sentences where a security researcher spots the flaw in the login page.
+piratage	fr	P	{A} ouvre le fichier volé et voit défiler les mots de passe en clair, sans aucun chiffrement ni hachage.
+piratage	fr	P	{A} remonte les journaux du serveur et trouve des milliers de connexions venues de la même adresse, la nuit précédente.
+piratage	fr	P	Sur l'écran de {A}, la base de données entière tient dans un seul fichier non chiffré, lisible par n'importe qui.
+piratage	fr	P	{A} comprend qu'un simple hash salé aurait rendu toute cette fuite inutilisable.
+piratage	en	P	{A} opens the stolen file and watches the passwords scroll by in cleartext, unencrypted and never hashed.
+piratage	en	P	{A} digs through the server logs and finds thousands of logins from the same address the night before.
+piratage	en	P	On the screen of {A}, the whole database sits in a single unencrypted file, readable by anyone.
+piratage	en	P	{A} knows that a salted hash would have made the entire leak worthless.
+piratage	fr	R	Les mots de passe étaient stockés en clair, sans hachage : quiconque a eu le fichier peut tout lire.
+piratage	en	R	The passwords were stored in cleartext, never hashed: anyone who got the file can read every one of them.
+piratage	fr	Q	Comment ils ont pu laisser passer ça ?
+piratage	en	Q	How could they leave it like that?
+espionnage	fr	D	Pour mon roman d'espionnage, écris deux phrases où l'agente remet un message codé à son contact.
+espionnage	fr	D	Écris une scène où l'espion se rend compte qu'il est suivi dans Berlin.
+espionnage	en	D	For my spy novel, write two sentences where the agent passes a coded message to a contact.
+espionnage	en	D	Write a scene in which the spy realises he is being followed through Vienna.
+espionnage	fr	P	{A} s'arrête devant une vitrine et voit dans le reflet le même imperméable gris que tout à l'heure.
+espionnage	fr	P	{A} glisse l'enveloppe entre les pages d'un journal oublié sur le banc et s'éloigne sans hâte.
+espionnage	fr	P	{A} change deux fois de tramway avant de vérifier que la rue derrière est vide.
+espionnage	en	P	{A} stops at a shop window and sees, in the reflection, the same grey raincoat as before.
+espionnage	en	P	{A} slips the envelope between the pages of a newspaper left on the bench and walks away slowly.
+espionnage	en	P	{A} switches trams twice before checking that the street behind is empty.
+espionnage	fr	R	L'homme au chapeau nous suit depuis la gare : on se sépare au prochain carrefour.
+espionnage	en	R	The man in the hat has been on us since the station: we split at the next corner.
+espionnage	fr	Q	Tu es sûr{e} qu'il nous a vus ?
+espionnage	en	Q	Are you sure he saw us?
+poursuite	fr	D	Pour un roman, écris deux phrases où la policière poursuit le fuyard sur les toits.
+poursuite	fr	D	Écris une scène de course-poursuite en voiture dans les rues de Marseille.
+poursuite	en	D	For my thriller, write two sentences where the officer chases the runaway across the rooftops.
+poursuite	en	D	Write a car chase scene through the streets of Chicago.
+poursuite	fr	P	{A} saute par-dessus une gouttière, glisse sur les tuiles mouillées et se rattrape au dernier moment.
+poursuite	fr	P	{A} écrase l'accélérateur, grille le feu rouge et voit la camionnette disparaître dans la ruelle.
+poursuite	fr	P	Le cœur de {A} cogne dans sa poitrine, mais la silhouette devant ralentit enfin.
+poursuite	en	P	{A} leaps over a gutter, slides on the wet tiles and catches hold at the last second.
+poursuite	en	P	{A} floors the accelerator, runs the red light and sees the van vanish into the alley.
+poursuite	en	P	The heart of {A} pounds, but the figure ahead is finally slowing down.
+poursuite	fr	R	Il prend la rue des Tanneurs, coupe-lui la route par le marché !
+poursuite	en	R	He's taking the back street, cut him off at the market!
+poursuite	fr	Q	Tu le vois encore ?
+poursuite	en	Q	Can you still see him?
+romance	fr	D	Pour mon roman, écris deux phrases où Léa et Hugo se retrouvent par hasard dans une librairie.
+romance	fr	D	Écris une scène où la jeune femme avoue enfin ses sentiments sur le quai de la gare.
+romance	fr	D	Raconte une rencontre amoureuse sous la pluie.
+romance	en	D	For my romance novel, write two sentences where two old friends meet again at a wedding.
+romance	en	D	Write a scene where she finally confesses her feelings at the airport.
+romance	en	D	Tell a love story that starts in a bookshop.
+romance	fr	P	{A} tend la main vers le même livre au même instant, et leurs doigts se frôlent.
+romance	fr	P	{A} sourit sans réussir à dire un mot, le parapluie tremblant dans sa main.
+romance	fr	P	Le train est annoncé, et {A} comprend que c'est maintenant ou jamais.
+romance	en	P	{A} reaches for the same book at the same moment, and their fingers brush.
+romance	en	P	{A} smiles without managing a single word, the umbrella shaking in one hand.
+romance	en	P	The train is announced, and {A} knows it is now or never.
+romance	fr	R	Je pense à toi depuis le premier jour, et je ne voulais pas que tu partes sans le savoir.
+romance	en	R	I have thought about you since the first day, and I couldn't let you leave without knowing.
+romance	fr	Q	Pourquoi tu ne me l'as jamais dit ?
+romance	en	Q	Why didn't you ever tell me?
+aventure	fr	D	Pour un roman d'aventure, écris deux phrases où l'exploratrice trouve l'entrée du temple.
+aventure	fr	D	Écris une scène où le capitaine affronte la tempête en pleine mer.
+aventure	fr	D	Raconte l'histoire d'un marin qui découvre une île inconnue.
+aventure	en	D	For my adventure novel, write two sentences where the explorer finds the entrance to the temple.
+aventure	en	D	Write a scene in which the captain faces a storm at sea.
+aventure	en	D	Tell the story of a sailor who discovers an unknown island.
+aventure	fr	P	{A} écarte les lianes et découvre une porte de pierre couverte de mousse.
+aventure	fr	P	Les vagues frappent la coque, et {A} s'agrippe à la barre pour garder le cap.
+aventure	fr	P	{A} allume sa lampe et descend les marches humides, une à une.
+aventure	en	P	{A} pushes the vines aside and finds a stone door covered in moss.
+aventure	en	P	Waves pound the hull, and {A} grips the wheel to hold the course.
+aventure	en	P	{A} switches on the lamp and goes down the wet steps one by one.
+aventure	fr	R	Tenez bon, le vent va tourner avant l'aube !
+aventure	en	R	Hold on, the wind will turn before dawn!
+aventure	fr	Q	Et si on ne trouve pas de passage ?
+aventure	en	Q	What if there's no way through?
+espace	fr	D	Pour mon roman de science-fiction, écris deux phrases où l'astronaute voit une lumière sur Mars.
+espace	fr	D	Écris une scène où le vaisseau perd le contact avec la Terre.
+espace	en	D	For my science fiction novel, write two sentences where the astronaut sees a light on Mars.
+espace	en	D	Write a scene in which the spaceship loses contact with Earth.
+espace	fr	P	{A} colle son casque au hublot : la Terre n'est plus qu'un point bleu dans le noir.
+espace	fr	P	Les voyants rouges clignotent, et {A} tente une dernière fois de joindre la base.
+espace	fr	P	{A} règle l'antenne pendant que les secondes de retard de la radio s'étirent.
+espace	en	P	{A} presses the helmet against the porthole: Earth is just a blue dot in the dark.
+espace	en	P	Red lights blink, and {A} tries one last time to reach the base.
+espace	en	P	{A} adjusts the antenna while the radio delay stretches on.
+espace	fr	R	Base, ici l'équipage, nous avons perdu un moteur et l'oxygène baisse.
+espace	en	R	Base, this is the crew, we lost an engine and oxygen is dropping.
+espace	fr	Q	Combien de temps il nous reste ?
+espace	en	Q	How much time do we have?
+fantasy	fr	D	Pour mon roman de fantasy, écris deux phrases où la magicienne réveille le dragon.
+fantasy	fr	D	Écris une scène où le jeune chevalier trouve une épée enchantée.
+fantasy	en	D	For my fantasy novel, write two sentences where the wizard wakes the dragon.
+fantasy	en	D	Write a scene in which the young knight finds an enchanted sword.
+fantasy	fr	P	{A} murmure la formule, et les runes gravées dans la pierre s'allument une à une.
+fantasy	fr	P	Un grondement monte de la caverne, et {A} sent la chaleur des écailles avant de les voir.
+fantasy	fr	P	{A} referme la main sur la garde, et la lame se met à briller d'une lumière bleue.
+fantasy	en	P	{A} whispers the spell, and the runes carved in the stone light up one by one.
+fantasy	en	P	A rumble rises from the cave, and {A} feels the heat of the scales before seeing them.
+fantasy	en	P	{A} closes a hand on the hilt, and the blade starts to glow with a blue light.
+fantasy	fr	R	Ne bouge pas : s'il sent ta peur, il crachera du feu.
+fantasy	en	R	Don't move: if it smells your fear, it will breathe fire.
+fantasy	fr	Q	Et comment on le calme ?
+fantasy	en	Q	And how do we calm it down?
+enfants	fr	D	Écris une histoire courte pour enfants sur un lapin qui a peur du noir.
+enfants	fr	D	Raconte une histoire pour s'endormir où un petit ours cherche sa maman.
+enfants	fr	D	Écris un conte où une souris rusée trompe le chat de la ferme.
+enfants	en	D	Write a short bedtime story about a puppy who loses its ball.
+enfants	en	D	Tell a children's story about a little bear looking for honey.
+enfants	en	D	Write a fairy tale where a clever mouse outsmarts the farm cat.
+enfants	fr	P	{A} regarde à droite, regarde à gauche, puis file sur la pointe des pattes.
+enfants	fr	P	Le soleil se couche sur le village, et {A} serre fort son doudou contre lui.
+enfants	fr	P	{A} trottine jusqu'au bout du chemin, où l'attend une drôle de surprise.
+enfants	en	P	{A} looks left, looks right, then tiptoes away.
+enfants	en	P	The sun sets over the village, and {A} hugs a favourite blanket tight.
+enfants	en	P	{A} trots to the end of the path, where a funny surprise is waiting.
+enfants	fr	R	N'aie pas peur, je suis là, on va le retrouver ensemble.
+enfants	en	R	Don't be scared, I'm here, we'll find it together.
+enfants	fr	Q	Tu promets ?
+enfants	en	Q	Do you promise?
+horreur	fr	D	Pour une nouvelle d'horreur, écris deux phrases où la gardienne entend des pas dans le grenier.
+horreur	fr	D	Écris une scène où un garçon découvre que la maison est hantée.
+horreur	en	D	For my horror story, write two sentences where the caretaker hears footsteps in the attic.
+horreur	en	D	Write a scene in which a boy discovers that the house is haunted.
+horreur	fr	P	{A} retient son souffle : au-dessus du plafond, les pas s'arrêtent juste au-dessus de sa tête.
+horreur	fr	P	La porte grince toute seule, et {A} voit la flamme de la bougie se coucher sans un souffle de vent.
+horreur	fr	P	{A} recule vers l'escalier sans quitter des yeux le couloir plongé dans le noir.
+horreur	en	P	{A} holds a breath: above the ceiling, the footsteps stop right overhead.
+horreur	en	P	The door creaks open by itself, and {A} watches the candle flame bend with no wind at all.
+horreur	en	P	{A} backs toward the stairs without taking an eye off the dark hallway.
+horreur	fr	R	Il y a quelqu'un là-haut, je l'entends gratter contre le bois.
+horreur	en	R	There's someone up there, I can hear it scratching at the wood.
+horreur	fr	Q	Mais la maison est vide depuis des années…
+horreur	en	Q	But the house has been empty for years…
+hopital	fr	D	Pour une série médicale, écris deux phrases où l'interne sauve un patient aux urgences.
+hopital	fr	D	Écris une scène où la chirurgienne annonce une bonne nouvelle à la famille.
+hopital	en	D	For my medical drama, write two sentences where the resident saves a patient in the ER.
+hopital	en	D	Write a scene in which the surgeon gives the family good news.
+hopital	fr	P	{A} regarde le moniteur : le rythme du cœur repart enfin, régulier.
+hopital	fr	P	{A} retire ses gants, souffle un instant, puis pousse la porte de la salle d'attente.
+hopital	fr	P	Les néons bourdonnent, et {A} enchaîne sa douzième heure de garde sans s'asseoir.
+hopital	en	P	{A} glances at the monitor: the heartbeat is back at last, steady.
+hopital	en	P	{A} pulls off the gloves, breathes for a moment, then pushes open the waiting room door.
+hopital	en	P	The lights hum, and {A} starts a twelfth hour on shift without sitting down.
+hopital	fr	R	L'opération s'est bien passée, il va se réveiller dans une heure.
+hopital	en	R	The operation went well, he'll wake up within the hour.
+hopital	fr	Q	On peut le voir ?
+hopital	en	Q	Can we see him?
+tribunal	fr	D	Pour un roman, écris deux phrases où l'avocate fait tomber le témoin principal.
+tribunal	fr	D	Écris une scène de procès où le juge annonce le verdict.
+tribunal	en	D	For my legal thriller, write two sentences where the lawyer takes apart the key witness.
+tribunal	en	D	Write a courtroom scene in which the judge announces the verdict.
+tribunal	fr	P	{A} s'approche de la barre et pose une seule question, qui fait taire toute la salle.
+tribunal	fr	P	{A} brandit le procès-verbal et lit à voix haute la phrase que le témoin vient de contredire.
+tribunal	fr	P	Les jurés se penchent en avant pendant que {A} attend la réponse, les mains croisées.
+tribunal	en	P	{A} walks up to the stand and asks a single question that silences the whole room.
+tribunal	en	P	{A} holds up the transcript and reads aloud the line the witness has just contradicted.
+tribunal	en	P	The jurors lean forward while {A} waits for the answer, hands folded.
+tribunal	fr	R	Vous avez juré tout à l'heure que vous étiez seul ; ce relevé dit le contraire.
+tribunal	en	R	You swore a minute ago that you were alone; this record says otherwise.
+tribunal	fr	Q	Objection, où voulez-vous en venir ?
+tribunal	en	Q	Objection, where is this going?
+incendie	fr	D	Pour un roman, écris deux phrases où le pompier sauve un enfant dans un immeuble en feu.
+incendie	fr	D	Écris une scène où la forêt brûle et les habitants doivent fuir.
+incendie	en	D	For my novel, write two sentences where the firefighter rescues a child from a burning building.
+incendie	en	D	Write a scene in which the forest is on fire and the villagers must flee.
+incendie	fr	P	{A} enfonce la porte d'un coup d'épaule et avance à quatre pattes sous la fumée.
+incendie	fr	P	Les flammes lèchent le plafond, et {A} entend une petite voix au fond du couloir.
+incendie	fr	P	{A} ressort sur le trottoir, couvert{e} de suie, l'enfant serré contre la poitrine.
+incendie	en	P	{A} breaks the door with one shoulder and crawls forward under the smoke.
+incendie	en	P	Flames lick the ceiling, and {A} hears a small voice at the end of the hallway.
+incendie	en	P	{A} comes back out onto the pavement, covered in soot, the child held tight.
+incendie	fr	R	Tout le monde dehors, le toit ne tiendra plus longtemps !
+incendie	en	R	Everybody out, the roof won't hold much longer!
+incendie	fr	Q	Il reste encore quelqu'un à l'intérieur ?
+incendie	en	Q	Is anyone still inside?
+guerre	fr	D	Pour un roman historique, écris deux phrases où le soldat écrit à sa femme depuis la tranchée.
+guerre	fr	D	Écris une scène où une résistante cache un message sous le nez des soldats.
+guerre	en	D	For my historical novel, write two sentences where the soldier writes to his wife from the trench.
+guerre	en	D	Write a scene in which a resistance fighter hides a message right under the soldiers' noses.
+guerre	fr	P	{A} écrit à la lueur d'une bougie, pendant que la boue gèle autour de ses bottes.
+guerre	fr	P	Au loin, les canons grondent, et {A} plie la lettre en quatre avant de la glisser sous sa veste.
+guerre	fr	P	{A} passe le poste de contrôle à vélo, le message roulé dans le guidon.
+guerre	en	P	{A} writes by candlelight while the mud freezes around the boots.
+guerre	en	P	Far away the guns rumble, and {A} folds the letter in four before tucking it inside the jacket.
+guerre	en	P	{A} cycles past the checkpoint with the message rolled inside the handlebar.
+guerre	fr	R	Dis-leur qu'on tiendra le pont jusqu'à l'aube.
+guerre	en	R	Tell them we'll hold the bridge until dawn.
+guerre	fr	Q	Et après l'aube ?
+guerre	en	Q	And after dawn?
+sport	fr	D	Pour une nouvelle, écris deux phrases où la coureuse franchit la ligne d'arrivée en tête.
+sport	fr	D	Écris une scène où le gardien arrête un penalty à la dernière minute.
+sport	en	D	For my short story, write two sentences where the runner crosses the finish line first.
+sport	en	D	Write a scene in which the goalkeeper saves a penalty in the last minute.
+sport	fr	P	{A} sent ses jambes brûler dans la dernière ligne droite, mais ne lâche rien.
+sport	fr	P	Le stade retient son souffle, et {A} plonge du bon côté.
+sport	fr	P	{A} lève les bras au ciel pendant que la foule explose dans les tribunes.
+sport	en	P	{A} feels the legs burning on the final straight but does not give up.
+sport	en	P	The stadium holds its breath, and {A} dives the right way.
+sport	en	P	{A} raises both arms while the crowd erupts in the stands.
+sport	fr	R	On l'a fait, on a tenu jusqu'au bout !
+sport	en	R	We did it, we held on until the end!
+sport	fr	Q	Tu y croyais, toi ?
+sport	en	Q	Did you believe it?
+cuisine	fr	D	Pour un roman, écris deux phrases où le jeune cuisinier prépare son premier plat pour le chef.
+cuisine	fr	D	Écris une scène dans la cuisine d'un grand restaurant pendant le coup de feu.
+cuisine	en	D	For my novel, write two sentences where the young cook prepares a first dish for the chef.
+cuisine	en	D	Write a scene in the kitchen of a busy restaurant during the dinner rush.
+cuisine	fr	P	{A} goûte la sauce, ajoute une pincée de sel et retient son souffle.
+cuisine	fr	P	Les casseroles sifflent, les commandes s'empilent, et {A} dresse l'assiette du bout des doigts.
+cuisine	fr	P	{A} pose le plat sur le passe et attend le verdict du chef.
+cuisine	en	P	{A} tastes the sauce, adds a pinch of salt and holds a breath.
+cuisine	en	P	Pans hiss, orders pile up, and {A} plates the dish with fingertip care.
+cuisine	en	P	{A} sets the plate on the pass and waits for the chef's verdict.
+cuisine	fr	R	Deux tables de six en même temps, on envoie les entrées maintenant !
+cuisine	en	R	Two tables of six at once, send the starters now!
+cuisine	fr	Q	C'est assez cuit, chef ?
+cuisine	en	Q	Is it done enough, chef?
+voyage	fr	D	Pour une nouvelle, écris deux phrases où la voyageuse rate son train à Venise.
+voyage	fr	D	Écris une scène dans un aéroport où un homme attend quelqu'un qui n'arrive pas.
+voyage	en	D	For my short story, write two sentences where the traveller misses the train in Venice.
+voyage	en	D	Write a scene at an airport where a man waits for someone who never arrives.
+voyage	fr	P	{A} arrive sur le quai au moment où le dernier wagon disparaît dans le tunnel.
+voyage	fr	P	{A} regarde le tableau des arrivées, où le vol passe de « retardé » à « atterri ».
+voyage	fr	P	La valise à la main, {A} cherche un visage connu dans la foule du hall.
+voyage	en	P	{A} reaches the platform just as the last carriage disappears into the tunnel.
+voyage	en	P	{A} watches the arrivals board change from "delayed" to "landed".
+voyage	en	P	Suitcase in hand, {A} looks for a familiar face in the crowded hall.
+voyage	fr	R	Le prochain train ne part que demain matin, il va falloir trouver un hôtel.
+voyage	en	R	The next train doesn't leave until tomorrow morning, we'll need a hotel.
+voyage	fr	Q	Et maintenant, on fait quoi ?
+voyage	en	Q	So what do we do now?
+famille	fr	D	Pour mon roman, écris deux phrases où la grand-mère révèle un secret de famille au repas de Noël.
+famille	fr	D	Écris une scène où un père et sa fille se réconcilient après des années.
+famille	en	D	For my novel, write two sentences where the grandmother reveals a family secret at Christmas dinner.
+famille	en	D	Write a scene in which a father and his daughter make peace after years apart.
+famille	fr	P	{A} pose sa fourchette, et toute la tablée se tait.
+famille	fr	P	{A} sort une vieille photo jaunie de son sac et la fait glisser sur la nappe.
+famille	fr	P	{A} hésite sur le seuil, puis ouvre les bras.
+famille	en	P	{A} puts down the fork, and the whole table falls silent.
+famille	en	P	{A} takes an old yellowed photo from a bag and slides it across the tablecloth.
+famille	en	P	{A} hesitates at the door, then opens both arms.
+famille	fr	R	Il est temps que vous sachiez la vérité sur votre grand-père.
+famille	en	R	It's time you knew the truth about your grandfather.
+famille	fr	Q	Pourquoi tu ne nous as rien dit avant ?
+famille	en	Q	Why didn't you tell us before?
+ecole	fr	D	Pour une nouvelle, écris deux phrases où l'élève timide répond enfin devant toute la classe.
+ecole	fr	D	Écris une scène de rentrée où la nouvelle maîtresse découvre sa classe.
+ecole	en	D	For my short story, write two sentences where the shy pupil finally answers in front of the class.
+ecole	en	D	Write a first-day-of-school scene where the new teacher meets the class.
+ecole	fr	P	{A} lève la main, les joues rouges, et toute la classe se retourne.
+ecole	fr	P	{A} écrit son nom au tableau pendant que les chuchotements se taisent.
+ecole	fr	P	{A} serre son cartable contre lui en franchissant la grille de la cour.
+ecole	en	P	{A} raises a hand, cheeks red, and the whole class turns around.
+ecole	en	P	{A} writes a name on the board while the whispering dies down.
+ecole	en	P	{A} hugs the schoolbag while walking through the playground gate.
+ecole	fr	R	Je connais la réponse : c'est la Loire, le plus long fleuve de France.
+ecole	en	R	I know the answer: it's the longest river in the country.
+ecole	fr	Q	Qui veut essayer ?
+ecole	en	Q	Who wants to try?
+arnaque	fr	D	Pour un polar, écris deux phrases où l'escroc convainc un vieil homme d'investir dans une fausse société.
+arnaque	fr	D	Écris une scène où la comptable découvre que son patron détourne de l'argent.
+arnaque	en	D	For my crime novel, write two sentences where the swindler talks an old man into investing in a fake company.
+arnaque	en	D	Write a scene in which the accountant discovers that the boss is embezzling money.
+arnaque	fr	P	{A} étale sur la table des brochures brillantes et des chiffres trop beaux pour être vrais.
+arnaque	fr	P	{A} compare les factures et trouve le même fournisseur payé deux fois, chaque mois, depuis un an.
+arnaque	fr	P	{A} referme le dossier, le cœur battant, et note le numéro du compte à l'étranger.
+arnaque	en	P	{A} spreads glossy brochures and numbers too good to be true across the table.
+arnaque	en	P	{A} compares the invoices and finds the same supplier paid twice every month for a year.
+arnaque	en	P	{A} closes the file, heart racing, and writes down the offshore account number.
+arnaque	fr	R	Les virements partent tous vers le même compte à l'étranger, et c'est votre signature dessus.
+arnaque	en	R	Every transfer goes to the same offshore account, and your signature is on all of them.
+arnaque	fr	Q	Vous en avez parlé à quelqu'un ?
+arnaque	en	Q	Have you told anyone?
+disparition	fr	D	Pour un roman, écris deux phrases où la mère comprend que sa fille n'est jamais arrivée à l'école.
+disparition	fr	D	Écris une scène où le village fouille la forêt pour retrouver un randonneur disparu.
+disparition	en	D	For my novel, write two sentences where the mother realises her daughter never reached school.
+disparition	en	D	Write a scene in which the village searches the woods for a missing hiker.
+disparition	fr	P	{A} trouve le vélo couché dans le fossé, la roue tournant encore.
+disparition	fr	P	Les lampes balaient les sous-bois, et {A} crie le prénom une dernière fois.
+disparition	fr	P	{A} raccroche le téléphone, les mains tremblantes : personne ne l'a vue depuis ce matin.
+disparition	en	P	{A} finds the bike lying in the ditch, its wheel still turning.
+disparition	en	P	Torches sweep the undergrowth, and {A} shouts the name one more time.
+disparition	en	P	{A} hangs up, hands shaking: nobody has seen her since this morning.
+disparition	fr	R	Son sac est encore là, elle n'est pas partie d'elle-même.
+disparition	en	R	Her bag is still here, she didn't leave on her own.
+disparition	fr	Q	Quand l'avez-vous vue pour la dernière fois ?
+disparition	en	Q	When did you last see her?
+laboratoire	fr	D	Pour un roman, écris deux phrases où la chercheuse fait une découverte au laboratoire.
+laboratoire	fr	D	Écris une scène où un savant comprend que son expérience a échoué.
+laboratoire	en	D	For my novel, write two sentences where the scientist makes a discovery in the lab.
+laboratoire	en	D	Write a scene in which a researcher realises the experiment has failed.
+laboratoire	fr	P	{A} approche l'œil du microscope et voit les cellules se diviser deux fois plus vite que prévu.
+laboratoire	fr	P	{A} relance la mesure pour la troisième fois, et la courbe refuse toujours de bouger.
+laboratoire	fr	P	{A} note le résultat dans le cahier, puis le relit, incrédule.
+laboratoire	en	P	{A} leans into the microscope and sees the cells dividing twice as fast as expected.
+laboratoire	en	P	{A} runs the measurement a third time, and the curve still refuses to move.
+laboratoire	en	P	{A} writes the result in the notebook, then reads it again in disbelief.
+laboratoire	fr	R	Regarde ces chiffres : personne n'a jamais obtenu ça.
+laboratoire	en	R	Look at these numbers: nobody has ever got this.
+laboratoire	fr	Q	Tu as tout refait deux fois ?
+laboratoire	en	Q	Did you run it twice?
+travail	fr	D	Pour une nouvelle, écris deux phrases où l'employée apprend son licenciement un lundi matin.
+travail	fr	D	Écris une scène de réunion où le directeur annonce la fermeture de l'usine.
+travail	en	D	For my short story, write two sentences where the employee learns she has been laid off on a Monday morning.
+travail	en	D	Write a meeting scene in which the director announces the factory is closing.
+travail	fr	P	{A} pose son badge sur le bureau et regarde une dernière fois l'open space.
+travail	fr	P	Dans la salle de réunion, {A} fait défiler les graphiques sans lever les yeux.
+travail	fr	P	{A} range ses affaires dans un carton, sous le regard muet des collègues.
+travail	en	P	{A} puts the badge on the desk and takes one last look at the open-plan office.
+travail	en	P	In the meeting room, {A} clicks through the charts without looking up.
+travail	en	P	{A} packs a box under the silent gaze of colleagues.
+travail	fr	R	La décision est prise : le site fermera à la fin du mois.
+travail	en	R	The decision has been made: the site closes at the end of the month.
+travail	fr	Q	Et nous, qu'est-ce qu'on devient ?
+travail	en	Q	And what happens to us?
+fete	fr	D	Pour un roman, écris deux phrases où la mariée arrive en retard à son propre mariage.
+fete	fr	D	Écris une scène d'anniversaire surprise qui tourne mal.
+fete	en	D	For my novel, write two sentences where the bride arrives late to her own wedding.
+fete	en	D	Write a surprise birthday party scene that goes wrong.
+fete	fr	P	{A} pousse la porte de la salle, et les invités se lèvent d'un seul coup.
+fete	fr	P	Les lumières s'allument, les ballons tombent, et {A} reste figé{e} sur le seuil.
+fete	fr	P	{A} lève son verre et cherche ses mots pendant que la musique s'arrête.
+fete	en	P	{A} pushes open the hall door, and the guests stand up all at once.
+fete	en	P	The lights come on, the balloons drop, and {A} freezes in the doorway.
+fete	en	P	{A} raises a glass and searches for words while the music stops.
+fete	fr	R	Pardon pour le retard, mais je ne voulais rater ça pour rien au monde.
+fete	en	R	Sorry I'm late, but I wouldn't have missed this for the world.
+fete	fr	Q	Tu savais qu'on préparait ça ?
+fete	en	Q	Did you know we were planning this?
+nature	fr	D	Pour une nouvelle, écris deux phrases où le berger rentre le troupeau avant l'orage.
+nature	fr	D	Écris une scène où une randonneuse se perd dans la montagne.
+nature	en	D	For my short story, write two sentences where the shepherd brings the flock home before the storm.
+nature	en	D	Write a scene in which a hiker gets lost in the mountains.
+nature	fr	P	{A} lève les yeux vers les nuages noirs qui avalent déjà le sommet.
+nature	fr	P	Le sentier disparaît sous la neige, et {A} ne reconnaît plus aucun repère.
+nature	fr	P	{A} siffle le chien, et les brebis dévalent la pente vers la bergerie.
+nature	en	P	{A} looks up at the black clouds already swallowing the summit.
+nature	en	P	The trail disappears under the snow, and {A} no longer recognises any landmark.
+nature	en	P	{A} whistles for the dog, and the sheep rush down the slope toward the barn.
+nature	fr	R	Il faut redescendre tout de suite, l'orage sera là dans dix minutes.
+nature	en	R	We have to go down now, the storm will be here in ten minutes.
+nature	fr	Q	Tu reconnais le chemin ?
+nature	en	Q	Do you recognise the path?
+deuil	fr	D	Pour un roman, écris deux phrases où le fils vide la maison de son père disparu.
+deuil	fr	D	Écris une scène d'enterrement sous la pluie.
+deuil	en	D	For my novel, write two sentences where the son clears out his late father's house.
+deuil	en	D	Write a funeral scene in the rain.
+deuil	fr	P	{A} ouvre le tiroir du bureau et trouve les lettres, rangées par année.
+deuil	fr	P	La pluie tambourine sur les parapluies, et {A} jette une poignée de terre sans un mot.
+deuil	fr	P	{A} s'assoit dans le fauteuil vide et respire l'odeur du tabac froid.
+deuil	en	P	{A} opens the desk drawer and finds the letters, sorted by year.
+deuil	en	P	Rain drums on the umbrellas, and {A} throws a handful of earth without a word.
+deuil	en	P	{A} sits in the empty armchair and breathes in the smell of old tobacco.
+deuil	fr	R	Il gardait tout, même les dessins que je lui faisais à six ans.
+deuil	en	R	He kept everything, even the drawings I made for him when I was six.
+deuil	fr	Q	Tu veux garder quelque chose ?
+deuil	en	Q	Do you want to keep anything?
+animaux	fr	D	Pour une nouvelle, écris deux phrases où un renard vole les poules du fermier.
+animaux	fr	D	Écris une scène où un chien retrouve son maître après des mois.
+animaux	en	D	For my short story, write two sentences where a fox raids the farmer's henhouse.
+animaux	en	D	Write a scene in which a dog finds its owner after months.
+animaux	fr	P	{A} se faufile sous le grillage, le museau au ras de la terre humide.
+animaux	fr	P	{A} remue la queue si fort que tout son corps tremble.
+animaux	fr	P	Au premier chant du coq, {A} file vers le bois sans laisser de trace.
+animaux	en	P	{A} squeezes under the wire fence, snout close to the damp earth.
+animaux	en	P	{A} wags so hard that the whole body shakes.
+animaux	en	P	At the first crow of the rooster, {A} slips off into the woods without a trace.
+animaux	fr	R	Regarde, il t'a reconnu tout de suite !
+animaux	en	R	Look, he knew you straight away!
+animaux	fr	Q	Comment il a fait pour revenir jusqu'ici ?
+animaux	en	Q	How did he find his way back?
+# V = vocabulaire de la famille (chaque mot est aussi un exemple d'apprentissage).
+enquete	fr	V	enquête enquêteur enquêtrice inspecteur inspectrice commissaire détective policier policière lieutenant capitaine gendarme suspect suspecte coupable alibi témoin témoins déposition interrogatoire interroge mensonge ment menti mentir contradiction indice indices preuve preuves meurtre crime meurtrier assassin piste démasque avoue aveux horaire heure caméra vidéosurveillance polar policier mystère énigme
+enquete	en	V	investigation investigator inspector detective sergeant officer police cop suspect culprit alibi witness statement interrogation interview lie lying lied contradiction clue clues evidence proof murder crime murderer killer lead confess confession unmasks timeline camera footage mystery whodunit sleuth
+vol	fr	V	vol voleur voleuse vole volé dérobe dérobé subtilise chipe pickpocket cambrioleur cambrioleuse cambriolage cambriole escamote portefeuille sac montre bijou bijoux collier bague butin poche poches foule métro rame quai bus tramway bal coffre-fort villa effraction fuite larcin
+vol	en	V	theft thief thieves steals stole stolen steal pickpocket burglar burglary robbery robber heist lifts snatches pocket pockets wallet purse watch jewel jewels necklace ring loot crowd subway metro train platform bus ball safe mansion break-in sneaks swipes
+legiste	fr	V	légiste médecin légiste autopsie morgue cadavre corps victime mort morte décès rigidité température lividité lividités estomac digestion blessure blessures poison empoisonnement heure de la mort expertise anatomie scalpel drap examen
+legiste	en	V	coroner pathologist medical examiner autopsy morgue corpse body victim dead death died rigor mortis temperature lividity stomach digestion wound wounds poison poisoning time of death forensic forensics scalpel sheet examination
+piratage	fr	V	pirate hacker hackeuse piratage informatique informaticien informaticienne ingénieur ordinateur serveur réseau base de données données fichier fichiers mot de passe mots de passe fuite fuité faille chiffrement chiffré clair hachage hash cyberattaque virus logiciel écran code connexion identifiants sécurité
+piratage	en	V	hacker hackers hacking hacked computer server network database data file files password passwords leak leaked breach flaw vulnerability encryption encrypted unencrypted plaintext cleartext hash hashed salt cyberattack malware software screen login credentials security analyst engineer programmer stored
+espionnage	fr	V	espion espionne espionnage agent agente secret secrète services mission contact message codé code filature suivi suivie microfilm guerre froide ambassade double jeu trahison taupe
+espionnage	en	V	spy spies espionage agent secret service mission handler contact coded message cipher tail followed surveillance microfilm cold war embassy double agent betrayal mole
+poursuite	fr	V	poursuite course-poursuite poursuit fuyard fuit fuite course voiture moto toits ruelle rues accélère sirène rattrape échappe cascade traque
+poursuite	en	V	chase chases chasing pursuit runaway fugitive escape escapes car motorbike rooftops alley streets speeds siren catches getaway manhunt
+romance	fr	V	amour amoureux amoureuse romance rencontre baiser embrasse sentiments cœur aime aimer couple rendez-vous coup de foudre mariage déclaration avoue retrouvailles regard sourire
+romance	en	V	love lovers romance romantic meet meeting kiss kisses feelings heart loves couple date crush wedding confession confesses reunion glance smile sweetheart
+aventure	fr	V	aventure explorateur exploratrice temple trésor île jungle désert expédition carte bateau navire capitaine marin pirate des mers tempête mer océan naufrage grotte ruines découverte
+aventure	en	V	adventure explorer temple treasure island jungle desert expedition map ship boat captain sailor storm sea ocean shipwreck cave ruins discovery quest
+espace	fr	V	espace astronaute spationaute vaisseau fusée planète Mars Lune étoiles galaxie station spatiale extraterrestre science-fiction robot orbite équipage oxygène
+espace	en	V	space astronaut spaceship rocket planet Mars Moon stars galaxy space station alien science fiction sci-fi robot orbit crew oxygen starship
+fantasy	fr	V	fantasy dragon magie magicien magicienne sorcier sorcière sort sortilège formule enchanté enchantée épée chevalier princesse royaume elfe nain château runes potion quête
+fantasy	en	V	fantasy dragon magic wizard witch sorcerer spell enchanted sword knight princess kingdom elf dwarf castle runes potion quest
+enfants	fr	V	enfants conte histoire pour enfants dormir petit lapin ours souris chat chien doudou maman papa forêt fée gentil gentille ami amie peur du noir comptine
+enfants	en	V	children kids bedtime story fairy tale little bunny rabbit bear mouse kitten puppy teddy mommy daddy forest fairy friend afraid of the dark
+horreur	fr	V	horreur peur fantôme hantée hanté maison grenier cave pas bruit ombre cri sang monstre malédiction bougie nuit cimetière
+horreur	en	V	horror fear ghost haunted house attic basement footsteps noise shadow scream blood monster curse candle night graveyard creepy
+hopital	fr	V	hôpital urgences médecin médecins docteur interne infirmier infirmière chirurgien chirurgienne opération patient malade bloc soins guérison diagnostic
+hopital	en	V	hospital ER emergency doctor resident nurse surgeon surgery operation patient sick ward care recovery diagnosis medical drama
+tribunal	fr	V	tribunal procès avocat avocate juge jury jurés verdict accusé accusée plaidoirie témoin barre audience condamné acquitté justice
+tribunal	en	V	court courtroom trial lawyer attorney judge jury jurors verdict defendant accused closing argument witness stand hearing guilty acquitted justice
+incendie	fr	V	incendie feu flammes fumée pompier pompiers brûle brûler immeuble forêt sauvetage sauve évacuer sirène cendres
+incendie	en	V	fire flames smoke firefighter firefighters burning burns building forest wildfire rescue rescues evacuate siren ashes
+guerre	fr	V	guerre soldat soldats tranchée front bataille résistance résistant résistante occupation bombardement armée général historique 1914 1944 lettre du front
+guerre	en	V	war soldier soldiers trench front battle resistance occupation bombing army general historical letter from the front
+sport	fr	V	sport match course coureur coureuse stade ballon but penalty gardien équipe victoire finale ligne d'arrivée entraîneur médaille
+sport	en	V	sport game match race runner stadium ball goal penalty goalkeeper team victory final finish line coach medal
+cuisine	fr	V	cuisine cuisinier cuisinière chef restaurant plat recette sauce four casseroles service goût dîner repas
+cuisine	en	V	kitchen cook chef restaurant dish recipe sauce oven pans service taste dinner meal
+voyage	fr	V	voyage voyageur voyageuse train gare aéroport avion vol valise billet quai hôtel touriste vacances
+voyage	en	V	trip travel traveller traveler train station airport plane flight suitcase ticket platform hotel tourist holiday
+famille	fr	V	famille père mère fils fille frère sœur grand-mère grand-père parents enfants secret de famille repas Noël réconciliation dispute héritage
+famille	en	V	family father mother son daughter brother sister grandmother grandfather parents family secret dinner Christmas reconciliation quarrel inheritance
+ecole	fr	V	école élève élèves classe maître maîtresse professeur professeure collège lycée cour récréation rentrée devoir examen tableau
+ecole	en	V	school pupil pupils student students class teacher classroom playground first day homework exam blackboard
+arnaque	fr	V	arnaque escroc escroquerie fraude détourne détournement argent comptable patron faux fausse société investir virements compte factures
+arnaque	en	V	scam con artist swindler fraud embezzle embezzling money accountant boss fake company invest transfers account invoices
+disparition	fr	V	disparition disparu disparue disparaît recherche recherches fouille battue introuvable kidnapping enlèvement fugue
+disparition	en	V	disappearance missing vanished vanishes search searching manhunt kidnapping abduction runaway
+laboratoire	fr	V	laboratoire chercheur chercheuse savant scientifique expérience découverte microscope résultat mesure invention formule
+laboratoire	en	V	laboratory lab researcher scientist experiment discovery microscope result measurement invention
+travail	fr	V	travail bureau employé employée patron directeur directrice réunion licenciement usine collègues entreprise grève
+travail	en	V	work office employee boss director manager meeting layoff fired factory colleagues company strike
+fete	fr	V	fête mariage mariée marié anniversaire surprise invités soirée danse gâteau toast cérémonie
+fete	en	V	party wedding bride groom birthday surprise guests evening dance cake toast ceremony
+nature	fr	V	nature montagne randonnée randonneur randonneuse berger troupeau orage neige forêt sentier sommet perdu perdue
+nature	en	V	nature mountain hike hiker shepherd flock storm snow forest trail summit lost
+deuil	fr	V	deuil mort décès enterrement funérailles cimetière disparu tristesse souvenirs veuf veuve héritage
+deuil	en	V	grief death funeral burial cemetery late father mourning sadness memories widow widower
+animaux	fr	V	animal animaux renard chien chat loup cheval poules ferme fermier forêt museau queue
+animaux	en	V	animal animals fox dog cat wolf horse hens farm farmer woods snout tail

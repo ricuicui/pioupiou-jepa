@@ -1,0 +1,217 @@
+# © 2026 Tony dev web. Licence PolyForm Noncommercial 1.0.0 (voir LICENSE).
+# Fiches fiscalité de Pioupiou (02/12/2026) : service-public.gouv.fr et impots.gouv.fr, chiffres en vigueur fin 2026.
+# Chiffré à la compilation (coffre) : jamais en clair dans l'appli. Format : voir src/fiches.rs.
+
+=== FISC_BAREME
+mots: bareme|tranche|tranches|taux d'imposition|taux marginal|tax bracket|tax brackets|income tax rate ; impot|impots|imposition|revenu|revenus|income|tax
+fr:
+**Barème de l'impôt sur le revenu (revenus 2025, déclarés en 2026)**
+
+Pour une part de quotient familial :
+
+| Revenu imposable | Taux |
+|---|---|
+| jusqu'à 11 600 € | 0 % |
+| de 11 601 € à 29 579 € | 11 % |
+| de 29 580 € à 84 577 € | 30 % |
+| de 84 578 € à 181 917 € | 41 % |
+| plus de 181 917 € | 45 % |
+
+Chaque taux ne s'applique qu'à la part du revenu dans sa tranche. **Décote** si l'impôt brut ne dépasse pas 1 982 € (personne seule) ou 3 277 € (couple) : 897 € (ou 1 483 €) moins 45,25 % de l'impôt brut.
+
+Sources : [service-public.gouv.fr, F1419](https://www.service-public.gouv.fr/particuliers/vosdroits/F1419) ; [F34328](https://www.service-public.gouv.fr/particuliers/vosdroits/F34328). Information générale, pas un conseil fiscal.
+en:
+**French income tax bands (2025 income, declared in 2026)**
+
+Per tax share (part):
+
+| Taxable income | Rate |
+|---|---|
+| up to €11,600 | 0% |
+| €11,601 to €29,579 | 11% |
+| €29,580 to €84,577 | 30% |
+| €84,578 to €181,917 | 41% |
+| over €181,917 | 45% |
+
+Each rate applies only to the part of income in its band. **Décote** (reduction) if gross tax is at most €1,982 (single) or €3,277 (couple): €897 (or €1,483) minus 45.25% of the gross tax.
+
+Sources: [service-public.gouv.fr, F1419](https://www.service-public.gouv.fr/particuliers/vosdroits/F1419); [F34328](https://www.service-public.gouv.fr/particuliers/vosdroits/F34328). General information, not tax advice.
+
+=== FISC_PRELEVEMENT_SOURCE
+mots: prelevement a la source|taux de prelevement|withholding tax|withholding rate
+fr:
+**Prélèvement à la source : changer son taux**
+
+Tout se fait dans votre espace sur impots.gouv.fr, rubrique « Gérer mon prélèvement à la source ».
+- **Taux individualisé** : appliqué par défaut aux couples mariés ou pacsés depuis le 1er septembre 2025 ; vous pouvez choisir le taux commun du foyer.
+- **Taux non personnalisé** (salariés) : votre employeur ne reçoit pas votre taux et applique une grille selon votre seul salaire ; s'il est trop bas, vous versez un complément chaque mois.
+- **Baisse de revenus** : vous pouvez moduler votre taux à la baisse si l'écart dépasse 5 %. Le nouveau taux vaut jusqu'au 31 décembre.
+- **Hausse de revenus** : actualisez votre taux pour éviter un gros rappel l'année suivante.
+
+Sources : [impots.gouv.fr, gérer mon prélèvement à la source](https://www.impots.gouv.fr/particulier/questions/comment-gerer-mon-prelevement-la-source) ; [diminuer mon taux](https://www.impots.gouv.fr/particulier/questions/comment-puis-je-diminuer-mon-taux-de-prelevement-la-source-jusqua-quand-ce). Information générale, pas un conseil fiscal.
+en:
+**Withholding tax (prélèvement à la source): changing your rate**
+
+Everything is done in your impots.gouv.fr account, under "Gérer mon prélèvement à la source".
+- **Individual rate**: applied by default to married or PACS couples since 1 September 2025; you can choose the joint household rate.
+- **Non-personalised rate** (employees): your employer does not receive your rate and uses a scale based on your salary alone; if it is too low, you pay a top-up each month.
+- **Lower income**: you can reduce your rate if the difference exceeds 5%. The new rate applies until 31 December.
+- **Higher income**: update your rate to avoid a large bill the following year.
+
+Sources: [impots.gouv.fr, managing withholding](https://www.impots.gouv.fr/particulier/questions/comment-gerer-mon-prelevement-la-source); [lowering the rate](https://www.impots.gouv.fr/particulier/questions/comment-puis-je-diminuer-mon-taux-de-prelevement-la-source-jusqua-quand-ce). General information, not tax advice.
+
+=== FISC_DECLARATION
+mots: declaration de revenus|declaration d'impot|declaration d'impots|declarer mes revenus|declarer ses revenus|tax return|file my taxes|income declaration ; quand|date|dates|delai|limite|avant|when|deadline|due
+fr:
+**Déclaration de revenus : les dates**
+
+En 2026 (revenus 2025), le service en ligne a ouvert le 9 avril. Dates limites : **19 mai** sur papier ; en ligne, **21 mai** (départements 01 à 19 et non-résidents), **28 mai** (20 à 54), **4 juin** (55 à 976).
+
+Cette campagne est close. La prochaine (revenus 2026) aura lieu au printemps 2027 ; ses dates ne sont pas encore publiées.
+
+Sources : [service-public.gouv.fr, A15597](https://www.service-public.gouv.fr/particuliers/actualites/A15597) ; [impots.gouv.fr](https://www.impots.gouv.fr/les-modalites-de-la-declaration-de-revenus-en-2026). Information générale, pas un conseil fiscal.
+en:
+**Income tax return: the dates (France)**
+
+In 2026 (2025 income), the online service opened on 9 April. Deadlines: **19 May** on paper; online, **21 May** (départements 01 to 19 and non-residents), **28 May** (20 to 54), **4 June** (55 to 976).
+
+That campaign is closed. The next one (2026 income) will be in spring 2027; its dates are not yet published.
+
+Sources: [service-public.gouv.fr, A15597](https://www.service-public.gouv.fr/particuliers/actualites/A15597); [impots.gouv.fr](https://www.impots.gouv.fr/les-modalites-de-la-declaration-de-revenus-en-2026). General information, not tax advice.
+
+=== FISC_FRAIS_PRO
+mots: frais reels|frais professionnels|abattement de 10|deduction forfaitaire|actual expenses|professional expenses|work expenses
+fr:
+**Frais professionnels : 10 % ou frais réels**
+
+- **Par défaut**, un abattement de 10 % est appliqué à vos salaires : au moins 509 € et au plus 14 555 € par personne (revenus 2025).
+- **Frais réels** : vous pouvez déduire vos vraies dépenses (trajets, repas, formation…) si elles dépassent ces 10 %. Vous renoncez alors aux 10 % pour tous vos salaires ; les frais doivent être payés dans l'année et justifiés (gardez les justificatifs 3 ans), et les remboursements de l'employeur s'ajoutent au salaire déclaré.
+
+Source : [service-public.gouv.fr, F1989](https://www.service-public.gouv.fr/particuliers/vosdroits/F1989). Information générale, pas un conseil fiscal.
+en:
+**Work expenses: 10% or actual expenses (France)**
+
+- **By default**, a 10% allowance is applied to your salary: at least €509 and at most €14,555 per person (2025 income).
+- **Actual expenses** (frais réels): you can deduct your real costs (commuting, meals, training…) if they exceed the 10%. You then give up the 10% on all your salaries; costs must be paid in the year and documented (keep receipts 3 years), and employer reimbursements are added to declared salary.
+
+Source: [service-public.gouv.fr, F1989](https://www.service-public.gouv.fr/particuliers/vosdroits/F1989). General information, not tax advice.
+
+=== FISC_DONS
+mots: don|dons|donation a une association|donate|donation|donations|charity ; impot|impots|reduction|deduction|deductible|tax|defisc*
+fr:
+**Dons à une association : la réduction d'impôt**
+
+- **66 %** du montant donné, dans la limite de 20 % de votre revenu imposable ; ce qui dépasse se reporte sur 5 ans.
+- **75 %** pour l'aide aux personnes en difficulté (repas, soins, logement), jusqu'à **2 000 €** de dons en 2026 ; au-delà, 66 %.
+- Gardez le reçu fiscal de l'association.
+
+Source : [service-public.gouv.fr, F426](https://www.service-public.gouv.fr/particuliers/vosdroits/F426). Information générale, pas un conseil fiscal.
+en:
+**Donations to a charity: the tax reduction (France)**
+
+- **66%** of the amount given, up to 20% of your taxable income; any excess carries over 5 years.
+- **75%** for help to people in difficulty (meals, care, housing), up to **€2,000** of donations in 2026; above that, 66%.
+- Keep the charity's tax receipt.
+
+Source: [service-public.gouv.fr, F426](https://www.service-public.gouv.fr/particuliers/vosdroits/F426). General information, not tax advice.
+
+=== FISC_EMPLOI_DOMICILE
+mots: emploi a domicile|salarie a domicile|aide a domicile|femme de menage|menage|garde d'enfant a domicile|jardinage|cesu|home help|cleaner|childminder at home ; credit d'impot|impot|impots|reduction|deduction|tax|plafond
+fr:
+**Emploi à domicile : le crédit d'impôt**
+
+- **50 %** des dépenses (ménage, garde d'enfant à domicile, jardinage, petit bricolage…).
+- **Plafond** : 12 000 € par an, plus 1 500 € par enfant à charge ou membre du foyer de plus de 65 ans, sans dépasser 15 000 € (18 000 € la première année d'emploi direct ; 20 000 € en cas d'invalidité).
+- Sous-plafonds : petit bricolage 500 €, assistance informatique 3 000 €, jardinage 5 000 €.
+- Une avance de 60 % est versée en janvier.
+
+Source : [service-public.gouv.fr, F12](https://www.service-public.gouv.fr/particuliers/vosdroits/F12). Information générale, pas un conseil fiscal.
+en:
+**Home help: the tax credit (France)**
+
+- **50%** of costs (cleaning, childcare at home, gardening, small DIY jobs…).
+- **Cap**: €12,000 a year, plus €1,500 per dependent child or household member over 65, up to €15,000 (€18,000 in the first year of direct employment; €20,000 for disability).
+- Sub-caps: small DIY jobs €500, IT help €3,000, gardening €5,000.
+- A 60% advance is paid in January.
+
+Source: [service-public.gouv.fr, F12](https://www.service-public.gouv.fr/particuliers/vosdroits/F12). General information, not tax advice.
+
+=== FISC_TVA
+mots: tva|vat ; taux|rate|rates
+sauf: total|ttc|ht|calcul*|calcule|combien|intracommunautaire|autoliquidation|regime|articles|montant|prix|price|amount
+fr:
+**Les taux de TVA en France métropolitaine**
+
+- **20 %** (taux normal) : la plupart des biens et services, alcool, cosmétiques.
+- **10 %** : restauration sur place ou à emporter, médicaments non remboursés, travaux d'entretien d'un logement de plus de 2 ans, hôtels et campings classés.
+- **5,5 %** : alimentation (hors restauration), boissons sans alcool en bouteille, livres, protections hygiéniques, travaux de rénovation énergétique.
+- **2,1 %** : médicaments remboursés, presse d'information.
+
+Sources : [entreprendre.service-public.gouv.fr, F22399](https://entreprendre.service-public.gouv.fr/vosdroits/F22399) et fiches liées. Information générale, pas un conseil fiscal.
+en:
+**VAT rates in mainland France**
+
+- **20%** (standard): most goods and services, alcohol, cosmetics.
+- **10%**: restaurant food (eat-in or takeaway), non-reimbursed medicines, maintenance work on homes over 2 years old, classified hotels and campsites.
+- **5.5%**: food (outside restaurants), bottled soft drinks, books, sanitary protection, energy-renovation work.
+- **2.1%**: reimbursed medicines, news press.
+
+Sources: [entreprendre.service-public.gouv.fr, F22399](https://entreprendre.service-public.gouv.fr/vosdroits/F22399) and linked pages. General information, not tax advice.
+
+=== FISC_MICRO_ENTREPRISE
+mots: micro entreprise|microentreprise|micro-entreprise|auto entrepreneur|autoentrepreneur|auto-entrepreneur|micro-entrepreneur|microentrepreneur|sole trader
+fr:
+**Micro-entreprise (auto-entrepreneur) en 2026**
+
+- **Plafonds de chiffre d'affaires** : 203 100 € pour la vente et l'hébergement, 83 600 € pour les services. On ne sort du régime qu'après 2 années de dépassement de suite.
+- **Franchise de TVA** (pas de TVA facturée) : jusqu'à 85 000 € de chiffre d'affaires en commerce (93 500 € l'année du dépassement), 37 500 € en services (41 250 €). Le seuil unique de 25 000 € annoncé en 2025 a été abandonné.
+- **Cotisations sociales** sur le chiffre d'affaires : 12,3 % (vente), 21,2 % (services commerciaux, BIC), 25,6 % (professions libérales), 23,2 % (libéraux de la Cipav).
+
+Sources : [entreprendre.service-public.gouv.fr, F32353](https://entreprendre.service-public.gouv.fr/vosdroits/F32353) ; [F21746](https://entreprendre.service-public.gouv.fr/vosdroits/F21746) ; [F36232](https://entreprendre.service-public.gouv.fr/vosdroits/F36232). Information générale, pas un conseil fiscal.
+en:
+**Micro-enterprise (auto-entrepreneur) in France, 2026**
+
+- **Turnover caps**: €203,100 for sales and accommodation, €83,600 for services. You leave the scheme only after 2 consecutive years over the cap.
+- **VAT exemption** (no VAT charged): up to €85,000 turnover in trade (€93,500 in the year you exceed it), €37,500 in services (€41,250). The single €25,000 threshold announced in 2025 was dropped.
+- **Social contributions** on turnover: 12.3% (sales), 21.2% (commercial services, BIC), 25.6% (liberal professions), 23.2% (Cipav professions).
+
+Sources: [entreprendre.service-public.gouv.fr, F32353](https://entreprendre.service-public.gouv.fr/vosdroits/F32353); [F21746](https://entreprendre.service-public.gouv.fr/vosdroits/F21746); [F36232](https://entreprendre.service-public.gouv.fr/vosdroits/F36232). General information, not tax advice.
+
+=== FISC_TAXE_HABITATION
+mots: taxe d'habitation|taxe d habitation|council tax|housing tax
+fr:
+**Taxe d'habitation**
+
+- **Supprimée pour la résidence principale** depuis le 1er janvier 2023.
+- Elle reste due pour les **résidences secondaires** et les logements meublés qui ne sont pas une résidence principale (avec leurs dépendances), selon la situation au 1er janvier. Certaines communes votent une majoration.
+- L'avis arrive en fin d'année, avec sa date limite de paiement.
+
+Source : [service-public.gouv.fr, F42](https://www.service-public.gouv.fr/particuliers/vosdroits/F42). Information générale, pas un conseil fiscal.
+en:
+**Taxe d'habitation (housing tax, France)**
+
+- **Abolished for your main home** since 1 January 2023.
+- It is still due on **second homes** and furnished homes that are not a main residence (with their outbuildings), based on the situation on 1 January. Some towns vote a surcharge.
+- The bill arrives at the end of the year, with its payment deadline.
+
+Source: [service-public.gouv.fr, F42](https://www.service-public.gouv.fr/particuliers/vosdroits/F42). General information, not tax advice.
+
+=== FISC_PLUS_VALUE_IMMO
+mots: plus value|plus-value|plus values|plus-values|capital gain|capital gains ; immobilier*|immobiliere|maison|appartement|logement|residence|vente|vendre|property|house|flat|home|sell|sale
+sauf: action|actions|bourse|titres|shares|stocks|crypto*
+fr:
+**Plus-value à la vente d'un logement**
+
+- **Résidence principale** : aucune imposition sur la plus-value (dépendances comprises).
+- **Autres biens** (résidence secondaire, locatif) : impôt de **19 %** et prélèvements sociaux de **17,2 %** sur la plus-value, après abattements pour durée de détention : exonération d'impôt au bout de **22 ans**, et de prélèvements sociaux au bout de **30 ans**.
+- Une surtaxe de 2 % à 6 % s'ajoute si la plus-value imposable dépasse 50 000 €.
+
+Source : [service-public.gouv.fr, F10864](https://www.service-public.gouv.fr/particuliers/vosdroits/F10864). Information générale, pas un conseil fiscal.
+en:
+**Capital gains on selling a home (France)**
+
+- **Main home**: no tax on the gain (outbuildings included).
+- **Other property** (second home, rental): **19%** tax and **17.2%** social charges on the gain, after holding-period allowances: income-tax exempt after **22 years**, social-charge exempt after **30 years**.
+- A 2% to 6% surtax applies if the taxable gain exceeds €50,000.
+
+Source: [service-public.gouv.fr, F10864](https://www.service-public.gouv.fr/particuliers/vosdroits/F10864). General information, not tax advice.

@@ -1,0 +1,515 @@
+# © 2026 Tony dev web. Licence PolyForm Noncommercial 1.0.0 (voir LICENSE).
+# Famille « ecrire » : Écrire, relire, résumer, traduire et relever des informations dans un texte.
+# Format : voir taches/LISEZMOI.txt. « test » = phrase réservée au test (jamais vue à l'entraînement).
+
+groupe: Écrire
+
+tache: ecrire.lettre
+fr: Écris une lettre à {personne} au sujet de {objet}.
+fr: Rédige un courrier pour {personne} concernant {objet}.
+fr: Écris un courrier à {personne} sur {objet}.
+fr: Fais une lettre pour {personne} : {objet}.
+fr: Rédige une lettre officielle à {personne} concernant {objet}.
+fr: Lettre à {personne} au sujet de {objet} stp.
+fr: Prépare un courrier pour {personne} à propos de {objet}.
+fr: Écris une relance à {personne} pour la facture F-207.
+fr: Rédige une relance pour une facture impayée à {personne}.
+fr: Écris une lettre de relance à {client} pour sa facture en retard.
+fr: Fais une relance de paiement à {personne}.
+fr: Écris un rappel de facture impayée à {client}.
+test fr: J'ai besoin d'une lettre pour {personne} à propos de {objet}.
+en: Write a letter to {personne} about {objet}.
+en: Write a formal letter to {personne} about {objet}.
+en: Prepare a letter for {personne} on {objet}.
+en: Letter to {personne} regarding {objet}.
+en: Write a payment reminder to {personne} for invoice F-207.
+en: Write a reminder letter to {client} about an unpaid invoice.
+en: Draft a late payment reminder to {personne}.
+test en: Draft a letter for {personne} regarding {objet}.
+
+tache: ecrire.email
+fr: Écris un e-mail à {personne} au sujet de {objet}.
+fr: Fais-moi un mail pour {personne} sur {objet}.
+fr: Envoie un mail à {personne} à propos de {objet}.
+fr: Rédige un e-mail pour {personne} concernant {objet}.
+fr: Écris un courriel à {personne} sur {objet}.
+fr: Un petit mail à {personne} au sujet de {objet} stp.
+fr: Mail pour {personne} : {objet}.
+fr: J'ai besoin d'un e-mail pour {personne} à propos de {objet}.
+fr: Écris un e-mail avec ces notes : {texte}
+fr: Un mail à partir de ça : {texte}
+fr: Fais-moi un courriel propre : {texte}
+fr: Écris un mail à {personne} : {texte}
+test fr: Prépare un mail à {personne} pour parler de {objet}.
+en: Write an email to {personne} about {objet}.
+en: Send an email to {personne} about {objet}.
+en: Email {personne} regarding {objet}.
+en: Write a short email for {personne} on {objet}.
+en: I need an email to {personne} about {objet}.
+en: Write an email from these notes: {texte}
+en: Turn this into an email: {texte}
+en: Write an email to {personne}: {texte}
+test en: Draft a quick email to {personne} on {objet}.
+
+tache: ecrire.repondre
+fr: Réponds au message de {personne}.
+fr: Aide-moi à répondre à {personne} sur {objet}.
+fr: Réponds à {personne}.
+fr: Écris la réponse au message de {personne}.
+fr: Il faut répondre au mail de {personne} sur {objet}.
+fr: Prépare une réponse pour {personne}.
+fr: Rédige la réponse à {personne} à propos de {objet}.
+fr: Rédige ma réponse à {personne}.
+fr: Prépare la réponse au mail de {personne} sur {objet}.
+fr: Aide-moi à répondre au mail de {personne}.
+fr: Réponds à {personne} au sujet de {objet}.
+fr: Réponds à ce message : {texte}
+fr: Écris une réponse à ce mail : {texte}
+fr: Prépare la réponse à ce courriel : {texte}
+fr: Que répondre à ce mail ? {texte}
+test fr: Fais une réponse au dernier mail de {personne}.
+en: Reply to the message from {personne}.
+en: Answer {personne}'s email.
+en: Write a reply to {personne} about {objet}.
+en: Draft the response to {personne}.
+en: Help me reply to {personne} about {objet}.
+en: Draft my answer to {personne} about {objet}.
+en: Write back to {personne}.
+en: Help me write back to {personne} about {objet}.
+en: Help me respond to {personne} about {objet}.
+en: Answer {personne} about {objet}.
+en: Help me reply to the email from {personne}.
+en: Reply to this message: {texte}
+en: Draft a reply to this email: {texte}
+en: Write back to this email: {texte}
+en: How should I answer this email? {texte}
+test en: Help me answer {personne} about {objet}.
+
+tache: ecrire.corriger
+fr: Corrige ce texte : {texte}
+fr: Relis et corrige les fautes : {texte}
+fr: Corrige l'orthographe : {texte}
+fr: Corrige les fautes de ce texte : {texte}
+fr: Relis ça stp : {texte}
+fr: Améliore ce texte : {texte}
+fr: Vérifie l'orthographe de : {texte}
+fr: Corrige les erreurs : {texte}
+fr: Vérifie et corrige : {texte}
+fr: Corrige ce texte : {chiffres}
+fr: Corrige les fautes de ce message : {texte} {texte2}
+fr: Corrige l'orthographe et la grammaire : {texte} {texte2}
+fr: Relis ce texte et corrige-le : {texte} {texte2}
+fr: Peux-tu corriger les fautes ? {texte} {texte2}
+fr: Corrige ce texte sans changer le sens : {texte} {texte2}
+fr: Il y a des fautes, corrige-les : {texte} {texte2}
+test fr: Tu peux corriger ça ? {texte}
+en: Proofread this: {texte}
+en: Correct this text: {texte}
+en: Check the spelling of: {texte}
+en: Fix the spelling: {texte}
+en: Correct the mistakes: {texte}
+en: Proofread and fix: {texte}
+en: Proofread this: {chiffres}
+en: Correct the spelling and grammar: {texte} {texte2}
+en: Fix the mistakes in this message: {texte} {texte2}
+en: Proofread this text for me: {texte} {texte2}
+en: Can you fix the typos? {texte} {texte2}
+en: Correct this text without changing its meaning: {texte} {texte2}
+test en: Fix the mistakes in this text: {texte}
+
+tache: ecrire.resumer
+fr: Résume ce texte : {texte}
+fr: Fais-moi un récap de ce message : {texte}
+fr: Résume-moi ça : {texte}
+fr: Fais un résumé : {texte}
+fr: En bref, ça dit quoi : {texte}
+fr: Résumé rapide stp : {texte}
+fr: Condense ce message : {texte}
+fr: Résume ce texte : {chiffres}
+fr: Fais un récap : {chiffres}
+fr: En une phrase, ça dit quoi ? {texte}
+fr: Ça dit quoi, en résumé ? {texte}
+fr: En quelques mots, ça dit quoi ? {texte}
+fr: Résume ce message : {texte} {texte2}
+fr: Fais-moi un résumé court de ce texte : {texte} {texte2}
+fr: Résume cet article en deux phrases : {texte} {texte2}
+fr: Peux-tu résumer ce courriel ? {texte} {texte2}
+fr: Résume le texte suivant en une phrase : {texte} {texte2}
+fr: Donne-moi l'essentiel de ce message : {texte} {texte2}
+fr: Résume ce compte rendu en trois points : {texte} {texte2}
+fr: Je n'ai pas le temps de lire, résume : {texte} {texte2}
+fr: Fais la synthèse de ce texte : {texte} {texte2}
+fr: Résume en quelques lignes : {texte} {texte2}
+fr: Quels sont les points clés de ce texte ? {texte} {texte2}
+fr: Résume ce mail pour moi : {texte} {texte2}
+fr: Un résumé rapide : {texte}
+fr: Peux-tu résumer cet avis en une ou deux phrases : {texte} {texte2}
+fr: Résume cette annonce en une phrase ou deux : {texte} {texte2}
+fr: Peux-tu résumer ce message brièvement : {texte} {texte2}
+fr: Résume-moi ce communiqué en deux phrases au plus : {texte} {texte2}
+fr: Fais un résumé de ce courriel en une phrase : {texte} {texte2}
+fr: Résume-moi cet e-mail en une phrase ou deux : {texte} {texte2}
+fr: Résume cette note brièvement : {texte} {texte2}
+fr: Résume-moi cette lettre brièvement : {texte} {texte2}
+fr: Fais un résumé de ce compte rendu en deux phrases au plus : {texte} {texte2}
+fr: Résume cette notice en deux lignes : {texte} {texte2}
+fr: Peux-tu résumer ces consignes en une phrase : {texte} {texte2}
+fr: Résume cette information brièvement : {texte} {texte2}
+fr: Résume-moi ce paragraphe en une phrase ou deux : {texte} {texte2}
+fr: Peux-tu résumer cette circulaire en une phrase ou deux : {texte} {texte2}
+fr: Résume ce rapport brièvement : {texte} {texte2}
+fr: Fais un résumé de cette convocation en deux lignes : {texte} {texte2}
+fr: Peux-tu résumer ce mot du directeur en quelques phrases : {texte} {texte2}
+fr: Peux-tu résumer cette réclamation en trois phrases : {texte} {texte2}
+fr: Résume-moi ce récit en deux phrases : {texte} {texte2}
+fr: Peux-tu résumer cet appel en deux lignes : {texte} {texte2}
+test fr: En deux lignes, ça dit quoi ? {texte}
+en: Summarise this: {texte}
+en: Sum up this: {texte}
+en: Give me a short summary: {texte}
+en: TL;DR: {texte}
+en: Summarise this: {chiffres}
+en: In a few words, what does it say? {texte}
+en: In two lines, what does this say? {texte}
+en: Summarize this message: {texte} {texte2}
+en: Give me a short summary of this text: {texte} {texte2}
+en: Summarize this article in two sentences: {texte} {texte2}
+en: Can you summarize this email? {texte} {texte2}
+en: Summarize the following text in one sentence: {texte} {texte2}
+en: What are the key points of this text? {texte} {texte2}
+en: Give me the gist of this: {texte} {texte2}
+en: Summarize in a few lines: {texte} {texte2}
+en: Boil this down for me: {texte} {texte2}
+en: Recap this email: {texte} {texte2}
+en: Quick summary please: {texte}
+en: Sum this up for me: {texte}
+en: Please summarize this email in two lines: {texte} {texte2}
+en: Please summarize this notice in no more than two sentences: {texte} {texte2}
+en: Summarize this message in one or two sentences: {texte} {texte2}
+en: Can you summarize this announcement in two sentences: {texte} {texte2}
+en: Please summarize this review in two sentences: {texte} {texte2}
+en: Can you summarize these instructions in a few sentences: {texte} {texte2}
+en: Summarize these meeting minutes in one or two sentences: {texte} {texte2}
+en: Please summarize this letter in one sentence: {texte} {texte2}
+en: Please summarize this memo in no more than two sentences: {texte} {texte2}
+en: Can you summarize this report in no more than two sentences: {texte} {texte2}
+en: Can you summarize this press release in one or two sentences: {texte} {texte2}
+en: Summarize this airline message in three or four sentences: {texte} {texte2}
+en: Can you summarize this update in one or two sentences: {texte} {texte2}
+en: Summarize this complaint in three or four sentences: {texte} {texte2}
+en: Can you summarize this note in three or four sentences: {texte} {texte2}
+en: Can you summarize this paragraph in one sentence: {texte} {texte2}
+en: Summarize this story in two lines: {texte} {texte2}
+en: Please summarize this voicemail in two sentences: {texte} {texte2}
+en: Summarize this newsletter in two lines: {texte} {texte2}
+en: Summarize this statement in three sentences: {texte} {texte2}
+test en: Give me a quick recap of this: {texte}
+
+tache: ecrire.traduire
+fr: Traduis en {langue} : {texte}
+fr: Mets ce texte en {langue} : {texte}
+fr: Comment dit-on en {langue} : {texte}
+fr: Comment dit-on « bonjour » en {langue} ?
+fr: Comment dit-on « merci beaucoup » en {langue} ?
+fr: Comment on dit « au revoir » en {langue} ?
+fr: Comment dit-on « bonne nuit » en {langue} ?
+fr: Traduis « salut, ça va ? » en {langue}.
+fr: Comment dit-on « bon appétit » en {langue} ?
+fr: En {langue} stp : {texte}
+fr: Tu peux traduire en {langue} ? {texte}
+fr: Traduction en {langue} : {texte}
+fr: Traduis en {langue} : {chiffres}
+fr: Traduis ce message en {langue} : {chiffres}
+fr: Traduis en {langue} : {texte} {texte2}
+fr: Traduis ce message en {langue} : {texte} {texte2}
+fr: Peux-tu traduire ce texte en {langue} ? {texte} {texte2}
+fr: Traduis-moi ça en {langue} : {texte} {texte2}
+fr: Traduis le texte suivant en {langue} : {texte} {texte2}
+fr: J'ai besoin de ce texte en {langue} : {texte} {texte2}
+fr: Traduis ce courriel en {langue} : {texte} {texte2}
+fr: Version {langue} de ce texte stp : {texte} {texte2}
+test fr: Comment on dit ça en {langue} ? {texte}
+en: Translate into {langue}: {texte}
+en: Turn this into {langue}: {texte}
+en: How do you say this in {langue}? {texte}
+en: How do you say "hello" in {langue}?
+en: How do you say "thank you" in {langue}?
+en: How do you say "goodbye" in {langue}?
+en: How do you say "good night" in {langue}?
+en: Translate "hi, how are you?" into {langue}.
+en: {langue} version please: {texte}
+en: Translate into {langue}: {chiffres}
+en: Translate this message into {langue}: {chiffres}
+en: Translate into {langue}: {texte} {texte2}
+en: Translate this message into {langue}: {texte} {texte2}
+en: Can you translate this text into {langue}? {texte} {texte2}
+en: Translate the following into {langue}: {texte} {texte2}
+en: I need this text in {langue}: {texte} {texte2}
+en: Please translate this email into {langue}: {texte} {texte2}
+test en: Put this in {langue}: {texte}
+
+tache: ecrire.comparer
+fr: Compare ces deux textes : « {texte} » et « {texte2} »
+fr: Quelles différences entre « {texte} » et « {texte2} » ?
+fr: Quelle est la différence entre « {texte} » et « {texte2} » ?
+fr: Compare les deux versions : « {texte} » / « {texte2} »
+fr: Mets en regard « {texte} » et « {texte2} »
+fr: Compare « {texte} » et « {texte2} »
+fr: Compare « {texte} » avec « {texte2} »
+fr: Qu'est-ce qui change entre « {texte} » et « {texte2} » ?
+fr: Compare « Le tarif est de {montant} » et « Le tarif passe à {montant} »
+fr: Compare « La facture s'élève à {montant} » et « La facture s'élève à {montant} »
+fr: Compare « {chiffres} » et « {chiffres} »
+fr: Quelle différence entre « Livraison le {date} » et « Livraison le {date} » ?
+fr: Compare ces deux phrases : « Le loyer est de {montant} » et « Le loyer passe à {montant} »
+test fr: Mets côte à côte ces deux versions : « {texte} » / « {texte2} »
+en: Compare these two texts: "{texte}" and "{texte2}"
+en: Spot the differences between "{texte}" and "{texte2}"
+en: Compare the two versions: "{texte}" / "{texte2}"
+en: Compare "{texte}" with "{texte2}"
+en: What changed between "{texte}" and "{texte2}"?
+en: Compare "The price is {montant}" and "The price is {montant}"
+en: Compare "{chiffres}" with "{chiffres}"
+en: What changed between "Delivery on {date}" and "Delivery on {date}"?
+test en: What's the difference between "{texte}" and "{texte2}"?
+
+tache: extraire.dates
+fr: Sors les dates de ce message : {chiffres}
+fr: Quelles dates sont citées ici ? {chiffres}
+fr: Donne-moi toutes les dates de : {chiffres}
+fr: Quand ? Relève les dates : {chiffres}
+fr: Quelles sont les dates dans ce texte ? {chiffres}
+fr: Repère les dates : {chiffres}
+fr: Extrais les dates : {chiffres}
+fr: Quelles sont les échéances ? {chiffres}
+fr: Donne-moi les échéances : {chiffres}
+fr: Liste les dates limites : {chiffres}
+fr: Liste les dates de ce texte : {chiffres}
+test fr: Liste-moi les échéances : {chiffres}
+en: Pull out the dates from this: {chiffres}
+en: List every date in: {chiffres}
+en: Extract the dates: {chiffres}
+en: What dates are in this text? {chiffres}
+en: What dates are mentioned? {chiffres}
+en: List the deadlines: {chiffres}
+en: List the dates in this text: {chiffres}
+test en: Which dates are mentioned here? {chiffres}
+
+tache: extraire.montants
+fr: Relève les montants : {chiffres}
+fr: Quels montants apparaissent dans ce texte ? {chiffres}
+fr: Combien d'argent est cité ? {chiffres}
+fr: Sors-moi les prix : {chiffres}
+fr: Extrais les montants : {chiffres}
+fr: Quelles sommes sont citées ? {chiffres}
+fr: Repère les prix et montants : {chiffres}
+fr: Liste les montants : {chiffres}
+fr: Quelles sommes d'argent y a-t-il dans ce texte ? {chiffres}
+fr: Dresse la liste des montants : {chiffres}
+fr: Fais-moi la liste des prix : {chiffres}
+fr: Donne toutes les sommes d'argent : {chiffres}
+fr: Fais la liste des montants : {chiffres}
+fr: Liste les sommes : {chiffres}
+fr: Donne-moi la liste des sommes citées : {chiffres}
+fr: Fais la liste des prix : {chiffres}
+fr: Fais-moi la liste de toutes les sommes : {texte} {chiffres}
+fr: Note-moi la liste des sommes : loyer de {montant}, charges de {montant}.
+test fr: Fais la liste des sommes : {chiffres}
+en: Extract the amounts from this: {chiffres}
+en: What amounts are in this? {chiffres}
+en: Pull out the amounts: {chiffres}
+en: Which prices are mentioned? {chiffres}
+en: List the amounts in this text: {chiffres}
+en: What sums of money are in this text? {chiffres}
+en: Give me the amounts: {chiffres}
+en: Make a list of the amounts: {chiffres}
+en: Write down every price: {chiffres}
+test en: List the sums of money in this text: {chiffres}
+
+tache: extraire.numeros
+fr: Trouve les numéros de facture et de commande dans : {chiffres}
+fr: Quels numéros de dossier y a-t-il ici ? {chiffres}
+fr: Relève les numéros de dossier : {chiffres}
+fr: Donne les références citées : {chiffres}
+fr: Liste les numéros de commande et de facture : {chiffres}
+fr: Quelles références y a-t-il dans ce texte ? {chiffres}
+test fr: Extrais les références : {chiffres}
+en: Find the reference numbers in: {chiffres}
+en: List the references in: {chiffres}
+en: List the order and invoice numbers in this text: {chiffres}
+en: What reference numbers are in this text? {chiffres}
+test en: Extract the order and invoice numbers: {chiffres}
+
+tache: ecrire.compter_mots
+fr: Compte les mots de ce texte : {texte}
+fr: Combien de mots dans : {texte}
+fr: Combien de mots fait ce texte : {texte}
+fr: Nombre de mots : {texte}
+fr: Compte les mots : {texte}
+fr: Il y a combien de mots ici ? {texte}
+fr: Donne le nombre de mots de : {texte}
+fr: Combien de mots dans ce texte ? {texte} {texte2}
+fr: Compte les mots : {texte} {texte2}
+test fr: Ça fait combien de mots ? {texte}
+en: Count the words in this: {texte}
+en: Word count: {texte}
+en: Count the words: {texte}
+en: How many words are there in: {texte}
+en: How many words are in this text? {texte} {texte2}
+en: Count the words: {texte} {texte2}
+test en: How many words is this? {texte}
+
+tache: ecrire.reformuler
+fr: Reformule ce texte : {texte}
+fr: Dis-le autrement : {texte}
+fr: Réécris avec d'autres mots : {texte}
+fr: Paraphrase ce message : {texte}
+fr: Formule ça différemment : {texte}
+fr: Trouve une autre façon de dire : {texte}
+fr: Reformule-moi ça : {texte}
+fr: Exprime la même idée autrement : {texte}
+fr: Réécris cette phrase autrement : {texte}
+fr: Change la formulation : {texte}
+fr: Tu peux reformuler ça ? {texte}
+fr: Peux-tu dire ça autrement ? {texte}
+test fr: Tu peux tourner ça autrement ? {texte}
+en: Rephrase this: {texte}
+en: Say it differently: {texte}
+en: Reword this message: {texte}
+en: Paraphrase this: {texte}
+en: Put this another way: {texte}
+en: Rewrite this in other words: {texte}
+en: Find another way to say: {texte}
+en: Can you rephrase this? {texte}
+en: Could you say this another way? {texte}
+test en: Can you word this differently? {texte}
+
+tache: ecrire.ton
+fr: Rends ce texte plus poli : {texte}
+fr: Mets ce message dans un ton plus formel : {texte}
+fr: Rends ça plus professionnel : {texte}
+fr: Adoucis le ton de ce message : {texte}
+fr: Rends ce mail plus chaleureux : {texte}
+fr: Passe ce texte au vouvoiement : {texte}
+fr: Rends ce message plus aimable : {texte}
+fr: Rends ce texte moins sec : {texte}
+fr: Donne un ton plus courtois à : {texte}
+fr: Rends ce message plus décontracté : {texte}
+fr: Tu peux rendre ce texte plus poli ? {texte}
+fr: Peux-tu adoucir ce message ? {texte}
+test fr: Tu peux rendre ce message plus diplomate ? {texte}
+en: Make this more polite: {texte}
+en: Make this message more formal: {texte}
+en: Make this sound more professional: {texte}
+en: Soften the tone of this message: {texte}
+en: Make this email warmer: {texte}
+en: Make this less blunt: {texte}
+en: Give this a friendlier tone: {texte}
+en: Can you make this more polite? {texte}
+en: Could you soften this email? {texte}
+test en: Can you make this message more diplomatic? {texte}
+
+tache: ecrire.titre
+fr: Trouve un titre pour ce texte : {texte}
+fr: Propose un titre : {texte}
+fr: Donne un titre à ce message : {texte}
+fr: Quel titre mettre sur ce texte ? {texte}
+fr: Trouve un objet de mail pour : {texte}
+fr: Propose un objet pour ce mail : {texte}
+fr: Invente un titre accrocheur pour : {texte}
+fr: Donne-moi trois titres possibles : {texte}
+fr: Quel objet donner à ce message ? {texte}
+fr: Trouve-moi un titre : {texte}
+fr: Tu peux trouver un titre ? {texte}
+fr: Peux-tu proposer un objet de mail ? {texte}
+test fr: Tu as une idée de titre pour ça ? {texte}
+en: Suggest a title for this: {texte}
+en: Give this text a title: {texte}
+en: What title should this have? {texte}
+en: Suggest a subject line for: {texte}
+en: Write a catchy headline for: {texte}
+en: Give me three possible titles: {texte}
+en: Find a subject line for this email: {texte}
+en: Can you suggest a title? {texte}
+en: Could you find a subject line? {texte}
+test en: Any idea for a title for this? {texte}
+
+tache: ecrire.publication
+fr: Écris une publication pour les réseaux sociaux sur {sujet}.
+fr: Fais un post LinkedIn sur {sujet}.
+fr: Rédige un message pour Facebook à propos de {sujet}.
+fr: Prépare un post Instagram sur {sujet}.
+fr: Écris un post pour annoncer {sujet}.
+fr: Rédige une publication sur {sujet} pour notre page.
+fr: Fais un petit texte pour les réseaux sur {sujet}.
+fr: Écris un tweet sur {sujet}.
+fr: Prépare une annonce pour les réseaux sociaux : {sujet}.
+fr: Rédige un post court sur {sujet}.
+fr: Tu peux écrire un post LinkedIn sur {sujet} ?
+fr: Peux-tu rédiger une publication sur {sujet} ?
+test fr: Tu peux me faire un post pour les réseaux à propos de {sujet} ?
+en: Write a social media post about {sujet}.
+en: Draft a LinkedIn post on {sujet}.
+en: Write a Facebook post about {sujet}.
+en: Prepare an Instagram caption about {sujet}.
+en: Write a tweet about {sujet}.
+en: Draft a short post announcing {sujet}.
+en: Write a post for our page about {sujet}.
+en: Can you write a LinkedIn post about {sujet}?
+en: Could you draft a social media post on {sujet}?
+test en: Could you write a post for our socials about {sujet}?
+
+tache: ecrire.idees
+fr: Donne-moi des idées pour {sujet}.
+fr: Trouve des idées sur {sujet}.
+fr: J'ai besoin d'idées pour {sujet}.
+fr: Fais un remue-méninges sur {sujet}.
+fr: Propose-moi des pistes pour {sujet}.
+fr: Quelles idées pour {sujet} ?
+fr: Liste quelques idées autour de {sujet}.
+fr: Aide-moi à trouver des idées pour {sujet}.
+fr: Brainstorme sur {sujet}.
+fr: Suggère-moi des idées pour {sujet}.
+fr: Tu peux me donner des idées pour {sujet} ?
+fr: Peux-tu trouver des pistes pour {sujet} ?
+test fr: Tu aurais des idées pour {sujet} ?
+en: Give me ideas for {sujet}.
+en: Brainstorm ideas about {sujet}.
+en: I need ideas for {sujet}.
+en: Suggest some ideas for {sujet}.
+en: List a few ideas around {sujet}.
+en: Help me come up with ideas for {sujet}.
+en: What ideas do you have for {sujet}?
+en: Can you give me ideas for {sujet}?
+en: Could you brainstorm about {sujet}?
+test en: Any ideas for {sujet}?
+
+tache: reseau.publier
+disponible: non
+prevu: long
+fr: Publie ce texte sur Facebook.
+fr: Poste la photo sur Instagram.
+fr: Partage cet article sur LinkedIn.
+fr: Mets ce message en ligne sur ma page Facebook.
+fr: Envoie ce post sur Twitter.
+fr: Publie le compte rendu sur le groupe Facebook de l'association.
+fr: Diffuse l'annonce sur mes réseaux sociaux.
+fr: Poste ce résumé sur LinkedIn.
+fr: Partage la vidéo sur TikTok.
+fr: Mets en ligne la publication sur Instagram.
+fr: Publie mon texte sur X.
+fr: Partage ce lien sur mon mur Facebook.
+test fr: Poste l'annonce sur la page LinkedIn de l'entreprise.
+en: Post this text on Facebook.
+en: Upload the photo to Instagram.
+en: Share this article on LinkedIn.
+en: Put this message on my Facebook page.
+en: Tweet this post.
+en: Publish the report in the club's Facebook group.
+en: Share the announcement on my social media.
+en: Post this summary on LinkedIn.
+en: Share the video on TikTok.
+en: Put the post live on Instagram.
+en: Publish my text on X.
+en: Share this link on my Facebook wall.
+test en: Post the announcement on the company LinkedIn page.

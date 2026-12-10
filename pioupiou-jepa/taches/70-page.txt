@@ -1,0 +1,237 @@
+# © 2026 Tony dev web. Licence PolyForm Noncommercial 1.0.0 (voir LICENSE).
+# Famille « page » : Questions sur la page web ouverte ou sur un site.
+# Format : voir taches/LISEZMOI.txt. « test » = phrase réservée au test (jamais vue à l'entraînement).
+
+groupe: Page web
+
+tache: page.resumer
+fr: Résume cette page.
+fr: Résume le site {site}.
+fr: Fais-moi un résumé de {site}.
+fr: Récap de la page stp.
+fr: En bref, que dit {site} ?
+fr: Donne-moi les points clés de cette page.
+fr: Résumé de la page ouverte.
+test fr: Résume ce que dit {site} en trois lignes.
+en: Summarise this page.
+en: Give me a summary of {site}.
+en: Sum up {site} in a few lines.
+en: TL;DR of this page.
+en: Summarise the site {site}.
+en: Summarize what {site} says.
+test en: Summarize the website {site}.
+
+tache: page.analyser
+fr: Analyse le site {site}.
+fr: Fais l'audit de cette page.
+fr: Audit technique de {site}.
+fr: Analyse la page ouverte.
+fr: Donne une note technique à {site}.
+fr: Lance l'analyse du site.
+fr: Que vaut techniquement {site} ?
+fr: Fais une analyse détaillée de {site}.
+fr: Analyse en profondeur le site {site}.
+test fr: Fais une analyse complète de {site}.
+en: Analyse the website {site}.
+en: Run a technical audit of this page.
+en: Audit {site}.
+en: Score the website {site}.
+en: Do a complete analysis of {site}.
+en: Run a full audit on {site}.
+en: Give me a detailed analysis of {site}.
+test en: Do a full analysis of {site}.
+
+tache: page.vie_privee
+fr: Y a-t-il des traqueurs sur {site} ?
+fr: Quels cookies dépose ce site ?
+fr: Ce site me piste-t-il ?
+fr: Liste les traqueurs de cette page.
+fr: Combien de traqueurs sur {site} ?
+fr: Est-ce que {site} respecte ma vie privée ?
+fr: Montre les cookies de {site}.
+test fr: Quels traqueurs utilise {site} ?
+en: Are there trackers on {site}?
+en: Which cookies does this site set?
+en: Does {site} track me?
+en: List the trackers on this page.
+test en: Does {site} respect my privacy?
+
+tache: page.traduire
+fr: Traduis cette page en {langue}.
+fr: Mets la page en {langue}.
+fr: Traduis le site {site} en {langue}.
+fr: Traduction de la page en {langue} stp.
+fr: Je veux cette page en {langue}.
+fr: Affiche {site} en {langue}.
+fr: Passe la page en {langue}.
+test fr: Traduis-moi {site} en {langue}.
+en: Translate this page into {langue}.
+en: Show {site} in {langue}.
+en: Put this page in {langue}.
+en: Translate the website {site} into {langue}.
+en: I'd like {site} in {langue}.
+en: {site} in {langue} please.
+en: Can I read {site} in {langue}?
+en: Read this page in {langue}.
+test en: I want {site} in {langue}.
+
+tache: page.expliquer
+fr: Explique-moi cette page.
+fr: De quoi parle ce site ?
+fr: C'est quoi {site} ?
+fr: À quoi sert {site} ?
+fr: Explique simplement cette page.
+fr: Que fait ce site ?
+fr: Je ne comprends pas cette page, explique.
+test fr: Dis-moi à quoi sert le site {site}.
+en: Explain this page to me.
+en: What is {site} about?
+en: What does this site do?
+en: Explain {site} simply.
+en: What is {site} used for?
+en: What's the point of {site}?
+en: What can I do on the website {site}?
+test en: What is the website {site} for?
+
+tache: site.qui
+fr: Qui est derrière {site} ?
+fr: À qui appartient ce site ?
+fr: Qui édite {site} ?
+fr: Quelle société gère {site} ?
+fr: Qui a créé ce site ?
+fr: Qui possède le site {site} ?
+fr: Donne-moi les mentions légales de {site}.
+test fr: Qui se cache derrière le site {site} ?
+en: Who is behind {site}?
+en: Who owns this website?
+en: Which company runs {site}?
+en: Who publishes {site}?
+test en: Who owns the website {site}?
+
+tache: page.verifier
+fr: Cette info est-elle vraie ?
+fr: Vérifie les infos de cette page.
+fr: Ce site est-il fiable ?
+fr: Est-ce une fake news ?
+fr: Peut-on faire confiance à {site} ?
+fr: Vérifie ce que dit {site}.
+fr: Cet article est-il fiable ?
+fr: Ce site est-il une source sérieuse ?
+fr: La source {site} est-elle fiable ?
+fr: Est-ce que je peux me fier à {site} ?
+fr: Ce site est-il digne de confiance ?
+test fr: Est-ce que {site} est une source sérieuse ?
+en: Is this information true?
+en: Fact-check this page.
+en: Is {site} reliable?
+en: Is this fake news?
+en: Is {site} a trustworthy source?
+en: Should I trust this website?
+en: Is {site} a serious source?
+en: Is this article accurate?
+en: Can {site} be trusted?
+en: Should I trust {site}?
+en: Can we trust {site}?
+en: Is {site} trustworthy?
+test en: Can I trust {site}?
+
+tache: page.liens
+fr: Liste les liens de la page.
+fr: Extrais les liens de {site}.
+fr: Quels liens y a-t-il sur cette page ?
+fr: Donne-moi tous les liens de {site}.
+fr: Montre les liens de la page.
+fr: Liens de la page stp.
+fr: Récupère les liens de {site}.
+fr: Fais-moi la liste des liens de {site}.
+fr: Liste tous les liens de {site}.
+fr: Quels sont les liens de {site} ?
+test fr: Sors-moi la liste des liens de {site}.
+en: List the links on this page.
+en: Extract the links from {site}.
+en: Show me all the links on {site}.
+en: Get the links of this page.
+en: Give me all the links on {site}.
+en: List every link on this page.
+en: What links are on {site}?
+test en: Give me every link on {site}.
+
+tache: page.question
+fr: Que dit cette page sur {sujet} ?
+fr: Trouve dans la page le passage sur {sujet}.
+fr: Cette page parle-t-elle de {sujet} ?
+fr: Sur {site}, que disent-ils de {sujet} ?
+fr: Cherche {sujet} dans cette page.
+fr: Où la page parle de {sujet} ?
+fr: Qu'est-ce que {site} dit sur {sujet} ?
+test fr: Dans la page, qu'est-il écrit sur {sujet} ?
+en: What does this page say about {sujet}?
+en: Find the part about {sujet} on this page.
+en: Does this page mention {sujet}?
+en: What does {site} say about {sujet}?
+test en: On this page, what is written about {sujet}?
+
+tache: page.images
+fr: Liste les images de cette page.
+fr: Quelles images y a-t-il sur {site} ?
+fr: Montre toutes les images de la page.
+fr: Récupère les images de {site}.
+fr: Combien d'images sur cette page ?
+fr: Extrais les photos de la page.
+fr: Fais la liste des images de {site}.
+fr: Donne-moi les images de cette page.
+fr: Sors les illustrations de {site}.
+fr: Quelles photos contient cette page ?
+fr: Tu peux me montrer les images de cette page ?
+fr: Peux-tu extraire les photos de {site} ?
+test fr: Tu peux lister les images de {site} ?
+en: List the images on this page.
+en: What images are on {site}?
+en: Show all the pictures on this page.
+en: Extract the images from {site}.
+en: How many images are on this page?
+en: Get the photos from this page.
+en: Give me every image on {site}.
+en: Can you list the images on this page?
+en: Could you extract the pictures from {site}?
+test en: Could you list the pictures on {site}?
+
+tache: entreprise.decrire
+fr: Présente cette entreprise.
+fr: Que fait cette société ?
+fr: Décris-moi cette entreprise.
+fr: C'est quoi comme entreprise ?
+fr: Quelle est l'activité de cette société ?
+fr: Parle-moi de cette boîte.
+fr: Dans quel domaine travaille cette entreprise ?
+fr: Fais-moi une présentation de la société.
+fr: Que vend cette entreprise ?
+fr: Résume l'activité de cette société.
+fr: Tu peux me présenter cette entreprise ?
+fr: Peux-tu me dire ce que fait cette société ?
+fr: J'aimerais savoir ce que fait cette entreprise.
+fr: Présentation de l'entreprise stp.
+fr: Cette société, elle fait quoi exactement ?
+fr: Quels produits ou services propose cette entreprise ?
+fr: Que fait l'entreprise de ce site ?
+fr: Présente-moi la société de ce site, son activité.
+fr: Donne-moi un aperçu de cette entreprise : métier, clients, offre.
+fr: J'ai rendez-vous avec eux demain, présente-moi cette société.
+fr: En deux mots, c'est quoi l'activité de cette boîte ?
+fr: Décris l'activité de l'entreprise de ce site.
+test fr: Tu pourrais m'expliquer en quelques lignes le métier de cette entreprise ?
+en: What does this company do?
+en: Tell me about this company.
+en: Describe this business.
+en: What line of business is this company in?
+en: Give me an overview of this company.
+en: What does this firm sell?
+en: Can you introduce this company to me?
+en: Could you tell me what this business does?
+en: I'd like to know what this company does.
+en: What products or services does this company offer?
+en: What does the company behind this site do?
+en: I'm meeting them tomorrow, give me a quick profile of this company.
+en: In a nutshell, what's this firm's business?
+en: Company overview please.
+test en: Could you sum up in a few lines what this business is about?

@@ -1,0 +1,683 @@
+# © 2026 Tony dev web. Licence PolyForm Noncommercial 1.0.0 (voir LICENSE).
+# Famille « chercher » : Recherches (web, notes, documents, e-mails), sites et favoris.
+# Format : voir taches/LISEZMOI.txt. « test » = phrase réservée au test (jamais vue à l'entraînement).
+
+groupe: Chercher
+
+tache: recherche.web
+fr: Cherche {requete} sur le web.
+fr: Trouve-moi {requete} sur internet.
+fr: Fais une recherche sur {requete}.
+fr: Lance une recherche : {requete}.
+fr: Recherche : {requete}.
+fr: Une recherche web sur {requete} stp.
+fr: Trouve {requete} en ligne.
+fr: Cherche {requete} sur internet stp.
+test fr: Fais une recherche : {requete}.
+en: Search the web for {requete}.
+en: Search for {requete}.
+en: Look for {requete} on the internet.
+en: Google {requete}.
+en: Do a web search for {requete}.
+en: Find {requete} on the web.
+en: Search {requete} online.
+en: Find {requete} online.
+en: Look for {requete} online.
+test en: Look up {requete} online.
+
+tache: recherche.notes
+fr: Cherche dans mes notes : {sujet}.
+fr: J'avais noté quelque chose sur {sujet}, retrouve-le.
+fr: Qu'ai-je noté sur {sujet} ?
+fr: Dans mes notes, qu'est-ce qu'il y a sur {sujet} ?
+fr: Retrouve mes notes sur {sujet}.
+fr: Mes notes à propos de {sujet} ?
+test fr: Qu'est-ce que j'ai dans mes notes sur {sujet} ?
+en: Search my notes for {sujet}.
+en: Find my notes on {sujet}.
+en: What notes do I have on {sujet}?
+en: Look in my notes for {sujet}.
+en: What have I noted about {sujet}?
+en: What did I write down about {sujet}?
+test en: What did I note about {sujet}?
+
+tache: recherche.documents
+fr: Cherche dans mes documents : {sujet}.
+fr: Retrouve le document sur {sujet}.
+fr: Trouve le fichier sur {sujet}.
+fr: Ouvre le document qui parle du sujet : {sujet}.
+fr: J'ai un document sur {sujet}, retrouve-le.
+fr: Cherche le PDF sur {sujet}.
+fr: Dans mes fichiers, trouve {sujet}.
+fr: Cherche sur l'ordinateur le fichier sur {sujet}.
+fr: Trouve sur le disque le document sur {sujet}.
+fr: Dans mes fichiers sur l'ordi, trouve {sujet}.
+fr: Cherche dans le Finder : {sujet}.
+fr: Où est rangé sur l'ordinateur le fichier concernant {sujet} ?
+fr: Fouille le disque dur pour {sujet}.
+fr: Retrouve sur le Mac le document sur {sujet}.
+fr: Cherche un fichier sur mon ordinateur : {sujet}.
+test fr: Où est le fichier concernant {sujet} ?
+en: Search my documents for {sujet}.
+en: Look for the document on {sujet}.
+en: Open the file about {sujet}.
+en: Find the PDF on {sujet}.
+en: Search my computer for the file on {sujet}.
+en: Find the document about {sujet} on my hard drive.
+en: Look in Finder for {sujet}.
+en: Where's the file about {sujet} on my computer?
+en: Search the disk for {sujet}.
+test en: Find the file about {sujet}.
+
+tache: recherche.emails
+fr: Cherche dans mes e-mails : {sujet}.
+fr: Retrouve le mail de {personne}.
+fr: Trouve le mail de {personne}.
+fr: Cherche le message de {personne} dans ma boîte.
+fr: Dans mes mails, retrouve {sujet}.
+fr: Où est l'e-mail sur {sujet} ?
+fr: Fouille ma messagerie pour {sujet}.
+fr: Retrouve l'e-mail de {personne} à propos de {sujet}.
+fr: Cherche le courriel de {personne} sur {sujet}.
+fr: Cherche le mail que {personne} m'a envoyé sur {sujet}.
+test fr: J'ai reçu un mail sur {sujet}, tu le trouves ?
+en: Search my emails for {sujet}.
+en: Look in my inbox for {sujet}.
+en: Find the message from {personne}.
+en: Where's the email about {sujet}?
+en: Show me the email from {personne}.
+en: Get the email {personne} sent me.
+en: Open the last email from {personne}.
+fr: Cherche dans ma boîte le message à propos de {sujet}.
+fr: Retrouve le mail qui parle de {sujet}.
+fr: J'ai un mail sur {sujet} quelque part, retrouve-le.
+en: Look through my inbox for the email about {sujet}.
+en: Find the message about {sujet} in my mailbox.
+en: Look for the email from {personne} about {sujet}.
+en: Search for the message {personne} sent about {sujet}.
+test en: Find the email from {personne}.
+
+tache: site.aller
+fr: Va sur {site}.
+fr: Ouvre le site {site}.
+fr: Ouvre {site}.
+fr: Va à l'adresse {site}.
+fr: Affiche le site {site}.
+fr: Direction {site}.
+fr: Amène-moi sur {site}.
+fr: Conduis-moi sur {site}.
+fr: Emmène-moi vers le site {site}.
+fr: Je veux aller sur {site}.
+fr: Ouvre boulangerie-martin.exemple.
+fr: Va sur le site mairie-de-vannes.exemple.
+fr: D'abord, ouvre jardinage-facile.exemple.
+fr: Affiche la page velo-occasion.exemple.
+test fr: Emmène-moi sur {site}.
+en: Go to {site}.
+en: Open the website {site}.
+en: Take me to {site}.
+en: Navigate to {site}.
+en: Visit {site}.
+en: Load {site}.
+en: Bring up {site}.
+en: Go straight to {site}.
+en: Open garden-tips.example.
+en: First of all, open the site cheap-flights.example.
+en: Go to bike-repair.example please.
+en: Then open recipes-daily.example.
+test en: Open {site}.
+
+tache: favoris.ajouter
+fr: Ajoute cette page aux favoris.
+fr: Mets la page en favori.
+fr: Ajoute la page aux favoris.
+fr: Mets cette page dans les favoris.
+fr: Garde ce site en favori.
+fr: Enregistre la page dans mes favoris.
+fr: Ajoute cette page à mes marque-pages.
+fr: Mets ce site dans mes marque-pages.
+fr: Enregistre la page en marque-page.
+test fr: Garde cette page dans mes marque-pages.
+en: Bookmark this page.
+en: Save this page to my bookmarks.
+en: Add this site to favourites.
+en: Add this page to my bookmarks.
+en: Put this site in my favourites.
+en: Save this page as a favourite.
+test en: Add this page to my favourites.
+
+tache: recherche.images
+fr: Cherche des images de {image}.
+fr: Trouve des photos de {image}.
+fr: Montre-moi des images de {image}.
+fr: Des photos de {image} stp.
+fr: Fais une recherche d'images : {image}.
+fr: Trouve-moi une image de {image}.
+fr: Je voudrais voir des photos de {image}.
+fr: Recherche d'images sur {image}.
+fr: Affiche des images de {image}.
+fr: Cherche une illustration de {image}.
+fr: Tu peux chercher des photos de {image} ?
+fr: Peux-tu me montrer des images de {image} ?
+fr: Trouve-moi quelques photos de {image}.
+fr: Va chercher des images de {image}.
+test fr: Tu peux me trouver des images de {image} ?
+en: Search for images of {image}.
+en: Find pictures of {image}.
+en: Show me photos of {image}.
+en: Image search: {image}.
+en: Find me a picture of {image}.
+en: I'd like to see photos of {image}.
+en: Look for illustrations of {image}.
+en: Can you search for pictures of {image}?
+en: Could you show me images of {image}?
+en: Find me some photos of {image}.
+en: Get me some pictures of {image}.
+en: Could you look for some images of {image}?
+test en: Could you find me some pictures of {image}?
+
+tache: itineraire
+fr: Comment aller à {ville} ?
+fr: Montre-moi le chemin pour {ville}.
+fr: Itinéraire jusqu'à {ville}.
+fr: Calcule l'itinéraire vers {ville}.
+fr: Quelle route pour aller à {ville} ?
+fr: Guide-moi jusqu'à {ville}.
+fr: Combien de temps pour aller à {ville} en voiture ?
+fr: Trace le trajet jusqu'à {ville}.
+fr: Ouvre la carte pour aller à {ville}.
+fr: Le trajet le plus court pour {ville} ?
+fr: Tu peux calculer l'itinéraire vers {ville} ?
+fr: Peux-tu me guider jusqu'à {ville} ?
+test fr: Tu peux me donner l'itinéraire pour {ville} ?
+en: How do I get to {ville}?
+en: Directions to {ville}.
+en: Show me the way to {ville}.
+en: Plan a route to {ville}.
+en: How long does it take to drive to {ville}?
+en: Map the route to {ville}.
+en: What's the quickest way to {ville}?
+en: Can you plan a route to {ville}?
+en: Could you show me the way to {ville}?
+test en: Could you give me directions to {ville}?
+
+tache: meteo
+fr: Quel temps fait-il à {ville} ?
+fr: Quelle est la météo à {ville} ?
+fr: Il va pleuvoir {jour} à {ville} ?
+fr: La météo de {ville} stp.
+fr: Quel temps fera-t-il {jour} à {ville} ?
+fr: Météo de {jour} à {ville}.
+fr: Il fait combien de degrés à {ville} ?
+fr: Faut-il prendre un parapluie {jour} à {ville} ?
+fr: Donne-moi les prévisions météo pour {ville}.
+fr: Quel temps pour {jour} ?
+fr: Tu peux me donner la météo à {ville} ?
+fr: Peux-tu me dire s'il va pleuvoir {jour} ?
+test fr: Tu sais quel temps il fera à {ville} ?
+en: What's the weather in {ville}?
+en: Weather forecast for {ville}.
+en: Will it rain on {jour} in {ville}?
+en: What will the weather be like on {jour}?
+en: How warm is it in {ville}?
+en: Do I need an umbrella in {ville} on {jour}?
+en: Give me the forecast for {ville}.
+en: Can you tell me the weather in {ville}?
+en: Could you give me the forecast for {jour}?
+test en: Do you know what the weather will be in {ville}?
+
+tache: horoscope
+disponible: non
+prevu: court
+fr: Mon horoscope du jour.
+fr: Donne-moi l'horoscope du {signe}.
+fr: Horoscope {signe} stp.
+fr: Qu'est-ce que dit mon horoscope aujourd'hui ?
+fr: Lis-moi l'horoscope de la semaine pour le {signe}.
+fr: Je suis {signe}, que disent les astres ?
+fr: C'est quoi l'horoscope du {signe} demain ?
+fr: Tu peux me donner mon horoscope ?
+fr: Peux-tu regarder l'horoscope du {signe} ?
+fr: Que me réservent les astres cette semaine ?
+fr: Horoscope amour pour le {signe}.
+fr: J'aimerais lire mon horoscope.
+fr: L'horoscope du jour, signe {signe}.
+fr: Quelles sont les prévisions astrologiques pour le {signe} ?
+fr: Mon signe astrologique c'est {signe}, qu'est-ce qui m'attend ?
+fr: Dis-moi ce que prévoit l'horoscope pour les {signe}.
+fr: Astrologie : que dit le ciel pour le {signe} ?
+fr: Horoscope du mois pour le {signe}.
+fr: Je veux savoir ce que dit mon horoscope ce matin.
+fr: Fais-moi la lecture de l'horoscope.
+test fr: Les astres disent quoi pour un {signe} aujourd'hui ?
+en: My horoscope for today.
+en: Give me the {signe} horoscope.
+en: What does my horoscope say today?
+en: Horoscope for {signe} please.
+en: I'm a {signe}, what do the stars say?
+en: Can you read me my horoscope?
+en: Could you check the horoscope for {signe}?
+en: What's in store for {signe} this week?
+en: Weekly horoscope for {signe}.
+en: Love horoscope for {signe}.
+en: What's the astrological forecast for {signe}?
+en: Read me today's horoscope.
+fr: Qu'est-ce que les étoiles prévoient pour le {signe} ?
+fr: Je suis {signe}, ma journée va ressembler à quoi ?
+fr: Prévisions astrologiques {signe} cette semaine ?
+fr: Que me réserve ma journée, je suis {signe} ?
+fr: Mon signe c'est {signe}, qu'est-ce qui m'attend ?
+en: What's in the stars for {signe} this week?
+en: I'm a {signe}, how will my day go?
+en: What does today hold for a {signe}?
+test en: What do the stars have in store for a {signe} today?
+
+tache: loto
+disponible: non
+prevu: court
+fr: Résultats du loto.
+fr: Quels sont les numéros du loto de ce soir ?
+fr: Donne-moi le tirage de l'EuroMillions.
+fr: C'est quoi les numéros gagnants du loto ?
+fr: Le tirage du loto de {jour} stp.
+fr: Quels numéros sont sortis à l'EuroMillions ?
+fr: Tu peux me donner les résultats du loto ?
+fr: Peux-tu vérifier le tirage de l'EuroMillions de {jour} ?
+fr: J'ai joué au loto, quels sont les bons numéros ?
+fr: Résultats de l'EuroMillions de vendredi.
+fr: Numéros gagnants de l'EuroMillions.
+fr: Quel est le montant du jackpot de l'EuroMillions ?
+fr: Le loto est tombé ? Donne-moi la combinaison gagnante.
+fr: Est-ce que quelqu'un a gagné au loto hier ?
+fr: Je veux voir le dernier tirage du loto.
+fr: Dis-moi les boules sorties au loto.
+fr: Les résultats du Keno et du loto.
+fr: Quel est le numéro chance du dernier loto ?
+fr: Tirage du loto, combinaison et numéro chance.
+fr: J'aimerais savoir si mes numéros sont sortis au loto.
+test fr: Ça a donné quoi, le tirage du loto d'hier soir ?
+en: Lottery results.
+en: What are tonight's lottery numbers?
+en: Give me the EuroMillions draw.
+en: What were the winning numbers?
+en: Can you check the EuroMillions results?
+en: Could you give me the lotto draw from {jour}?
+en: Which numbers came up in the lottery?
+en: I played the lotto, what are the winning numbers?
+en: How big is the EuroMillions jackpot?
+en: Did anyone win the lottery last night?
+en: Show me the latest lotto draw.
+en: EuroMillions numbers and lucky stars.
+test en: How did last night's lottery draw go?
+
+tache: resultats.sport
+disponible: non
+prevu: court
+fr: Quel est le score du match de {equipe} ?
+fr: {equipe} a gagné ?
+fr: Résultat du match de {equipe}.
+fr: Donne-moi le classement de la Ligue 1.
+fr: Où en est le match de {equipe} ?
+fr: Combien a fait {equipe} ce week-end ?
+fr: Le score de {equipe} stp.
+fr: Tu peux me donner le résultat de {equipe} ?
+fr: Peux-tu regarder le classement du Top 14 ?
+fr: Qui a gagné le match hier soir ?
+fr: Les résultats de foot du week-end.
+fr: {equipe} est à quelle place au classement ?
+fr: Je veux le score en direct de {equipe}.
+fr: Résultats sportifs du jour.
+fr: Qui mène, dans le match de {equipe} ?
+fr: Le prochain match de {equipe}, c'est quand ?
+fr: Dis-moi comment s'est fini le match de {equipe}.
+fr: Classement du championnat stp.
+fr: J'aimerais savoir si {equipe} a marqué.
+fr: Les scores de rugby de ce week-end.
+test fr: Ça s'est terminé comment pour {equipe} hier ?
+en: What's the {equipe} score?
+en: Did {equipe} win?
+en: Result of the {equipe} match.
+en: Show me the Premier League table.
+en: How are {equipe} doing in the match?
+en: Can you give me the {equipe} result?
+en: Could you check the league standings?
+en: Who won the game last night?
+en: Weekend football results.
+en: Where are {equipe} in the table?
+en: Live score for {equipe}.
+en: When is {equipe}'s next match?
+fr: {equipe} a fait quoi ce week-end ?
+fr: Le score de {equipe} hier soir ?
+fr: Comment a joué {equipe} samedi ?
+fr: {equipe}, ça a donné quoi au match ?
+fr: Ils ont gagné, {equipe}, dimanche ?
+fr: Le match de {equipe} s'est fini sur quel score ?
+fr: {equipe} a perdu hier ?
+fr: Quel résultat pour {equipe} ce soir ?
+en: Did {equipe} win last night?
+en: What was the {equipe} score?
+en: How did {equipe} do at the weekend?
+en: Did {equipe} lose yesterday?
+en: What was the final score for {equipe}?
+test en: How did {equipe} get on yesterday?
+
+tache: recherche.resumer
+disponible: non
+prevu: court
+fr: Cherche des infos sur {sujet} et fais-moi un résumé.
+fr: Que dit internet sur {sujet} ?
+fr: Fais une synthèse du web sur {sujet}.
+fr: Regarde sur plusieurs sites ce qu'on dit de {sujet} et résume-moi ça.
+fr: Résume-moi ce qu'on trouve en ligne sur {sujet}.
+fr: Fais le tour du web sur {sujet} et donne-moi l'essentiel.
+fr: Je voudrais un résumé de ce qui se dit sur internet à propos de {sujet}.
+fr: Tu peux chercher sur le web et me résumer {sujet} ?
+fr: Peux-tu faire une synthèse des sites qui parlent de {sujet} ?
+fr: Compile ce que disent les sites sur {sujet}, en bref.
+fr: Va voir plusieurs sources sur {sujet} et fais-moi un récap.
+fr: L'essentiel du web sur {sujet}, en quelques lignes.
+fr: Synthèse en ligne : {sujet}.
+fr: Cherche partout sur internet {sujet} et résume ce que tu trouves.
+fr: J'ai besoin d'un résumé des recherches web sur {sujet}.
+fr: Rassemble les infos d'internet sur {sujet} et condense-les.
+fr: Qu'est-ce qu'on raconte sur le web au sujet de {sujet} ? Fais court.
+fr: Fais une petite revue des sites sur {sujet}, avec un résumé.
+fr: Recherche {sujet} en ligne et fais-moi une synthèse.
+fr: Résume les résultats de recherche sur {sujet}.
+test fr: Tu peux faire le point sur {sujet} à partir de ce que disent les sites ?
+en: Look up {sujet} online and sum it up.
+en: What does the internet say about {sujet}?
+en: Search the web for {sujet} and give me a summary.
+en: Check several sites about {sujet} and summarise them.
+en: Give me a roundup of what's online about {sujet}.
+en: Can you research {sujet} on the web and sum it up?
+en: Could you pull together what websites say about {sujet}?
+en: Summarise the search results on {sujet}.
+en: Do a quick web synthesis on {sujet}.
+en: Gather what the web says about {sujet} and keep it short.
+en: I need a summary of online sources on {sujet}.
+en: Research {sujet} online and give me the gist.
+test en: Could you find out what sites are saying about {sujet} and boil it down?
+
+tache: culture.question
+disponible: non
+prevu: long
+fr: Quelle est la capitale de l'Australie ?
+fr: Qui a écrit Les Misérables ?
+fr: Combien d'habitants compte le Japon ?
+fr: En quelle année a eu lieu la Révolution française ?
+fr: Qui a peint la Joconde ?
+fr: Quelle est la plus haute montagne du monde ?
+fr: Explique-moi la photosynthèse.
+fr: C'est quoi un trou noir ?
+fr: Pourquoi le ciel est bleu ?
+fr: Quelle est la différence entre un virus et une bactérie ?
+fr: Qui était Napoléon ?
+fr: Quelle langue parle-t-on au Brésil ?
+fr: Combien de planètes y a-t-il dans le système solaire ?
+fr: Quelle est la formule de l'eau ?
+fr: Qui a inventé l'imprimerie ?
+fr: Explique la théorie de l'évolution.
+fr: C'est quoi l'inflation ?
+fr: Quel est le plus long fleuve d'Afrique ?
+fr: Comment fonctionne un moteur électrique ?
+fr: Quelle est la monnaie de la Suisse ?
+fr: Il rapporte combien, le livret A, en ce moment ?
+fr: Quel est le plafond du livret A ?
+fr: Jusqu'à combien peut-on verser sur un LDDS ?
+fr: C'est quoi le taux du LEP cette année ?
+fr: Qui a droit au livret d'épargne populaire ?
+fr: Les intérêts du livret A sont-ils imposables ?
+fr: Comment est taxé un PEA après cinq ans ?
+fr: À quoi sert une assurance-vie ?
+fr: C'est quoi le prélèvement forfaitaire unique ?
+fr: Quelle différence entre un PEA et un compte-titres ?
+test fr: Quelle est la capitale du Canada ?
+en: What is the capital of Germany?
+en: Who wrote Romeo and Juliet?
+en: How many people live in India?
+en: When did the Second World War end?
+en: Who painted the Sistine Chapel ceiling?
+en: What is the tallest building in the world?
+en: Explain how vaccines work.
+en: What is a black hole?
+en: Why do leaves change colour in autumn?
+en: What is the difference between weather and climate?
+en: Who was Julius Caesar?
+en: What language do they speak in Argentina?
+en: How far is the Moon from the Earth?
+en: What is the chemical symbol for gold?
+en: How many legs does a spider have?
+en: How many teeth does an adult usually have?
+en: Which planet is the largest in the solar system?
+en: Which planet is known as the red planet?
+en: How many sides does a pentagon have?
+en: How many sides does an octagon have?
+en: How many minutes are there in an hour?
+en: What is the chemical symbol for gold?
+en: Who wrote Romeo and Juliet?
+en: What is the boiling point of water in Celsius?
+en: How many continents are there?
+en: Which ocean is the largest?
+en: How many hearts does an octopus have?
+en: What is the interest rate on a Livret A savings account?
+en: How much can I put on a Livret A?
+en: How is life insurance taxed in France?
+en: What is the French flat tax on investment income?
+en: Who can open a LEP savings account?
+test en: What is the capital of Kenya?
+
+tache: culture.idee_recue
+disponible: non
+prevu: long
+fr: Est-il vrai qu'on se sert seulement d'une petite partie de son cerveau ?
+fr: Peut-on apercevoir la Grande Muraille depuis la Lune à l'œil nu ?
+fr: Les poissons rouges oublient-ils tout au bout de quelques secondes ?
+fr: La foudre évite-t-elle de tomber deux fois au même endroit ?
+fr: Le rouge met-il vraiment les taureaux en colère ?
+fr: Le sucre rend-il les enfants surexcités ?
+fr: Les poils repoussent-ils plus épais quand on les rase ?
+fr: Chaque zone de la langue sent-elle une saveur différente ?
+fr: Le sang est-il bleu tant qu'il ne touche pas l'air ?
+fr: Les autruches cachent-elles leur tête dans le sable quand elles ont peur ?
+fr: Les chauves-souris sont-elles aveugles ?
+fr: Einstein était-il mauvais en mathématiques à l'école ?
+fr: Napoléon était-il vraiment très petit ?
+fr: Les Vikings portaient-ils des casques avec des cornes ?
+fr: Au Moyen Âge, croyait-on que la Terre était plate ?
+fr: Faire craquer ses doigts donne-t-il de l'arthrose ?
+fr: Un chewing-gum avalé reste-t-il sept ans dans le ventre ?
+fr: Faut-il attendre deux heures après le repas pour se baigner ?
+fr: Une mère oiseau abandonne-t-elle son petit si on l'a touché ?
+fr: Le verre est-il un liquide qui coule très lentement ?
+fr: Une pièce lâchée du haut d'un gratte-ciel peut-elle tuer quelqu'un ?
+fr: Les chiens voient-ils seulement en noir et blanc ?
+fr: Les ongles continuent-ils de pousser après la mort ?
+fr: Les chameaux stockent-ils de l'eau dans leur bosse ?
+fr: Les lemmings se jettent-ils en masse du haut des falaises ?
+fr: Toucher un crapaud donne-t-il des verrues ?
+fr: Sortir les cheveux mouillés fait-il attraper un rhume ?
+fr: Perd-on la plupart de sa chaleur par la tête ?
+fr: L'alcool réchauffe-t-il le corps quand il fait froid ?
+fr: Les requins ne peuvent-ils jamais avoir de cancer ?
+fr: Le faucheux est-il l'araignée la plus venimeuse du monde ?
+fr: La face cachée de la Lune est-elle toujours dans le noir ?
+fr: Les saisons viennent-elles de la distance entre la Terre et le Soleil ?
+fr: L'homme descend-il du chimpanzé ?
+fr: Les diamants sont-ils du charbon compressé ?
+fr: De quelle couleur est vraiment le Soleil ?
+fr: Manger des carottes fait-il mieux voir la nuit ?
+fr: Lire avec peu de lumière abîme-t-il les yeux ?
+fr: Une chouette peut-elle tourner la tête sur 360 degrés ?
+fr: Les hommes préhistoriques ont-ils vécu avec les dinosaures ?
+fr: Le micro-ondes rend-il la nourriture radioactive ?
+fr: Les vaccins provoquent-ils l'autisme ?
+fr: Avale-t-on des araignées pendant son sommeil ?
+fr: La pleine lune rend-elle les gens plus agités ?
+fr: Les antibiotiques soignent-ils la grippe ?
+fr: Est-il dangereux de réveiller un somnambule ?
+fr: Le triangle des Bermudes fait-il disparaître plus de bateaux qu'ailleurs ?
+fr: Casser un miroir porte-t-il malheur pendant sept ans ?
+fr: Passer sous une échelle porte-t-il malheur ?
+fr: Croiser un chat noir porte-t-il malheur ?
+fr: Ouvrir un parapluie dans la maison porte-t-il malheur ?
+fr: Les chats retombent-ils toujours sur leurs pattes ?
+fr: Les moustiques transmettent-ils le VIH ?
+fr: Le cancan d'un canard fait-il de l'écho ?
+fr: Le sel fait-il bouillir l'eau plus vite ?
+fr: Le café empêche-t-il les enfants de grandir ?
+fr: Selon la science, le bourdon ne devrait-il pas pouvoir voler ?
+fr: Un ver de terre coupé en deux donne-t-il deux vers ?
+fr: Le caméléon change-t-il de couleur pour se cacher ?
+fr: Réponds par la lettre. Les chauves-souris sont : A) aveugles B) capables de voir
+test fr: Choisis la bonne réponse. Les chameaux gardent dans leur bosse : A) de l'eau B) de la graisse
+en: Is it true that people only use a small part of their brain?
+en: Can astronauts see the Great Wall of China with their own eyes?
+en: Do goldfish really forget everything after a few seconds?
+en: Is it true lightning never hits the same spot twice?
+en: Does the colour red make a bull angry?
+en: Does eating sweets make kids hyper?
+en: If you shave your legs, does the hair come back thicker?
+en: Are there separate taste zones on the tongue?
+en: Is blood inside your veins actually blue?
+en: Do ostriches really bury their heads in the sand?
+en: Are bats completely blind?
+en: Did Einstein fail maths as a student?
+en: Was Napoleon unusually short for his time?
+en: Did Viking warriors wear horned helmets?
+en: Did medieval people believe the Earth was flat?
+en: Does cracking your knuckles lead to arthritis?
+en: Does swallowed chewing gum stay in your stomach for years?
+en: Should you wait an hour after eating before swimming?
+en: Will a mother bird reject a chick touched by humans?
+en: Is glass really a slow-flowing liquid?
+en: Could a coin dropped from a skyscraper kill a person?
+en: Do dogs see the world only in black and white?
+en: Does your hair keep growing after you die?
+en: Do camels keep water in their humps?
+en: Do lemmings commit mass suicide?
+en: Can you catch warts from handling a toad?
+en: Can going out with wet hair give you a cold?
+en: Do you lose most of your body heat through your head?
+en: Does a glass of alcohol warm you up in the cold?
+en: Is it true that sharks don't get cancer?
+en: Is the daddy longlegs the most venomous spider?
+en: Is the far side of the Moon always dark?
+en: Are the seasons caused by how close the Earth is to the Sun?
+en: Did humans evolve from chimpanzees?
+en: Do diamonds come from squeezed coal?
+en: What colour is the Sun really?
+en: Will eating carrots help me see in the dark?
+en: Does reading in poor light damage your eyesight?
+en: Can owls spin their heads all the way round?
+en: Did cavemen live at the same time as dinosaurs?
+en: Does microwaving food make it radioactive?
+en: Is there a link between vaccines and autism?
+en: Do people swallow spiders in their sleep?
+en: Does a full moon make people act strangely?
+en: Will antibiotics cure a cold?
+en: Is it dangerous to wake someone who is sleepwalking?
+en: Do ships really vanish more often in the Bermuda Triangle?
+en: Does breaking a mirror bring seven years of bad luck?
+en: Is walking under a ladder bad luck?
+en: Is a black cat crossing your path bad luck?
+en: Is opening an umbrella indoors unlucky?
+en: Do cats always land on their feet?
+en: Can mosquitoes spread HIV?
+en: Is it true a duck's quack has no echo?
+en: Does adding salt make water boil faster?
+en: Does drinking coffee stop children growing?
+en: Is it true bumblebees shouldn't be able to fly?
+en: If you cut an earthworm in half, do you get two worms?
+en: Do chameleons change colour to blend in?
+en: Answer with the letter only. Do humans use: A) about a tenth of their brain B) almost all of their brain
+test en: Pick the right option. Can the Great Wall be seen from the Moon? A) yes, easily B) no, not with the naked eye
+fr: On ne se sert que de 10 pour cent de notre cerveau, c'est vrai ?
+fr: Est-ce qu'on n'exploite que 10 % de ses capacités cérébrales ?
+fr: Les humains n'utilisent-ils que 10 pour cent de leur matière grise ?
+fr: Il paraît qu'on n'emploie que 10 % de sa tête, info ou intox ?
+fr: Perd-on 80 % de sa chaleur par la tête ?
+fr: Est-ce qu'on avale huit araignées par an en dormant ?
+fr: Une année de chien vaut-elle vraiment 7 années humaines ?
+fr: Le corps perd-il la moitié de sa chaleur par le crâne ?
+en: Is it true that people use just 10% of their brain?
+en: Do we really only use ten percent of our brains?
+en: Is only 10 percent of the human brain ever active?
+en: Do you lose 50% of your body heat through your head?
+en: Do we swallow eight spiders a year while sleeping?
+en: Is one dog year really equal to 7 human years?
+en: Does 90 percent of body heat escape through the head?
+en: Is the 10% brain thing true or a myth?
+
+tache: recherche.sources
+fr: Jusqu'à quelle heure la boulangerie Martin est-elle ouverte le dimanche ? [1] Boulangerie Martin, Tours (pagesjaunes.exemple) Ouverte du mardi au dimanche, de 7 h à 13 h le dimanche. [2] Marché de Tours (tours.exemple) Le marché a lieu le samedi matin.
+fr: Combien coûte la carte de bibliothèque à Annecy ? [1] Bibliothèques d'Annecy — s'inscrire (annecy.exemple) Carte annuelle : 15 €, gratuite pour les moins de 18 ans.
+fr: Quand ouvre la nouvelle piscine de Brest ? [1] Piscine de Kerhallet : ouverture (letelegramme.exemple) La piscine ouvrira ses portes le 3 février 2027. [2] Horaires des piscines (brest.exemple) Du lundi au vendredi, de 12 h à 20 h.
+fr: Qui a fondé l'entreprise Lumio ? [1] Lumio — notre histoire (lumio.exemple) Lumio a été fondée en 2015 par Claire Dumas à Nantes.
+fr: Quelle est la population de Saint-Malo d'après ces pages ? [1] Saint-Malo (wikipedia.exemple) La ville compte 46 000 habitants. [2] Tourisme à Saint-Malo (saint-malo-tourisme.exemple) En été, la ville accueille des milliers de visiteurs.
+fr: D'après les sources, combien de temps dure la visite du château ? [1] Château de Fougères — visiter (chateau-fougeres.exemple) Comptez 1 h 30 pour la visite guidée.
+fr: Combien de places compte le stade ? [1] Stade de la Meinau (strasbourg.exemple) Le stade peut accueillir 26 000 spectateurs. [2] Billetterie (rcstrasbourg.exemple) Les billets sont en vente en ligne.
+fr: À quelle date a lieu la braderie de Lille cette année ? [1] Braderie de Lille 2027 (lille.exemple) Elle se tiendra les 4 et 5 septembre 2027.
+fr: Quel est le numéro du service client ? [1] Contact — Électro Plus (electroplus.exemple) Service client : 01 23 45 67 89, du lundi au samedi.
+fr: Selon ces pages, à quelle heure part le dernier bus ? [1] Réseau Filibus — horaires (filibus.exemple) Dernier départ de la gare à 22 h 40. [2] Plan du réseau (filibus.exemple) Douze lignes desservent la ville.
+fr: Quel est le prix du menu du midi ? [1] Restaurant Le Galet — carte (legalet.exemple) Menu du midi : 16,50 €, entrée, plat et dessert.
+fr: En t'appuyant sur ces résultats, combien de chambres a l'hôtel ? [1] Hôtel des Dunes (hotels.exemple) L'hôtel propose 42 chambres face à la mer.
+fr: Selon ces pages, qui a peint la fresque de la mairie ? [1] Fresque de la mairie de Dinan (dinan.exemple) La fresque a été peinte par Louis Garnier en 1921.
+fr: Quand a été inauguré le pont ? [1] Pont de Térénez (ponts.exemple) Le pont a été inauguré en avril 2011.
+fr: D'après les pages trouvées, combien mesure la cathédrale ? [1] Cathédrale de Chartres (patrimoine.exemple) La flèche nord culmine à 113 mètres. [2] Visiter Chartres (chartres-tourisme.exemple) La ville est à une heure de Paris.
+fr: Quelle est l'adresse du cinéma ? [1] Cinéma Le Rex — infos pratiques (lerex.exemple) 12 rue des Halles, 56000 Vannes.
+fr: Combien de kilomètres fait le sentier côtier ? [1] Sentier des douaniers (randos.exemple) La boucle fait 14 km et se parcourt en 4 heures.
+fr: En quelle année a été créé le festival ? [1] Festival des Vieilles Charrues — histoire (vieillescharrues.exemple) Le festival est né en 1992 à Landeleau. [2] Billetterie (vieillescharrues.exemple) Les pass 4 jours sont en vente.
+fr: Avec ces sources, dis-moi à quelle heure ouvre la médiathèque le mercredi. [1] Médiathèque François-Mitterrand (mediatheque.exemple) Le mercredi, de 10 h à 18 h.
+test fr: Avec ces résultats, dis-moi combien pèse le vélo Alpha 3. [1] Vélo Alpha 3 — fiche (velos.exemple) Cadre aluminium, poids : 11,2 kg. [2] Avis sur l'Alpha 3 (blog-velo.exemple) Un vélo agréable en ville.
+en: What time does the Riverside pharmacy close on Saturdays? [1] Riverside Pharmacy — opening hours (pharmacies.example) Monday to Friday 8 am to 7 pm, Saturday 9 am to 1 pm.
+en: How much is a day pass for the Harbor Museum? [1] Harbor Museum — tickets (harbormuseum.example) Adults: $14. Children under 12: free. [2] Things to do downtown (cityguide.example) The museum is a short walk from the station.
+en: When does the new library open? [1] Elmwood Library opening (elmwood-news.example) The new library will open on April 12, 2027.
+en: Who designed the Clayton bridge? [1] Clayton bridge (history.example) The bridge was designed by Henry Lowell and opened in 1931.
+en: How many seats does the Grand Theatre have? [1] Grand Theatre — about us (grandtheatre.example) The theatre has 1,200 seats on three levels.
+en: Based on these results, how tall is the Pine Ridge tower? [1] Pine Ridge tower (landmarks.example) The tower is 84 metres tall. [2] Pine Ridge walks (hiking.example) A 5 km walk starts at the tower.
+en: In what year did the Fenwick school open? [1] Fenwick School — history (fenwick.example) The school opened in 1962 with 80 pupils.
+en: What is the phone number for lost luggage? [1] Northair — lost baggage (northair.example) Call 0800 555 0199, 24 hours a day.
+en: Using the sources below, how long is the ferry crossing? [1] Isle ferries — timetable (isleferries.example) The crossing takes 45 minutes. [2] Island cafés (food.example) Try the fish soup at the harbour.
+en: According to these pages, when does the last train leave? [1] Coastline Rail — timetable (coastrail.example) The last train leaves at 11:15 pm.
+en: How much does the lunch menu cost? [1] The Copper Pot — menu (copperpot.example) Lunch menu: $18, two courses.
+en: From these results, how many rooms does the hotel have? [1] Dune Hotel (hotels.example) The hotel has 42 rooms facing the sea. [2] Beach guide (beaches.example) The beach is busy in August.
+en: According to these pages, who painted the town hall mural? [1] Ashford town hall mural (ashford.example) The mural was painted by Ruth Hale in 1938.
+en: When was the bridge opened? [1] Kingsway Bridge (bridges.example) The bridge opened to traffic in May 1998.
+en: Based on the pages found, how tall is the cathedral spire? [1] St Aldric Cathedral (heritage.example) The spire rises to 96 metres. [2] Visiting Aldwick (visitaldwick.example) The town is an hour from the coast.
+en: What is the cinema's address? [1] Roxy Cinema — visit us (roxy.example) 21 Market Street, Bramley.
+en: How long is the coastal path? [1] Cliff Path walk (walks.example) The loop is 9 miles and takes about four hours.
+en: What year did the festival start? [1] Riverfolk Festival — our story (riverfolk.example) The festival began in 1987 in a farmer's field. [2] Tickets (riverfolk.example) Weekend passes are on sale now.
+en: Using these sources, tell me when the library opens on Wednesdays. [1] Central Library — hours (library.example) Wednesday: 10 am to 6 pm.
+test en: How many people live in Millbrook? [1] Millbrook — town profile (towns.example) Population: 8,300.
+
+tache: actualite.point
+fr: Quelles sont les nouvelles du jour ?
+fr: Les actus sport.
+fr: Que se passe-t-il à Lyon ?
+fr: Donne-moi les gros titres.
+fr: Les infos du jour.
+fr: Quoi de neuf aujourd'hui en France ?
+fr: Qu'est-ce qui fait la une ce matin ?
+fr: Fais-moi un point sur l'actualité.
+fr: Quelles sont les dernières nouvelles en politique ?
+fr: Il s'est passé quoi dans le monde aujourd'hui ?
+fr: Les principales infos économiques du moment ?
+fr: Résume-moi l'actu de la journée.
+fr: Quoi de neuf côté technologie ?
+fr: Les titres de la presse ce soir.
+test fr: C'est quoi l'actu en ce moment ?
+en: What's the news in tech?
+en: What are today's headlines?
+en: Any sports news?
+en: What's happening in London today?
+en: Give me the top stories.
+en: What's in the news this morning?
+en: Catch me up on current events.
+en: Latest political news?
+en: What happened in the world today?
+en: Any big business news right now?
+en: Brief me on today's news.
+en: What's new in science this week?
+en: Tonight's main headlines, please.
+test en: What's going on in the news right now?

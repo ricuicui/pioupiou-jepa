@@ -1,0 +1,185 @@
+# © 2026 Tony dev web. Licence PolyForm Noncommercial 1.0.0 (voir LICENSE).
+# Faits établis, une question type par ligne : mots-clés obligatoires (tous présents, sans accents, minuscules) | réponse fr | réponse en.
+# Les mots-clés séparés par « + » doivent tous être dans la question ; « | » sépare les colonnes.
+gaz+plantes+absorb	le dioxyde de carbone (CO2)	carbon dioxide (CO2)
+gas+plants+absorb	le dioxyde de carbone (CO2)	carbon dioxide (CO2)
+gaz+plantes+rejet	l'oxygène	oxygen
+gas+plants+release	l'oxygène	oxygen
+plus+grande+planete	Jupiter	Jupiter
+largest+planet	Jupiter	Jupiter
+plus+petite+planete	Mercure	Mercury
+smallest+planet	Mercure	Mercury
+planete+plus+proche+soleil	Mercure	Mercury
+planet+closest+sun	Mercure	Mercury
+planete+rouge	Mars	Mars
+red+planet	Mars	Mars
+formule+chimique+eau	H2O	H2O
+chemical+formula+water	H2O	H2O
+formule+chimique+sel	NaCl	NaCl
+chemical+formula+table+salt	NaCl	NaCl
+plus+haute+montagne	l'Everest	Mount Everest
+highest+mountain	l'Everest	Mount Everest
+tallest+mountain	l'Everest	Mount Everest
+plus+grand+ocean	l'océan Pacifique	the Pacific Ocean
+largest+ocean	l'océan Pacifique	the Pacific Ocean
+plus+grand+desert+chaud	le Sahara	the Sahara
+largest+hot+desert	le Sahara	the Sahara
+peint+joconde	Léonard de Vinci	Leonardo da Vinci
+painted+mona+lisa	Léonard de Vinci	Leonardo da Vinci
+peint+nuit+etoilee	Vincent van Gogh	Vincent van Gogh
+painted+starry+night	Vincent van Gogh	Vincent van Gogh
+peint+guernica	Pablo Picasso	Pablo Picasso
+painted+guernica	Pablo Picasso	Pablo Picasso
+decouvert+penicilline	Alexander Fleming	Alexander Fleming
+discovered+penicillin	Alexander Fleming	Alexander Fleming
+theorie+relativite	Albert Einstein	Albert Einstein
+theory+relativity	Albert Einstein	Albert Einstein
+lois+mouvement+newton	Isaac Newton	Isaac Newton
+gravitation+universelle	Isaac Newton	Isaac Newton
+invente+telephone	Alexander Graham Bell	Alexander Graham Bell
+invented+telephone	Alexander Graham Bell	Alexander Graham Bell
+invente+ampoule	Thomas Edison	Thomas Edison
+invented+light+bulb	Thomas Edison	Thomas Edison
+invente+imprimerie	Johannes Gutenberg	Johannes Gutenberg
+invented+printing+press	Johannes Gutenberg	Johannes Gutenberg
+premier+homme+lune	Neil Armstrong	Neil Armstrong
+first+person+moon	Neil Armstrong	Neil Armstrong
+first+man+moon	Neil Armstrong	Neil Armstrong
+premier+homme+espace	Youri Gagarine	Yuri Gagarin
+first+human+space	Youri Gagarine	Yuri Gagarin
+first+person+space	Youri Gagarine	Yuri Gagarin
+ebullition+eau	100 °C (à pression atmosphérique normale)	100 °C (212 °F) at standard pressure
+boiling+point+water	100 °C (à pression atmosphérique normale)	100 °C (212 °F) at standard pressure
+congelation+eau	0 °C	0 °C (32 °F)
+freezing+point+water	0 °C	0 °C (32 °F)
+vitesse+lumiere	299 792 458 m/s	299,792,458 m/s
+speed+light	299 792 458 m/s	299,792,458 m/s
+combien+os+corps+humain+adulte	206	206
+how+many+bones+adult+human	206	206
+combien+cotes+hexagone	6	6
+how+many+sides+hexagon	6	6
+combien+cotes+octogone	8	8
+how+many+sides+octagon	8	8
+combien+jours+annee+bissextile	366	366
+how+many+days+leap+year	366	366
+combien+minutes+heure	60	60
+how+many+minutes+hour	60	60
+combien+secondes+heure	3 600	3,600
+how+many+seconds+hour	3 600	3,600
+combien+planetes+systeme+solaire	8	8
+how+many+planets+solar+system	8	8
+satellite+naturel+terre	la Lune	the Moon
+natural+satellite+earth	la Lune	the Moon
+plus+grand+mammifere	la baleine bleue	the blue whale
+largest+mammal	la baleine bleue	the blue whale
+plus+grand+organe+corps+humain	la peau	the skin
+largest+organ+human+body	la peau	the skin
+monnaie+japon	le yen	the yen
+currency+japan	le yen	the yen
+monnaie+royaume+uni	la livre sterling	the pound sterling
+currency+united+kingdom	la livre sterling	the pound sterling
+langue+officielle+bresil	le portugais	Portuguese
+official+language+brazil	le portugais	Portuguese
+racine+carree+144	12	12
+square+root+144	12	12
+valeur+pi+approchee	3,14159	3.14159
+revolution+francaise+commen	1789	1789
+quelle annee+revolution+francaise	1789	1789
+french+revolution+begin	1789	1789
+french+revolution+start	1789	1789
+prise+bastille	le 14 juillet 1789	July 14, 1789
+seconde+guerre+mondiale+commen	1939	1939
+seconde+guerre+mondiale+fini	1945	1945
+seconde+guerre+mondiale+termin	1945	1945
+world war ii+end	1945	1945
+second world war+end	1945	1945
+premiere+guerre+mondiale+commen	1914	1914
+premiere+guerre+mondiale+fini	1918	1918
+premiere+guerre+mondiale+termin	1918	1918
+world war i+end	1918	1918
+first world war+end	1918	1918
+mur+berlin+tomb	1989 (le 9 novembre)	1989 (November 9)
+chute+mur+berlin	1989 (le 9 novembre)	1989 (November 9)
+berlin wall+fall	1989 (November 9)	1989 (November 9)
+homme+march+lune+annee	1969	1969
+quand+homme+march+lune	1969 (le 21 juillet, heure de Paris)	1969 (July 20, US time)
+plus+long+fleuve+france	la Loire	the Loire
+longest+river+france	la Loire	the Loire
+plus+haut+sommet+monde	l'Everest	Mount Everest
+plus+haut+sommet+france	le mont Blanc	Mont Blanc
+plus+haute+montagne+france	le mont Blanc	Mont Blanc
+highest+mountain+france	le mont Blanc	Mont Blanc
+combien+departements+france	101	101
+combien+regions+france	18 (13 en métropole et 5 outre-mer)	18 (13 in mainland France and 5 overseas)
+combien+lettres+alphabet	26	26
+combien+os+corps+humain	206 (chez l'adulte)	206 (in adults)
+how+many+bones+human+body	206 (in adults)	206 (in adults)
+temperature+eau+bout	100 °C (à pression atmosphérique normale)	100 °C (212 °F) at standard pressure
+temperature+water+boil	100 °C (212 °F) at standard pressure	100 °C (212 °F) at standard pressure
+temperature+eau+gel	0 °C	0 °C (32 °F)
+temperature+water+freez	0 °C (32 °F)	0 °C (32 °F)
+langue+parle+bresil	le portugais	Portuguese
+language+spoken+brazil	le portugais	Portuguese
+compos+quatre+saisons	Antonio Vivaldi	Antonio Vivaldi
+composed+four+seasons	Antonio Vivaldi	Antonio Vivaldi
+compos+flute+enchantee	Wolfgang Amadeus Mozart	Wolfgang Amadeus Mozart
+composed+magic+flute	Wolfgang Amadeus Mozart	Wolfgang Amadeus Mozart
+compos+carmen	Georges Bizet	Georges Bizet
+composed+carmen	Georges Bizet	Georges Bizet
+compos+bolero	Maurice Ravel	Maurice Ravel
+peint+chapelle+sixtine+plafond	Michel-Ange	Michelangelo
+painted+sistine+chapel+ceiling	Michel-Ange	Michelangelo
+peint+nympheas	Claude Monet	Claude Monet
+painted+scream	Edvard Munch	Edvard Munch
+sculpt+penseur	Auguste Rodin	Auguste Rodin
+decouvert+radium	Marie et Pierre Curie	Marie and Pierre Curie
+discovered+radium	Marie et Pierre Curie	Marie and Pierre Curie
+invente+vaccin+rage	Louis Pasteur	Louis Pasteur
+invented+world wide web	Tim Berners-Lee	Tim Berners-Lee
+invente+braille	Louis Braille	Louis Braille
+indicatif+telephonique+belgique	+32	+32
+indicatif+telephonique+suisse	+41	+41
+indicatif+telephonique+france	+33	+33
+monnaie+suisse	le franc suisse	the Swiss franc
+currency+switzerland	le franc suisse	the Swiss franc
+monnaie+etats+unis	le dollar américain	the US dollar
+currency+united+states	le dollar américain	the US dollar
+monnaie+chine	le yuan (renminbi)	the yuan (renminbi)
+currency+china	le yuan (renminbi)	the yuan (renminbi)
+monnaie+inde	la roupie indienne	the Indian rupee
+currency+india	la roupie indienne	the Indian rupee
+monnaie+maroc	le dirham marocain	the Moroccan dirham
+monnaie+tunisie	le dinar tunisien	the Tunisian dinar
+monnaie+algerie	le dinar algérien	the Algerian dinar
+monnaie+canada	le dollar canadien	the Canadian dollar
+currency+canada	le dollar canadien	the Canadian dollar
+monnaie+mexique	le peso mexicain	the Mexican peso
+monnaie+bresil	le réal	the real
+monnaie+suede	la couronne suédoise	the Swedish krona
+monnaie+turquie	la livre turque	the Turkish lira
+storming+bastille	le 14 juillet 1789	July 14, 1789
+world war ii+start	1939	1939
+second world war+start	1939	1939
+world war i+start	1914	1914
+first world war+start	1914	1914
+man+land+moon+year	1969	1969
+when+man+walk+moon	1969 (le 21 juillet, heure de Paris)	1969 (July 20, US time)
+how+many+departments+france	101	101
+how+many+regions+france	18 (13 en métropole et 5 outre-mer)	18 (13 in mainland France and 5 overseas)
+how+many+letters+alphabet	26	26
+highest+peak+world	l'Everest	Mount Everest
+composed+bolero	Maurice Ravel	Maurice Ravel
+painted+water lilies	Claude Monet	Claude Monet
+sculpted+thinker	Auguste Rodin	Auguste Rodin
+invented+rabies+vaccine	Louis Pasteur	Louis Pasteur
+invented+braille	Louis Braille	Louis Braille
+calling+code+belgium	+32	+32
+calling+code+switzerland	+41	+41
+calling+code+france	+33	+33
+currency+morocco	le dirham marocain	the Moroccan dirham
+currency+tunisia	le dinar tunisien	the Tunisian dinar
+currency+algeria	le dinar algérien	the Algerian dinar
+currency+mexico	le peso mexicain	the Mexican peso
+currency+brazil	le réal	the real
+currency+sweden	la couronne suédoise	the Swedish krona
+currency+turkey	la livre turque	the Turkish lira

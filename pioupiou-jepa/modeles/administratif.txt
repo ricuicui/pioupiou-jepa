@@ -1,0 +1,1236 @@
+# © 2026 Tony dev web. Licence PolyForm Noncommercial 1.0.0 (voir LICENSE).
+
+=== admin.resiliation_abonnement
+titre: Résiliation d'abonnement | Subscription cancellation
+fr: Écris une lettre de résiliation de mon abonnement {reference}.
+fr: Rédige un courrier pour résilier mon contrat chez {destinataire}.
+fr: J'ai besoin d'une lettre pour arrêter mon abonnement stp
+fr: Prépare-moi une résiliation d'abonnement à envoyer en recommandé.
+fr: Je veux résilier mon abonnement, rédige la lettre.
+fr: Comment je me désabonne ? Écris-moi le courrier de résiliation.
+fr: Lettre de résiliation pour mon contrat de téléphone stp
+fr: Peux-tu écrire un courrier pour annuler mon abonnement internet ?
+fr: Je voudrais arrêter mon abonnement à la salle de sport, prépare-moi la lettre.
+fr: Fais-moi une lettre de résiliation de contrat avec accusé de réception.
+fr: J'ai besoin de me désabonner de {destinataire}, écris-leur pour moi.
+fr: Résiliation abonnement {reference}, modèle de lettre svp
+fr: Je ne veux plus de mon abonnement à partir du {date}, il faut leur écrire.
+fr: Rédige un courrier de résiliation pour mon abonnement à la salle de sport, je change de club.
+fr: Écris un mail pour annuler mon abonnement streaming.
+fr: Peux-tu m'écrire une lettre pour stopper mon contrat d'électricité ?
+fr: Mon abonnement se renouvelle bientôt et je n'en veux plus, aide-moi à rédiger la résiliation.
+fr: Modèle de courrier pour résilier mon abonnement à un magazine.
+fr: Je dois annuler mon contrat chez {destinataire}, tu peux faire la lettre ?
+fr: Je n'utilise plus ma salle de sport, je veux arrêter de payer chaque mois, écris-leur
+fr: j'en ai marre de mon forfait internet, je veux mettre fin au contrat
+fr: Rédige un courrier pour arrêter mon abonnement au magazine que je ne lis plus
+fr: Comment je dis à mon opérateur mobile que je ne veux plus de leur offre ?
+fr: Prépare un mail pour stopper mon abonnement à la plateforme de streaming
+fr: Je déménage et je veux couper mon contrat box, aide-moi à prévenir le fournisseur
+fr: Écrivez à {destinataire} que je mets fin à mon abonnement à compter du {date}
+fr: aide moi a me desabonner de ce service qui me preleve tous les mois
+fr: Il faut que j'envoie un courrier pour clore mon abonnement au club de sport
+fr: Mon engagement est terminé, je veux arrêter le contrat, rédige la demande
+fr: je veux plus de cet abonnement presse, ecris leur que j'arrete
+fr: Comment mettre un terme à mon forfait téléphone en respectant les règles ?
+fr: Prépare la lettre pour ne plus être abonné, contrat numéro {reference}
+fr: J'arrête la salle de fitness, il faut leur écrire pour ne plus être prélevé
+fr: Rédige une demande pour arrêter mon service de livraison de repas par abonnement
+fr: Écris à mon opérateur pour résilier mon abonnement internet et demander une confirmation
+fr: Rédige la lettre de résiliation de mon abonnement à la salle de sport
+fr: Prépare un courrier pour mettre fin à mon forfait mobile auprès de l'opérateur
+fr: Aide-moi à me désabonner d'un service de streaming qui me prélève chaque mois
+fr: Résilie mon abonnement au magazine, je ne veux plus le recevoir
+fr: Écris pour résilier l'abonnement {reference} à compter du {date}
+fr: Aide-moi à mettre fin à mon abonnement par courrier.
+en: Write a letter to cancel my subscription {reference}.
+en: Draft a cancellation letter for my contract with {destinataire}.
+en: I need a letter to end my subscription.
+en: Write a letter to cancel my subscription.
+en: I want to unsubscribe, can you write the cancellation letter?
+en: Please draft a letter to cancel my gym membership.
+en: Cancellation letter for my phone contract please.
+en: Can you write an email to cancel my internet plan?
+en: I need to stop my subscription {reference} from {date}, write to them for me.
+en: Prepare a contract cancellation letter to send by registered mail.
+en: I'd like to cancel my streaming subscription, help me draft the message.
+en: I don't go to the gym anymore and want to stop paying every month, write to them
+en: i'm fed up with my internet plan and want to end the contract
+en: Draft a letter to stop my magazine subscription
+en: How do I tell my mobile carrier I don't want their plan anymore?
+en: Prepare an email to cancel my streaming service membership
+en: I'm moving and want to end my broadband contract, help me notify the provider
+en: help me unsubscribe from this service that charges me monthly
+en: My minimum term is over, I want to end the contract, account {reference}
+en: Write to the fitness club that I'm ending my membership
+en: How do I stop my phone plan properly in writing?
+en: Write to my provider to cancel my internet subscription and ask for confirmation
+en: Draft the cancellation letter for my gym membership
+en: Help me cancel a streaming service that charges me every month
+en: Prepare a letter ending my mobile phone plan with the operator
+en: Help me write to terminate my membership.
+--- fr
+Objet : Résiliation de l'abonnement n° {reference}
+{destinataire|Madame, Monsieur},
+Par la présente, je vous informe de ma décision de résilier mon abonnement n° {reference}, souscrit le [date de souscription].
+Je vous remercie de prendre en compte cette résiliation à compter du {date} et de m'adresser une confirmation écrite.
+Je vous prie d'agréer, {destinataire|Madame, Monsieur}, l'expression de mes salutations distinguées.
+[Votre nom]
+[Votre adresse]
+--- en
+Subject: Cancellation of subscription no. {reference}
+{destinataire|Dear Sir or Madam},
+I am writing to inform you that I wish to cancel my subscription no. {reference}, taken out on [subscription date].
+Please process this cancellation from {date} and send me a written confirmation.
+Yours faithfully,
+[Your name]
+[Your address]
+
+=== admin.preavis_bail
+titre: Préavis de départ du logement | Notice to leave a rented flat
+fr: Écris une lettre de préavis pour quitter mon appartement.
+fr: Rédige un courrier de congé pour mon bail adressé à {destinataire}.
+fr: J'ai besoin d'un préavis de départ pour mon logement stp
+fr: Prépare-moi une lettre pour donner congé à mon propriétaire.
+fr: Je déménage, écris mon préavis à mon propriétaire.
+fr: Lettre de préavis pour quitter mon logement stp
+fr: Rédige un congé de bail, je pars le {date}.
+fr: Comment écrire un préavis de départ de location ? Fais-moi la lettre.
+fr: Je veux donner mon préavis, prépare le courrier pour mon bailleur.
+fr: Peux-tu écrire une lettre pour résilier mon bail ?
+fr: Locataire, je quitte l'appart et il me faut un courrier de congé.
+fr: Modèle de lettre de préavis de 1 mois pour un meublé.
+fr: Écris à {destinataire} que je libère l'appartement à la fin du mois.
+fr: J'ai trouvé un nouveau logement, il faut que je prévienne mon propriétaire par lettre.
+fr: Fais-moi une lettre de congé locataire en recommandé.
+fr: Prépare un préavis de départ pour mon studio.
+fr: Je voudrais mettre fin à ma location, rédige-moi le courrier.
+fr: Lettre pour dire à mon agence immobilière que je rends les clés.
+fr: Rédige un préavis réduit pour mutation professionnelle, je quitte mon logement.
+fr: Je quitte mon appartement, il faut prévenir mon propriétaire que je rends les clés
+fr: j'ai trouve un autre logement, comment je dis a mon proprio que je pars ?
+fr: Rédige le courrier pour informer le bailleur que je libère le logement
+fr: Prépare la lettre pour mettre fin à ma location, je déménage le {date}
+fr: Je déménage pour le travail, aide-moi à donner congé à mon propriétaire
+fr: Comment annoncer à l'agence que je quitte l'appart que je loue ?
+fr: Écrivez à {destinataire} que je résilie mon bail de location
+fr: on achete une maison, faut prevenir le proprietaire qu'on quitte la location
+fr: Il faut que j'envoie à mon bailleur le courrier pour partir de mon logement
+fr: Aide-moi à prévenir l'agence immobilière que je ne renouvelle pas ma location
+fr: Je veux rendre mon studio, rédige la lettre au propriétaire avec le préavis
+fr: je pars de l'appart dans quelques mois, ecris a mon proprio
+fr: Rédige le courrier recommandé pour quitter mon logement loué en zone tendue
+fr: Comment prévenir mon propriétaire de mon départ de l'appartement ?
+fr: Prépare ma lettre de congé de locataire pour ma maison en location
+fr: Je suis locataire et je quitte mon logement, rédige le préavis de départ pour mon propriétaire
+fr: Écris au bailleur pour donner congé et proposer une date d'état des lieux de sortie
+fr: Prépare la lettre de congé du locataire pour résilier le bail de mon appartement
+fr: Aide-moi à annoncer à l'agence que je donne mon préavis et que je pars bientôt
+fr: Rédige mon préavis de départ en respectant le délai prévu par le bail
+fr: Donne congé à mon propriétaire, je quitte le logement le {date}
+fr: Aide-moi à annoncer par écrit que je quitte mon logement locatif.
+en: Write a letter giving notice that I'm leaving my flat.
+en: Draft a notice to vacate for my landlord {destinataire}.
+en: I need a tenancy notice letter please.
+en: Write my notice to leave my rented flat.
+en: I'm moving out on {date}, draft the notice letter for my landlord.
+en: Please write a tenancy termination letter, I'm the tenant.
+en: I need to give notice on my apartment lease.
+en: Can you prepare a letter to my letting agent saying I'm leaving?
+en: Draft a one-month notice to vacate for my studio.
+en: I found a new place and must inform my landlord by letter, can you write it?
+en: Letter of notice to end my rental agreement please.
+en: I'm leaving my flat and need to tell my landlord I'm moving out
+en: i found another place, how do i tell my landlord i'm leaving?
+en: Draft the letter informing the landlord I'm vacating the property
+en: Prepare a letter to end my tenancy, I move out on {date}
+en: I'm relocating for work, help me give notice to my landlord
+en: How do I tell the letting agency I'm leaving the apartment I rent?
+en: we're buying a house, need to tell the landlord we're leaving the rental
+en: Help me notify my landlord that I won't renew my lease
+en: I want to hand back my studio, write the notice to the owner
+en: Write to {destinataire} that I am terminating my tenancy
+en: I'm a tenant moving out, write the notice to leave for my landlord
+en: Write to the landlord giving notice and suggesting a date for the move-out inspection
+en: Help me tell the letting agency I'm giving notice on my flat
+en: Draft my notice to terminate the lease within the required period
+en: Help me tell my landlord in writing that I am moving out.
+--- fr
+Objet : Préavis de départ du logement situé [adresse du logement]
+{destinataire|Madame, Monsieur},
+Je vous informe par la présente de mon intention de quitter le logement que j'occupe à l'adresse indiquée ci-dessus.
+Mon départ interviendra le {date}, dans le respect du préavis prévu par mon bail.
+Je vous propose de convenir ensemble d'une date pour l'état des lieux de sortie.
+Je vous prie d'agréer, {destinataire|Madame, Monsieur}, l'expression de mes salutations distinguées.
+[Votre nom]
+[Votre nouvelle adresse]
+--- en
+Subject: Notice of departure from the property at [address of the property]
+{destinataire|Dear Sir or Madam},
+I am writing to inform you that I intend to leave the property I currently rent at the address above.
+I will move out on {date}, in line with the notice period set out in my tenancy agreement.
+I would like to arrange a date with you for the final inspection.
+Yours faithfully,
+[Your name]
+[Your new address]
+
+=== admin.remboursement
+titre: Demande de remboursement | Refund request
+fr: Écris une lettre pour demander un remboursement de {montant}.
+fr: Rédige un courrier à {destinataire} pour être remboursé de ma commande {reference}.
+fr: J'ai besoin d'une demande de remboursement stp
+fr: Prépare-moi un message pour réclamer le remboursement d'un achat.
+fr: Écris une demande de remboursement pour mon achat.
+fr: Je veux être remboursé de {montant}, rédige le courrier.
+fr: Lettre pour demander le remboursement d'un billet de train annulé.
+fr: Peux-tu écrire à {destinataire} pour qu'ils me remboursent ?
+fr: Rédige une demande de remboursement pour un article retourné.
+fr: Le commerçant me doit {montant} pour un article rendu, écris pour demander le remboursement.
+fr: Modèle de lettre de demande de remboursement svp
+fr: Prépare un courrier pour obtenir le remboursement de mon voyage annulé.
+fr: Je renvoie mon colis, il faut que je demande à être remboursé par écrit.
+fr: Fais-moi un mail pour réclamer le remboursement de la commande {reference}.
+fr: Le concert est annulé, rédige-moi une demande de remboursement des places.
+fr: Écris pour demander que l'on me rembourse un double paiement.
+fr: Je voudrais un remboursement intégral, tu peux écrire la lettre ?
+fr: Demande de remboursement de frais, stp fais-moi le texte.
+fr: Courrier de rétractation avec remboursement du prix payé.
+fr: J'ai payé pour un service qui n'a jamais été fourni, je veux récupérer mon argent
+fr: on m'a debite deux fois la meme chose, ecris pour qu'ils me rendent le trop percu
+fr: Rédige un courrier pour récupérer la somme de {montant} que j'ai payée pour rien
+fr: Mon vol a été annulé et je n'ai pas été remboursé, aide-moi à le réclamer
+fr: Comment demander à un magasin de me rendre l'argent d'un achat annulé ?
+fr: Prépare un mail pour me faire rembourser l'acompte versé pour un service annulé
+fr: L'événement n'a pas eu lieu, je veux qu'on me rende le prix de mon billet
+fr: je veux recuperer mes sous, le cours a ete annule et ils ont garde l'argent
+fr: Il faut que j'écrive à {destinataire} pour récupérer un paiement fait par erreur
+fr: Écrivez à l'entreprise que j'attends le retour de mon argent pour la commande {reference}
+fr: Aide-moi à réclamer le remboursement d'une prestation que je n'ai pas reçue
+fr: J'ai payé un trop-plein sur ma dernière commande, prépare la demande pour le récupérer
+fr: ils m'ont promis de me rembourser et toujours rien, ecris leur
+fr: Comment me faire rendre l'argent d'une réservation annulée par le prestataire ?
+fr: Rédige une demande pour que le vendeur me rende le prix payé
+fr: Écris au vendeur pour réclamer le remboursement de ma commande qui ne m'a pas satisfait
+fr: Rédige un courrier à la boutique en ligne pour qu'elle me rembourse l'article renvoyé
+fr: Prépare une demande de remboursement à l'entreprise pour une prestation annulée de son fait
+fr: Le magasin ne m'a toujours pas remboursé mon achat retourné, aide-moi à lui écrire
+fr: Demande au commerçant de recréditer ma carte du prix de la commande non conforme
+fr: Rédige ma demande au service client pour récupérer le prix de la commande {reference}
+fr: Aide-moi à écrire pour récupérer mon argent.
+en: Write a letter asking for a refund of {montant}.
+en: Draft a refund request to {destinataire} for my order {reference}.
+en: I need a refund request letter please.
+en: Write a refund request for my purchase.
+en: I want a refund of {montant}, please draft the letter.
+en: Can you write to {destinataire} asking them to reimburse me?
+en: Letter requesting a refund for a cancelled train ticket.
+en: I was charged twice, write an email to request a reimbursement.
+en: Draft a refund request for an item I returned, order {reference}.
+en: Please prepare a refund request letter for a cancelled trip.
+en: I need to ask for a full refund, can you write the message?
+en: I paid for a service that was never provided and want my money back
+en: they charged me twice for the same thing, write asking for the extra back
+en: Draft a letter to get back the {montant} I paid for nothing
+en: My flight was cancelled and I never got my money, help me claim it
+en: How do I ask a shop to give back the money for a cancelled purchase?
+en: The event didn't happen, I want the ticket price returned
+en: i want my money back, the class was cancelled and they kept the payment
+en: Write to the company that I'm still waiting for my money for order {reference}
+en: They promised to pay me back and nothing yet, write to them
+en: Help me ask the seller to return what I paid
+en: Write to the online shop asking for a refund on the item I sent back
+en: Draft a refund request to the seller for an order that did not satisfy me
+en: Ask the company to refund me for a service they cancelled
+en: The store still hasn't refunded my returned purchase, help me write to them
+en: Help me write to get my money back.
+--- fr
+Objet : Demande de remboursement de {montant} (référence {reference})
+{destinataire|Madame, Monsieur},
+Je me permets de vous solliciter au sujet de ma commande n° {reference}, passée le [date de la commande].
+Celle-ci ne m'ayant pas donné satisfaction, je souhaite obtenir le remboursement de {montant}.
+Je vous remercie de bien vouloir procéder au remboursement sur le moyen de paiement utilisé lors de l'achat.
+Dans l'attente de votre réponse, je vous prie d'agréer, {destinataire|Madame, Monsieur}, mes salutations distinguées.
+[Votre nom]
+[Vos coordonnées]
+--- en
+Subject: Refund request for {montant} (reference {reference})
+{destinataire|Dear Sir or Madam},
+I am writing regarding my order no. {reference}, placed on [order date].
+As it did not meet my expectations, I would like to request a refund of {montant}.
+Please process the refund to the payment method used for the purchase.
+I look forward to your reply.
+Yours faithfully,
+[Your name]
+[Your contact details]
+
+=== admin.reclamation_livraison
+titre: Réclamation pour livraison | Complaint about a delivery
+fr: Écris une réclamation car ma commande {reference} n'est pas arrivée.
+fr: Rédige un courrier pour me plaindre d'un colis abîmé chez {destinataire}.
+fr: J'ai besoin d'une lettre de réclamation pour une livraison ratée stp
+fr: Prépare-moi une plainte au sujet d'un colis jamais reçu ou endommagé.
+fr: Mon colis n'est jamais arrivé, écris une réclamation.
+fr: Rédige une lettre de réclamation pour une commande non livrée.
+fr: J'ai reçu mon colis cassé, il faut que je me plaigne par écrit.
+fr: Écris à {destinataire} : ma commande {reference} est arrivée abîmée.
+fr: Lettre de réclamation au transporteur pour un colis perdu.
+fr: Ça fait trois semaines que j'attends ma commande, écris-leur pour moi.
+fr: Prépare un courrier de réclamation pour un article livré en mauvais état.
+fr: Le livreur n'est jamais passé, peux-tu rédiger une plainte ?
+fr: Modèle de réclamation pour colis endommagé stp
+fr: Je veux me plaindre d'une livraison en retard, fais-moi le mail.
+fr: Colis non reçu depuis le {date}, rédige la réclamation.
+fr: On m'a livré le mauvais article et la boîte était déchirée, écris une lettre de plainte.
+fr: Écris un courrier pour exiger la livraison de ma commande ou son remboursement.
+fr: Réclamation vendeur : produit jamais livré, aide-moi à rédiger.
+fr: Peux-tu écrire une lettre car mon colis est marqué livré mais je n'ai rien reçu ?
+fr: Mon colis n'est jamais arrivé alors qu'il est marqué livré, il faut me plaindre
+fr: j'ai recu un carton tout ecrase avec des trucs casses dedans, ecris au vendeur
+fr: Rédige une réclamation, on m'a livré le mauvais article
+fr: Il manque des produits dans ma commande, aide-moi à le signaler au site
+fr: Comment me plaindre d'un livreur qui a laissé mon paquet n'importe où ?
+fr: Prépare un mail pour signaler que la commande {reference} n'est jamais arrivée
+fr: Le paquet reçu le {date} était abîmé, écris pour me plaindre
+fr: le transporteur a perdu mon colis, faut que je fasse une reclamation
+fr: Écrivez au vendeur que la marchandise livrée ne correspond pas à ce que j'ai commandé
+fr: Il faut que j'envoie une plainte, ma livraison est incomplète
+fr: Aide-moi à protester contre une livraison arrivée cassée et mal emballée
+fr: je devais etre livre la semaine derniere et toujours rien, ecris au magasin
+fr: Rédige un courrier pour contester la livraison reçue en mauvais état
+fr: Comment signaler au service client que mon colis a été déposé chez quelqu'un d'autre ?
+fr: Prépare ma plainte contre le site, le carton est arrivé ouvert et vide
+fr: Aide-moi à signaler par écrit un problème de livraison.
+en: Write a complaint because my order {reference} never arrived.
+en: Draft a letter to {destinataire} about a damaged parcel.
+en: I need a delivery complaint letter please.
+en: Write a complaint, my parcel never arrived.
+en: I need a letter of complaint about an order that wasn't delivered.
+en: My package arrived damaged, please draft a complaint to {destinataire}.
+en: Order {reference} is three weeks late, write to them for me.
+en: Can you write a complaint to the courier about a lost parcel?
+en: Draft a letter: the item delivered was crushed and the box torn.
+en: Delivery complaint template please.
+en: The tracking says delivered but I got nothing, help me write a complaint.
+en: My parcel never arrived even though it says delivered, I need to complain
+en: i got a crushed box with broken stuff inside, write to the seller
+en: Draft a complaint, they delivered the wrong item
+en: Some products are missing from my order, help me report it to the website
+en: How do I complain about a courier who left my package anywhere?
+en: Prepare an email saying order {reference} never showed up
+en: the carrier lost my parcel, i need to file a complaint
+en: Write to the shop that what was delivered isn't what I ordered
+en: I was supposed to get my delivery last week and still nothing, complain to the store
+en: Help me protest a delivery that arrived damaged and badly packed
+en: Help me report a problem with a package that was not delivered properly.
+--- fr
+Objet : Réclamation concernant la livraison de la commande n° {reference}
+{destinataire|Madame, Monsieur},
+Je vous écris au sujet de ma commande n° {reference}, passée le [date de la commande].
+À ce jour, [je n'ai pas reçu mon colis / le colis est arrivé endommagé].
+Je vous demande de bien vouloir examiner ma réclamation et de me proposer une solution rapide, soit un nouvel envoi, soit un remboursement.
+Je reste dans l'attente de votre réponse avant le {date}.
+Je vous prie d'agréer, {destinataire|Madame, Monsieur}, mes salutations distinguées.
+[Votre nom]
+--- en
+Subject: Complaint regarding the delivery of order no. {reference}
+{destinataire|Dear Sir or Madam},
+I am writing about my order no. {reference}, placed on [order date].
+To date, [I have not received my parcel / the parcel arrived damaged].
+Please look into my complaint and offer a prompt solution, either a new shipment or a refund.
+I look forward to your reply before {date}.
+Yours faithfully,
+[Your name]
+
+=== admin.produit_defectueux
+titre: Produit défectueux sous garantie | Defective product under warranty
+fr: Écris une lettre pour faire réparer ou remplacer un produit défectueux sous garantie.
+fr: Rédige un courrier à {destinataire} car l'article de ma commande {reference} est en panne.
+fr: J'ai besoin d'une lettre de garantie pour un appareil qui ne marche plus stp
+fr: Prépare-moi une demande d'échange pour un produit cassé encore garanti.
+fr: Mon lave-linge est en panne alors qu'il est sous garantie, écris au vendeur.
+fr: Rédige une lettre pour faire jouer la garantie de mon téléphone.
+fr: Écris un courrier de réclamation pour un produit défectueux.
+fr: Je veux faire remplacer mon aspirateur qui ne marche plus, il est encore garanti.
+fr: Lettre de garantie légale de conformité pour un article défaillant.
+fr: Prépare une demande de réparation sous garantie pour mon ordinateur.
+fr: Mon casque a un défaut de fabrication, rédige la demande d'échange à {destinataire}.
+fr: Modèle de lettre pour garantie produit stp
+fr: J'ai acheté un appareil qui lâche après deux mois, écris pour demander un remplacement.
+fr: Peux-tu écrire au SAV pour faire réparer ma télé sous garantie ?
+fr: Fais-moi un courrier pour réclamer un produit neuf à la place du mien, il est défectueux.
+fr: Écris que l'article de la commande {reference} ne fonctionne pas et que je veux le faire échanger.
+fr: Demande de prise en charge en garantie d'une machine cassée.
+fr: Rédige-moi une lettre : produit non conforme, je demande réparation ou remplacement.
+fr: Le frigo que j'ai acheté est défectueux, il faut contacter le magasin par lettre.
+fr: Mon lave-linge acheté il y a six mois ne marche plus, je veux qu'ils le réparent
+fr: la tele est tombee en panne alors qu'elle est encore garantie, ecris au magasin
+fr: Rédige un courrier pour faire jouer la garantie sur mon téléphone qui ne s'allume plus
+fr: Comment demander au vendeur de remplacer un appareil qui a lâché trop tôt ?
+fr: Prépare un mail pour que le fabricant prenne en charge la panne de mon ordinateur
+fr: Mon aspirateur est cassé alors qu'il a moins de deux ans, aide-moi à réclamer
+fr: Écrivez à {destinataire} que l'article {reference} présente un défaut de fonctionnement
+fr: mon casque bluetooth marche plus du tout, il est encore sous garantie, aide moi
+fr: Il faut que j'écrive pour obtenir la réparation gratuite de mon frigo en panne
+fr: Aide-moi à faire valoir la garantie légale de conformité sur ma machine à café
+fr: J'ai acheté un vélo électrique dont la batterie ne tient pas, rédige la réclamation
+fr: le produit que j'ai achete a un defaut, je veux un echange ou une reparation
+fr: Rédige la demande de prise en charge sous garantie pour mon écran qui grésille
+fr: Comment exiger du magasin qu'il répare ou change ma console défectueuse ?
+fr: Prépare un courrier au vendeur, mon four est tombé en panne pendant la garantie
+fr: Aide-moi à réclamer la réparation de mon appareil tombé en panne.
+en: Write a letter asking for a defective product to be repaired or replaced under warranty.
+en: Draft a warranty claim to {destinataire} for order {reference}.
+en: I need a letter about a faulty item that is still under warranty please.
+en: Write a warranty claim for my faulty product.
+en: My washing machine broke down but it's under warranty, write to the seller.
+en: Draft a letter to have my defective phone repaired or replaced.
+en: I need a warranty claim letter for item {reference}.
+en: Can you write to customer service about a faulty laptop still under guarantee?
+en: Letter asking for a replacement of a product with a manufacturing defect.
+en: The headphones I bought stopped working, write to {destinataire} to get them replaced.
+en: Please prepare a guarantee claim for a defective appliance.
+en: My washing machine bought six months ago stopped working, I want it repaired
+en: the TV broke down while still under warranty, write to the store
+en: Draft a letter to claim the warranty on my phone that won't turn on
+en: How do I ask the seller to replace a device that failed too soon?
+en: Prepare an email so the manufacturer covers my laptop fault
+en: my headphones stopped working and they're still covered, help me
+en: Write to {destinataire} that item {reference} has a manufacturing fault
+en: I bought an e-bike whose battery doesn't hold charge, write the claim
+en: the product i bought is faulty, i want an exchange or repair
+en: How do I make the shop fix or swap my broken console under guarantee?
+en: Help me ask for my broken device to be fixed or swapped.
+--- fr
+Objet : Demande de mise en garantie pour le produit de la commande n° {reference}
+{destinataire|Madame, Monsieur},
+J'ai acheté le [nom du produit] le [date d'achat], dans le cadre de la commande n° {reference}.
+Il présente un défaut de fonctionnement : [description du problème].
+Ce produit étant couvert par la garantie, je vous demande sa réparation ou, à défaut, son remplacement.
+Je joins à ce courrier une copie de ma preuve d'achat.
+Je vous prie d'agréer, {destinataire|Madame, Monsieur}, mes salutations distinguées.
+[Votre nom]
+--- en
+Subject: Warranty claim for the product in order no. {reference}
+{destinataire|Dear Sir or Madam},
+I purchased the [product name] on [purchase date], under order no. {reference}.
+It has developed a fault: [description of the problem].
+As the product is covered by the warranty, I ask that it be repaired or, failing that, replaced.
+I enclose a copy of my proof of purchase.
+Yours faithfully,
+[Your name]
+
+=== admin.contestation_facture
+titre: Contestation de facture | Invoice dispute
+fr: Écris une lettre pour contester la facture {reference}.
+fr: Rédige un courrier à {destinataire} car le montant de ma facture est faux.
+fr: J'ai besoin de contester une facture trop élevée stp
+fr: Prépare-moi une lettre de contestation pour une somme de {montant} que je ne dois pas.
+fr: Je conteste ma facture, rédige le courrier.
+fr: Écris pour contester une facture d'électricité trop élevée.
+fr: La facture {reference} est incorrecte, fais-moi une lettre de contestation.
+fr: On me facture {montant} alors que je ne dois rien, écris à {destinataire}.
+fr: Lettre pour contester un montant sur ma facture de téléphone.
+fr: Prépare un courrier de contestation de facture stp
+fr: Je ne reconnais pas cette somme sur ma facture, il faut la contester par écrit.
+fr: Rédige une réclamation pour une facture avec des frais injustifiés.
+fr: Mon abonnement est facturé en double, écris-leur pour contester.
+fr: Modèle de lettre de contestation d'une facture de plombier.
+fr: Peux-tu écrire que je refuse de payer cette facture tant qu'elle n'est pas corrigée ?
+fr: Facture trop chère par rapport au devis, rédige la contestation.
+fr: Écris un mail pour demander le détail et la rectification de ma facture.
+fr: Je veux disputer une facture reçue, aide-moi avec la lettre.
+fr: Contestation de facture d'eau avec une consommation anormale, rédige-moi ça.
+fr: Ma facture d'électricité est bien plus élevée que d'habitude, je pense qu'il y a une erreur
+fr: on me facture un truc que j'ai jamais commande, ecris pour contester
+fr: Rédige un courrier pour dire que je ne suis pas d'accord avec le montant facturé
+fr: Comment contester une facture de téléphone qui inclut des options que je n'ai pas demandées ?
+fr: Prépare un mail pour remettre en cause la facture {reference} de {montant}
+fr: Le plombier m'a facturé bien plus que le devis, aide-moi à protester
+fr: L'opérateur m'a facturé des options que je n'ai pas demandées, il faut que je conteste sa facture
+fr: je trouve la facture d'eau abusee, faut que j'ecrive au fournisseur
+fr: Écrivez à {destinataire} que la somme réclamée sur leur facture est erronée
+fr: Il faut que j'envoie un courrier pour signaler une erreur de facturation
+fr: Aide-moi à refuser de payer des frais qui n'apparaissaient pas dans le contrat
+fr: Ma facture compte des heures de travail qui n'ont pas été faites, rédige la contestation
+fr: ils m'ont facture deux fois la meme prestation sur la facture, ecris leur
+fr: Comment dire à un fournisseur que sa facture ne correspond pas à ma consommation ?
+fr: Prépare la lettre pour demander la correction d'une facture qui me semble fausse
+fr: Écris au fournisseur pour contester le montant de sa facture, qui ne correspond pas à ma consommation
+fr: Rédige une réclamation à l'artisan dont la facture dépasse le devis accepté
+fr: Prépare un courrier au service client de l'opérateur pour faire corriger une facture erronée
+fr: La facture de mon fournisseur d'énergie contient une erreur de calcul, aide-moi à la contester
+fr: Demande au prestataire de rectifier sa facture qui compte des prestations non réalisées
+fr: Conteste la facture {reference} reçue de mon fournisseur
+fr: Aide-moi à signaler par écrit une erreur sur ma facture.
+en: Write a letter disputing invoice {reference}.
+en: Draft a letter to {destinataire} because my bill is wrong.
+en: I need to contest an invoice that is too high please.
+en: Write a letter disputing my invoice.
+en: I want to contest a bill, please draft the letter.
+en: Invoice {reference} is wrong, write a dispute letter to {destinataire}.
+en: I'm being charged {montant} that I don't owe, can you write to them?
+en: Letter to challenge an electricity bill that is too high.
+en: Draft an email contesting unjustified fees on my invoice.
+en: The invoice doesn't match the quote, write a dispute letter please.
+en: Prepare an invoice dispute letter for a charge I don't recognise.
+en: My electricity bill is way higher than usual, I think there's a mistake
+en: they billed me for something i never ordered, write to dispute it
+en: Draft a letter saying I disagree with the amount on the invoice
+en: How do I challenge a phone bill that includes options I didn't ask for?
+en: Prepare an email disputing invoice {reference}
+en: The plumber charged far more than the quote, help me push back
+en: i think the water bill is wrong, need to write to the supplier
+en: Help me refuse to pay charges that weren't in the contract
+en: The bill includes hours of work that weren't done, write the dispute
+en: Ask the supplier to correct an invoice that doesn't match my usage
+en: Write to the supplier disputing their invoice, which doesn't match my usage
+en: Draft a complaint to the tradesman whose invoice exceeds the agreed quote
+en: Ask my phone provider's customer service to correct a wrong bill
+en: My energy bill has a calculation error, help me dispute it
+en: Help me tell them in writing that there is a mistake in my bill.
+--- fr
+Objet : Contestation de la facture n° {reference}
+{destinataire|Madame, Monsieur},
+Je viens de recevoir la facture n° {reference}, d'un montant de {montant}.
+Après vérification, ce montant ne correspond pas à [motif de la contestation].
+Je conteste donc cette facture et vous demande de bien vouloir la corriger ou de m'en expliquer le détail.
+Dans l'attente de votre réponse, je vous prie d'agréer, {destinataire|Madame, Monsieur}, mes salutations distinguées.
+[Votre nom]
+[Votre numéro de client]
+--- en
+Subject: Dispute of invoice no. {reference}
+{destinataire|Dear Sir or Madam},
+I have just received invoice no. {reference}, for an amount of {montant}.
+Having checked it, this amount does not match [reason for the dispute].
+I therefore dispute this invoice and ask you to correct it or to explain the charges in detail.
+I look forward to your reply.
+Yours faithfully,
+[Your name]
+[Your customer number]
+
+=== admin.delai_paiement
+titre: Demande de délai de paiement | Request for extra time to pay
+fr: Écris une lettre pour demander un délai de paiement.
+fr: Rédige un courrier à {destinataire} pour payer {montant} en plusieurs fois.
+fr: J'ai besoin d'un échéancier pour régler ma facture {reference} stp
+fr: Prépare-moi une demande pour étaler le règlement de ma dette.
+fr: Je n'arrive pas à payer à temps, écris pour demander un délai.
+fr: Rédige une lettre pour payer ma dette en plusieurs mensualités.
+fr: Écris à {destinataire} pour demander un échelonnement de {montant}.
+fr: Lettre de demande de report d'échéance de paiement stp
+fr: Je suis en difficulté financière, prépare-moi un courrier pour étaler mes paiements.
+fr: Peux-tu écrire pour obtenir un délai de règlement sur la facture {reference} ?
+fr: Modèle de lettre pour demander un paiement échelonné.
+fr: Je ne pourrai payer que le {date}, il faut les prévenir par écrit.
+fr: Écris pour proposer un plan de remboursement de ma dette par petites sommes.
+fr: Demande de délai pour régler un loyer en retard, rédige la lettre.
+fr: Prépare un courrier à mon créancier pour reporter mon paiement.
+fr: Fais-moi un mail pour négocier un paiement en trois fois.
+fr: J'ai besoin d'un délai de grâce pour payer mes impôts, aide-moi à écrire.
+fr: Rédige-moi une demande d'étalement d'une somme due, je suis temporairement à court.
+fr: Lettre pour repousser la date limite de paiement d'une facture.
+fr: Je n'arrive pas à payer cette facture en une fois, est-ce que je peux étaler ?
+fr: ce mois ci c'est trop serre, je voudrais plus de temps pour regler ce que je dois
+fr: Rédige un courrier pour demander à payer ma dette en plusieurs mensualités
+fr: J'ai perdu mon emploi et je ne peux pas régler tout de suite, aide-moi à demander un report
+fr: Comment demander à mon créancier de me laisser quelques semaines de plus pour payer ?
+fr: Prépare un mail pour échelonner le paiement de {montant} sur plusieurs mois
+fr: Écrivez à {destinataire} que je réglerai la facture {reference} un peu plus tard
+fr: j'ai des soucis d'argent, aide moi a demander un echeancier au fournisseur
+fr: Il faut que je négocie un étalement de ma facture d'énergie
+fr: Aide-moi à proposer un plan de paiement pour rembourser ce que je dois petit à petit
+fr: Suite à des dépenses imprévues, je voudrais repousser mon règlement, rédige la demande
+fr: je peux pas payer avant la fin du mois prochain, ecris pour demander un delai
+fr: Rédige une demande de paiement en trois fois pour ma facture de garage
+fr: Comment expliquer à l'entreprise que j'ai besoin de plus de temps pour payer ?
+fr: Prépare un courrier pour obtenir un report de mon échéance jusqu'au {date}
+fr: Aide-moi à demander un peu plus de temps pour payer.
+en: Write a letter asking for more time to pay.
+en: Draft a request to {destinataire} to pay {montant} in instalments.
+en: I need a payment plan letter for invoice {reference} please.
+en: Write a letter asking for a delay in payment.
+en: I can't pay on time, please draft a request for an extension.
+en: Write to {destinataire} to ask to pay {montant} in monthly instalments.
+en: Letter requesting to postpone a payment deadline.
+en: I'm in financial difficulty, help me ask my creditor for a payment schedule.
+en: Draft an email asking to split my bill into three payments.
+en: I need more time to settle invoice {reference}, write the request.
+en: Template letter for a payment plan request please.
+en: I can't pay this bill all at once, can I spread it out?
+en: money is tight this month, i need more time to pay what i owe
+en: Draft a letter asking to pay my debt in monthly instalments
+en: I lost my job and can't pay right away, help me ask for a postponement
+en: How do I ask my creditor for a few more weeks to settle?
+en: Prepare an email to split the {montant} payment over several months
+en: i'm having money troubles, help me ask the supplier for a payment plan
+en: After unexpected expenses I'd like to push back my payment, write the request
+en: Help me propose paying what I owe little by little
+en: How do I explain to the company that I need more time to pay invoice {reference}?
+en: Help me ask for an extension on a payment.
+--- fr
+Objet : Demande de délai de paiement (référence {reference})
+{destinataire|Madame, Monsieur},
+Je vous écris au sujet de la somme de {montant} que je vous dois.
+En raison de difficultés financières temporaires, je ne suis pas en mesure de la régler à la date prévue.
+Je vous serais reconnaissant(e) de m'accorder un délai jusqu'au {date}, ou de me permettre un paiement échelonné.
+Je m'engage à respecter strictement l'échéancier que nous conviendrons.
+Je vous remercie de votre compréhension et vous prie d'agréer, {destinataire|Madame, Monsieur}, mes salutations distinguées.
+[Votre nom]
+--- en
+Subject: Request for extra time to pay (reference {reference})
+{destinataire|Dear Sir or Madam},
+I am writing about the sum of {montant} that I owe you.
+Owing to temporary financial difficulties, I am unable to pay it by the due date.
+I would be grateful if you could grant me an extension until {date}, or allow me to pay in instalments.
+I undertake to keep strictly to any schedule we agree on.
+Thank you for your understanding.
+Yours faithfully,
+[Your name]
+
+=== admin.changement_adresse
+titre: Changement d'adresse | Change of address
+fr: Écris une lettre pour signaler mon changement d'adresse.
+fr: Rédige un courrier à {destinataire} pour les prévenir que j'ai déménagé.
+fr: J'ai besoin d'une lettre de changement d'adresse stp
+fr: Prépare-moi un message pour communiquer ma nouvelle adresse.
+fr: J'ai déménagé, écris une lettre de changement d'adresse.
+fr: Rédige un courrier pour prévenir ma banque de ma nouvelle adresse.
+fr: Je dois signaler ma nouvelle adresse à {destinataire}, fais-moi la lettre.
+fr: Lettre de changement de domicile pour mon assurance stp
+fr: Modèle de courrier pour communiquer un déménagement.
+fr: Écris un mail pour mettre à jour mon adresse postale dans votre dossier.
+fr: J'ai déménagé le {date}, il faut informer mon employeur.
+fr: Prépare un courrier d'information de changement de domicile.
+fr: Peux-tu écrire pour dire que mon adresse a changé ?
+fr: Avis de nouvelle adresse pour mes abonnements, rédige-le.
+fr: Je viens de changer de ville, écris aux impôts pour donner ma nouvelle adresse.
+fr: Lettre pour modifier l'adresse de livraison et de facturation de mon contrat {reference}.
+fr: Fais-moi un courrier pour déclarer mon changement d'adresse à la mutuelle.
+fr: Rédige une notification de déménagement avec ma nouvelle adresse.
+fr: Écris à mon opérateur : j'ai une nouvelle adresse, merci de mettre à jour mon dossier.
+fr: Je viens de déménager, il faut que mon fournisseur d'électricité ait ma nouvelle adresse
+fr: j'ai change d'appart, faut prevenir ma banque de ou j'habite maintenant
+fr: Rédige un courrier pour mettre à jour mes coordonnées postales auprès de mon assureur
+fr: Comment informer les organismes de mon nouveau domicile après mon déménagement ?
+fr: Prépare un mail pour que mon opérateur envoie le courrier à ma nouvelle adresse
+fr: Nous habitons ailleurs depuis le {date}, aide-moi à le signaler à la caisse de retraite
+fr: Écrivez à {destinataire} que mon adresse a changé pour le dossier {reference}
+fr: je recois plus mon courrier car j'ai demenage, ecris pour donner ma nouvelle adresse
+fr: Il faut que je signale mon emménagement dans un nouveau logement à mes abonnements
+fr: Aide-moi à transmettre mes nouvelles coordonnées postales à mon employeur
+fr: J'ai changé de ville, rédige la lettre pour actualiser mon adresse dans leurs fichiers
+fr: on a demenage, faut que la mutuelle ait la bonne adresse, fais le courrier
+fr: Rédige un message pour corriger l'adresse de livraison de mes factures
+fr: Comment prévenir mon fournisseur de gaz que j'habite désormais à un autre endroit ?
+fr: Prépare un courrier type pour annoncer ma nouvelle adresse aux administrations
+fr: Aide-moi à informer un organisme de mon déménagement.
+en: Write a letter to notify my change of address.
+en: Draft a note to {destinataire} saying I have moved.
+en: I need a change of address letter please.
+en: Write a change of address letter.
+en: I've moved, please draft a letter to my bank with my new address.
+en: I need to tell {destinataire} about my new address, can you write it?
+en: Letter notifying my insurance company that I changed address.
+en: Email to update my postal address in your records.
+en: I moved on {date}, write a notice to my employer.
+en: Template for a change of address notification please.
+en: Draft a letter telling the tax office my address has changed.
+en: I just moved and my electricity supplier needs my new address
+en: i changed flats, need to tell my bank where i live now
+en: Draft a letter to update my postal details with my insurer
+en: How do I inform organisations of my new home after moving?
+en: Prepare an email so my phone company sends post to my new address
+en: We've lived somewhere else since {date}, help me report it
+en: i'm not getting my mail since i moved, write to give my new address
+en: Write to {destinataire} that my address has changed for account {reference}
+en: I moved to another city, write the letter to update my address in their records
+en: Help me send my new postal details to my employer
+en: Help me tell an organisation about my new home address.
+--- fr
+Objet : Changement d'adresse (référence {reference})
+{destinataire|Madame, Monsieur},
+Je vous informe que j'ai déménagé le {date}.
+Ma nouvelle adresse est la suivante : [nouvelle adresse].
+Je vous prie de bien vouloir mettre à jour mon dossier et d'adresser désormais tout courrier à cette adresse.
+Je vous remercie de me confirmer la prise en compte de ce changement.
+Je vous prie d'agréer, {destinataire|Madame, Monsieur}, mes salutations distinguées.
+[Votre nom]
+[Votre ancienne adresse]
+--- en
+Subject: Change of address (reference {reference})
+{destinataire|Dear Sir or Madam},
+I am writing to let you know that I moved on {date}.
+My new address is as follows: [new address].
+Please update my records and send all future correspondence to this address.
+I would be grateful if you could confirm that the change has been made.
+Yours faithfully,
+[Your name]
+[Your previous address]
+
+=== admin.attestation_hebergement
+titre: Attestation d'hébergement | Certificate of accommodation
+fr: Écris une attestation d'hébergement pour quelqu'un que j'héberge.
+fr: Rédige un justificatif pour certifier que je loge {destinataire} chez moi.
+fr: J'ai besoin d'une attestation d'hébergement stp
+fr: Prépare-moi un document attestant que j'accueille une personne à mon domicile.
+fr: Écris une attestation d'hébergement sur l'honneur.
+fr: J'héberge mon fils chez moi, il me faut une attestation.
+fr: Rédige une attestation pour dire que {destinataire} habite chez moi.
+fr: Modèle d'attestation d'hébergement à titre gratuit stp
+fr: Mon ami vit dans mon appartement et a besoin d'un justificatif de domicile signé par moi.
+fr: Prépare une attestation sur l'honneur d'hébergement pour une préfecture.
+fr: Peux-tu écrire une attestation d'hébergeur pour ma colocataire ?
+fr: J'accueille ma mère chez moi depuis le {date}, fais-moi l'attestation.
+fr: Attestation de logement chez un particulier, rédige-la.
+fr: Je dois attester que je loge quelqu'un, pour son dossier administratif.
+fr: Fais-moi un justificatif d'hébergement pour mon neveu étudiant.
+fr: Écris un certificat d'hébergement à joindre à une demande de carte d'identité.
+fr: Lettre d'hébergement : je confirme que cette personne vit à mon adresse.
+fr: Rédige-moi un document d'hébergeant pour l'ouverture d'un compte bancaire de mon invité.
+fr: Attestation sur l'honneur de domiciliation chez moi, svp.
+fr: Mon neveu habite chez moi et il a besoin d'un papier qui prouve où il vit
+fr: ma copine vit chez moi, elle doit justifier son adresse pour la prefecture
+fr: Rédige un document où je certifie loger mon fils sous mon toit
+fr: Comment prouver qu'un ami est logé gratuitement chez moi depuis plusieurs mois ?
+fr: Prépare le papier qui dit que ma mère réside à mon domicile depuis le {date}
+fr: Ma sœur n'a pas de justificatif de domicile car elle vit chez moi, aide-moi à le faire
+fr: Écrivez une déclaration où j'atteste héberger un proche pour {destinataire}
+fr: mon pote dort chez moi et doit fournir une preuve d'adresse, fais le document
+fr: Il faut que je certifie sur l'honneur qu'une personne habite chez moi
+fr: Aide-moi à rédiger le justificatif pour quelqu'un qui vit dans mon appartement sans bail
+fr: Mon cousin a besoin d'une preuve de logement pour ouvrir un compte, rédige-la
+fr: elle vit chez nous sans payer de loyer, il lui faut une attestation pour son dossier
+fr: Rédige le document pour confirmer que j'accueille un étudiant chez moi
+fr: Comment déclarer par écrit que mon enfant majeur vit encore à la maison ?
+fr: Prépare l'écrit signé qui prouve que mon compagnon réside chez moi
+fr: Aide-moi à certifier par écrit que je loge un proche.
+en: Write a certificate of accommodation for someone staying with me.
+en: Draft a statement confirming that {destinataire} lives at my address.
+en: I need a letter confirming I host someone please.
+en: Write a certificate of accommodation.
+en: I'm hosting my son and need a letter confirming he lives with me.
+en: Draft a statement that {destinataire} is living at my address.
+en: Template for a hosting declaration, free of charge, please.
+en: My friend lives in my flat and needs proof of address signed by me.
+en: Prepare a sworn statement that I provide accommodation to someone since {date}.
+en: Can you write a host letter for my cousin's visa application?
+en: I need an accommodation attestation for my lodger.
+en: My nephew lives with me and needs a document proving where he stays
+en: my girlfriend lives at my place and has to justify her address
+en: Draft a statement certifying that my son lives under my roof
+en: How do I prove a friend is staying with me for free?
+en: Prepare the paper saying my mother has lived at my home since {date}
+en: my mate is staying with me and needs proof of address, make the document
+en: I need to declare on my honour that someone lives with me
+en: Help me write proof of residence for someone living in my flat without a lease
+en: My cousin needs evidence of where he lives to open an account, write it
+en: How do I confirm in writing that my adult child still lives at home?
+en: Help me write a document certifying that a friend is living at my home.
+--- fr
+Objet : Attestation d'hébergement
+Je soussigné(e) [Votre nom], demeurant au [votre adresse], atteste sur l'honneur héberger à mon domicile {destinataire|[nom de la personne hébergée]}.
+Cette personne réside à cette adresse depuis le {date}.
+Elle y est hébergée à titre gratuit.
+Cette attestation est établie pour servir et valoir ce que de droit.
+Fait à [ville], le {date}.
+[Votre signature]
+--- en
+Subject: Certificate of accommodation
+I, the undersigned, [Your name], residing at [your address], hereby declare that {destinataire|[name of the person hosted]} is staying at my home.
+This person has lived at this address since {date}.
+They are accommodated free of charge.
+This certificate is issued for whatever legal purpose it may serve.
+Done at [city], on {date}.
+[Your signature]
+
+=== admin.procuration
+titre: Lettre de procuration | Power of attorney letter
+fr: Écris une procuration pour autoriser quelqu'un à agir à ma place.
+fr: Rédige une lettre de procuration au nom de {destinataire}.
+fr: J'ai besoin d'une procuration pour qu'un proche fasse une démarche à ma place stp
+fr: Prépare-moi un pouvoir écrit donnant mandat à une personne de me représenter.
+fr: Écris une procuration pour que quelqu'un agisse à ma place.
+fr: Rédige une lettre de procuration pour {destinataire}.
+fr: Je ne peux pas me déplacer, il me faut une procuration pour mon frère.
+fr: Modèle de procuration simple stp
+fr: Prépare un pouvoir pour qu'une personne récupère un colis à ma place.
+fr: Peux-tu écrire une procuration pour signer des documents en mon nom ?
+fr: Lettre de mandat pour me faire représenter à une assemblée.
+fr: J'ai besoin d'une procuration de vote pour les élections.
+fr: Fais-moi une procuration valable jusqu'au {date}.
+fr: Je veux autoriser ma sœur à faire mes démarches administratives, écris la procuration.
+fr: Écris un pouvoir pour que ma mère aille retirer mes papiers à la mairie.
+fr: Rédige une autorisation écrite donnant à mon conjoint le droit de me représenter.
+fr: Procuration pour la vente de mon véhicule, rédige-la.
+fr: Je suis absent, une amie va me remplacer chez le notaire, prépare le mandat.
+fr: Lettre pour donner pouvoir à quelqu'un de gérer mon dossier.
+fr: Je ne pourrai pas être là pour récupérer mon colis, je veux que ma voisine le fasse à ma place
+fr: mon frere doit signer un truc a ma place, il lui faut une autorisation ecrite
+fr: Rédige un document pour autoriser ma femme à faire une démarche en mon nom
+fr: Comment permettre à quelqu'un d'agir pour moi auprès de la banque pendant mon absence ?
+fr: Prépare le papier qui donne le droit à mon fils de me représenter le {date}
+fr: Je suis à l'étranger, aide-moi à charger un ami de retirer mes documents
+fr: Écrivez une autorisation pour qu'une personne de confiance s'occupe de mes papiers
+fr: je peux pas aller a la mairie, ma mere doit y aller pour moi, fais le document
+fr: Il faut que je délègue à mon conjoint une démarche administrative
+fr: Aide-moi à donner pouvoir à mon père pour signer en mon nom auprès de {destinataire}
+fr: Ma fille va récupérer mon recommandé à la poste, rédige ce qu'il faut
+fr: je veux qu'un collegue me represente a la reunion, ecris l'autorisation
+fr: Rédige le mandat pour qu'un proche gère une formalité à ma place
+fr: Comment autoriser officiellement quelqu'un à me remplacer pour une démarche ?
+fr: Prépare l'écrit qui permet à ma sœur d'agir en mon nom pendant mon hospitalisation
+fr: Aide-moi à donner par courrier mon accord pour qu'on me représente.
+en: Write a power of attorney letter authorising someone to act on my behalf.
+en: Draft a proxy letter in favour of {destinataire}.
+en: I need an authorisation letter so someone can handle a task for me please.
+en: Write a power of attorney letter.
+en: I can't go there myself, I need a proxy letter for my brother.
+en: Draft a power of attorney in favour of {destinataire}.
+en: Template for a simple authorisation letter so someone can sign for me.
+en: Prepare a letter authorising a friend to collect a parcel on my behalf.
+en: I need a proxy to vote in my place, can you write it?
+en: Write an authorisation giving my wife the right to handle my paperwork until {date}.
+en: Mandate letter so a person can represent me at a meeting please.
+en: I can't be there to pick up my parcel, I want my neighbour to do it for me
+en: my brother has to sign something on my behalf and needs written permission
+en: Draft a document authorising my wife to handle a formality in my name
+en: How do I let someone act for me at the bank while I'm away?
+en: Prepare the paper giving my son the right to represent me on {date}
+en: I'm abroad, help me appoint a friend to collect my documents
+en: i can't go to the town hall, my mum will go for me, make the document
+en: My daughter will collect my registered letter at the post office, write what's needed
+en: Write the authorisation so a relative can deal with paperwork in my place
+en: How do I officially allow someone to stand in for me?
+en: Help me write a document letting another person represent me.
+--- fr
+Objet : Procuration
+Je soussigné(e) [Votre nom], né(e) le [date de naissance], demeurant au [votre adresse], donne par la présente procuration à {destinataire|[nom du mandataire]}.
+Cette personne est autorisée à me représenter et à accomplir en mon nom la démarche suivante : [objet de la procuration].
+Cette procuration est valable jusqu'au {date}.
+Elle est établie pour servir et valoir ce que de droit.
+Fait à [ville], le {date}.
+[Votre signature précédée de la mention « Bon pour pouvoir »]
+--- en
+Subject: Power of attorney
+I, the undersigned, [Your name], born on [date of birth], residing at [your address], hereby authorise {destinataire|[name of the representative]} to act on my behalf.
+This person is empowered to represent me and carry out the following task in my name: [purpose of the authorisation].
+This authorisation is valid until {date}.
+It is issued for whatever legal purpose it may serve.
+Done at [city], on {date}.
+[Your signature, preceded by the words "Approved as power of attorney"]
+
+=== admin.demande_information
+titre: Demande d'information | Request for information
+fr: Écris une lettre pour demander des renseignements à un organisme.
+fr: Rédige un courrier à {destinataire} pour obtenir des informations.
+fr: J'ai besoin d'un message pour poser des questions à une administration stp
+fr: Prépare-moi une demande de renseignements concernant mon dossier {reference}.
+fr: Écris une lettre pour demander des renseignements.
+fr: Rédige un courrier à {destinataire} : j'aimerais avoir des informations.
+fr: Je voudrais en savoir plus sur les conditions d'inscription, écris à l'école.
+fr: Modèle de lettre de demande de renseignements stp
+fr: Prépare un mail pour poser quelques questions à la mairie.
+fr: Peux-tu écrire à une administration pour connaître les démarches à suivre ?
+fr: J'ai besoin d'infos sur mes droits, écris à l'organisme concerné.
+fr: Demande d'informations sur les tarifs et les documents à fournir, rédige-la.
+fr: Écris à la caisse pour connaître l'état d'avancement de mon dossier {reference}.
+fr: Lettre pour obtenir des précisions sur une procédure.
+fr: Fais-moi un courrier pour demander une documentation à une entreprise.
+fr: Je me renseigne sur une formation, rédige le message de demande.
+fr: Mail de demande d'information à envoyer avant le {date}.
+fr: Rédige une demande de renseignements sur les conditions d'un contrat.
+fr: Je dois contacter un service public pour avoir des explications, prépare le courrier.
+fr: J'aimerais en savoir plus sur leurs services avant de me décider, écris-leur
+fr: je comprends pas trop comment marche leur offre, faut que je leur pose des questions
+fr: Rédige un mail pour demander des précisions sur les conditions d'inscription
+fr: Comment demander à un organisme les détails d'une démarche que je dois faire ?
+fr: Prépare un courrier pour savoir quels documents fournir pour le dossier {reference}
+fr: Je voudrais connaître les horaires et les tarifs, aide-moi à leur écrire
+fr: Écrivez à {destinataire} pour obtenir des explications sur leur procédure
+fr: j'ai une question sur mon dossier, ecris pour qu'on m'eclaire
+fr: Il faut que je me renseigne par écrit sur les délais de traitement
+fr: Aide-moi à poser quelques questions à une entreprise avant de signer
+fr: Je ne trouve l'info nulle part sur leur site, rédige un message pour la demander
+fr: je veux savoir si je peux beneficier de ce dispositif, ecris a l'organisme
+fr: Rédige une demande de renseignements sur une formation proposée par une école
+fr: Comment demander poliment des informations complémentaires à un service ?
+fr: Prépare un mail pour qu'on m'explique où en est ma démarche
+fr: Aide-moi à interroger par écrit un service pour en savoir plus.
+en: Write a letter asking an organisation for information.
+en: Draft a request to {destinataire} for some details.
+en: I need a message with questions for an office please.
+en: Write a letter requesting information.
+en: I'd like some details about enrolment conditions, write to the school.
+en: Draft an enquiry to {destinataire}, I need more information.
+en: Email to the town hall asking a few questions please.
+en: Can you write to an administration to ask which steps to follow?
+en: Request for information about prices and required documents, please write it.
+en: Write to the office to ask about the status of my file {reference}.
+en: Template enquiry letter to an organisation, please.
+en: I'd like to know more about their services before deciding, write to them
+en: i don't really understand how their offer works, need to ask them questions
+en: Draft an email asking for details on the registration conditions
+en: How do I ask an organisation for details about a procedure I have to do?
+en: Prepare a letter asking which documents to provide for file {reference}
+en: I want to know their opening hours and prices, help me write to them
+en: i have a question about my file, write to get some clarification
+en: I can't find the info on their website, write a message asking for it
+en: Help me ask a company a few questions before signing
+en: How do I politely request additional information from an office?
+en: Help me write to find out more about my file {reference}.
+--- fr
+Objet : Demande d'information (référence {reference})
+{destinataire|Madame, Monsieur},
+Je me permets de vous contacter afin d'obtenir des informations concernant [objet de la demande].
+Pourriez-vous m'indiquer les conditions à remplir et les démarches à effectuer ?
+Je vous serais également reconnaissant(e) de me préciser les délais et les pièces à fournir.
+Je vous remercie par avance de votre réponse, que je souhaiterais recevoir avant le {date}.
+Je vous prie d'agréer, {destinataire|Madame, Monsieur}, mes salutations distinguées.
+[Votre nom]
+[Vos coordonnées]
+--- en
+Subject: Request for information (reference {reference})
+{destinataire|Dear Sir or Madam},
+I am writing to obtain information about [subject of the request].
+Could you please tell me what conditions apply and what steps I need to take?
+I would also be grateful if you could specify the timescales and the documents required.
+Thank you in advance for your reply, which I would appreciate receiving before {date}.
+Yours faithfully,
+[Your name]
+[Your contact details]
+
+=== admin.mise_en_demeure
+titre: Mise en demeure | Formal notice
+fr: Écris une mise en demeure pour obtenir le paiement de {montant}.
+fr: Rédige un courrier de mise en demeure adressé à {destinataire}.
+fr: J'ai besoin d'une mise en demeure stp, il ne m'a toujours pas payé
+fr: Prépare-moi une lettre ferme pour exiger l'exécution d'une obligation avant une date limite.
+fr: Écris une mise en demeure.
+fr: Rédige une lettre de mise en demeure de payer sous huit jours.
+fr: Il me doit {montant} depuis des mois, prépare une mise en demeure à {destinataire}.
+fr: Modèle de mise en demeure en recommandé stp
+fr: Courrier de sommation pour exiger un paiement avant le {date}.
+fr: Je veux envoyer une dernière relance ferme avant d'aller en justice, écris-la.
+fr: Peux-tu écrire une mise en demeure pour un travaux non réalisés ?
+fr: Lettre de mise en demeure d'exécuter le contrat sous quinze jours.
+fr: Prépare une mise en demeure pour une facture impayée {reference}.
+fr: Ils n'ont pas livré ce qu'ils avaient promis, rédige une mise en demeure.
+fr: Écris un courrier de dernier avertissement avant poursuites.
+fr: Je dois mettre en demeure mon locataire de régler ses loyers, fais-moi la lettre.
+fr: Rédige une sommation de payer avec délai limite.
+fr: Mise en demeure d'un artisan de terminer le chantier, aide-moi à rédiger.
+fr: Lettre officielle pour exiger le règlement d'une créance sinon j'engage une procédure.
+fr: Ça fait des mois qu'on me doit de l'argent et rien ne bouge, il faut passer à l'étape officielle avant le tribunal
+fr: l'artisan a jamais fini les travaux malgre mes relances, je veux le sommer d'agir
+fr: Rédige un courrier recommandé qui exige le paiement sous huit jours sinon j'irai en justice
+fr: Comment obliger officiellement une entreprise à respecter son contrat avant de porter plainte ?
+fr: Prépare un dernier avertissement écrit pour récupérer {montant} qu'on me doit
+fr: Mes relances amiables n'ont rien donné, aide-moi à envoyer un ultimatum formel
+fr: Écrivez à {destinataire} qu'il a jusqu'au {date} pour s'exécuter, faute de quoi je saisirai le juge
+fr: il refuse de me rembourser, je veux lui envoyer un courrier qui fait peur avec delai
+fr: Il faut que je somme mon ancien employeur de me verser ce qu'il me doit
+fr: Aide-moi à exiger par écrit l'exécution de la prestation payée, avant poursuites
+fr: Le vendeur ignore mes messages, rédige la lettre officielle qui précède une action en justice
+fr: je veux mettre la pression a un client qui paie pas, dernier courrier avant avocat
+fr: Rédige l'injonction écrite pour qu'il me rende mon matériel sous quinze jours
+fr: Comment adresser une sommation formelle à quelqu'un qui ne tient pas ses engagements ?
+fr: Prépare le courrier qui fixe un délai final avant que je lance une procédure
+fr: Aide-moi à sommer par écrit quelqu'un de respecter ses engagements.
+en: Write a formal notice demanding payment of {montant}.
+en: Draft a formal demand letter addressed to {destinataire}.
+en: I need a final demand letter please, they still haven't paid me.
+en: Write a formal notice.
+en: Draft a formal demand letter to pay within eight days.
+en: He owes me {montant}, prepare a final notice for {destinataire}.
+en: Letter of formal demand for unpaid invoice {reference}.
+en: I need a final warning before taking legal action, can you write it?
+en: Write a registered-mail letter demanding payment by {date}.
+en: Template cease-and-perform notice for a contractor who hasn't finished the work.
+en: Please draft a firm letter of demand for an unpaid debt.
+en: I've been owed money for months and nothing happens, I need the official step before court
+en: the contractor never finished the work despite my reminders, i want to formally demand it
+en: Draft a registered letter demanding payment within eight days or I'll sue
+en: How do I officially force a company to honour its contract before taking legal action?
+en: Prepare a final written warning to recover {montant} I'm owed
+en: My friendly reminders got nowhere, help me send a formal ultimatum
+en: he refuses to pay me back, i want to send a scary letter with a deadline
+en: The seller ignores my messages, write the official letter that comes before legal action
+en: Help me demand in writing that the paid service is performed, before proceedings
+en: Write the last letter before I hand this unpaid client over to a lawyer
+en: Help me write a firm letter requiring someone to meet their obligations by a deadline.
+--- fr
+Objet : Mise en demeure (référence {reference})
+{destinataire|Madame, Monsieur},
+Malgré mes précédentes demandes, je constate que la somme de {montant} due au titre de [motif] n'a toujours pas été réglée.
+Je vous mets donc en demeure de vous acquitter de cette somme au plus tard le {date}.
+À défaut, je me réserve le droit d'engager toute procédure utile pour faire valoir mes droits.
+Cette lettre vaut mise en demeure.
+Veuillez agréer, {destinataire|Madame, Monsieur}, mes salutations distinguées.
+[Votre nom]
+[Votre adresse]
+--- en
+Subject: Formal notice (reference {reference})
+{destinataire|Dear Sir or Madam},
+Despite my previous requests, the sum of {montant} owed for [reason] remains unpaid.
+I therefore formally require you to pay this sum no later than {date}.
+Failing that, I reserve the right to take whatever action is necessary to enforce my rights.
+This letter constitutes a formal notice.
+Yours faithfully,
+[Your name]
+[Your address]
+
+=== admin.plainte_voisinage
+titre: Plainte pour nuisances sonores | Noise complaint to a neighbour
+fr: Écris une lettre à mon voisin pour me plaindre du bruit.
+fr: Rédige un mot pour {destinataire} au sujet des nuisances sonores.
+fr: J'ai besoin d'un message poli pour que mon voisin fasse moins de bruit stp
+fr: Prépare-moi un courrier pour signaler un tapage nocturne à un voisin.
+fr: Mon voisin fait trop de bruit, écris-lui un mot.
+fr: Rédige une lettre pour me plaindre du bruit de l'étage du dessus.
+fr: Écris à {destinataire} que ses fêtes nocturnes me dérangent.
+fr: Lettre à mon voisin pour tapage nocturne stp
+fr: Les voisins aboient et font du vacarme tous les soirs, rédige un courrier poli.
+fr: Prépare un message pour dire à mon voisin que sa musique est trop forte.
+fr: Peux-tu écrire un petit mot pour des nuisances sonores dans l'immeuble ?
+fr: Modèle de lettre de plainte à un voisin bruyant.
+fr: Il y a du bruit chez eux après 22 heures, fais-moi une lettre courtoise.
+fr: Je voudrais écrire à mon voisin au sujet des travaux bruyants le dimanche.
+fr: Écris une réclamation pour des nuisances sonores répétées depuis des semaines.
+fr: Mot à glisser dans la boîte aux lettres du voisin : trop de bruit.
+fr: Rédige-moi un courrier avant de contacter le syndic à cause du bruit.
+fr: Les talons et les cris du dessus m'empêchent de dormir, écris-leur gentiment.
+fr: Lettre de plainte pour tapage à envoyer à un voisin.
+fr: Mon voisin met la musique à fond tous les soirs, je n'en peux plus, il faut lui écrire
+fr: les gens du dessus font la fete jusqu'a 3h du mat, aide moi a leur dire d'arreter
+fr: Rédige un mot pour mon voisin dont le chien aboie toute la journée
+fr: Comment demander poliment à ma voisine de faire moins de bruit la nuit ?
+fr: Prépare un courrier pour {destinataire}, ses travaux bruyants commencent à 7h le dimanche
+fr: Je n'arrive plus à dormir à cause du vacarme d'à côté, aide-moi à me plaindre directement
+fr: Écrivez une lettre à mes voisins pour leur signaler le tapage nocturne
+fr: ca cogne et ca crie au dessus tous les soirs, faut que j'ecrive aux voisins
+fr: Il faut que j'envoie un courrier au voisin qui passe l'aspirateur à minuit
+fr: Aide-moi à demander au voisin de baisser le son de sa télé le soir
+fr: Les enfants du voisin courent et sautent toute la soirée, rédige un mot cordial
+fr: le voisin bricole avec sa perceuse tard le soir, ecris lui pour que ca cesse
+fr: Rédige un premier courrier amiable à un voisin trop bruyant avant d'aller plus loin
+fr: Comment me plaindre par écrit du bruit que fait l'appartement d'en dessous ?
+fr: Prépare une lettre à ma voisine dont les soirées m'empêchent de me reposer
+fr: Aide-moi à demander gentiment à mon voisin de baisser le son.
+en: Write a letter to my neighbour complaining about the noise.
+en: Draft a note to {destinataire} about the noise nuisance.
+en: I need a polite message asking my neighbour to be quieter please.
+en: Write a letter to my neighbour about the noise.
+en: My neighbour is too loud, please write him a note.
+en: Draft a message to {destinataire} saying the late-night parties disturb me.
+en: Polite letter about noise coming from the flat upstairs.
+en: The people next door make a racket every evening, can you write them a courteous letter?
+en: Template noise complaint to a neighbour please.
+en: I want to write to my neighbour about loud music after 10 pm.
+en: Prepare a note for my neighbour's letterbox about the noise nuisance.
+en: My neighbour blasts music every night, I can't take it anymore, I need to write to him
+en: the people upstairs party until 3am, help me tell them to stop
+en: Draft a note to my neighbour whose dog barks all day
+en: How do I politely ask the lady next door to be quieter at night?
+en: Prepare a letter to {destinataire}, their noisy DIY starts at 7am on Sundays
+en: I can't sleep because of the racket next door, help me complain to them directly
+en: there's banging and shouting above me every evening, need to write to the neighbours
+en: Help me ask my neighbour to turn the TV down at night
+en: The neighbour's kids run and jump all evening, write a friendly note
+en: How do I complain in writing about noise from the flat below?
+en: Help me kindly ask the people next door to turn the volume down.
+--- fr
+Objet : Nuisances sonores
+{destinataire|Madame, Monsieur},
+Je suis votre voisin(e) au [numéro ou étage] et je me permets de vous écrire au sujet du bruit.
+Depuis quelques semaines, je suis régulièrement dérangé(e) par [type de bruit], notamment le [jour ou horaire].
+Je suis certain(e) que vous n'avez pas conscience de la gêne occasionnée.
+Je vous serais reconnaissant(e) de bien vouloir y prêter attention, afin que nous puissions rester en bons termes.
+Je vous remercie de votre compréhension et vous prie d'agréer, {destinataire|Madame, Monsieur}, mes cordiales salutations.
+[Votre nom]
+--- en
+Subject: Noise disturbance
+{destinataire|Dear Neighbour},
+I live at [number or floor] and I am writing to you about the noise.
+For the past few weeks, I have been regularly disturbed by [type of noise], especially on [day or time].
+I am sure you are not aware of the inconvenience it causes.
+I would be grateful if you could bear this in mind, so that we can remain on good terms.
+Thank you for your understanding.
+Kind regards,
+[Your name]
+
+=== admin.reparation_logement
+titre: Demande de réparations au propriétaire | Repair request to the landlord
+fr: Écris une lettre à mon propriétaire pour demander des réparations.
+fr: Rédige un courrier à {destinataire} car il y a des travaux à faire dans mon logement.
+fr: J'ai besoin d'une lettre pour signaler une panne dans mon appartement stp
+fr: Prépare-moi une demande de remise en état de mon logement.
+fr: Écris à mon propriétaire pour qu'il fasse les réparations.
+fr: Rédige une lettre au bailleur : le chauffage est en panne depuis des semaines.
+fr: Il y a une fuite dans mon appartement, écris à {destinataire}.
+fr: Lettre au propriétaire pour demander des travaux stp
+fr: Mon logement est humide et moisi, prépare un courrier à mon proprio.
+fr: Peux-tu écrire à l'agence pour faire réparer ma chaudière ?
+fr: Modèle de lettre de demande de travaux au bailleur.
+fr: La fenêtre ne ferme plus et la serrure est cassée, écris au propriétaire.
+fr: Demande d'intervention pour un dégât des eaux dans ma location, rédige-la.
+fr: Mon proprio ne répond pas pour la panne d'eau chaude, il faut lui écrire.
+fr: Rédige-moi un courrier recommandé pour des réparations locatives urgentes.
+fr: Écris pour signaler des défauts du logement apparus le {date} et demander des travaux.
+fr: Lettre à mon bailleur : l'ascenseur et les volets nécessitent une remise en état.
+fr: Fais-moi un message pour demander à mon propriétaire d'envoyer un plombier.
+fr: Je veux exiger des travaux dans mon logement, aide-moi à rédiger.
+fr: Le chauffe-eau de mon appart est en panne depuis une semaine, mon proprio doit le réparer
+fr: y'a de l'humidite et de la moisissure partout dans la chambre, faut que le proprio fasse quelque chose
+fr: Rédige un courrier pour que le bailleur répare la fuite sous l'évier
+fr: Comment demander à mon propriétaire de changer la chaudière qui ne chauffe plus ?
+fr: Prépare un mail à l'agence, la fenêtre de la cuisine ne ferme plus depuis le {date}
+fr: Le toit fuit quand il pleut, aide-moi à exiger des travaux du propriétaire
+fr: Écrivez à {destinataire} que l'installation électrique du logement est dangereuse
+fr: les radiateurs marchent pas et c'est l'hiver, ecris a mon proprietaire
+fr: Il faut que mon bailleur fasse réparer la porte d'entrée cassée, rédige la demande
+fr: Aide-moi à signaler au propriétaire que les volets sont bloqués
+fr: J'ai un dégât à la salle de bains qui n'est pas de mon fait, prépare le courrier au proprio
+fr: la VMC est morte et y'a de la condensation partout, aide moi a demander une reparation
+fr: Rédige la lettre au bailleur pour remettre en état les toilettes qui fuient
+fr: Comment obliger mon propriétaire à faire les réparations qui lui incombent ?
+fr: Prépare une demande de travaux au propriétaire pour l'eau chaude coupée
+fr: Je suis locataire et il y a une panne dans le logement, écris au propriétaire pour qu'il fasse réparer
+fr: Rédige une demande de travaux au bailleur pour une fuite dans la salle de bains
+fr: Prépare un courrier à l'agence pour faire intervenir un artisan sur la chaudière en panne
+fr: Aide-moi à signaler au propriétaire un équipement cassé dans l'appartement qu'il doit remettre en état
+fr: Écris au bailleur que le logement a un problème d'humidité qui nécessite des réparations
+fr: Demande au propriétaire de réparer le problème apparu le {date}
+fr: Aide-moi à réclamer à mon bailleur qu'il règle un problème dans l'appartement.
+en: Write a letter to my landlord asking for repairs.
+en: Draft a note to {destinataire} because some work is needed in my flat.
+en: I need a letter reporting a fault in my rented home please.
+en: Write to my landlord asking for repairs.
+en: Draft a letter to the landlord: the heating has been broken for weeks.
+en: There's a leak in my flat, write to {destinataire}.
+en: Letter to my landlord requesting maintenance work please.
+en: My apartment has damp and mould, prepare a letter for the landlord.
+en: Can you write to the letting agency to get the boiler fixed?
+en: Template repair request to a landlord, please.
+en: The window won't close and the lock is broken, write to my landlord.
+en: The water heater in my flat has been broken for a week, my landlord must fix it
+en: there's damp and mould all over the bedroom, the landlord needs to do something
+en: Draft a letter asking the landlord to repair the leak under the sink
+en: How do I ask my landlord to replace the boiler that no longer heats?
+en: Prepare an email to the agency, the kitchen window hasn't closed since {date}
+en: The roof leaks when it rains, help me demand repairs from the owner
+en: the radiators don't work and it's winter, write to my landlord
+en: Help me tell the landlord the shutters are stuck
+en: The ventilation is dead and there's condensation everywhere, ask for a repair
+en: How do I make my landlord carry out the repairs he's responsible for?
+en: I'm a tenant and something is broken in the flat, write to the landlord to get it repaired
+en: Draft a repair request to the landlord for a leak in the bathroom
+en: Help me ask the letting agency to send someone to fix the broken boiler
+en: Write to the landlord that the flat has a damp problem that needs repairs
+en: Help me ask my landlord to fix a problem in the apartment.
+--- fr
+Objet : Demande de réparations au logement situé [adresse du logement]
+{destinataire|Madame, Monsieur},
+Locataire du logement situé à l'adresse indiquée ci-dessus, je vous signale le problème suivant : [description du problème].
+Cette situation est apparue le {date} et gêne l'usage normal du logement.
+Je vous demande de bien vouloir faire intervenir un professionnel dans les meilleurs délais.
+Je reste disponible pour convenir d'un rendez-vous et vous remercie de votre prompte réponse.
+Je vous prie d'agréer, {destinataire|Madame, Monsieur}, mes salutations distinguées.
+[Votre nom]
+--- en
+Subject: Request for repairs at the property at [address of the property]
+{destinataire|Dear Sir or Madam},
+As the tenant of the property at the address above, I am writing to report the following problem: [description of the problem].
+It appeared on {date} and is affecting the normal use of the home.
+I ask that you arrange for a professional to attend as soon as possible.
+I am available to agree on an appointment and thank you for your prompt reply.
+Yours faithfully,
+[Your name]
+
+=== admin.depot_garantie
+titre: Restitution du dépôt de garantie | Return of the security deposit
+fr: Écris une lettre pour réclamer la restitution de mon dépôt de garantie.
+fr: Rédige un courrier à {destinataire} pour récupérer ma caution.
+fr: J'ai besoin d'une lettre pour me faire rendre ma caution stp
+fr: Prépare-moi une demande de remboursement du dépôt versé à mon ancien propriétaire.
+fr: Écris pour réclamer le dépôt de garantie de mon ancien logement.
+fr: Mon proprio garde ma caution depuis 3 mois, il faut lui écrire.
+fr: Rédige une lettre pour que mon bailleur me rende ma caution.
+fr: Lettre de demande de restitution du dépôt de garantie stp
+fr: J'ai rendu les clés le {date} et je n'ai toujours pas reçu ma caution, écris à {destinataire}.
+fr: Prépare un courrier recommandé pour obtenir le retour de mon dépôt de garantie.
+fr: Peux-tu écrire à l'agence pour qu'elle me reverse la caution de {montant} ?
+fr: Modèle de lettre pour récupérer sa caution après un départ de location.
+fr: Le propriétaire ne me rend pas le dépôt de garantie, rédige une relance.
+fr: Fais-moi un mail pour demander la restitution de ma caution d'appartement.
+fr: Mon ancien proprio traîne pour me rembourser la caution, aide-moi à lui écrire.
+fr: Écris pour exiger le dépôt de garantie sous le délai légal après l'état des lieux de sortie.
+fr: Lettre à l'ex-bailleur : état des lieux conforme, je demande ma caution.
+fr: Rédige une réclamation de dépôt de garantie non restitué.
+fr: Je voudrais qu'on me rende la caution de mon studio, prépare le courrier.
+fr: J'ai rendu les clés il y a deux mois et le proprio ne m'a toujours pas rendu ma caution
+fr: le proprietaire garde mon depot de garantie sans raison, ecris lui
+fr: Rédige un courrier pour récupérer l'argent versé à l'entrée dans l'appartement
+fr: Comment réclamer à l'agence les {montant} de caution qu'elle ne m'a pas restitués ?
+fr: Prépare un mail pour que mon ancien bailleur me rende ma caution, l'état des lieux était bon
+fr: J'ai quitté le logement le {date} et j'attends toujours le remboursement du dépôt
+fr: Écrivez à {destinataire} pour exiger le retour de ma garantie locative
+fr: le proprio fait le mort depuis que je suis parti, je veux ma caution
+fr: Il faut que je réclame la somme que j'avais avancée en signant le bail
+fr: Aide-moi à demander les pénalités de retard sur la restitution de ma caution
+fr: Le délai légal est dépassé et je n'ai rien reçu, rédige la réclamation à mon ex-propriétaire
+fr: on a rendu l'appart nickel et il a garde tout le depot, aide moi
+fr: Rédige la lettre pour récupérer le mois de caution versé à l'agence
+fr: Comment obtenir de mon ancien propriétaire qu'il me rembourse ma caution ?
+fr: Prépare un courrier recommandé pour récupérer mon dépôt après mon déménagement
+fr: Ancien locataire, j'écris à mon ex-propriétaire pour récupérer mon dépôt de garantie
+fr: Rédige la demande de restitution de la caution après l'état des lieux de sortie
+fr: J'ai rendu l'appartement et les clés, prépare la lettre pour que le bailleur me reverse le dépôt de garantie
+fr: Aide-moi à réclamer à l'agence le remboursement de ma caution locative après mon départ
+fr: Écris à mon ancien bailleur que le délai de restitution du dépôt de garantie est dépassé
+fr: Demande la restitution de mon dépôt de garantie de {montant}
+fr: Aide-moi à demander à mon bailleur de me reverser la somme laissée à l'entrée.
+en: Write a letter asking for my security deposit back.
+en: Draft a letter to {destinataire} to get my deposit returned.
+en: I need a letter to recover my rental deposit please.
+en: My landlord has kept my deposit for three months, I need to write to him.
+en: Draft a letter so my former landlord returns my tenancy deposit.
+en: I returned the keys on {date} and still have no deposit, write to {destinataire}.
+en: Letter requesting the return of the rental deposit of {montant}, please.
+en: Prepare a registered letter to get my flat deposit refunded.
+en: Template for recovering a deposit after moving out of a rental.
+en: The letting agency hasn't released my deposit, can you write a reminder?
+en: I handed back the keys two months ago and the landlord still hasn't returned my deposit
+en: the landlord is keeping my deposit for no reason, write to him
+en: Draft a letter to get back the money I paid when I moved into the flat
+en: How do I claim the {montant} deposit the agency never returned?
+en: Prepare an email asking my former landlord for my deposit, the check-out was fine
+en: the landlord has gone silent since i left, i want my deposit back
+en: The legal deadline has passed and I've received nothing, write to my ex-landlord
+en: we left the place spotless and he kept the whole deposit, help me
+en: Help me claim late penalties on the return of my deposit
+en: How do I get my former landlord to refund my security money?
+en: As a former tenant, write to my ex-landlord to get my security deposit back
+en: Draft a request for the return of my deposit after the move-out inspection
+en: I returned the keys, help me ask the letting agency to refund my deposit
+en: Write to my former landlord that the legal deadline to return my deposit has passed
+en: Help me ask my former landlord to repay the money I paid at the start of the tenancy.
+--- fr
+Objet : Demande de restitution du dépôt de garantie
+{destinataire|Madame, Monsieur},
+J'ai quitté le logement situé [adresse du logement] le {date}, après avoir réalisé l'état des lieux de sortie.
+Lors de mon entrée dans les lieux, j'ai versé un dépôt de garantie de {montant}.
+Je vous demande de bien vouloir me le restituer dans le délai prévu par la réglementation en vigueur.
+Vous trouverez ci-dessous mes coordonnées bancaires pour le virement : [IBAN].
+Je vous prie d'agréer, {destinataire|Madame, Monsieur}, mes salutations distinguées.
+[Votre nom]
+[Votre nouvelle adresse]
+--- en
+Subject: Request for return of the security deposit
+{destinataire|Dear Sir or Madam},
+I moved out of the property at [address of the property] on {date}, after completing the final inspection.
+When I moved in, I paid a security deposit of {montant}.
+I ask that you return it to me within the period set by the regulations in force.
+Please find my bank details for the transfer below: [IBAN].
+Yours faithfully,
+[Your name]
+[Your new address]

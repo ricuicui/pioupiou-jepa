@@ -1,0 +1,161 @@
+# © 2026 Tony dev web. Licence PolyForm Noncommercial 1.0.0 (voir LICENSE).
+# Fiches épargne et bourse de Pioupiou (02/12/2026) : service-public.gouv.fr, impots.gouv.fr, Banque de France, AMF.
+# Information générale seulement : jamais de conseil de placement. Chiffré à la compilation. Format : voir src/fiches.rs.
+
+=== EPARGNE_LIVRETS
+mots: livret a|ldds|lep|livret d'epargne populaire|livret developpement durable|livrets|livret ; taux|plafond|combien|rapporte|interet|interets|rate|limit|interest|pays
+fr:
+**Livret A, LDDS et LEP (décembre 2026)**
+
+| Livret | Taux | Plafond de dépôt |
+|---|---|---|
+| Livret A | 1,7 % depuis le 1er août 2026 | 22 950 € |
+| LDDS | 1,7 % depuis le 1er août 2026 | 12 000 € |
+| LEP | 2,5 % | 10 000 € |
+
+- Intérêts **exonérés** d'impôt et de prélèvements sociaux.
+- Le **LEP** est réservé aux revenus modestes : revenu fiscal de référence d'au plus 23 028 € pour une part en 2026 (35 326 € pour deux parts).
+- Les taux peuvent changer le 1er février et le 1er août.
+
+Sources : [service-public.gouv.fr, Livret A](https://www.service-public.gouv.fr/particuliers/vosdroits/F2365) ; [LDDS](https://www.service-public.gouv.fr/particuliers/vosdroits/F2368) ; [LEP](https://www.service-public.gouv.fr/particuliers/vosdroits/F2367) ; [Banque de France](https://www.banque-france.fr/fr/actualites/livrets-depargne-reglementee-leur-remuneration-change). Information générale, pas un conseil de placement.
+en:
+**Livret A, LDDS and LEP savings accounts (France, December 2026)**
+
+| Account | Rate | Deposit cap |
+|---|---|---|
+| Livret A | 1.7% since 1 August 2026 | €22,950 |
+| LDDS | 1.7% since 1 August 2026 | €12,000 |
+| LEP | 2.5% | €10,000 |
+
+- Interest is **exempt** from income tax and social charges.
+- The **LEP** is for modest incomes: reference taxable income of at most €23,028 for one share in 2026 (€35,326 for two shares).
+- Rates can change on 1 February and 1 August.
+
+Sources: [service-public.gouv.fr, Livret A](https://www.service-public.gouv.fr/particuliers/vosdroits/F2365); [LDDS](https://www.service-public.gouv.fr/particuliers/vosdroits/F2368); [LEP](https://www.service-public.gouv.fr/particuliers/vosdroits/F2367); [Banque de France](https://www.banque-france.fr/fr/actualites/livrets-depargne-reglementee-leur-remuneration-change). General information, not investment advice.
+
+=== EPARGNE_FLAT_TAX
+mots: flat tax|pfu|prelevement forfaitaire unique|prelevements sociaux|social charges ; taux|combien|quel|rate|how much|what|2026
+fr:
+**Flat tax (prélèvement forfaitaire unique) en 2026**
+
+- Sur les intérêts, dividendes et plus-values de valeurs mobilières, la flat tax est de **31,4 %** en 2026 : 12,8 % d'impôt et **18,6 %** de prélèvements sociaux (la CSG sur les revenus de placement est passée de 9,2 % à 10,6 %).
+- Les prélèvements sociaux restent à **17,2 %** pour l'assurance-vie, le PEL, le CEL, les revenus fonciers et les plus-values immobilières.
+- Le Livret A, le LDDS et le LEP en sont exonérés.
+- Vous pouvez opter pour le barème de l'impôt à la place (option globale pour tous vos revenus de placement), et, à partir des revenus 2026, y renoncer si elle est défavorable.
+
+Sources : [service-public.gouv.fr, F2329](https://www.service-public.gouv.fr/particuliers/vosdroits/F2329) ; [F2613](https://www.service-public.gouv.fr/particuliers/vosdroits/F2613). Information générale, pas un conseil de placement.
+en:
+**Flat tax (PFU) in France, 2026**
+
+- On interest, dividends and securities gains, the flat tax is **31.4%** in 2026: 12.8% income tax plus **18.6%** social charges (CSG on investment income rose from 9.2% to 10.6%).
+- Social charges stay at **17.2%** for life insurance, PEL, CEL, rental income and property gains.
+- Livret A, LDDS and LEP are exempt.
+- You can opt for the income-tax scale instead (a global choice for all investment income) and, from 2026 income, withdraw that option if it turns out worse.
+
+Sources: [service-public.gouv.fr, F2329](https://www.service-public.gouv.fr/particuliers/vosdroits/F2329); [F2613](https://www.service-public.gouv.fr/particuliers/vosdroits/F2613). General information, not investment advice.
+
+=== EPARGNE_PEA
+mots: pea|plan d'epargne en actions|plan epargne actions
+fr:
+**Le PEA (plan d'épargne en actions)**
+
+- **Plafond de versements** : 150 000 € ; 225 000 € au total avec un PEA-PME-ETI ; 20 000 € pour un jeune majeur rattaché au foyer de ses parents.
+- **Avant 5 ans** : un retrait ferme le plan en principe (sauf exceptions : licenciement, invalidité, création d'entreprise…), et les gains sont imposés à 12,8 %.
+- **Après 5 ans** : les gains sont exonérés d'impôt sur le revenu ; les prélèvements sociaux restent dus.
+- Les actions peuvent perdre de la valeur : le capital n'est pas garanti.
+
+Sources : [service-public.gouv.fr, F2385](https://www.service-public.gouv.fr/particuliers/vosdroits/F2385) ; [impots.gouv.fr](https://www.impots.gouv.fr/particulier/lassurance-vie-et-le-pea-0). Information générale, pas un conseil de placement.
+en:
+**The PEA (French equity savings plan)**
+
+- **Deposit cap**: €150,000; €225,000 in total with a PEA-PME-ETI; €20,000 for a young adult attached to their parents' tax household.
+- **Before 5 years**: a withdrawal normally closes the plan (exceptions: dismissal, disability, starting a business…), and gains are taxed at 12.8%.
+- **After 5 years**: gains are exempt from income tax; social charges remain due.
+- Shares can lose value: your capital is not guaranteed.
+
+Sources: [service-public.gouv.fr, F2385](https://www.service-public.gouv.fr/particuliers/vosdroits/F2385); [impots.gouv.fr](https://www.impots.gouv.fr/particulier/lassurance-vie-et-le-pea-0). General information, not investment advice.
+
+=== EPARGNE_ASSURANCE_VIE
+mots: assurance vie|assurance-vie|life insurance
+fr:
+**Fiscalité de l'assurance-vie** (versements depuis le 27 septembre 2017)
+
+- **Contrat de moins de 8 ans** : les gains retirés sont imposés à 12,8 % (ou au barème, sur option).
+- **Contrat de 8 ans ou plus** : abattement de **4 600 €** par an (**9 200 €** pour un couple), tous contrats confondus ; au-delà, 7,5 % tant que vos versements restent sous 150 000 €, sinon 12,8 %.
+- Prélèvements sociaux : 17,2 % en principe.
+- Les fonds en unités de compte peuvent perdre de la valeur.
+
+Source : [service-public.gouv.fr, F22414](https://www.service-public.gouv.fr/particuliers/vosdroits/F22414). Information générale, pas un conseil de placement.
+en:
+**Life insurance (assurance-vie) taxation in France** (payments since 27 September 2017)
+
+- **Contract under 8 years**: gains withdrawn are taxed at 12.8% (or the income-tax scale, by option).
+- **Contract 8 years or older**: an allowance of **€4,600** a year (**€9,200** for a couple), across all contracts; above that, 7.5% while your payments stay under €150,000, otherwise 12.8%.
+- Social charges: 17.2% as a rule.
+- Unit-linked funds can lose value.
+
+Source: [service-public.gouv.fr, F22414](https://www.service-public.gouv.fr/particuliers/vosdroits/F22414). General information, not investment advice.
+
+=== EPARGNE_COMPTE_TITRES
+mots: compte titres|compte-titres|cto|actions|dividendes|dividende|plus-value sur actions|plus value sur actions|securities account|shares|dividends|stocks ; impot|impots|imposition|fiscalite|impose|imposes|taxe|tax|taxed|taxation
+fr:
+**Compte-titres ordinaire : la fiscalité**
+
+- Dividendes, intérêts et plus-values sont soumis à la **flat tax de 31,4 %** en 2026 (12,8 % + 18,6 % de prélèvements sociaux).
+- Sur option, le barème de l'impôt (avec 40 % d'abattement sur les dividendes) ; les prélèvements sociaux restent dus.
+- Les moins-values s'imputent sur les plus-values de même nature, et se reportent sur 10 ans.
+
+Sources : [service-public.gouv.fr, F21618](https://www.service-public.gouv.fr/particuliers/vosdroits/F21618) ; [F2613](https://www.service-public.gouv.fr/particuliers/vosdroits/F2613). Information générale, pas un conseil de placement.
+en:
+**Ordinary securities account (compte-titres): taxation in France**
+
+- Dividends, interest and capital gains are subject to the **31.4% flat tax** in 2026 (12.8% + 18.6% social charges).
+- By option, the income-tax scale (with a 40% allowance on dividends); social charges remain due.
+- Losses offset gains of the same kind, and carry forward 10 years.
+
+Sources: [service-public.gouv.fr, F21618](https://www.service-public.gouv.fr/particuliers/vosdroits/F21618); [F2613](https://www.service-public.gouv.fr/particuliers/vosdroits/F2613). General information, not investment advice.
+
+=== EPARGNE_ARNAQUE
+urgence: oui
+mots: arnaque|arnaques|escroquerie|placement miracle|rendement garanti|trading|crypto*|bitcoin|forex|scam|scams|fraud|guaranteed return ; placement|placements|investir|investissement|site|plateforme|conseiller|courtier|investment|invest|broker|platform|rendement|return
+fr:
+**Placement suspect : les vérifications de l'AMF**
+
+- **Méfiez-vous** d'un rendement élevé présenté comme sans risque, d'une pression pour décider vite, d'une prise de contact par publicité, réseau social ou messagerie (arnaques au trading et aux cryptos).
+- **Avant tout versement**, vérifiez que l'intermédiaire est autorisé : registre **ORIAS** (conseillers), **REGAFI** (banques, courtiers), site de l'AMF (sociétés de gestion, prestataires crypto). La liste noire de l'AMF n'est jamais complète : ne pas y être ne prouve rien.
+- Rappelez la société avec des coordonnées trouvées vous-même, ne donnez jamais votre numéro de carte, refusez les virements « urgents ».
+- Une question : **AMF Épargne Info Service, 01 53 45 62 00**.
+
+Sources : [AMF, questions fréquentes](https://protectepargne.amf-france.org/s-informer/faq) ; [AMF, listes blanches](https://www.amf-france.org/en/warnings/white-lists).
+en:
+**Suspicious investment: the AMF's checks (France)**
+
+- **Beware** of a high return presented as risk-free, pressure to decide quickly, contact through ads, social networks or messaging apps (trading and crypto scams).
+- **Before paying anything**, check the intermediary is authorised: the **ORIAS** register (advisers), **REGAFI** (banks, brokers), the AMF website (asset managers, crypto providers). The AMF blacklist is never complete: not being on it proves nothing.
+- Call the company back using contact details you found yourself, never give your card number, refuse "urgent" transfers.
+- Questions: **AMF Épargne Info Service, +33 1 53 45 62 00**.
+
+Sources: [AMF FAQ](https://protectepargne.amf-france.org/s-informer/faq); [AMF white lists](https://www.amf-france.org/en/warnings/white-lists).
+
+=== EPARGNE_CONSEIL
+mots: ou placer|ou investir|dans quoi investir|quel placement|meilleur placement|que faire de mon argent|faire fructifier|acheter quelle action|quelle action acheter|investir mon argent|where to invest|what should i invest|best investment|which stock|which shares to buy|invest my money
+fr:
+**Je ne peux pas vous dire où placer votre argent**
+
+Je ne suis pas conseiller financier, et un bon placement dépend de votre situation, de votre horizon et du risque que vous acceptez. Ce que je peux faire :
+- vous expliquer les règles et la fiscalité d'un placement (Livret A, LEP, PEA, assurance-vie, compte-titres) : demandez-moi par exemple « Comment est imposée l'assurance-vie ? » ;
+- vous aider à repérer une arnaque.
+
+Pour un conseil personnalisé : un conseiller en investissements financiers inscrit à l'**ORIAS**, ou votre banque. Une question à l'AMF : 01 53 45 62 00.
+
+Source : [AMF, questions fréquentes](https://protectepargne.amf-france.org/s-informer/faq).
+en:
+**I can't tell you where to invest your money**
+
+I am not a financial adviser, and a good investment depends on your situation, your time horizon and how much risk you accept. What I can do:
+- explain the rules and taxation of an investment (Livret A, LEP, PEA, life insurance, securities account): ask me, for example, "How is life insurance taxed?";
+- help you spot a scam.
+
+For personal advice: a financial investment adviser registered with **ORIAS**, or your bank. A question for the AMF: +33 1 53 45 62 00.
+
+Source: [AMF FAQ](https://protectepargne.amf-france.org/s-informer/faq).

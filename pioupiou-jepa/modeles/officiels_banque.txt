@@ -1,0 +1,860 @@
+# © 2026 Tony dev web. Licence PolyForm Noncommercial 1.0.0 (voir LICENSE).
+# Modèles adaptés des modèles de lettres de service-public.gouv.fr (DILA), licence ouverte Etalab 2.0.
+
+=== off.virement_permanent
+# Source : service-public.gouv.fr, modèle R10136 (licence ouverte)
+titre: Mise en place d'un virement permanent | Setting up a standing order
+fr: Rédige une lettre pour mettre en place un virement permanent.
+fr: Je veux virer {montant} chaque mois à mon fils, écris à ma banque pour créer un virement permanent
+fr: Prépare-moi une demande de virement automatique mensuel vers le compte de ma propriétaire
+fr: virement permanent lettre stp
+fr: Écris à {destinataire} pour programmer un virement régulier depuis mon compte n° {reference}
+fr: Comment demander à ma banque d'envoyer tous les mois une somme fixe à quelqu'un ?
+fr: Fais-moi le courrier pour un ordre de virement permanent qui commence le {date}
+fr: J'ai besoin d'une lettre pour instaurer un virement mensuel vers mon livret
+fr: Aide-moi à demander un virement récurrent pour payer mon loyer
+fr: Modèle de demande de virement permanent à la banque
+fr: Peux-tu écrire pour que ma banque vire {montant} tous les 15 du mois à partir du {date} ?
+fr: dmd virement auto chaque mois vers compte de ma fille, fais la lettre
+fr: Je souhaite verser une pension tous les mois par virement programmé, rédige la demande
+fr: Courrier pour ouvrir un virement permanent au profit d'un bénéficiaire
+fr: Écris à ma banque : virement permanent de {montant} débité du compte {reference}
+fr: J'aimerais automatiser un virement mensuel pendant cinq mois, prépare la lettre
+fr: Rédige un mail à mon conseiller pour créer un virement périodique
+fr: Demande de virement permanent avec RIB du bénéficiaire joint
+fr: Il me faut une lettre pour que mon compte envoie chaque mois de l'argent à ma mère
+fr: Je voudrais que tous les mois une somme parte toute seule de mon compte vers celui de ma fille étudiante, écris à la banque
+fr: mon fils est en colocation, je veux lui envoyer de l'argent chaque début de mois sans y penser, prépare le courrier pour ma banque
+fr: J'en ai marre de faire le virement du loyer à la main tous les mois, je veux que ce soit automatique, aide-moi à le demander
+fr: Comment je demande à mon conseiller de verser chaque mois un peu d'argent sur mon livret d'épargne, automatiquement ?
+fr: ecris a ma banque pour que l argent de la pension parte tout seul chaque mois chez mon ex
+fr: Je dois rembourser un ami petit à petit, une somme fixe par mois, il faut que la banque s'en charge automatiquement, rédige la demande
+fr: Prépare une lettre pour que mon compte verse {montant} à ma nounou le premier de chaque mois
+fr: Tu peux m'écrire un mot pour la banque afin de programmer une épargne mensuelle de mon compte courant vers mon compte joint ?
+fr: je veux mettre de coté tous les mois sans y penser, faut ecrire a la banque pour un virement qui se repete
+fr: Il faut que j'envoie à ma banque une demande pour verser chaque trimestre une somme à une association, à partir du {date}
+fr: Aide-moi à dire à ma banque de payer ma propriétaire tous les mois à ma place, avec son RIB en pièce jointe
+fr: Je viens d'ouvrir un livret pour mon petit-fils, je veux l'alimenter tous les mois, écrivez la demande à mon agence
+fr: Rédige le courrier : à partir de maintenant, une même somme doit partir chaque semaine vers le compte de mon fils
+fr: Ma fille part étudier loin, je veux lui verser de l'argent de poche de façon régulière et automatique, écris à ma banque
+fr: Prépare la demande pour que mon compte {reference} alimente chaque mois le compte d'un proche
+fr: Je voudrais que la banque transfère d'elle-même la même somme chaque mois vers le compte d'un proche, écris la demande
+en: Write a letter to set up a standing order.
+en: I want to send {montant} every month to my son, write to my bank to create a standing order
+en: Prepare a request for a monthly automatic transfer to my landlady's account
+en: standing order letter please
+en: Write to {destinataire} to schedule a recurring transfer from account no. {reference}
+en: Draft the letter for a standing order starting on {date}
+en: Help me ask my bank for a regular monthly transfer to pay my rent
+en: Template for a standing order request to the bank
+en: I need a letter so my bank pays a fixed sum each month to my mother
+en: Email my advisor to set up a periodic transfer for five months
+en: Letter asking for a permanent transfer with the payee's bank details attached
+en: I'd like a fixed amount to leave my account automatically every month for my student daughter, write to the bank
+en: I'm tired of paying the rent by hand every month, I want it to go out automatically, help me ask my bank
+en: my son lives in a flatshare, I want to send him money at the start of each month without thinking about it, prepare the letter
+en: How do I ask my adviser to move some money into my savings account every month, automatically?
+en: I have to pay a friend back bit by bit, the same sum each month, I want the bank to handle it, draft the request
+en: Prepare a letter so my account pays {montant} to my childminder on the first of every month
+en: write to my bank so the maintenance money goes out to my ex by itself each month
+en: Help me tell my bank to pay my landlady every month on my behalf, her bank details are attached
+en: I opened a savings account for my grandson and want to top it up every month, write to my branch
+en: My daughter is going to study far away, I want to give her pocket money regularly and automatically, write to my bank
+en: I'd like the bank to move the same amount every month to a relative's account on its own, write the request
+--- fr
+[Vos nom et prénom]
+[Votre adresse]
+Compte n° {reference}
+[lieu], le [date du courrier]
+Objet : Demande de virement permanent
+{destinataire|Madame, Monsieur},
+Je vous prie de bien vouloir effectuer le virement permanent suivant :
+- Compte à débiter : {reference}
+- Montant : {montant} [chaque mois]
+- Période : [périodicité et durée, par exemple tous les 15 du mois pendant 5 mois], premier virement le {date}
+- Bénéficiaire du virement : [nom, prénom et numéro de compte du bénéficiaire]
+Cordialement,
+[Votre signature]
+Pièce jointe : relevé d'identité bancaire (RIB)
+--- en
+[Your full name]
+[Your address]
+Account no. {reference}
+[place], [date of letter]
+Subject: Request for a standing order
+{destinataire|Dear Sir or Madam},
+Please set up the following standing order:
+- Account to be debited: {reference}
+- Amount: {montant} [each month]
+- Period: [frequency and duration, for example on the 15th of each month for 5 months], first transfer on {date}
+- Payee: [full name and account number of the payee]
+Yours faithfully,
+[Your signature]
+Enclosure: bank details form (RIB)
+
+=== off.annuler_virement_permanent
+# Source : service-public.gouv.fr, modèle R19869 (licence ouverte)
+titre: Annulation d'un virement permanent | Cancelling a standing order
+fr: Rédige une lettre pour annuler un virement permanent.
+fr: Je veux arrêter le virement automatique de {montant} que j'envoie chaque mois, écris à ma banque
+fr: Prépare-moi un courrier pour supprimer mon virement mensuel vers mon ancien bailleur
+fr: annulation virement permanent stp
+fr: Écris à {destinataire} pour stopper le virement permanent débité du compte {reference}
+fr: Comment demander à ma banque de ne plus envoyer le virement régulier que j'avais programmé ?
+fr: Fais-moi la lettre pour mettre fin à mon ordre de virement permanent
+fr: Mon fils n'a plus besoin de son virement mensuel, aide-moi à l'annuler
+fr: Modèle de lettre d'annulation de virement automatique
+fr: J'ai déménagé, il faut supprimer le virement permanent pour l'ancien loyer, rédige le courrier
+fr: Peux-tu écrire pour annuler le virement de {montant} vers le compte de ma sœur ?
+fr: arreter virement auto que j ai mis en place, lettre banque
+fr: Courrier pour révoquer un virement permanent que j'avais créé
+fr: Écris à ma banque pour annuler le virement permanent sur mon compte n° {reference}
+fr: Je ne veux plus que mon compte envoie de l'argent chaque mois à ce bénéficiaire, fais la demande
+fr: Rédige un mail à mon conseiller pour supprimer un virement périodique
+fr: Lettre pour arrêter les virements mensuels vers mon livret
+fr: J'ai besoin d'un courrier d'annulation de virement régulier, RIB joint
+fr: Aide-moi à demander l'arrêt du virement programmé tous les 15 du mois
+fr: L'argent que j'envoyais tous les mois à ma fille, elle a trouvé du boulot, je veux que ça s'arrête, écris à la banque
+fr: j'ai mis en place il y a longtemps un virement qui part tout seul chaque mois, maintenant je veux le stopper, aide moi
+fr: Mon fils a fini ses études, plus besoin de lui verser son argent mensuel automatique, prépare la lettre pour l'agence
+fr: Je ne loue plus cet appartement mais la banque continue d'envoyer le loyer chaque mois, comment je fais arrêter ça par écrit ?
+fr: ecris a ma banque que la somme qui part chaque mois vers le compte de mon frere doit plus partir
+fr: Rédigez une lettre pour supprimer l'ordre que j'avais donné de verser tous les mois une somme sur mon livret, je n'ai plus les moyens
+fr: Il faut que j'envoie un courrier à mon conseiller pour qu'il arrête l'envoi mensuel de {montant} que j'avais demandé
+fr: J'ai fini de rembourser mon ami, le versement automatique de chaque mois doit cesser, rédige la demande
+fr: Aide-moi à dire à la banque de ne plus payer automatiquement ma nounou, elle ne travaille plus pour nous
+fr: Comment je leur dis de couper le virement que j'avais programmé moi-même tous les mois ?
+fr: Prépare le courrier pour mettre un terme au versement régulier que j'avais créé au profit de mon ex, la pension est finie
+fr: je veux plus que mon compte {reference} envoie de l argent tous les mois a cette personne, fais la lettre a la banque
+fr: Écris à mon agence : le versement trimestriel que j'avais organisé pour une association doit être stoppé
+fr: Mon épargne mensuelle automatique me met dans le rouge, je veux la supprimer, prépare la lettre pour la banque
+fr: Tu peux rédiger la demande pour arrêter le transfert hebdomadaire que j'envoie à mon fils depuis mon compte ?
+fr: La somme que je transférais moi-même tous les mois à un proche doit cesser, écris à la banque pour le stopper
+en: Write a letter to cancel a standing order.
+en: I want to stop the automatic transfer of {montant} I send every month, write to my bank
+en: Prepare a letter to remove my monthly transfer to my former landlord
+en: cancel standing order letter please
+en: Write to {destinataire} to stop the standing order from account {reference}
+en: How do I ask my bank to stop the regular transfer I set up?
+en: Draft the letter to end my standing order to my daughter
+en: Template letter cancelling an automatic transfer
+en: Email my advisor to delete a recurring payment I make to my brother
+en: Help me cancel the monthly transfer of {montant} to my savings account
+en: I need a letter revoking a standing order I created, bank details attached
+en: The money I send my daughter every month has to stop, she found a job, write to the bank
+en: years ago I set up a transfer that goes out every month, now I want to stop it, help me
+en: I no longer rent that flat but the bank keeps sending the rent every month, how do I stop it in writing?
+en: I've finished paying my friend back, the automatic monthly payment I set up must end, draft the request
+en: Help me tell the bank to stop automatically paying our childminder, she no longer works for us
+en: Write to my branch: the regular payment I arranged to my ex must stop, the maintenance has ended
+en: I don't want my account {reference} sending money to that person every month anymore, write the letter
+en: My automatic monthly savings transfer is putting me in the red, I want it cancelled, prepare the letter
+en: Can you draft the request to stop the weekly transfer I send to my son from my account?
+en: How do I tell my bank to cut the recurring transfer I created myself?
+en: The money I've been sending on a schedule to a relative should no longer go out, write to the bank to halt it
+--- fr
+[Vos nom et prénom]
+[Votre adresse]
+Compte n° {reference}
+[lieu], le [date du courrier]
+Objet : Annulation de virement permanent
+{destinataire|Madame, Monsieur},
+Je vous prie de bien vouloir annuler le virement permanent suivant :
+- Compte à débiter : {reference}
+- Montant : {montant} [chaque mois]
+- Période : [périodicité et durée, par exemple tous les 15 du mois pendant 5 mois]
+- Bénéficiaire du virement : [nom, prénom et numéro de compte du bénéficiaire]
+Cordialement,
+[Votre signature]
+Pièce jointe : relevé d'identité bancaire (RIB)
+--- en
+[Your full name]
+[Your address]
+Account no. {reference}
+[place], [date of letter]
+Subject: Cancellation of a standing order
+{destinataire|Dear Sir or Madam},
+Please cancel the following standing order:
+- Account debited: {reference}
+- Amount: {montant} [each month]
+- Period: [frequency and duration, for example on the 15th of each month for 5 months]
+- Payee: [full name and account number of the payee]
+Yours faithfully,
+[Your signature]
+Enclosure: bank details form (RIB)
+
+=== off.fin_prelevement
+# Source : service-public.gouv.fr, modèle R14623 (licence ouverte)
+titre: Fin d'une autorisation de prélèvement | Cancelling a direct debit authorisation
+fr: Rédige une lettre à ma banque pour annuler une autorisation de prélèvement.
+fr: Je veux que l'opérateur ne prélève plus {montant} par mois sur mon compte, écris à ma banque
+fr: Prépare-moi un courrier pour révoquer un mandat de prélèvement SEPA pour l'avenir
+fr: fin autorisation prélèvement lettre stp
+fr: Écris à {destinataire} pour stopper le prélèvement automatique à compter du {date}
+fr: Comment dire à ma banque de refuser tous les prochains prélèvements de ma salle de sport ?
+fr: Fais-moi la lettre pour retirer mon autorisation de prélèvement à un créancier
+fr: J'ai résilié mon abonnement, il faut arrêter le prélèvement mensuel, rédige le courrier pour la banque
+fr: Modèle de lettre d'annulation d'autorisation de prélèvement
+fr: Peux-tu écrire pour annuler le prélèvement sur mon compte n° {reference} à partir du {date} ?
+fr: arreter prelevement auto a venir, lettre pour la banque
+fr: Courrier pour mettre fin au prélèvement automatique de mon assurance
+fr: Écris à ma banque : la société prélève {montant} chaque mois, je veux supprimer ce prélèvement
+fr: Je ne veux plus être prélevé par ce fournisseur, aide-moi à révoquer le mandat
+fr: Rédige un mail à ma banque pour bloquer les futurs prélèvements d'un organisme
+fr: Lettre de retrait de mandat de prélèvement, compte {reference}
+fr: J'ai besoin d'un courrier pour annuler une autorisation de prélèvement mensuel
+fr: Aide-moi à demander l'arrêt des prélèvements à venir d'une société
+fr: Prépare la lettre pour supprimer le prélèvement de mon ancien fournisseur d'énergie
+fr: J'ai quitté ma salle de sport mais ils continuent de se servir sur mon compte chaque mois, écris à ma banque pour que ça cesse
+fr: L'opérateur internet prend encore de l'argent sur mon compte alors que j'ai résilié, aide-moi à dire à la banque de refuser
+fr: je veux plus que ce fournisseur pioche sur mon compte, faut ecrire a la banque
+fr: Comment interdire à une société de prélever sur mon compte à l'avenir ? Prépare le courrier pour mon agence
+fr: Je ne donne plus mon accord à l'assureur pour se payer directement sur mon compte, rédige la lettre à la banque
+fr: Mon ancien fournisseur d'électricité continue de débiter mon compte tout seul, écrivez à ma banque pour bloquer ça
+fr: Il faut que j'envoie un courrier à ma banque pour retirer la permission que j'avais donnée au club de se faire payer chaque mois
+fr: Aide-moi à dire à la banque que l'abonnement magazine ne doit plus être débité automatiquement de mon compte {reference}
+fr: Prépare une lettre pour que la banque rejette désormais tout ce que cette entreprise essaiera de me débiter
+fr: j ai signe un mandat sepa il y a longtemps, je veux le retirer, la boite me debite {montant} par mois
+fr: Rédige un courrier à mon conseiller : la mutuelle ne doit plus se servir sur mon compte à partir du {date}
+fr: La cantine scolaire se paie toute seule sur mon compte, mon enfant n'y mange plus, écris à la banque pour arrêter
+fr: Je ne veux plus que mon opérateur de téléphone se paie lui-même sur mon compte, fais la lettre pour ma banque
+fr: Tu peux écrire à ma banque pour révoquer l'accord qui permet à mon ancien bailleur de me débiter chaque mois ?
+fr: J'ai changé de box mais l'ancienne continue à se servir, il faut que la banque bloque ces débits, rédige la demande
+fr: Une entreprise se sert directement sur mon compte chaque mois et je veux que ça cesse pour la suite, écris à mon agence
+en: Write a letter to my bank to cancel a direct debit authorisation.
+en: I want the phone company to stop taking {montant} a month from my account, write to my bank
+en: Prepare a letter revoking a SEPA direct debit mandate for the future
+en: end direct debit authorisation letter please
+en: Write to {destinataire} to stop the direct debit from {date}
+en: How do I tell my bank to refuse all future debits from my gym?
+en: Draft the letter withdrawing my direct debit authorisation for account {reference}
+en: I cancelled my subscription, help me stop the monthly direct debit through my bank
+en: Template letter cancelling a direct debit mandate
+en: Email my bank to block future collections by a supplier
+en: I need a letter ending a creditor's permission to debit my account
+en: I quit my gym but they keep taking money from my account every month, write to my bank to make it stop
+en: The broadband company still takes money from my account even though I cancelled, help me tell my bank to refuse it
+en: I don't want this supplier dipping into my account anymore, I need to write to the bank
+en: How do I stop a company from debiting my account in the future? Prepare the letter for my branch
+en: I no longer allow the insurer to take payments straight from my account, draft the letter to the bank
+en: My old energy supplier keeps debiting my account on its own, write to my bank to block it
+en: Help me tell the bank that the magazine subscription must no longer be taken from my account {reference}
+en: I signed a SEPA mandate long ago and want to withdraw it, the firm takes {montant} a month
+en: My child no longer eats at the school canteen but it's still taken from my account, write to the bank to stop it
+en: Can you write to my bank to revoke the permission letting my mobile operator take money each month?
+en: A company helps itself to my account every month and I want that to stop from now on, write to my branch
+--- fr
+[Vos nom et prénom]
+[Vos coordonnées]
+Compte n° {reference}
+[Nom et adresse de la banque]
+[lieu], le [date du courrier]
+Objet : Annulation d'une autorisation de prélèvement
+{destinataire|Madame, Monsieur},
+La société [nom du créancier] prélève [chaque mois / autre périodicité] sur mon compte bancaire n° {reference} la somme de {montant} [si le montant est fixe et régulier].
+Par la présente, je vous prie de bien vouloir annuler ce prélèvement automatique à compter du {date} et pour tous les prélèvements à venir.
+Je vous en remercie par avance, et vous prie d'agréer, {destinataire|Madame, Monsieur}, l'expression de ma considération distinguée.
+[Votre signature]
+--- en
+[Your full name]
+[Your contact details]
+Account no. {reference}
+[Name and address of the bank]
+[place], [date of letter]
+Subject: Cancellation of a direct debit authorisation
+{destinataire|Dear Sir or Madam},
+The company [name of the creditor] debits my bank account no. {reference} [every month / other frequency] for the sum of {montant} [if the amount is fixed and regular].
+I hereby ask you to cancel this direct debit from {date} and for all future debits.
+Thank you in advance.
+Yours faithfully,
+[Your signature]
+
+=== off.opposition_cheque
+# Source : service-public.gouv.fr, modèle R13320 (licence ouverte)
+titre: Confirmation d'opposition sur chèques perdus ou volés | Confirmation of a stop on lost or stolen cheques
+fr: Rédige une lettre de confirmation d'opposition sur mon chéquier volé.
+fr: On m'a volé mon chéquier, écris à {destinataire} pour confirmer l'opposition faite le {date}
+fr: Prépare-moi la confirmation écrite d'opposition sur des chèques perdus
+fr: lettre opposition chèque volé
+fr: J'ai fait opposition à mon carnet de chèques par téléphone, il faut la confirmer par écrit
+fr: Carnet de chèques dérobé dans mon sac, fais-moi le courrier d'opposition pour la banque
+fr: Modèle de lettre d'opposition sur formules de chèques
+fr: Écris à ma banque pour confirmer l'opposition sur les chèques numérotés, déclarée le {date}
+fr: J'ai perdu des chèques vierges, aide-moi à confirmer l'opposition
+fr: opposition chequier vol, courrier de confirmation stp
+fr: Courrier à la banque avec le récépissé de plainte pour le vol de mon chéquier
+fr: Peux-tu rédiger la confirmation d'opposition sur chèques pour {destinataire} ?
+fr: Mon chéquier a disparu, j'ai appelé la banque, il me faut la lettre qui confirme
+fr: Confirmation écrite d'opposition sur des chèques volés
+fr: Je dois confirmer à ma banque l'opposition sur plusieurs formules de chèque
+fr: Rédige la lettre d'opposition après la perte de mon chéquier, faite le {date}
+fr: Écris un courrier pour bloquer les chèques de mon carnet volé
+fr: Aide-moi à faire la lettre pour la banque après le vol de chèques au domicile
+fr: Lettre pour confirmer l'opposition chèques avec dépôt de plainte joint
+fr: Je me suis fait voler mon sac avec mon carnet de chèques dedans, j'ai appelé la banque, maintenant il faut l'écrire
+fr: on m'a pique mon chequier dans la voiture, j ai deja bloque par telephone, ecris la lettre pour la banque
+fr: J'ai égaré mon carnet de chèques pendant le déménagement, aide-moi à confirmer par courrier le blocage auprès de mon agence
+fr: Des cambrioleurs sont partis avec mon chéquier, j'ai porté plainte, prépare le courrier qui confirme à la banque que plus aucun chèque ne doit être payé
+fr: Comment je confirme par écrit à ma banque qu'il ne faut payer aucun des chèques de mon carnet perdu ?
+fr: Rédigez la lettre qui confirme le blocage de mes chèques que j'ai signalé par téléphone le {date}
+fr: je trouve plus mon chequier depuis ce matin, la banque veut un courrier pour confirmer, fais le
+fr: Il faut que j'envoie à mon agence la confirmation écrite du blocage de quelques chèques arrachés de mon carnet
+fr: Mon portefeuille a été volé avec trois chèques vierges, aide-moi à écrire à la banque pour confirmer qu'ils sont bloqués
+fr: J'ai signalé la perte de mon chéquier au centre d'opposition, la banque attend maintenant ma lettre, rédige-la
+fr: Prépare un courrier pour ma banque : mon chéquier a été dérobé dans ma boîte aux lettres, il ne faut honorer aucun chèque
+fr: Tu peux écrire à mon conseiller pour confirmer que j'ai fait bloquer mes chèques volés, avec la copie de ma plainte ?
+fr: le chequier que la banque m'a envoye n est jamais arrive, je l ai fait bloquer, faut confirmer par ecrit
+fr: Rédige ma confirmation à la banque : chèques perdus, blocage demandé au téléphone, numéros des formules ci-dessous
+fr: Je dois écrire rapidement à ma banque pour confirmer le blocage de mon carnet de chèques disparu en vacances
+fr: Un cambrioleur a emporté mon carnet, j'ai déjà prévenu l'agence par téléphone, rédige ce qu'il faut envoyer ensuite
+en: Write a letter confirming a stop on my stolen chequebook.
+en: My chequebook was stolen, write to {destinataire} to confirm the stop I placed on {date}
+en: Prepare the written confirmation of a stop on lost cheques
+en: stolen cheque stop letter please
+en: I stopped my chequebook by phone, now I must confirm it in writing
+en: Template letter confirming a stop on numbered cheques
+en: Help me confirm the stop on blank cheques I lost
+en: Letter to the bank with the police report for my stolen cheques
+en: Draft the confirmation of a cheque stop reported on {date}
+en: I need to confirm to my bank the stop on several cheque leaves
+en: Write to block the cheques from my missing chequebook
+en: My bag was stolen with my chequebook inside, I called the bank, now I have to put it in writing
+en: someone took my chequebook from the car, I already blocked it by phone, write the letter for the bank
+en: I lost my chequebook while moving house, help me confirm the block to my branch by letter
+en: Burglars took my chequebook, I filed a police report, prepare the letter confirming the bank must not pay any cheque
+en: How do I confirm in writing to my bank that none of the cheques in my lost book should be paid?
+en: Write the letter confirming the block on my cheques that I reported by phone on {date}
+en: My wallet was stolen with three blank cheques, help me write to the bank confirming they're blocked
+en: The chequebook the bank posted to me never arrived, I had it blocked, I need to confirm in writing
+en: Can you write to my adviser confirming I had my stolen cheques stopped, with a copy of my police report?
+en: I need to quickly write to my bank to confirm the stop on the chequebook I lost on holiday
+en: A burglar took my book of cheques and I already rang the branch, write what I need to send next
+--- fr
+[Vos nom et prénom]
+[Votre adresse]
+[Votre numéro de compte]
+[lieu], le [date du courrier]
+Objet : Confirmation d'opposition sur chèques [perdus / volés]
+{destinataire|Madame, Monsieur},
+Immédiatement après la constatation [du vol / de la perte] de mon chéquier, j'ai fait opposition auprès de votre établissement, le {date} à [heure].
+Je vous confirme, ce même jour, par écrit, ma déclaration d'opposition portant sur les formules de chèques numérotées de [numéro] à [numéro].
+[En cas de vol :] Vous trouverez ci-joint le récépissé de la déclaration de vol faite auprès des services de police.
+Merci de bien vouloir tenir compte de cette déclaration d'opposition.
+Je vous prie d'agréer, {destinataire|Madame, Monsieur}, l'expression de mes salutations distinguées.
+[Votre signature]
+--- en
+[Your full name]
+[Your address]
+[Your account number]
+[place], [date of letter]
+Subject: Confirmation of a stop on [lost / stolen] cheques
+{destinataire|Dear Sir or Madam},
+Immediately after discovering the [theft / loss] of my chequebook, I placed a stop with your bank on {date} at [time].
+I hereby confirm in writing, on the same day, my stop declaration covering the cheques numbered [number] to [number].
+[In case of theft:] Please find enclosed the receipt for the theft report filed with the police.
+Please take this stop declaration into account.
+Yours faithfully,
+[Your signature]
+
+=== off.erreur_releve
+# Source : service-public.gouv.fr, modèle R13321 (licence ouverte)
+titre: Erreur de montant sur un virement du relevé | Wrong amount on a transfer in a bank statement
+fr: Rédige une lettre pour signaler une erreur de montant sur un virement de mon relevé.
+fr: Mon relevé montre un virement débité plus cher que prévu, alors qu'il était de {montant}, écris à la banque
+fr: Prépare-moi un courrier pour faire recréditer la différence d'un virement mal exécuté
+fr: erreur montant virement relevé lettre stp
+fr: Écris à {destinataire} : sur le relevé du {date}, le virement n'a pas le bon montant
+fr: La banque a débité trop sur mon virement, aide-moi à demander le remboursement de l'écart
+fr: Modèle de lettre pour contester le montant d'un virement sur relevé bancaire
+fr: Peux-tu écrire pour demander de recréditer mon compte {reference} de la somme débitée à tort ?
+fr: J'ai ordonné un virement de {montant} mais on m'a prélevé davantage, fais la lettre
+fr: vu une erreur sur mon releve de compte pour un virement, courrier banque
+fr: Courrier pour signaler que le virement fait à mon artisan a été débité d'un mauvais montant
+fr: Rédige une réclamation avec copie de l'ordre de virement pour erreur de somme
+fr: Le montant débité pour mon virement ne correspond pas à mon ordre, écris à la banque
+fr: Écris pour une erreur de montant sur le virement débité du compte n° {reference}
+fr: Aide-moi à contester une opération de virement mal reportée sur mon relevé
+fr: Il me faut une lettre pour récupérer la différence sur un virement trop débité
+fr: Lettre à ma banque : erreur de montant dans un virement vers un bénéficiaire
+fr: Rédige un mail pour que la banque corrige un virement débité au mauvais montant
+fr: Courrier de réclamation pour un virement exécuté avec une somme erronée, relevé du {date}
+fr: J'ai envoyé de l'argent à mon plombier et sur mon relevé c'est pas du tout la somme que j'avais tapée, écris à la banque
+fr: en regardant mon releve j ai vu que mon virement a ete debite plus cher que ce que j avais demande, aide moi
+fr: La banque a viré plus que prévu à mon propriétaire, je veux qu'on me rende la différence, prépare la lettre
+fr: Comment je signale à mon agence que le virement de ce mois apparaît avec un mauvais chiffre sur le relevé ?
+fr: J'avais demandé un virement de {montant} mais mon compte a été débité d'une autre somme, rédigez la réclamation
+fr: Il y a un zéro de trop sur le virement que j'ai fait à ma sœur d'après mon relevé, écris à mon conseiller
+fr: Prépare un courrier pour la banque : la somme débitée pour mon virement ne correspond pas à l'ordre que j'ai signé
+fr: Aide-moi à dire à ma banque que le virement à mon artisan n'a pas été passé pour le bon montant sur mon relevé du {date}
+fr: le montant de mon virement est faux sur mon releve, ecris a la banque pour qu ils corrigent
+fr: Il faut que j'envoie une réclamation : le virement vers le notaire a été exécuté pour une somme différente de mon ordre
+fr: Tu peux écrire à ma banque que mon virement apparaît sur le relevé avec un montant qui n'est pas le mien ?
+fr: Rédige une lettre pour obtenir le remboursement de l'écart entre ce que j'ai viré et ce qu'on m'a débité
+fr: Mon relevé indique que j'ai viré bien plus que ce que j'avais saisi en ligne, préparez la contestation pour mon agence
+fr: Je pense que la banque s'est trompée de somme en passant mon virement, écris pour qu'elle rectifie
+fr: Sur mon relevé du compte {reference}, le virement vers mon fils est inscrit pour un montant faux, fais la lettre
+fr: En lisant mes comptes du mois, je vois que l'argent envoyé à un fournisseur ne correspond pas à ce que j'avais demandé, rédige la réclamation
+en: Write a letter reporting a wrong amount on a transfer in my statement.
+en: My statement shows a transfer debited for more than the {montant} I ordered, write to the bank
+en: Prepare a letter asking the bank to refund the difference on a transfer
+en: wrong transfer amount bank statement letter please
+en: Write to {destinataire}: on the statement dated {date}, the transfer amount is wrong
+en: Template letter disputing the amount of a transfer on a bank statement
+en: Ask the bank to recredit account {reference} with the amount debited by mistake
+en: I sent a transfer to my builder but too much was taken, draft the complaint
+en: Help me dispute a transfer recorded with the wrong sum, copy of the order attached
+en: Email my bank to correct a transfer debited at the wrong amount
+en: I need a letter to recover the excess debited on a transfer
+en: I sent money to my plumber and my statement shows a completely different amount from what I typed, write to the bank
+en: looking at my statement I saw my transfer was debited for more than I asked, help me
+en: The bank sent my landlord more than planned, I want the difference back, prepare the letter
+en: I ordered a transfer of {montant} but my account was debited a different sum, draft the complaint
+en: According to my statement there's an extra zero on the transfer I made to my sister, write to my adviser
+en: Help me tell my bank the transfer to my builder wasn't made for the right amount on my statement
+en: the amount of my transfer is wrong on my statement, write to the bank so they fix it
+en: Draft a letter to get back the gap between what I transferred and what was debited
+en: My statement says I sent far more than I entered online, prepare the dispute for my branch
+en: I think the bank got the amount wrong when processing my transfer, write to have it corrected
+en: Checking this month's account, the money sent to a supplier doesn't match what I instructed, write the complaint
+--- fr
+[Vos nom et prénom]
+[Votre adresse]
+[lieu], le [date du courrier]
+Objet : Erreur de montant sur un virement figurant sur mon relevé
+{destinataire|Madame, Monsieur},
+À la lecture de mon dernier relevé bancaire, daté du {date}, j'ai constaté une erreur dans le montant débité de mon compte {reference} en exécution du virement [numéro de référence du virement] fait en faveur de [nom du bénéficiaire]. Le montant exact de cette opération était de {montant}, comme le prouve l'ordre de virement dont je vous adresse une copie ci-jointe.
+Je vous prie de bien vouloir recréditer mon compte, dans les plus brefs délais, du montant correspondant à la différence débitée à tort.
+Je vous prie d'agréer, {destinataire|Madame, Monsieur}, l'expression de mes salutations distinguées.
+[Votre signature]
+--- en
+[Your full name]
+[Your address]
+[place], [date of letter]
+Subject: Wrong amount on a transfer shown in my statement
+{destinataire|Dear Sir or Madam},
+On reading my latest bank statement, dated {date}, I noticed an error in the amount debited from my account {reference} for transfer [transfer reference number] made to [name of the payee]. The exact amount of this transaction was {montant}, as shown by the transfer order, a copy of which I enclose.
+Please recredit my account as soon as possible with the difference debited by mistake.
+Yours faithfully,
+[Your signature]
+
+=== off.cheque_sans_provision
+# Source : service-public.gouv.fr, modèle R22230 (licence ouverte)
+titre: Régularisation amiable d'un chèque sans provision | Amicable settlement of a bounced cheque
+fr: Rédige une lettre à la personne qui m'a fait un chèque sans provision.
+fr: Mon locataire m'a donné un chèque de {montant} qui a été rejeté, écris-lui pour qu'il régularise
+fr: Prépare-moi un courrier à l'émetteur d'un chèque impayé pour défaut de provision
+fr: chèque sans provision lettre au tireur stp
+fr: Écris à {destinataire} : son chèque n° {reference} a été rejeté, il doit approvisionner son compte
+fr: Ma banque a rejeté le chèque d'un client, comment lui demander de payer à l'amiable ?
+fr: Fais-moi la lettre pour réclamer le paiement d'un chèque en bois
+fr: Un acheteur m'a payé avec un chèque refusé faute de provision, aide-moi à lui écrire
+fr: Modèle de lettre de régularisation amiable de chèque sans provision
+fr: Peux-tu écrire à celui qui m'a remis le chèque daté du {date} pour qu'il le régularise ?
+fr: cheque rejete pas de provision, lettre a celui qui me l a fait
+fr: Courrier pour prévenir l'émetteur qu'à défaut de régularisation j'aurai un certificat de non-paiement
+fr: Rédige une mise en demeure amiable pour un chèque impayé de {montant}
+fr: Mon loyer a été payé par un chèque sans provision, écris au locataire
+fr: Je veux demander à l'auteur du chèque de remettre de l'argent sur son compte, fais la lettre
+fr: Lettre à l'émetteur d'un chèque rejeté n° {reference} du {date}
+fr: Aide-moi à relancer quelqu'un dont le chèque est revenu impayé
+fr: Il me faut un courrier pour demander le règlement d'un chèque refusé par sa banque
+fr: Écris à mon client que son chèque est revenu et qu'il a 30 jours pour régulariser
+fr: Quelqu'un m'a payé par chèque et la banque me dit qu'il n'y avait pas d'argent sur son compte, je veux lui écrire gentiment pour qu'il paie
+fr: le gars qui m a achete ma voiture m a fait un cheque qui est revenu, ecris lui pour qu il regle
+fr: Ma locataire m'a réglé avec un chèque qui a été refusé, aide-moi à lui demander de remettre de l'argent sur son compte
+fr: Comment dire poliment à un client que son chèque m'est revenu impayé et qu'il doit arranger ça vite ?
+fr: Le chèque de mon voisin pour la vente du canapé a été rejeté, prépare-moi un courrier pour lui
+fr: Il faut que j'écrive à celui qui m'a donné un chèque refusé faute d'argent, en lui laissant une chance de régulariser
+fr: Rédige une lettre au client : son chèque de {montant} m'a été retourné, qu'il approvisionne son compte avant que je le représente
+fr: Tu peux m'aider à écrire à mon beau-frère ? Son chèque est revenu, je veux régler ça à l'amiable avant d'aller plus loin
+fr: un client m a paye avec un cheque sans fond, je veux lui laisser un mois pour payer avant de passer a autre chose, fais la lettre
+fr: Prépare un courrier à mon acheteur pour lui dire que son chèque a été refusé par sa banque et qu'il doit me payer
+fr: J'ai déposé un chèque d'un particulier et il a été rejeté, écrivez-lui pour qu'il fasse le nécessaire à l'amiable
+fr: Aide-moi à prévenir l'auteur du chèque rejeté qu'il a trente jours pour remettre la somme, sinon je demanderai le certificat
+fr: Mon patient m'a payé par un chèque qui a été refusé, rédige un mot courtois pour qu'il régularise
+fr: Écris au monsieur qui m'a payé la location du gîte : son chèque n'est pas passé, il doit approvisionner son compte
+fr: Mon élève a réglé ses cours avec un chèque revenu impayé, je veux lui écrire avant d'entamer quoi que ce soit
+fr: Écris à la personne qui m'a remis un chèque rejeté pour lui demander d'approvisionner son compte
+fr: Rédige un courrier amiable au tireur d'un chèque sans provision avant toute démarche bancaire
+fr: Ma banque m'a renvoyé un chèque impayé, prépare la lettre à son émetteur pour qu'il régularise
+fr: Préviens l'auteur du chèque refusé qu'il doit remettre la somme sur son compte pour que je le représente
+fr: Aide-moi à demander gentiment au signataire d'un chèque en bois de régulariser à l'amiable
+fr: Écris à {destinataire} que son chèque n° {reference} est revenu impayé faute de provision
+fr: Le chèque de loyer de mon locataire est revenu impayé, écris-lui pour qu'il régularise
+fr: Le papier que m'a signé un particulier pour me payer est revenu refusé faute d'argent sur son compte, rédige-lui un courrier
+en: Write a letter to the person who gave me a bounced cheque.
+en: My tenant gave me a cheque for {montant} that bounced, write to ask him to settle it
+en: Prepare a letter to the drawer of a cheque returned for insufficient funds
+en: bounced cheque letter to the issuer please
+en: Write to {destinataire}: cheque no. {reference} was rejected, they must fund their account
+en: My bank rejected a customer's cheque, how do I ask them to pay amicably?
+en: Template letter for the amicable settlement of a bad cheque
+en: Draft a letter to whoever handed me the cheque dated {date} so they put it right
+en: Help me chase a buyer whose cheque came back unpaid
+en: Write to my client that the cheque bounced and they have 30 days to settle
+en: Letter warning the cheque issuer I will get a certificate of non-payment otherwise
+en: Someone paid me by cheque and the bank says there was no money in their account, I want to write to them kindly so they pay
+en: the guy who bought my car gave me a cheque that came back, write to him so he settles it
+en: My tenant paid with a cheque that was refused, help me ask her to put money back in her account
+en: How do I politely tell a customer his cheque came back unpaid and he needs to sort it out quickly?
+en: My neighbour's cheque for the sofa bounced, prepare a letter to him
+en: Write to the customer: his cheque for {montant} was returned to me, he must fund his account before I present it again
+en: Can you help me write to my brother-in-law? His cheque bounced and I want to settle it amicably first
+en: A client paid me with a cheque that bounced, I want to give him a month to pay before going further, write the letter
+en: Help me warn the person who wrote the bounced cheque that he has thirty days to pay, or I'll ask for the certificate
+en: My student paid for lessons with a cheque that bounced, I want to write to him before doing anything else
+en: Write to the person whose cheque bounced asking them to fund their account
+en: Draft an amicable letter to the writer of a bounced cheque before I contact the bank
+en: My bank returned a cheque unpaid, help me ask the issuer to settle it
+en: Tell the cheque issuer they must put money in their account so I can present it again
+en: Someone paid me with a cheque that came back because there was no money behind it, write them a letter
+--- fr
+[Vos nom et prénom]
+[Votre adresse]
+[Nom de l'émetteur du chèque]
+[Adresse de l'émetteur du chèque]
+[lieu], le [date du courrier]
+Objet : Rejet de votre paiement par chèque n° {reference}
+{destinataire|Madame, Monsieur},
+Vous m'avez remis un chèque de [banque de l'émetteur] n° {reference} daté du {date} d'un montant de {montant}, pour le paiement [du loyer / motif du paiement].
+Ma banque m'a averti que le chèque a été rejeté pour défaut de provision de votre compte.
+Je vous demande donc de bien vouloir approvisionner votre compte afin de permettre un nouveau paiement.
+À défaut de régularisation dans un délai de 30 jours depuis le {date}, soit par approvisionnement du compte, soit par blocage de la provision, soit par paiement par un autre moyen, votre banque me remettra un certificat de non-paiement.
+Ce certificat pourra vous être signifié par un commissaire de justice ; il permettra alors d'opérer une saisie sur vos biens et revenus.
+Cordialement,
+[Votre signature]
+--- en
+[Your full name]
+[Your address]
+[Name of the cheque issuer]
+[Address of the cheque issuer]
+[place], [date of letter]
+Subject: Rejection of your payment by cheque no. {reference}
+{destinataire|Dear Sir or Madam},
+You gave me a cheque drawn on [issuer's bank], no. {reference}, dated {date}, for the amount of {montant}, in payment of [the rent / reason for the payment].
+My bank has informed me that the cheque was rejected because of insufficient funds in your account.
+I therefore ask you to fund your account so that a new payment can be made.
+Failing settlement within 30 days of {date}, either by funding the account, by blocking the funds or by payment by another means, your bank will issue me a certificate of non-payment.
+This certificate may be served on you by a commissaire de justice (judicial officer); it will then allow a seizure of your assets and income.
+Yours sincerely,
+[Your signature]
+
+=== off.certificat_non_paiement
+# Source : service-public.gouv.fr, modèle R22237 (licence ouverte)
+titre: Demande de certificat de non-paiement | Request for a certificate of non-payment
+fr: Rédige une demande de certificat de non-paiement pour un chèque sans provision.
+fr: Le chèque de {montant} rejeté il y a plus de 30 jours n'est toujours pas réglé, écris à la banque du tireur
+fr: Prépare-moi un courrier pour obtenir le certificat de non-paiement d'un chèque impayé
+fr: certificat de non paiement chèque lettre stp
+fr: Écris à {destinataire} pour demander un certificat de non-paiement du chèque n° {reference}
+fr: Comment obtenir un certificat de non-paiement pour faire saisir l'émetteur d'un chèque ?
+fr: Fais-moi la lettre à la banque de l'émetteur après 30 jours sans régularisation
+fr: Le chèque de mon locataire est toujours impayé après un mois, il me faut le certificat de non-paiement
+fr: Modèle de demande de certificat de non-paiement
+fr: Peux-tu écrire pour réclamer le certificat de non-paiement du chèque {reference} de {montant} ?
+fr: certif non paiement cheque rejete depuis plus d un mois, courrier
+fr: Courrier pour obtenir le document qui permet une saisie après un chèque sans provision
+fr: Rédige la lettre à la banque tirée pour le certificat de non-paiement
+fr: Mon client n'a pas régularisé son chèque refusé, aide-moi à demander le certificat
+fr: Écris à la banque du tireur : chèque de {montant} rejeté pour insuffisance de provision
+fr: J'ai besoin du certificat de non-paiement pour passer par un commissaire de justice
+fr: Lettre de demande de certificat de non-paiement en vue d'une saisie
+fr: Aide-moi à écrire à la banque de celui qui m'a fait un chèque en bois resté impayé
+fr: Demande de certificat de non-paiement pour le chèque n° {reference}
+fr: Ça fait plus d'un mois que le chèque de mon client est revenu et il n'a rien fait, je veux écrire à sa banque pour avoir le papier officiel
+fr: le cheque de mon locataire est toujours pas paye apres 30 jours, je dois demander a sa banque le document pour la saisie, ecris
+fr: J'ai déjà relancé l'émetteur du chèque rejeté sans résultat, maintenant il faut s'adresser à sa banque, prépare la lettre
+fr: Comment demander à la banque de celui qui m'a fait un chèque refusé le document pour lancer un commissaire de justice ?
+fr: Rédigez ma demande à la banque tirée : le chèque n° {reference} n'a jamais été régularisé, je veux le certificat
+fr: Aide-moi à écrire à l'agence de mon acheteur, son chèque est rejeté depuis plus de trente jours et je veux récupérer mon argent par la saisie
+fr: Il faut que j'envoie à la banque de l'émetteur une demande pour obtenir le titre qui permet de le faire saisir
+fr: Ma lettre amiable au tireur est restée sans réponse, rédige maintenant le courrier à sa banque pour le certificat
+fr: Tu peux écrire à la banque de mon ancien client pour obtenir le certificat sur son chèque de {montant} toujours impayé ?
+fr: deuxieme presentation du cheque rejetee aussi, je veux le papier de la banque pour aller chez l huissier, fais le courrier
+fr: Prépare la lettre à la banque du payeur : le délai de régularisation est passé, je réclame le certificat officiel
+fr: Je veux faire saisir celui qui m'a payé avec un chèque en bois, il me faut d'abord le document de sa banque, écris-le
+fr: Écris à l'établissement qui tient le compte de mon débiteur pour qu'il me délivre le certificat sur le chèque rejeté
+fr: Après un mois d'attente, l'auteur du chèque n'a toujours pas approvisionné son compte, rédige la demande à sa banque
+fr: Il me faut le document bancaire qui constate que le chèque n'a pas été payé, pour engager une procédure, prépare la demande
+fr: Écris à la banque de l'émetteur pour obtenir le certificat de non-paiement d'un chèque rejeté depuis un mois
+fr: Rédige la demande adressée à la banque tirée pour qu'elle me délivre un certificat de non-paiement
+fr: Le tireur n'a pas régularisé dans les trente jours, prépare la lettre à sa banque pour le certificat
+fr: Il me faut le certificat bancaire de non-paiement pour faire saisir l'émetteur, écris la demande à son agence
+fr: Aide-moi à réclamer à l'établissement du payeur le certificat qui permet de lancer une saisie
+fr: Écris à la banque du tireur pour le certificat de non-paiement du chèque de {montant}
+fr: Plus d'un mois après le refus du titre de paiement, rien n'est arrivé, écris à l'établissement de celui qui l'a signé pour avoir le papier officiel
+en: Write a request for a certificate of non-payment for a bounced cheque.
+en: The {montant} cheque rejected over 30 days ago is still unpaid, write to the drawer's bank
+en: Prepare a letter to get the certificate of non-payment for an unpaid cheque
+en: certificate of non-payment cheque letter please
+en: Write to {destinataire} to request a certificate of non-payment for cheque no. {reference}
+en: How do I get a certificate of non-payment to seize the cheque issuer's assets?
+en: Template request for a certificate of non-payment
+en: My tenant's cheque is still unpaid after a month, I need the non-payment certificate
+en: Draft the letter to the issuer's bank after 30 days without settlement
+en: Help me ask the drawee bank for the certificate needed for a seizure
+en: Letter requesting a non-payment certificate for cheque {reference} of {montant}
+en: It's been over a month since my customer's cheque came back and he did nothing, I want to write to his bank for the official paper
+en: my tenant's cheque is still unpaid after 30 days, I need his bank's document for the seizure, write it
+en: I already chased the cheque writer with no result, now I have to address his bank, prepare the letter
+en: How do I ask the bank of the person who gave me a bounced cheque for the document to bring in an enforcement officer?
+en: Write my request to the drawee bank: cheque no. {reference} was never settled, I want the certificate
+en: My friendly letter to the drawer got no reply, now draft the letter to his bank for the certificate
+en: second presentation of the cheque was rejected too, I want the bank's paper to go to the bailiff, write the letter
+en: I want to have the person who paid me with a dud cheque seized, first I need his bank's document, write it
+en: Write to the bank holding my debtor's account so it issues the certificate for the bounced cheque
+en: After a month the cheque writer still hasn't funded his account, draft the request to his bank
+en: Write to the drawer's bank requesting a certificate of non-payment for a cheque bounced over a month ago
+en: Draft the request to the issuing bank for a certificate of non-payment so I can start enforcement
+en: The cheque writer did not settle within thirty days, prepare the letter to their bank for the certificate
+en: Ask the payer's bank for the official non-payment certificate on the rejected cheque
+en: Over a month after the payment was refused nothing has come, write to the signer's bank for the official document
+--- fr
+[Vos nom et prénom]
+[Votre adresse]
+[Votre numéro de compte]
+[lieu], le [date du courrier]
+Objet : Demande de certificat de non-paiement
+{destinataire|Madame, Monsieur},
+Le chèque n° {reference} sans provision d'un montant de {montant} établi à mon ordre par [nom et prénom de l'émetteur du chèque], tiré sur [banque de l'émetteur], a été rejeté depuis plus de 30 jours pour insuffisance de provision.
+Je vous prie donc de bien vouloir m'adresser un certificat de non-paiement en vue d'une éventuelle saisie.
+Cordialement,
+[Votre signature]
+--- en
+[Your full name]
+[Your address]
+[Your account number]
+[place], [date of letter]
+Subject: Request for a certificate of non-payment
+{destinataire|Dear Sir or Madam},
+Cheque no. {reference} for the amount of {montant}, made out to me by [full name of the cheque issuer] and drawn on [issuer's bank], was rejected more than 30 days ago for insufficient funds.
+I therefore ask you to send me a certificate of non-payment with a view to a possible seizure.
+Yours sincerely,
+[Your signature]
+
+=== off.resiliation_carte_credit
+# Source : service-public.gouv.fr, modèle R43391 (licence ouverte)
+titre: Résiliation d'un contrat de carte de crédit | Termination of a credit card agreement
+fr: Rédige une lettre pour résilier mon contrat de carte de crédit.
+fr: Je veux résilier ma carte de crédit renouvelable, contrat n° {reference}, écris à {destinataire}
+fr: Prépare-moi un courrier pour mettre fin à ma carte de magasin à crédit
+fr: résiliation carte de crédit lettre stp
+fr: Écris pour résilier immédiatement le contrat de carte de crédit {reference} et rendre la carte
+fr: Comment arrêter définitivement la carte de crédit que le magasin m'a fait souscrire ?
+fr: Fais-moi la lettre de résiliation de ma carte de crédit renouvelable
+fr: Je n'utilise plus ma carte de fidélité avec crédit, aide-moi à résilier le contrat
+fr: Modèle de lettre de résiliation de contrat de carte de crédit
+fr: Peux-tu écrire à {destinataire} pour résilier ma carte de crédit et la restituer ?
+fr: resilier carte credit conso, je renvoie la carte, lettre
+fr: Courrier pour clore mon crédit renouvelable lié à une carte
+fr: Rédige la résiliation définitive de ma carte de crédit n° {reference}
+fr: Je veux me débarrasser de ma carte crédit enseigne, écris à l'organisme
+fr: Lettre pour restituer ma carte de crédit et résilier le contrat
+fr: Aide-moi à résilier une carte de paiement à crédit renouvelable
+fr: Il me faut un courrier de résiliation immédiate de carte de crédit
+fr: Rédige un mail à l'organisme de crédit pour arrêter ma carte
+fr: Écris pour mettre fin au contrat de ma carte de crédit de grande surface
+fr: Le magasin m'a fait signer une carte avec un crédit dessus, je veux plus de ce truc, écris pour tout arrêter
+fr: cette carte de grand magasin avec reserve d argent me coute trop cher, je veux la rendre et fermer le contrat, aide moi
+fr: Je n'arrive plus à gérer la réserve d'argent liée à ma carte, prépare la lettre pour en finir avec ce contrat
+fr: Comment je me débarrasse définitivement de la carte à crédit que j'ai prise en magasin il y a deux ans ?
+fr: Rédigez un courrier à l'organisme pour clore ma carte avec crédit renouvelable, je la renvoie coupée en deux
+fr: Il faut que j'envoie une lettre pour mettre fin à la carte de crédit de l'enseigne d'électroménager
+fr: j ai une carte avec credit permanent que j utilise plus, faut fermer ca, ecris a la societe de credit
+fr: Aide-moi à dire à l'organisme financier que je ne veux plus de ma carte de paiement à crédit, contrat {reference}
+fr: Tu peux écrire à la société qui gère ma carte de crédit de la jardinerie pour tout résilier ?
+fr: Mon conseiller budget me dit de supprimer ma carte de crédit conso, prépare le courrier de fin de contrat
+fr: Je veux arrêter cette carte qui me propose sans cesse de payer en plusieurs fois à crédit, rédige la lettre
+fr: Écris à la société de crédit : je mets fin au contrat de ma carte et je la restitue
+fr: Prépare-moi une lettre pour clôturer la carte de crédit que l'enseigne de meubles m'avait fait ouvrir
+fr: ma carte magasin avec credit m a mis dans les dettes, je veux la fermer pour de bon, fais moi le courrier
+fr: Je souhaite résilier sans attendre la carte adossée à mon crédit renouvelable, écris à l'organisme
+fr: La carte de paiement fractionné que m'a fournie un organisme financier ne me sert plus, rédige le courrier pour rompre l'abonnement et la renvoyer
+en: Write a letter to terminate my credit card agreement.
+en: I want to cancel my revolving credit card, agreement no. {reference}, write to {destinataire}
+en: Prepare a letter to close my store credit card
+en: credit card termination letter please
+en: Write to terminate credit card agreement {reference} immediately and return the card
+en: How do I permanently cancel the credit card the shop signed me up for?
+en: Template letter terminating a credit card contract
+en: I no longer use my store card with credit, help me end the agreement
+en: Draft a letter to {destinataire} cancelling my credit card and sending it back
+en: Email the credit company to cancel my card for good
+en: I need an immediate termination letter for a revolving credit card
+en: The store had me sign up for a card with credit on it, I don't want it anymore, write to end it all
+en: this department store card with a credit line costs me too much, I want to return it and close the agreement, help me
+en: I can't manage the credit line on my store card anymore, prepare the letter to end that contract
+en: How do I get rid for good of the credit card I took out in a shop two years ago?
+en: Draft a letter to the lender to close my revolving credit card, I'm sending it back cut in half
+en: Help me tell the finance company I no longer want my credit card, agreement {reference}
+en: Can you write to the company running my garden centre credit card to cancel everything?
+en: My debt adviser says to cancel my store credit card, prepare the termination letter
+en: I want to stop this card that keeps offering me to pay in instalments on credit, draft the letter
+en: Write to the credit company: I'm ending my card agreement and returning the card
+en: The instalment payment card a lender gave me is useless now, write the letter ending that contract and returning it
+--- fr
+[Vos nom et prénom]
+[Vos coordonnées]
+Objet : Résiliation de mon contrat de carte de crédit n° {reference}
+{destinataire|Madame, Monsieur},
+Je vous informe par la présente que je demande la résiliation immédiate et définitive de mon contrat n° {reference}.
+Je vous restitue également la carte n° [numéro de votre carte] mise à ma disposition.
+Cordialement,
+Fait à [votre ville], le [date du courrier]
+[Votre signature]
+--- en
+[Your full name]
+[Your contact details]
+Subject: Termination of my credit card agreement no. {reference}
+{destinataire|Dear Sir or Madam},
+I hereby request the immediate and permanent termination of my agreement no. {reference}.
+I am also returning card no. [your card number] that was made available to me.
+Yours sincerely,
+Done at [your town], [date of letter]
+[Your signature]
+
+=== off.retractation_credit
+# Source : service-public.gouv.fr, modèle R72702 (licence ouverte)
+titre: Rétractation d'une offre de crédit | Withdrawal from a credit offer
+fr: Rédige une lettre de rétractation d'une offre de crédit.
+fr: J'ai signé une offre de prêt de {montant} le {date} et je veux renoncer, écris la lettre
+fr: Prépare-moi le courrier pour me rétracter d'un crédit à la consommation que je viens d'accepter
+fr: rétractation crédit lettre stp
+fr: Je regrette d'avoir signé un crédit auto, aide-moi à exercer mon droit de rétractation
+fr: Comment renoncer à une offre de crédit acceptée il y a quelques jours ?
+fr: Fais-moi la lettre de renonciation à l'offre de crédit acceptée le {date}
+fr: Modèle de lettre de rétractation de prêt personnel
+fr: Peux-tu écrire au prêteur que je renonce au crédit de {montant} ?
+fr: retractation pret conso signe la semaine derniere, lettre
+fr: J'ai changé d'avis sur le crédit renouvelable signé en magasin, rédige la rétractation
+fr: Courrier pour annuler une offre de prêt que je viens de signer
+fr: Écris que je déclare renoncer à l'offre de crédit de {montant} acceptée le {date}
+fr: Je veux annuler mon crédit pendant le délai de rétractation
+fr: Lettre de renonciation à un emprunt à la consommation
+fr: Aide-moi à me désengager d'un crédit signé chez le concessionnaire
+fr: Il me faut le formulaire de rétractation d'une offre de prêt
+fr: Rédige la renonciation à mon crédit pour financer des travaux
+fr: Rétractation d'une offre de crédit acceptée, lettre au prêteur
+fr: J'ai signé un prêt pour une voiture il y a trois jours et finalement je n'en veux plus, aide-moi à faire marche arrière
+fr: le vendeur m a fait signer un credit pour la cuisine, j ai plus envie, je suis encore dans les delais, ecris la lettre
+fr: J'ai accepté un prêt personnel trop vite, je veux revenir sur ma signature avant la fin des quatorze jours, prépare le courrier
+fr: Comment je dis à l'organisme de prêt que je renonce à l'emprunt que je viens de signer ?
+fr: Rédigez ma lettre au prêteur : je reviens sur l'offre de crédit de {montant} signée récemment
+fr: Il faut que j'envoie au prêteur le formulaire pour annuler le crédit signé chez le marchand de meubles
+fr: mon mari et moi on a signe un pret travaux le {date}, on a reflechi, on en veut plus, fais le courrier
+fr: Aide-moi à revenir sur le crédit que j'ai signé en ligne pour financer mon ordinateur, j'ai encore le droit
+fr: Tu peux écrire à la société de crédit que je ne donne finalement pas suite à l'emprunt que j'ai signé lundi ?
+fr: J'ai été pressé par le commercial pour signer un crédit, je veux l'annuler dans le délai légal, rédige la lettre
+fr: Prépare un courrier pour me désister du prêt conso que j'ai accepté la semaine dernière
+fr: Je viens de signer un financement pour une moto mais j'ai changé d'avis, écris à l'organisme pour renoncer
+fr: Écris pour annuler l'emprunt que j'ai signé il y a quelques jours, je n'ai encore rien reçu
+fr: ma banque m a fait signer un pret perso hier, je le regrette, comment je me retracte ? redige
+fr: J'ai souscrit un crédit pour des panneaux solaires et je veux revenir dessus tant que c'est possible, prépare la lettre
+fr: Je me suis engagé trop vite pour un emprunt chez un organisme financier et je ne veux plus de cet argent, écris le courrier pour faire marche arrière
+en: Write a letter withdrawing from a credit offer.
+en: I signed a loan offer for {montant} on {date} and want to back out, write the letter
+en: Prepare the letter to withdraw from a consumer loan I just accepted
+en: credit withdrawal letter please
+en: I regret signing a car loan, help me use my cooling-off right
+en: How do I renounce a credit offer accepted a few days ago?
+en: Template withdrawal letter for a personal loan
+en: Write to the lender that I renounce the {montant} credit accepted on {date}
+en: I changed my mind about the store credit I signed, draft the withdrawal
+en: I want to cancel my loan within the withdrawal period
+en: Letter renouncing a consumer credit agreement
+en: I signed a car loan three days ago and now I don't want it, help me back out
+en: the salesman got me to sign credit for the kitchen, I've changed my mind and I'm still within the time limit, write the letter
+en: I accepted a personal loan too quickly, I want to go back on my signature before the fourteen days are up, prepare the letter
+en: How do I tell the lender I'm giving up the loan I just signed?
+en: Draft my letter to the lender: I'm withdrawing from the {montant} credit offer I signed recently
+en: my husband and I signed a home improvement loan on {date}, we thought it over and don't want it, write the letter
+en: Help me cancel the credit I signed online to buy my computer, I still have the right to
+en: The salesperson pressured me into signing a loan, I want to cancel it within the legal period, draft the letter
+en: I just signed finance for a motorbike but changed my mind, write to the lender to back out
+en: my bank had me sign a personal loan yesterday, I regret it, how do I withdraw? write it
+en: I committed too fast to borrowing from a finance company and no longer want the money, write the letter to undo it
+--- fr
+[Lettre à écrire à la main : nom, prénom, montant et date de signature]
+À [nom et adresse du prêteur]
+Je soussigné(e), [vos nom et prénom], déclare renoncer à l'offre de crédit de {montant} que j'avais acceptée le {date}.
+[Date et signature de l'emprunteur]
+--- en
+[Letter to be handwritten: full name, amount and signing date]
+To [name and address of the lender]
+I, the undersigned, [your full name], declare that I renounce the credit offer of {montant} that I accepted on {date}.
+[Date and signature of the borrower]
+
+=== off.mention_caution
+# Source : service-public.gouv.fr, modèle R997 (licence ouverte)
+titre: Mention manuscrite de caution pour un crédit à la consommation | Handwritten guarantor statement for a consumer loan
+fr: Rédige la mention manuscrite pour me porter caution d'un crédit à la consommation.
+fr: Je me porte caution de mon fils pour un prêt, dans la limite de {montant}, écris la mention à recopier
+fr: Prépare-moi le texte de caution simple pour un crédit conso
+fr: mention caution crédit stp
+fr: Quelle phrase écrire à la main pour être caution solidaire d'un emprunt ?
+fr: Fais-moi la mention de caution à mettre avant ma signature pour le prêt de ma fille
+fr: Modèle de mention manuscrite de caution pour un crédit à la consommation
+fr: Je dois me porter garant d'un crédit, aide-moi à rédiger l'engagement de caution
+fr: Peux-tu écrire la mention de caution pour {montant} couvrant principal et intérêts ?
+fr: texte caution solidaire pret conso a recopier
+fr: Engagement de caution avec renonciation au bénéfice de discussion
+fr: Rédige l'acte de caution sous signature privée pour le crédit d'un ami
+fr: Le prêteur me demande d'écrire une mention de caution, donne-la-moi
+fr: Mention de caution simple et solidaire pour un emprunt, limite de {montant}
+fr: Aide-moi à formuler mon engagement de garant pour le crédit de mon frère
+fr: Il me faut le paragraphe de caution à écrire de ma main
+fr: Écris le texte par lequel je m'engage à rembourser si l'emprunteur ne paie pas
+fr: Caution pour un crédit voiture de mon neveu, rédige la mention obligatoire
+fr: Je signe comme caution, prépare le texte manuscrit exigé
+fr: Ma fille emprunte pour sa voiture et la banque veut que je garantisse, quel texte je dois écrire de ma main ?
+fr: le preteur veut que j ecrive moi meme un paragraphe pour me porter garant du credit de mon fils, donne le moi
+fr: Je vais garantir le prêt conso de mon neveu, aide-moi avec la phrase obligatoire à recopier avant de signer
+fr: Comment rédiger l'engagement écrit à la main quand on se porte garant d'un crédit à la consommation ?
+fr: Prépare le texte que je dois recopier pour garantir l'emprunt de mon ami jusqu'à {montant}
+fr: Il faut que je recopie à la main un engagement pour le crédit de ma sœur, écris-moi le texte exact
+fr: on me demande d etre garant du pret de mon frere, faut que j ecrive un truc a la main, c est quoi le texte ?
+fr: Rédigez la formule manuscrite par laquelle je garantis le remboursement du crédit de mon petit-fils
+fr: Tu peux m'écrire le paragraphe à recopier pour m'engager à payer si mon fils ne rembourse pas son prêt ?
+fr: L'organisme de crédit exige de ma part une mention écrite de ma main, je suis le garant de ma compagne, prépare-la
+fr: Aide-moi à écrire de ma main mon engagement de garant pour le crédit travaux de mes enfants
+fr: Je garantis le prêt étudiant de ma nièce et je dois écrire un texte avant ma signature, rédige-le
+fr: Donne-moi le texte manuscrit de garantie solidaire pour l'emprunt de mon associé, limité à une certaine somme
+fr: Prépare la phrase à écrire à la main pour que je réponde des dettes de mon cousin envers le prêteur
+fr: il me faut le texte a recopier pour garantir un pret conso, je renonce a ce que le preteur poursuive l emprunteur d abord
+fr: Ma sœur emprunte et l'organisme veut que je garantisse sa dette par une phrase écrite à la main, donne-moi quoi recopier
+en: Write the handwritten statement to act as guarantor for a consumer loan.
+en: I'm guaranteeing my son's loan up to {montant}, write the statement to copy out
+en: Prepare the simple guarantee wording for a consumer credit
+en: guarantor statement credit please
+en: What sentence must I handwrite to be a joint and several guarantor?
+en: Template handwritten guarantee statement for a consumer loan
+en: Write the guarantee wording for {montant} covering principal and interest
+en: The lender asks me for a handwritten guarantee clause, give it to me
+en: Help me word my commitment as guarantor for my brother's loan
+en: Guarantee text waiving the benefit of discussion
+en: I'm signing as surety, prepare the required handwritten text
+en: My daughter is borrowing for her car and the bank wants me to guarantee it, what text do I have to write by hand?
+en: the lender wants me to write a paragraph myself to stand as guarantor for my son's loan, give it to me
+en: I'm going to guarantee my nephew's consumer loan, help me with the mandatory sentence to copy out before signing
+en: How do I write the handwritten commitment when standing as guarantor for a consumer loan?
+en: Prepare the text I must copy out to guarantee my friend's loan up to {montant}
+en: I have to copy out by hand a commitment for my sister's loan, write me the exact wording
+en: Can you write the paragraph I copy out to commit to paying if my son doesn't repay his loan?
+en: The lender requires a handwritten statement from me as my partner's guarantor, prepare it
+en: I'm guaranteeing my niece's student loan and must write a text before signing, draft it
+en: give me the handwritten joint guarantee wording for my business partner's loan, capped at a set amount
+en: My sister is borrowing and the lender wants me to back her debt with a sentence in my own hand, tell me what to copy
+--- fr
+[Mention à écrire de votre main avant votre signature]
+[Pour une caution simple, la mention est complétée par le paragraphe suivant :]
+« En me portant caution de [nom et prénom de la personne cautionnée], dans la limite de la somme de {montant} couvrant le paiement du principal, des intérêts et, le cas échéant, des pénalités ou intérêts de retard et pour la durée de [durée en mois ou en années], je m'engage à rembourser au prêteur les sommes dues sur mes revenus et mes biens si [nom et prénom de la personne cautionnée] n'y satisfait pas lui-même. »
+[Pour une caution solidaire, la mention est complétée par le paragraphe suivant :]
+« En renonçant au bénéfice de discussion défini à l'article 2298 du code civil et en m'obligeant solidairement avec [nom et prénom de la personne cautionnée], je m'engage à rembourser le créancier sans pouvoir exiger qu'il poursuive préalablement [nom et prénom de la personne cautionnée]. »
+[Signature de la caution]
+--- en
+[Statement to be handwritten before your signature (the French wording above is the one to copy out; this is a translation)]
+[For a simple guarantee, the statement is completed with the following paragraph:]
+"By standing as guarantor for [full name of the borrower], up to the sum of {montant} covering payment of the principal, interest and, where applicable, penalties or late-payment interest, and for a period of [duration in months or years], I undertake to repay the lender the sums due out of my income and assets if [full name of the borrower] does not pay them himself or herself."
+[For a joint and several guarantee, the statement is completed with the following paragraph:]
+"By waiving the benefit of discussion defined in Article 2298 of the French Civil Code and by binding myself jointly and severally with [full name of the borrower], I undertake to repay the creditor without being able to require that it first pursue [full name of the borrower]."
+[Signature of the guarantor]

@@ -1,0 +1,916 @@
+# © 2026 Tony dev web. Licence PolyForm Noncommercial 1.0.0 (voir LICENSE).
+
+=== asso.subvention
+titre: Demande de subvention pour une association | Grant request for an association
+fr: Rédige une demande de subvention pour mon association auprès de {destinataire}.
+fr: Écris une lettre à la mairie pour demander une subvention à notre association.
+fr: J'ai besoin d'un courrier de demande de subvention pour l'association
+fr: Prépare-moi un dossier de demande de subvention municipale
+fr: demande de subvention asso stp
+fr: Je suis trésorier d'une association et je dois demander une aide financière à la commune
+fr: Modèle de lettre pour solliciter une subvention auprès de la région
+fr: Peux-tu écrire une demande de subvention de {montant} pour notre club ?
+fr: Notre association cherche un financement public, fais-moi la lettre
+fr: Subvention de fonctionnement pour l'association, courrier à {destinataire}
+fr: Aide-moi à écrire une demande de subvention au conseil régional
+fr: Lettre pour demander une aide de la mairie pour notre association sportive
+fr: Je veux solliciter une subvention pour financer nos activités, rédige le courrier
+fr: Demande de financement auprès de la collectivité pour une asso
+fr: Courrier de demande de subvention annuelle pour notre association
+fr: Fais-moi une lettre pour obtenir une subvention communale
+fr: Il me faut une demande de subvention pour un projet de notre association
+fr: Écris-moi un courrier à la mairie pour une aide financière à notre asso
+fr: Rédige un mail de demande de subvention pour la saison prochaine
+fr: Notre club de foot n'a plus d'argent pour les maillots, comment on demande des sous à la commune ?
+fr: on monte un atelier pour les jeunes du quartier et il nous faut un financement de la ville, ecris le
+fr: Je préside une petite asso culturelle, aide-moi à solliciter une aide du département
+fr: Prépare le courrier qui accompagne notre dossier pour obtenir des fonds publics pour l'association
+fr: Comment convaincre la mairie de financer le festival que notre association organise ?
+fr: il faut que j'envoie une demande d'aide financiere au conseil departemental pour l'asso
+fr: Écris au maire pour qu'il soutienne financièrement notre association d'aide aux devoirs
+fr: Notre budget associatif est en déficit, rédige une demande de soutien financier à la collectivité
+fr: Vous pouvez m'aider à demander à {destinataire} de financer notre association ?
+fr: Rédige la lettre pour obtenir {montant} de la commune afin d'acheter du matériel pour l'asso
+fr: Aide-moi à expliquer aux élus pourquoi notre association mérite une aide financière
+fr: On voudrait que la communauté de communes finance une partie de notre projet associatif
+fr: je suis benevole dans une asso de quartier, comment demander une aide a la mairie pour nos actions
+fr: Prépare une demande de soutien financier pour la rénovation du local de notre association
+fr: Notre association a besoin d'argent public pour lancer son projet, écris aux élus
+fr: Notre structure associative voudrait un coup de pouce financier des pouvoirs publics, écris le courrier
+en: Write a grant request for my association to {destinataire}.
+en: Draft a letter to the town hall asking for a grant for our association.
+en: I need a funding request letter for our non-profit
+en: Prepare a municipal grant application letter
+en: grant request letter for a club please
+en: Can you write a request for a {montant} grant for our association?
+en: I'm the treasurer and need to ask the council for financial support
+en: Help me write a grant application to the regional council
+en: Letter asking the town for a subsidy for our sports association
+en: Draft an annual subsidy request for our charity
+en: Write an email to the local authority requesting a subsidy for our project
+en: Our football club can't afford kits anymore, how do we ask the council for money?
+en: we're starting a workshop for local kids and need funding from the town, write it
+en: I chair a small cultural association, help me request support from the county
+en: How do we convince the town hall to fund the festival our association runs?
+en: Our association budget is in deficit, write a request for financial support to the authority
+en: Help me explain to councillors why our association deserves public funding
+en: We'd like the local authority to pay for part of our association's project
+en: im a volunteer in a neighbourhood group, how do I ask the council to fund our work?
+en: Write the letter to get {montant} from the town to buy equipment for our association
+en: Our charity needs public money to launch its project, write to the elected officials
+en: Our non-profit group would like a financial boost from the public authorities, write the letter
+--- fr
+Objet : Demande de subvention pour l'association [nom de l'association]
+{destinataire|Madame, Monsieur},
+Notre association [nom de l'association], créée en [année], compte [nombre] adhérents et propose [activités].
+Afin de poursuivre et de développer nos actions, nous sollicitons une subvention de {montant} pour l'année [année].
+Vous trouverez ci-joint notre bilan financier, notre budget prévisionnel et la description de notre projet.
+Nous restons à votre disposition pour vous rencontrer et vous présenter nos activités.
+Nous vous remercions de l'attention portée à notre demande et vous prions d'agréer, {destinataire|Madame, Monsieur}, l'expression de nos salutations distinguées.
+[Votre nom], [fonction] de l'association
+--- en
+Subject: Grant request for the association [association name]
+{destinataire|Dear Sir or Madam},
+Our association [association name], founded in [year], has [number] members and offers [activities].
+To continue and develop our work, we are requesting a grant of {montant} for the year [year].
+Please find attached our financial statement, our budget forecast and a description of our project.
+We would be happy to meet you and present our activities.
+Thank you for considering our request.
+Kind regards,
+[Your name], [role] of the association
+
+=== asso.convocation_ag
+titre: Convocation à l'assemblée générale | Notice of general meeting
+fr: Rédige une convocation à l'assemblée générale de notre association.
+fr: Écris un courrier pour convoquer les adhérents à l'AG.
+fr: J'ai besoin d'une convocation d'assemblée générale pour {date}
+fr: Prépare-moi la convocation à l'AG ordinaire pour les membres
+fr: convocation AG asso stp
+fr: Je suis secrétaire de l'association, il faut convoquer tout le monde à l'assemblée générale
+fr: Modèle de convocation pour une assemblée générale annuelle
+fr: Peux-tu écrire un mail pour inviter les adhérents à l'AG du {date} ?
+fr: Convocation des membres à l'assemblée générale avec ordre du jour
+fr: Fais-moi un courrier pour annoncer notre assemblée générale
+fr: Aide-moi à écrire la convocation à l'AG de l'association
+fr: Il faut prévenir les adhérents de la date de l'assemblée générale, rédige le message
+fr: Convocation AG extraordinaire à envoyer aux membres
+fr: Lettre aux adhérents pour l'assemblée générale annuelle
+fr: Écris-moi une convocation avec ordre du jour et pouvoir en cas d'absence
+fr: Message à {destinataire} pour l'assemblée générale de l'asso
+fr: Je dois envoyer l'invitation à notre AG, prépare-la
+fr: Rédige l'avis de convocation pour la réunion annuelle des adhérents
+fr: Convocation à l'AG avec lieu, heure et ordre du jour
+fr: C'est bientôt l'assemblée annuelle de notre asso, il faut inviter officiellement les membres
+fr: on doit reunir les adherents pour voter le bilan et elire le bureau, ecris le message
+fr: Comment je préviens les membres du club qu'ils sont convoqués à l'assemblée et qu'ils peuvent voter par procuration ?
+fr: Prépare le courrier qui appelle les adhérents à voter les comptes de l'année
+fr: Le président veut réunir tous les membres pour modifier les statuts, rédige la convocation
+fr: il faut que j'envoie aux adherents la date et l'ordre du jour de notre assemblee annuelle
+fr: Aide-moi à convoquer officiellement les membres pour élire le nouveau conseil d'administration
+fr: Écris aux adhérents qu'une assemblée extraordinaire aura lieu pour dissoudre l'association
+fr: Vous pouvez rédiger l'appel à l'assemblée de l'association pour le {date} ?
+fr: Rédige un message pour que tous les membres viennent voter le rapport moral et financier
+fr: Notre AG approche, prépare le mail officiel aux adhérents avec ordre du jour
+fr: Comment j'informe les membres à jour de cotisation qu'ils sont appelés à l'assemblée annuelle ?
+fr: Il faut réunir les adhérents pour approuver le budget, écris la convocation
+fr: je suis secretaire du club, prepare l'invitation officielle a l'assemblee des membres avec le pouvoir
+fr: Préviens les membres qu'ils doivent se réunir en assemblée pour renouveler le bureau
+fr: Prévenir les membres que la réunion plénière de l'association aura lieu bientôt, fais le courrier
+en: Write a notice convening the members to our association's general meeting.
+en: Draft a letter calling members to the AGM.
+en: I need a general meeting notice for {date}
+en: Prepare the notice of the annual general meeting for the members
+en: AGM invitation for our club please
+en: I'm the secretary and need to call everyone to the general assembly
+en: Template for an annual general meeting notice
+en: Can you write an email inviting members to the meeting on {date}?
+en: Help me write the AGM notice with an agenda
+en: Draft a notice of extraordinary general meeting to send to members
+en: Write a letter to {destinataire} about the association's general meeting
+en: Our association's annual meeting is coming, we need to formally invite the members
+en: we have to gather members to vote on the accounts and elect the board, write the message
+en: How do I tell club members they're called to the meeting and can vote by proxy?
+en: The chair wants all members together to change the bylaws, write the notice
+en: Help me formally call members to elect the new board of directors
+en: Tell members an extraordinary meeting will be held to dissolve the association
+en: Can you draft the call to the association's meeting on {date}?
+en: Our AGM is near, prepare the official email to members with the agenda
+en: We need members to approve the budget at the general assembly, write the notice
+en: im the club secretary, prepare the formal invite to the members' assembly with a proxy form
+en: Let the members know the full yearly gathering is coming up, write the announcement
+--- fr
+Objet : Convocation à l'assemblée générale
+{destinataire|Chère adhérente, cher adhérent},
+Nous avons le plaisir de vous convoquer à l'assemblée générale de l'association [nom de l'association].
+Elle se tiendra le {date} à [heure], à [lieu].
+L'ordre du jour sera le suivant : [ordre du jour].
+Si vous ne pouvez pas être présent(e), vous pouvez vous faire représenter en renvoyant le pouvoir ci-joint.
+Votre présence est importante pour la vie de l'association.
+Cordialement,
+[Votre nom], [fonction]
+--- en
+Subject: Notice of general meeting
+{destinataire|Dear member},
+We are pleased to invite you to the general meeting of the association [association name].
+It will be held on {date} at [time], at [venue].
+The agenda will be as follows: [agenda].
+If you cannot attend, you may be represented by returning the attached proxy form.
+Your presence is important for the life of the association.
+Kind regards,
+[Your name], [role]
+
+=== asso.adhesion
+titre: Bienvenue et confirmation d'adhésion | Welcome and membership confirmation
+fr: Rédige un message de bienvenue pour un nouvel adhérent de l'association.
+fr: Écris une lettre pour confirmer l'adhésion de {destinataire}.
+fr: J'ai besoin d'un courrier de confirmation d'adhésion pour notre asso
+fr: Prépare un mot d'accueil pour les nouveaux membres
+fr: confirmation d'adhésion stp
+fr: Un nouveau membre vient de s'inscrire à l'association, écris-lui un message de bienvenue
+fr: Modèle de lettre de bienvenue pour un nouvel adhérent
+fr: Peux-tu écrire un mail pour accueillir un nouveau membre du club ?
+fr: Courrier pour valider l'inscription d'un adhérent, adhésion {reference}
+fr: Fais-moi un message pour souhaiter la bienvenue à un nouvel adhérent
+fr: Aide-moi à écrire un accusé de réception d'adhésion
+fr: Je suis président d'une association et je veux accueillir chaleureusement un nouveau membre
+fr: Mail d'adhésion confirmée avec le montant de la cotisation de {montant}
+fr: Lettre de bienvenue dans notre association
+fr: Écris-moi un message pour dire à quelqu'un que son adhésion est enregistrée
+fr: Bienvenue parmi nous, texte pour un nouvel adhérent
+fr: Rédige l'accueil d'un nouveau membre avec les infos pratiques
+fr: Il me faut un courrier d'adhésion à envoyer à {destinataire}
+fr: Je veux confirmer l'inscription d'une personne à notre asso, prépare le mot
+fr: Quelqu'un vient de rejoindre notre club de randonnée, écris-lui un petit mot pour l'accueillir
+fr: on a recu le bulletin et le paiement d'un nouveau membre, faut lui confirmer qu'il fait partie de l'asso
+fr: Comment je dis à un nouveau membre de l'association que son adhésion est bien prise en compte ?
+fr: Prépare un mail chaleureux pour les personnes qui viennent d'adhérer à notre association
+fr: il faut que j'envoie a la nouvelle adherente sa confirmation et les infos pour les activites
+fr: Aide-moi à accueillir officiellement un membre qui a rejoint l'association ce mois-ci
+fr: Écris à un nouvel inscrit du club de théâtre pour lui confirmer qu'il est membre
+fr: Notre asso a de nouveaux membres, rédige le message pour leur dire bienvenue et que tout est en ordre
+fr: Vous pouvez écrire à {destinataire} que son inscription à l'association est validée ?
+fr: Rédige le mot qui confirme la réception de la cotisation et souhaite la bienvenue au membre
+fr: Un jeune vient de s'inscrire au club de judo, prépare le message de confirmation pour lui et ses parents
+fr: je suis la secretaire de l'asso, comment je confirme a un nouveau membre que c'est bon
+fr: Préviens le nouveau membre que sa carte d'adhérent est prête et qu'il est le bienvenu
+fr: Aide-moi à confirmer son adhésion à une famille qui a rejoint l'association
+fr: Écris au nouvel adhérent que son numéro de membre est {reference}
+fr: Notre association a encaissé la cotisation annuelle d'un nouveau membre, rédige la confirmation d'adhésion
+fr: Écris au nouvel adhérent que son bulletin d'adhésion est validé et sa cotisation bien reçue
+fr: En tant que trésorière de l'asso, je dois confirmer à une adhérente qu'elle est désormais membre
+fr: Prépare le courrier qui accompagne la carte de membre envoyée à un nouvel adhérent de l'association
+fr: Il faut annoncer à une personne qu'elle fait officiellement partie de notre amicale, cotisation réglée
+fr: Rédige la confirmation d'adhésion avec le numéro d'adhérent {reference} pour notre club associatif
+fr: Souhaiter la bienvenue à quelqu'un qui rejoint nos rangs et valider son entrée, rédige le texte
+en: Write a welcome message for a new member of the association.
+en: Draft a letter confirming {destinataire}'s membership.
+en: I need a membership confirmation letter for our club
+en: Prepare a welcome note for new members
+en: membership confirmation please
+en: A new member just signed up, write them a welcome message
+en: Template welcome letter for a new association member
+en: Can you write an email welcoming a new member to our club?
+en: Help me write an acknowledgement of membership
+en: I'm the chair of a non-profit and want to warmly welcome a new member
+en: Write a confirmation email for a membership fee of {montant}
+en: Someone just joined our hiking club, write them a short note to welcome them
+en: we got the form and payment from a new member, need to confirm they're part of the club
+en: How do I tell a newly registered volunteer that her membership is confirmed?
+en: Prepare a warm email for the people who just joined our association
+en: Help me officially welcome a member who joined the association this month
+en: Write to a new drama club member confirming they're in
+en: A kid just signed up for judo, write the confirmation for him and his parents
+en: Let the new member know their membership card is ready and they're welcome
+en: Tell the new member their membership number is {reference}
+en: im the club secretary, how do I confirm to a new member that it's all done?
+en: Write to a new association member confirming that their membership fee has been received
+en: Our club needs a letter confirming someone's membership and giving them their member number
+en: As the association secretary, draft the note confirming a new member has officially joined
+en: Prepare the membership confirmation for someone who just paid their annual dues to our association
+en: Greet someone who has joined our ranks and confirm their admission, write the text
+--- fr
+Objet : Confirmation de votre adhésion
+{destinataire|Chère adhérente, cher adhérent},
+Nous avons le plaisir de vous confirmer votre adhésion à l'association [nom de l'association].
+Nous avons bien reçu votre cotisation de {montant}, et nous vous en remercions.
+Votre numéro d'adhérent est le {reference}.
+Vous pouvez dès à présent participer à nos activités : [activités].
+Toute l'équipe est heureuse de vous accueillir parmi nous.
+Cordialement,
+[Votre nom], [fonction]
+--- en
+Subject: Confirmation of your membership
+{destinataire|Dear member},
+We are pleased to confirm your membership of the association [association name].
+We have received your fee of {montant}, and we thank you for it.
+Your membership number is {reference}.
+You can take part in our activities straight away: [activities].
+The whole team is delighted to welcome you.
+Kind regards,
+[Your name], [role]
+
+=== asso.relance_cotisation
+titre: Relance de cotisation | Membership fee reminder
+fr: Rédige une relance pour la cotisation annuelle de nos adhérents.
+fr: Écris un mail pour rappeler aux membres de payer leur cotisation.
+fr: J'ai besoin d'un courrier de relance de cotisation pour l'association
+fr: Prépare un rappel de cotisation à envoyer à {destinataire}
+fr: relance cotisation asso stp
+fr: Plusieurs adhérents n'ont pas réglé leur cotisation, écris-leur un rappel poli
+fr: Modèle de lettre pour réclamer la cotisation annuelle
+fr: Peux-tu écrire un message pour relancer les membres qui n'ont pas renouvelé ?
+fr: Rappel de cotisation de {montant} avant le {date}
+fr: Fais-moi un mail de relance pour les adhésions à renouveler
+fr: Aide-moi à écrire un rappel pour la cotisation de l'année
+fr: Je suis trésorier et je dois relancer les retardataires pour la cotisation
+fr: Courrier pour renouveler l'adhésion à l'association, cotisation {reference}
+fr: Un petit mot pour rappeler que la cotisation est due
+fr: Écris-moi une relance amicale pour les cotisations impayées de l'asso
+fr: Message aux adhérents pour le renouvellement de leur cotisation
+fr: Rédige un rappel de paiement de la cotisation, ton cordial
+fr: Il me faut une relance pour les cotisations en retard du club
+fr: Rappeler gentiment aux membres de régler leur contribution annuelle, fais le courrier
+fr: La moitié des membres du club n'a pas encore payé pour cette saison, comment je leur rappelle ?
+fr: faut rappeler aux adherents de renouveler leur adhesion avant la fin du mois, ecris le
+fr: Je suis trésorière de l'asso et des membres oublient de régler leur contribution, prépare un rappel
+fr: Comment je dis gentiment aux membres que la cotisation annuelle n'est toujours pas réglée ?
+fr: Écris un petit rappel pour que les adhérents pensent à payer leur adhésion à l'association
+fr: il faut que j'envoie un deuxieme rappel aux membres du club qui n'ont pas paye
+fr: Aide-moi à relancer un adhérent qui n'a pas réglé sa cotisation depuis deux ans
+fr: Prépare un message pour dire aux membres que sans paiement de la cotisation ils ne seront plus assurés au club
+fr: Vous pouvez écrire à {destinataire} que sa cotisation à l'association reste impayée ?
+fr: Rédige un rappel aux adhérents : la cotisation de l'année est à régler au trésorier
+fr: La saison reprend et beaucoup n'ont pas renouvelé leur cotisation, écris-leur
+fr: Comment rappeler aux familles du club que l'adhésion annuelle doit être payée ?
+fr: Préviens les membres en retard de paiement de leur cotisation, sans être désagréable
+fr: je dois rappeler a quelques membres de l'asso que leur cotisation est en attente
+fr: Rappelle aux adhérents que la cotisation de {montant} est attendue
+fr: Les adhérents oublient souvent de s'acquitter de leur participation annuelle, prépare une lettre pour les y inviter
+en: Write a reminder about the annual membership fee for our members.
+en: Draft an email reminding members to pay their dues.
+en: I need a membership fee reminder letter for the association
+en: Prepare a dues reminder to send to {destinataire}
+en: membership dues reminder please
+en: Several members haven't paid yet, write them a polite reminder
+en: Template letter asking for the annual subscription
+en: Can you write a message to members who haven't renewed?
+en: Reminder for a {montant} fee due by {date}
+en: I'm the treasurer and need to chase late payers for the fees
+en: Write a friendly nudge about unpaid club subscriptions
+en: Half the club members haven't paid for this season yet, how do I remind them?
+en: need to remind members to renew their membership before the end of the month, write it
+en: I'm the treasurer and some members forget to pay their dues, prepare a reminder
+en: How do I gently tell members the annual fee still hasn't been paid?
+en: Help me chase a member who hasn't paid his subscription for two years
+en: Tell members that without paying the fee they won't be insured with the club
+en: The season is starting and many haven't renewed their dues, write to them
+en: How do I remind club families that the yearly membership must be paid?
+en: Can you write to {destinataire} that their association fee is still unpaid?
+en: i have to remind a few members their subscription to the club is pending
+en: Members tend to forget to settle their yearly contribution, prepare a note inviting them to do so
+--- fr
+Objet : Rappel de votre cotisation annuelle
+{destinataire|Chère adhérente, cher adhérent},
+Sauf erreur de notre part, votre cotisation de {montant} pour l'année [année] n'a pas encore été réglée.
+Elle est indispensable au bon fonctionnement de l'association et à la poursuite de nos activités.
+Vous pouvez la régler avant le {date} par [moyen de paiement], en indiquant la référence {reference}.
+Si vous l'avez déjà versée, merci de ne pas tenir compte de ce message.
+Nous vous remercions de votre soutien.
+Cordialement,
+[Votre nom], trésorier de l'association
+--- en
+Subject: Reminder of your annual membership fee
+{destinataire|Dear member},
+Unless we are mistaken, your fee of {montant} for the year [year] has not yet been paid.
+It is essential for the smooth running of the association and for our activities to continue.
+You can pay it before {date} by [payment method], quoting the reference {reference}.
+If you have already paid, please disregard this message.
+Thank you for your support.
+Kind regards,
+[Your name], treasurer of the association
+
+=== asso.demission_association
+titre: Démission d'une association ou du bureau | Resignation from an association or its board
+fr: Rédige ma lettre de démission de l'association.
+fr: Écris un courrier pour démissionner du bureau de l'association.
+fr: J'ai besoin d'une lettre pour quitter mon poste de secrétaire de l'asso
+fr: Prépare-moi une démission du conseil d'administration de l'association
+fr: démission association stp
+fr: Je ne peux plus être trésorier du club, écris ma lettre de démission au président {destinataire}
+fr: Modèle de lettre pour quitter une association
+fr: Peux-tu écrire un mail pour annoncer que je quitte le bureau ?
+fr: Lettre de démission de mes fonctions de président de l'association à compter du {date}
+fr: Fais-moi un courrier pour ne plus être membre de l'association
+fr: Aide-moi à écrire ma démission de l'asso
+fr: Je veux me retirer du bureau de l'association, rédige le courrier
+fr: Courrier pour résilier mon adhésion et quitter le club
+fr: Démission de mon mandat d'administrateur, lettre à {destinataire}
+fr: Écris-moi un mot poli pour démissionner de mes responsabilités associatives
+fr: Je quitte l'association pour des raisons personnelles, prépare la lettre
+fr: Il me faut une lettre de démission d'adhérent
+fr: Rédige un message pour dire que je démissionne du conseil de l'association
+fr: Je me retire de mes fonctions bénévoles, aide-moi à le formuler
+fr: Je n'ai plus le temps de m'occuper de la trésorerie du club, comment je l'annonce par écrit ?
+fr: je veux plus etre au bureau de l'asso, il faut prevenir le president
+fr: Après dix ans comme présidente de l'association, je passe la main, rédige ma lettre
+fr: Aide-moi à dire au conseil d'administration que je quitte mon mandat
+fr: Je déménage et je dois quitter l'association de quartier, écris au président
+fr: il faut que j'envoie au bureau que j'arrete mes fonctions de secretaire
+fr: Je ne suis plus d'accord avec la direction prise par l'association, je veux partir, écris pour moi
+fr: Comment je quitte mon rôle de vice-président du club sans froisser personne ?
+fr: Prépare ma lettre pour renoncer à mon poste au comité de l'association
+fr: Vous pouvez écrire à {destinataire} que je me retire du bureau de l'asso ?
+fr: Mes soucis de santé m'obligent à abandonner mes responsabilités dans l'association, rédige le mot
+fr: Écris au président du club que je ne renouvelle pas mon adhésion et que je pars
+fr: Je veux arrêter d'être administrateur de l'association à la prochaine AG, aide-moi à le formuler
+fr: je lache mon poste de tresorier de l'asso a partir du {date}, fais la lettre
+fr: Rédige un courrier pour signaler au conseil que je quitte l'association définitivement
+fr: Mettre un terme à mon engagement au sein de la structure associative, écris le courrier
+en: Write my letter of resignation from the association.
+en: Draft a letter resigning from the association's board.
+en: I need a letter to step down as secretary of the club
+en: Prepare my resignation from the board of directors of the association
+en: association resignation letter please
+en: I can't be treasurer any more, write my resignation to the chair {destinataire}
+en: Template letter for leaving an association
+en: Can you write an email announcing that I'm leaving the committee?
+en: Resignation as chair of the association effective {date}
+en: Help me write my resignation from the club
+en: Write a polite note resigning from my duties in the association
+en: I no longer have time to run the club's finances, how do I announce it in writing?
+en: i dont want to be on the association committee anymore, need to tell the chair
+en: After ten years as president of the association, I'm handing over, write my letter
+en: Help me tell the board of directors I'm leaving my seat
+en: I'm moving away and have to leave the neighbourhood association, write to the chair
+en: I disagree with where the association is heading and want out, write it for me
+en: How do I give up my vice-chair role in the club without upsetting anyone?
+en: Health problems force me to drop my duties in the association, write the note
+en: I want to stop being a trustee of the charity at the next AGM, help me word it
+en: Can you write to {destinataire} that I'm stepping down from the club committee?
+en: Bring my involvement with the non-profit organisation to an end, write the letter
+--- fr
+Objet : Démission de l'association [nom de l'association]
+{destinataire|Madame, Monsieur},
+Je vous informe par la présente de ma décision de démissionner de mes fonctions de [fonction] au sein de l'association [nom de l'association].
+Cette démission prendra effet le {date}.
+Je reste à votre disposition pour assurer la transmission de mes dossiers et de mes responsabilités.
+Je vous remercie pour la confiance et l'esprit d'équipe dont j'ai bénéficié durant ces années.
+Je souhaite à l'association une belle continuation.
+Cordialement,
+[Votre nom]
+--- en
+Subject: Resignation from the association [association name]
+{destinataire|Dear Sir or Madam},
+I am writing to inform you of my decision to resign from my role as [role] within the association [association name].
+This resignation will take effect on {date}.
+I remain available to hand over my files and responsibilities.
+Thank you for the trust and team spirit I have enjoyed over these years.
+I wish the association every success.
+Kind regards,
+[Your name]
+
+=== asso.salle_municipale
+titre: Demande de salle municipale | Request to use a municipal room
+fr: Rédige une demande pour emprunter une salle municipale.
+fr: Écris un courrier à la mairie pour réserver une salle pour notre association.
+fr: J'ai besoin d'une lettre pour louer la salle des fêtes
+fr: Prépare-moi une demande de prêt de salle à la commune
+fr: demande de salle à la mairie stp
+fr: Notre asso veut organiser une réunion, il faut demander une salle communale à {destinataire}
+fr: Modèle de lettre pour réserver une salle polyvalente
+fr: Peux-tu écrire un mail pour demander la salle municipale le {date} ?
+fr: Courrier pour solliciter le prêt d'une salle pour une activité associative
+fr: Fais-moi une demande de mise à disposition de salle
+fr: Aide-moi à écrire à la mairie pour utiliser la salle des associations
+fr: Je veux réserver la salle communale pour notre assemblée générale, rédige la demande
+fr: Demande de salle pour un spectacle de l'association
+fr: Lettre pour emprunter un local municipal chaque semaine
+fr: Écris-moi une demande de réservation de salle pour notre association
+fr: Il me faut un courrier pour obtenir une salle de la commune
+fr: Rédige un message à la mairie pour un prêt de salle gratuit
+fr: Je dois demander un local à la municipalité pour les cours de l'association
+fr: Solliciter l'usage d'un espace appartenant à la ville pour nos rencontres, prépare la lettre
+fr: Notre club de danse n'a plus de lieu pour répéter, il faut demander une salle à la commune
+fr: on voudrait la salle des fetes pour le loto de l'asso, comment je demande a la mairie ?
+fr: Prépare une demande à la ville pour qu'elle nous prête un local pour nos cours du mercredi
+fr: Comment je réserve la salle polyvalente du village pour la réunion annuelle de l'association ?
+fr: Écris au service des associations de la mairie pour obtenir un créneau dans une salle communale
+fr: il faut que j'envoie une demande pour utiliser le gymnase municipal pour notre club
+fr: Aide-moi à demander à la commune une salle pour l'exposition de notre atelier peinture
+fr: Notre association a besoin d'un endroit pour stocker du matériel et se réunir, écris à la mairie
+fr: Vous pouvez rédiger une demande de salle communale pour notre soirée du {date} ?
+fr: Rédige le courrier pour que la ville mette à notre disposition une salle chaque mardi soir
+fr: Je dois trouver un local municipal pour l'aide aux devoirs organisée par l'asso
+fr: Comment demander à {destinataire} de nous prêter la salle des associations ?
+fr: je suis president du club d'echecs, prepare une demande pour avoir une salle de la mairie
+fr: Prépare la demande de réservation de la salle municipale pour notre repas associatif
+fr: Écris à la mairie : notre association voudrait occuper une salle communale pour un atelier
+fr: Nous cherchons un lieu pour nos adhérents auprès de la collectivité, écris la requête
+en: Write a request to borrow a municipal room.
+en: Draft a letter to the town hall to book a room for our association.
+en: I need a letter to hire the village hall
+en: Prepare a room loan request to the council
+en: town hall room request please
+en: Our group wants to hold a meeting, we need to ask {destinataire} for a council room
+en: Template letter to book a community hall
+en: Can you write an email asking for the municipal room on {date}?
+en: Letter requesting the use of a room for a club activity
+en: Help me write to the town hall to use the community room
+en: Write a room booking request for our club
+en: Our dance club has nowhere to rehearse, we need to ask the town for a room
+en: we'd like the village hall for our bingo night, how do I ask the council?
+en: Prepare a request to the town to lend us a space for our Wednesday classes
+en: How do I book the village hall for our association's annual meeting?
+en: Write to the council's community services to get a slot in a municipal room
+en: Help me ask the town for a room for our painting group's exhibition
+en: Can you draft a request for the community hall for our evening on {date}?
+en: Write so the town makes a room available to us every Tuesday evening
+en: im chair of the chess club, prepare a request to get a council room
+en: Prepare the booking request for the municipal hall for our club dinner
+en: Request access to a space owned by the city for our gatherings, prepare the letter
+--- fr
+Objet : Demande de mise à disposition d'une salle municipale
+{destinataire|Madame, Monsieur},
+L'association [nom de l'association] souhaiterait utiliser la salle [nom de la salle] le {date}, de [heure de début] à [heure de fin].
+Cette réservation est destinée à [motif : réunion, cours, spectacle…], avec environ [nombre] participants.
+Nous nous engageons à respecter le règlement intérieur de la salle et à la laisser propre et en bon état.
+Nous pouvons vous fournir une attestation d'assurance si nécessaire.
+Dans l'attente de votre réponse, nous vous prions d'agréer, {destinataire|Madame, Monsieur}, l'expression de nos salutations distinguées.
+[Votre nom], [fonction] de l'association
+--- en
+Subject: Request to use a municipal room
+{destinataire|Dear Sir or Madam},
+The association [association name] would like to use the [room name] on {date}, from [start time] to [end time].
+The booking is for [purpose: meeting, class, show…], with about [number] participants.
+We undertake to follow the room's rules and to leave it clean and in good condition.
+We can provide a certificate of insurance if needed.
+We look forward to your reply.
+Kind regards,
+[Your name], [role] of the association
+
+=== asso.appel_benevoles
+titre: Appel à bénévoles | Call for volunteers
+fr: Rédige un appel à bénévoles pour notre événement.
+fr: Écris un message pour chercher des volontaires pour la kermesse.
+fr: J'ai besoin d'un texte pour recruter des bénévoles
+fr: Prépare un appel aux bénévoles pour le {date}
+fr: appel à bénévoles stp
+fr: Notre association organise une fête et manque de bras, écris un appel à l'aide
+fr: Modèle de message pour trouver des volontaires
+fr: Peux-tu écrire un mail pour demander de l'aide aux adhérents pour le vide-grenier ?
+fr: Recherche de bénévoles pour un événement associatif
+fr: Fais-moi un courrier pour recruter des bénévoles pour la course
+fr: Aide-moi à écrire un appel à volontaires pour notre tournoi
+fr: Je cherche des personnes pour donner un coup de main lors de notre manifestation, rédige l'annonce
+fr: Mail aux membres pour les inviter à devenir bénévoles
+fr: Texte pour demander des bénévoles à {destinataire}
+fr: Écris-moi une annonce pour mobiliser des volontaires pour le marché de Noël
+fr: Il me faut un message pour trouver du monde pour tenir les stands
+fr: Rédige un appel à participation bénévole pour notre festival
+fr: Lancer un appel à l'aide pour installer et ranger la salle, prépare le texte
+fr: Nous avons besoin de renfort pour la journée, fais le message
+fr: On organise la fête du village et il nous manque du monde pour aider, écris un message
+fr: faut trouver des gens pour tenir la buvette et l'accueil samedi, fais un appel
+fr: Comment je demande aux adhérents de venir donner un coup de main pour le tournoi ?
+fr: Prépare un texte pour motiver des volontaires à aider notre association lors du forum
+fr: il faut que j'envoie un appel pour avoir des bras pour monter les barnums
+fr: Aide-moi à écrire un message pour trouver des personnes prêtes à aider à la collecte alimentaire
+fr: Notre course solidaire a besoin de signaleurs, rédige l'appel aux volontaires
+fr: Écris une annonce pour recruter des bénévoles réguliers pour l'aide aux devoirs
+fr: Vous pouvez préparer un appel aux volontaires pour notre événement du {date} ?
+fr: Rédige un message pour demander à {destinataire} des personnes disponibles pour aider
+fr: Comment trouver des gens motivés pour encadrer les enfants à la fête de l'asso ?
+fr: On cherche du renfort pour servir le repas de l'association, écris aux membres
+fr: je suis responsable du festival et il me faut des volontaires pour la billetterie
+fr: Prépare un appel pour que des adhérents se proposent pour nettoyer le parc dimanche
+fr: Lance un message aux membres : qui peut aider à l'installation et au rangement ?
+fr: Notre association cherche des bénévoles pour tenir des stands lors de sa journée, rédige l'appel
+fr: Écris un appel pour que des volontaires viennent aider à monter et démonter notre manifestation
+fr: Il manque des bras pour encadrer la course de l'asso, prépare un message pour recruter des bénévoles
+fr: Rédige une annonce invitant les adhérents à donner quelques heures de leur temps pour notre fête
+fr: Comment mobiliser des volontaires parmi les membres pour l'accueil du public de notre salon associatif ?
+fr: Prépare l'appel à bénévoles pour la manifestation de l'association le {date}
+fr: Des mains supplémentaires seraient les bienvenues pour animer notre rendez-vous annuel, compose le texte de recrutement
+en: Write a call for volunteers for our event.
+en: Draft a message looking for volunteers for the fair.
+en: I need a text to recruit volunteers
+en: Prepare a volunteer call for {date}
+en: call for volunteers please
+en: Our association is holding a party and is short-handed, write a plea for help
+en: Template message to find volunteers
+en: Can you write an email asking members to help with the car boot sale?
+en: Help me write a volunteer appeal for our tournament
+en: Mail to members inviting them to volunteer
+en: Write a notice to rally helpers for the Christmas market
+en: We're running the village fete and need more people to help, write a message
+en: need people to run the bar and welcome desk on Saturday, write an appeal
+en: How do I ask members to come and lend a hand at the tournament?
+en: Prepare a text to get people to help our association at the fair
+en: Help me write a message to find people willing to help with the food drive
+en: Our charity run needs marshals, write the call for helpers
+en: Write an ad to recruit regular volunteers for homework help
+en: Can you prepare a call for helpers for our event on {date}?
+en: im running the festival and need volunteers for the ticket desk
+en: Ask members who can help clean up the park on Sunday
+en: Our association needs volunteers to run the stands at its event, write the call for help
+en: Draft a message asking members to give a few hours to help set up our festival
+en: Write an appeal for volunteers to staff the welcome desk at our charity day
+en: Help me recruit helpers among our members for the association's annual fair
+en: Extra pairs of hands would be welcome to run our yearly get-together, compose the recruitment text
+--- fr
+Objet : Appel à bénévoles pour [nom de l'événement]
+{destinataire|Chers amis, chers adhérents},
+L'association [nom de l'association] organise [nom de l'événement] le {date}, à [lieu].
+Pour que cette journée soit une réussite, nous avons besoin de bénévoles pour [tâches : installation, accueil, stands, rangement].
+Quelques heures de votre temps suffisent, et chaque aide compte.
+Pour vous inscrire, répondez à ce message ou contactez [Votre nom] au [téléphone].
+Merci d'avance pour votre générosité et votre engagement.
+À très bientôt,
+[Votre nom]
+--- en
+Subject: Call for volunteers for [event name]
+{destinataire|Dear friends and members},
+The association [association name] is organising [event name] on {date}, at [venue].
+To make the day a success, we need volunteers for [tasks: setting up, welcome desk, stalls, tidying up].
+A few hours of your time are enough, and every bit of help counts.
+To sign up, reply to this message or contact [Your name] on [phone number].
+Thank you in advance for your generosity and commitment.
+See you soon,
+[Your name]
+
+=== asso.remerciement_donateur
+titre: Remerciement à un donateur ou sponsor | Thank-you to a donor or sponsor
+fr: Rédige un remerciement pour un donateur de notre association.
+fr: Écris une lettre pour remercier un sponsor de l'événement.
+fr: J'ai besoin d'un courrier de remerciement pour un don
+fr: Prépare un mot de remerciement à {destinataire} pour son don
+fr: remerciement mécène stp
+fr: Une entreprise locale a financé notre projet, écris-lui une lettre de remerciement
+fr: Modèle de lettre de remerciement pour un don à une association
+fr: Peux-tu écrire un mail pour remercier quelqu'un qui nous a fait un don de {montant} ?
+fr: Merci à notre partenaire pour son soutien financier, rédige le courrier
+fr: Fais-moi une lettre de remerciement à un généreux donateur
+fr: Aide-moi à écrire un remerciement pour un sponsor de notre tournoi
+fr: Je dois remercier les personnes qui ont soutenu notre collecte
+fr: Reçu et remerciement pour un don, référence {reference}
+fr: Courrier de gratitude à un commerçant qui a sponsorisé notre fête
+fr: Écris-moi un message pour dire merci à un mécène de l'association
+fr: Il me faut une lettre pour remercier un bienfaiteur
+fr: Rédige un remerciement chaleureux pour un don reçu par l'asso
+fr: Lettre de remerciement à un partenaire financier du club
+fr: Dire merci à quelqu'un qui a donné pour notre cause, prépare le texte
+fr: Une boulangerie nous a offert les viennoiseries pour la fête, comment je les remercie ?
+fr: un particulier a fait un gros cheque a l'asso, faut lui dire merci par ecrit
+fr: Prépare un mot pour remercier l'entreprise qui a financé les maillots de notre club
+fr: Comment exprimer notre gratitude au mécène qui a permis de rénover notre local ?
+fr: Écris à la banque qui a sponsorisé notre tournoi pour la remercier de son soutien
+fr: il faut que j'envoie un merci aux donateurs de notre cagnotte solidaire
+fr: Aide-moi à remercier une fondation qui nous a fait un don pour nos actions
+fr: Notre association a reçu un legs, rédige une lettre de reconnaissance pour la famille
+fr: Vous pouvez écrire à {destinataire} pour le remercier d'avoir soutenu notre association ?
+fr: Rédige un message de reconnaissance pour un commerçant qui nous a donné des lots pour la tombola
+fr: Un généreux anonyme a donné {montant}, prépare un remerciement à publier
+fr: je suis tresorier, prepare la lettre qui remercie un donateur et accompagne son recu fiscal
+fr: Comment remercier les entreprises partenaires après notre gala de charité ?
+fr: Écris au sponsor que grâce à lui nos jeunes ont pu partir en compétition
+fr: Prépare quelques mots chaleureux pour celles et ceux qui ont donné à notre association cette année
+fr: Au nom de l'association, rédige une lettre pour remercier une entreprise de son don financier
+fr: Écris au mécène pour lui dire que son don va permettre de financer notre projet associatif
+fr: Prépare un courrier de l'asso pour remercier un donateur et lui annoncer l'envoi de son reçu fiscal
+fr: Notre club a reçu une aide financière d'un sponsor, aide-moi à lui exprimer notre gratitude
+fr: Rédige le remerciement officiel de l'association à un particulier qui soutient notre cause par un don
+fr: Remercie au nom de l'asso le donateur qui nous a versé {montant}
+fr: Exprimer notre reconnaissance envers l'entreprise qui a soutenu nos actions par sa générosité, fais la lettre
+en: Write a thank-you note to a donor of our association.
+en: Draft a letter thanking a sponsor of the event.
+en: I need a thank-you letter for a donation
+en: Prepare a thank-you message to {destinataire} for their gift
+en: thank you letter to a sponsor please
+en: A local business funded our project, write them a thank-you letter
+en: Template thank-you letter for a donation to a non-profit
+en: Can you write an email thanking someone who donated {montant}?
+en: Thank our partner for their financial support, write the letter
+en: Help me write a thank-you to the sponsor of our tournament
+en: Write a warm thank-you for a gift received by the charity
+en: A bakery gave us pastries for the fete, how do I thank them?
+en: someone wrote a big cheque to our charity, need to say thanks in writing
+en: Prepare a note thanking the company that paid for our club's kits
+en: How do we show our gratitude to the patron who funded our clubhouse renovation?
+en: Write to the bank that sponsored our tournament to thank them for their support
+en: Help me thank a foundation that donated to our work
+en: Write a note of appreciation to a shop that gave raffle prizes
+en: im the treasurer, prepare the letter that thanks a donor and goes with their tax receipt
+en: Can you write to {destinataire} to thank them for backing our association?
+en: Tell the sponsor that thanks to them our youngsters could compete
+en: On behalf of our charity, write a thank-you letter to a donor for their financial gift
+en: Draft a letter thanking the company that sponsored our association's project
+en: Write to a patron explaining what their donation will allow our association to do
+en: Prepare a thank-you note to a donor that also mentions their tax receipt
+en: Express our gratitude to the company that backed our work with its generosity, write the letter
+--- fr
+Objet : Merci pour votre soutien
+{destinataire|Madame, Monsieur},
+Au nom de l'association [nom de l'association], je tiens à vous remercier sincèrement pour votre don de {montant}.
+Grâce à votre générosité, nous pourrons [ce que le don permettra de réaliser].
+Votre soutien est un encouragement précieux pour tous nos bénévoles.
+Un reçu fiscal vous sera adressé sous la référence {reference}.
+Nous serions heureux de vous tenir informé de l'avancée de nos projets.
+Avec toute notre gratitude,
+[Votre nom], [fonction] de l'association
+--- en
+Subject: Thank you for your support
+{destinataire|Dear Sir or Madam},
+On behalf of the association [association name], I would like to sincerely thank you for your donation of {montant}.
+Thanks to your generosity, we will be able to [what the gift will make possible].
+Your support is a precious encouragement for all our volunteers.
+A tax receipt will be sent to you under the reference {reference}.
+We would be happy to keep you informed of how our projects progress.
+With our deepest gratitude,
+[Your name], [role] of the association
+
+=== asso.mairie_signalement
+titre: Signalement d'un problème à la mairie | Reporting a problem to the town hall
+fr: Rédige un signalement à la mairie pour un problème dans la rue.
+fr: Écris un courrier à la mairie pour signaler un lampadaire en panne.
+fr: J'ai besoin d'une lettre pour signaler un dépôt sauvage
+fr: Prépare-moi un message pour prévenir la commune d'un nid-de-poule
+fr: signalement voirie mairie stp
+fr: L'éclairage public ne fonctionne plus dans ma rue, écris à {destinataire}
+fr: Modèle de lettre pour signaler un problème de voirie
+fr: Peux-tu écrire un mail à la mairie pour des déchets abandonnés ?
+fr: Courrier pour signaler un trottoir dangereux à la municipalité
+fr: Fais-moi un signalement pour une route abîmée près de chez moi
+fr: Aide-moi à écrire à la mairie pour un lampadaire éteint depuis des semaines
+fr: Je veux alerter la commune sur des encombrants déposés devant l'école, rédige le courrier
+fr: Signalement d'un dépôt d'ordures sauvage, mon intervention du {date}
+fr: Lettre à la mairie pour une canalisation qui fuit sur la chaussée
+fr: Écris-moi une réclamation à la commune pour un panneau tombé
+fr: Il me faut un courrier pour alerter les services techniques de la ville
+fr: Rédige un message à la mairie pour un arbre dangereux sur la voie publique
+fr: Je dois signaler une dégradation du mobilier urbain, prépare le texte
+fr: Prévenir la municipalité d'un danger sur la chaussée, fais la lettre
+fr: Il y a un trou énorme sur la route devant chez moi, comment je préviens la commune ?
+fr: les lampadaires du parc sont eteints depuis deux semaines, faut le dire a la mairie
+fr: Quelqu'un a jeté un vieux frigo au bord du chemin, écris aux services de la ville
+fr: Prépare un courrier pour alerter la municipalité d'une plaque d'égout descellée
+fr: Comment je dis à la mairie que le banc de l'aire de jeux est cassé et dangereux pour les enfants ?
+fr: il faut que j'envoie un mail a la commune, les poubelles publiques debordent dans ma rue
+fr: Aide-moi à prévenir la ville d'un feu tricolore qui ne marche plus au carrefour
+fr: Des racines ont soulevé le trottoir et des gens trébuchent, écris aux services techniques
+fr: Vous pouvez écrire à {destinataire} pour signaler des tags sur le mur de l'école ?
+fr: Rédige un message à la commune pour une bouche d'égout qui déborde à chaque pluie
+fr: Une branche menace de tomber sur la route après la tempête, préviens la mairie
+fr: Comment informer la municipalité que le panneau stop a été arraché ?
+fr: je veux alerter la ville d'une fuite d'eau sur le trottoir qui coule depuis hier
+fr: Prépare un mail aux services municipaux pour des seringues trouvées dans le square
+fr: Écris à la mairie que la rambarde du pont est abîmée, constaté le {date}
+fr: Informer les services de la ville qu'une rue est mal éclairée et jonchée de détritus, compose le courrier
+en: Write a report to the town hall about a problem in the street.
+en: Draft a letter to the town hall to report a broken streetlight.
+en: I need a letter to report illegal dumping
+en: Prepare a message to warn the council about a pothole
+en: report road issue to town hall please
+en: The street lighting no longer works on my road, write to {destinataire}
+en: Template letter to report a road maintenance problem
+en: Can you write an email to the town hall about abandoned rubbish?
+en: Letter to the municipality about a dangerous pavement
+en: Help me write to the council about a streetlamp that has been out for weeks
+en: Write a complaint to the town about a fallen road sign
+en: There's a huge hole in the road outside my house, how do I tell the council?
+en: the park lights have been off for two weeks, need to tell the town hall
+en: Someone dumped an old fridge by the path, write to the town services
+en: Prepare a letter alerting the council to a loose manhole cover
+en: How do I tell the town hall the playground bench is broken and dangerous?
+en: Help me warn the town about a traffic light that's stopped working
+en: Tree roots have lifted the pavement and people trip, write to the council
+en: Can you write to {destinataire} to report graffiti on the school wall?
+en: A branch might fall onto the road after the storm, warn the council
+en: i want to tell the town about water leaking onto the pavement since yesterday
+en: Let the city services know a street is poorly lit and strewn with litter, compose the letter
+--- fr
+Objet : Signalement d'un problème à [lieu]
+{destinataire|Madame, Monsieur},
+Je me permets de vous signaler un problème constaté le {date} à [adresse précise] : [description : éclairage défaillant, nid-de-poule, dépôt sauvage].
+Cette situation représente un risque pour [les piétons, les automobilistes, les riverains] et une gêne pour le quartier.
+Je vous serais reconnaissant(e) de bien vouloir faire intervenir les services compétents.
+Des photos sont jointes à ce courrier.
+Je vous remercie de l'attention portée à ma demande et vous prie d'agréer, {destinataire|Madame, Monsieur}, mes salutations distinguées.
+[Votre nom], [adresse], [téléphone]
+--- en
+Subject: Report of a problem at [location]
+{destinataire|Dear Sir or Madam},
+I would like to report a problem I noticed on {date} at [exact address]: [description: faulty lighting, pothole, illegal dumping].
+This situation is a risk for [pedestrians, drivers, residents] and a nuisance for the neighbourhood.
+I would be grateful if you could send the relevant services to deal with it.
+Photos are attached to this letter.
+Thank you for your attention to this matter.
+Kind regards,
+[Your name], [address], [phone number]
+
+=== asso.demande_autorisation
+titre: Demande d'autorisation à la mairie | Request for permission from the town hall
+fr: Rédige une demande d'autorisation à la mairie pour un événement.
+fr: Écris un courrier pour demander l'autorisation d'installer un stand sur la place.
+fr: J'ai besoin d'une lettre pour organiser un vide-grenier sur la voie publique
+fr: Prépare-moi une demande d'occupation du domaine public
+fr: autorisation événement mairie stp
+fr: Notre asso veut faire une manifestation dans la rue, écris à {destinataire}
+fr: Peux-tu écrire un mail à la mairie pour obtenir l'autorisation d'un défilé le {date} ?
+fr: Courrier pour solliciter l'accord de la commune pour une fête de quartier
+fr: Fais-moi une demande d'autorisation de manifestation
+fr: Aide-moi à écrire à la mairie pour tenir un stand sur le marché
+fr: Je veux organiser une course dans la commune, rédige la demande d'autorisation
+fr: Demande d'autorisation pour une kermesse sur l'espace public
+fr: Lettre pour demander le droit de fermer une rue pour notre événement
+fr: Écris-moi une demande d'autorisation de stand pour notre fête
+fr: Il me faut un courrier pour avoir l'accord de la ville pour un concert en plein air
+fr: Rédige un message à la mairie pour une autorisation de vente de gâteaux au profit de l'asso
+fr: Je dois obtenir la permission d'occuper le trottoir pour une animation, prépare le texte
+fr: Obtenir le feu vert de la municipalité pour une braderie, fais la lettre
+fr: On veut faire un concert dans le parc cet été, il faut l'accord de la commune, écris la demande
+fr: notre asso voudrait mettre des tables sur la place pour un pique-nique geant, faut demander a la mairie
+fr: Comment je demande à la ville le droit d'installer un chapiteau sur le terrain communal ?
+fr: Prépare un courrier pour obtenir l'accord du maire pour une fête de rue dans notre quartier
+fr: Aide-moi à demander l'autorisation de tenir une table d'information sur le marché du dimanche
+fr: il faut que j'envoie a la mairie une demande pour organiser un cinema en plein air
+fr: Écris à la commune pour pouvoir installer des banderoles pour notre événement
+fr: Notre club veut organiser une randonnée qui traverse le village, rédige la demande d'accord
+fr: Vous pouvez rédiger la demande d'accord de la mairie pour notre animation du {date} ?
+fr: Rédige la demande pour occuper la place du village avec nos stands d'artisans
+fr: Comment obtenir l'autorisation de la ville pour une chasse aux œufs dans le jardin public ?
+fr: Je dois demander à {destinataire} le droit d'utiliser la place pour notre spectacle de rue
+fr: je suis president de l'asso, prepare la demande pour avoir le droit de faire une fete sur l'esplanade
+fr: Prépare un mail pour que la commune nous autorise à installer une scène sur le parvis
+fr: Écris à la municipalité pour pouvoir organiser un rallye à vélo sur les routes communales
+fr: Notre asso veut occuper la place publique pour un événement, rédige la demande d'autorisation à la mairie
+fr: Écris au maire pour obtenir le droit d'installer nos tentes et nos stands sur l'espace public
+fr: Prépare la demande d'occupation de la voie publique pour notre fête associative, sans vente de boissons
+fr: Il nous faut l'accord de la commune pour un rassemblement en plein air dans le square, rédige le courrier
+fr: Rédige la lettre pour que la municipalité nous autorise à fermer la rue pendant notre animation
+fr: Demande à la mairie l'autorisation d'organiser notre manifestation sur la place le {date}
+fr: Solliciter l'aval des élus pour tenir une exposition en plein air devant la mairie, écris la requête
+en: Write a request for permission from the town hall for an event.
+en: Draft a letter asking for authorisation to set up a stand in the square.
+en: I need a letter to hold a flea market on public roads
+en: Prepare a request to occupy public space
+en: event permit request to town hall please
+en: Our group wants to hold a demonstration in the street, write to {destinataire}
+en: Template letter to request a temporary refreshment stall permit
+en: Can you write an email asking the town hall to authorise a parade on {date}?
+en: Letter asking the council's agreement for a neighbourhood party
+en: Help me write to the town hall to run a stall at the market
+en: Write a request to close a street for our event
+en: We want to hold a concert in the park this summer, we need the town's OK, write the request
+en: our club wants to put tables on the square for a big picnic, need to ask the council
+en: How do I ask the town for permission to put up a marquee on council land?
+en: Prepare a letter to get the mayor's approval for a street party in our area
+en: Help me ask permission to run an information table at the Sunday market
+en: Write to the council to be allowed to hang banners for our event
+en: Our club wants to organise a walk through the village, write the request for approval
+en: Can you draft the request for the town's approval of our activity on {date}?
+en: im the association chair, prepare the request to be allowed a party on the esplanade
+en: Write to the council so we can hold a bike rally on the local roads
+en: Write to the town hall asking permission for our association to use the square for an event
+en: Draft a request to the council to set up stands on public ground for our fair
+en: Ask the mayor for authorisation to close the street for our association's parade
+en: Prepare a letter requesting permission to hold an outdoor event in the town park
+en: Seek the elected officials' approval for an outdoor exhibition in front of the town hall, write the request
+--- fr
+Objet : Demande d'autorisation pour [nature de l'événement ou du stand]
+{destinataire|Madame, Monsieur},
+L'association [nom de l'association] souhaite organiser [événement ou stand] le {date}, de [heure de début] à [heure de fin], à [lieu précis].
+Environ [nombre] personnes sont attendues.
+Nous prendrons toutes les mesures nécessaires pour la sécurité du public et la propreté des lieux après la manifestation.
+Nous pouvons vous fournir notre attestation d'assurance et un plan d'implantation.
+Nous vous remercions de bien vouloir nous accorder cette autorisation, et vous prions d'agréer, {destinataire|Madame, Monsieur}, nos salutations distinguées.
+[Votre nom], [fonction] de l'association
+--- en
+Subject: Request for permission for [type of event or stand]
+{destinataire|Dear Sir or Madam},
+The association [association name] would like to organise [event or stand] on {date}, from [start time] to [end time], at [exact place].
+About [number] people are expected.
+We will take all necessary measures for public safety and for leaving the place clean after the event.
+We can provide our insurance certificate and a layout plan.
+We kindly ask you to grant us this permission.
+Kind regards,
+[Your name], [role] of the association
+
+=== asso.compte_rendu
+titre: Compte rendu de réunion aux adhérents | Meeting minutes to members
+fr: Rédige le compte rendu de notre réunion pour les adhérents.
+fr: Écris un mail pour envoyer le procès-verbal de l'assemblée aux membres.
+fr: J'ai besoin d'un message pour transmettre le compte rendu de la réunion
+fr: Prépare l'envoi du compte rendu du conseil d'administration
+fr: compte rendu réunion asso stp
+fr: Je suis secrétaire et je dois envoyer le PV de la réunion du {date} à tout le monde
+fr: Modèle de mail d'envoi de compte rendu de réunion
+fr: Peux-tu écrire un message d'accompagnement pour le compte rendu de l'AG ?
+fr: Courrier aux adhérents pour joindre le procès-verbal de la dernière assemblée
+fr: Fais-moi un mail pour partager le résumé de la réunion de bureau
+fr: Aide-moi à écrire le mot qui accompagne le compte rendu
+fr: Je veux informer les membres des décisions prises lors de la réunion, rédige le message
+fr: Envoi du compte rendu à {destinataire} avec les points validés
+fr: Mail récapitulatif d'une réunion d'association avec les décisions
+fr: Écris-moi un message pour diffuser le PV de l'assemblée générale
+fr: Il me faut un texte pour envoyer le relevé de décisions aux adhérents
+fr: Rédige un courrier pour communiquer les conclusions de notre réunion
+fr: Je dois transmettre les minutes de la réunion, prépare le mail
+fr: Faire suivre aux membres la synthèse de nos échanges de mardi, écris le message
+fr: La réunion du bureau est finie, il faut envoyer à tout le monde ce qu'on a décidé
+fr: faut que je partage les notes de la reunion d'hier avec les membres de l'asso
+fr: Comment je transmets aux adhérents absents ce qui s'est dit à la réunion ?
+fr: Prépare le mail qui envoie le résumé de notre réunion mensuelle aux membres du club
+fr: il faut que j'envoie le PV de l'assemblee aux adherents qui n'etaient pas la
+fr: Aide-moi à informer les membres des votes et décisions de la dernière réunion
+fr: Écris aux adhérents pour leur faire suivre le relevé de décisions du conseil
+fr: Notre AG a eu lieu, rédige le message qui partage le procès-verbal avec tous les membres
+fr: Vous pouvez préparer l'envoi du compte rendu de la réunion du {date} ?
+fr: Rédige un mail pour diffuser aux bénévoles le résumé de la réunion de préparation
+fr: Comment résumer aux membres ce qui a été voté au conseil d'administration ?
+fr: Envoie à {destinataire} un récap de notre réunion d'association
+fr: je suis secretaire de l'asso, prepare le message pour envoyer les minutes aux membres
+fr: Prépare un texte pour présenter aux adhérents les conclusions de la réunion de bureau
+fr: Écris aux membres un récapitulatif des points abordés et des actions à suivre
+fr: Tenir les adhérents au courant de ce qui a été voté en séance, compose la lettre d'envoi
+en: Write the minutes of our meeting for the members.
+en: Draft an email sending the assembly minutes to the members.
+en: I need a message to pass on the meeting report
+en: Prepare the sending of the board meeting minutes
+en: meeting minutes for association members please
+en: I'm the secretary and have to send the minutes of the {date} meeting to everyone
+en: Template email for sending meeting minutes
+en: Can you write a cover message for the AGM minutes?
+en: Letter to members attaching the minutes of the last assembly
+en: Help me write an email sharing the committee meeting summary
+en: Write a message to {destinataire} with the minutes and the decisions taken
+en: The committee meeting is over, I need to send everyone what we decided
+en: gotta share yesterday's meeting notes with the association members
+en: How do I pass on to absent members what was said at the meeting?
+en: Prepare the email sending our monthly meeting summary to club members
+en: Help me inform members of the votes and decisions from the last meeting
+en: Our AGM took place, write the message sharing the minutes with all members
+en: Can you prepare sending out the minutes of the meeting on {date}?
+en: Write an email sharing the planning meeting summary with volunteers
+en: im the association secretary, prepare the message to send the minutes to members
+en: Write members a recap of the points discussed and the action items
+en: Keep the members posted on what was voted in the session, compose the covering letter
+--- fr
+Objet : Compte rendu de la réunion du {date}
+{destinataire|Chère adhérente, cher adhérent},
+Vous trouverez ci-joint le compte rendu de la réunion de l'association [nom de l'association] qui s'est tenue le {date}.
+Les principales décisions prises sont les suivantes : [décisions].
+Les prochaines étapes sont : [actions à mener et responsables].
+La prochaine réunion aura lieu le [date de la prochaine réunion].
+N'hésitez pas à me faire part de vos remarques ou corrections.
+Cordialement,
+[Votre nom], [fonction]
+--- en
+Subject: Minutes of the meeting of {date}
+{destinataire|Dear member},
+Please find attached the minutes of the meeting of the association [association name] held on {date}.
+The main decisions taken were as follows: [decisions].
+The next steps are: [actions and people in charge].
+The next meeting will take place on [date of next meeting].
+Please do not hesitate to send me any comments or corrections.
+Kind regards,
+[Your name], [role]

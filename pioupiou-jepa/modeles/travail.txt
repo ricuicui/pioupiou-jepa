@@ -1,0 +1,1214 @@
+# © 2026 Tony dev web. Licence PolyForm Noncommercial 1.0.0 (voir LICENSE).
+
+=== travail.demission
+titre: Lettre de démission | Resignation letter
+fr: Rédige ma lettre de démission pour {destinataire}.
+fr: Écris une lettre de démission, je quitte mon poste.
+fr: J'ai besoin d'une lettre pour démissionner de mon travail stp
+fr: Prépare-moi un courrier de démission à envoyer à mon employeur.
+fr: lettre de démission stp
+fr: Je démissionne, j'ai besoin d'une lettre pour le dire à mon employeur
+fr: Je pars dans un mois, il me faut une lettre pour prévenir mon patron
+fr: Modèle de lettre de démission avec préavis
+fr: Rédige une démission CDI pour {destinataire}, mon dernier jour sera le {date}
+fr: Je quitte mon entreprise, peux-tu écrire ma lettre de démission ?
+fr: Comment écrire une démission ? Fais-moi le courrier
+fr: Courrier pour donner ma démission
+fr: J'ai trouvé un autre poste et je dois démissionner, écris la lettre
+fr: Un mail de démission professionnel s'il te plaît
+fr: Peux-tu me préparer une lettre pour quitter mon job ?
+fr: Fais-moi une lettre de démission simple et polie
+fr: Je veux poser ma démission, aide-moi à rédiger
+fr: Démission avec préavis, lettre à {destinataire}
+fr: Écris-moi un courrier pour annoncer que je quitte l'entreprise
+fr: je ne supporte plus mon chef, je veux partir de la boite pour de bon, il faut lui ecrire
+fr: Je veux quitter mon CDI, comment je préviens mon employeur par écrit ?
+fr: j'en peux plus de ce boulot, je m'en vais, fais-moi le courrier pour mon patron
+fr: Il faut que j'informe officiellement ma direction que je quitte mon poste de mon propre chef
+fr: J'ai signé ailleurs, je dois annoncer à mon employeur actuel que je m'en vais
+fr: aide moi a dire a ma RH que je part definitivement de l'entreprise
+fr: Rédigez le courrier par lequel je mets fin moi-même à mon contrat de travail
+fr: Je ne veux plus travailler pour cette société, prépare-moi la lettre à remettre en main propre
+fr: Mon préavis commence bientôt, il me faut le papier qui dit que je quitte la boîte
+fr: je me casse de ce taf, ecris un truc correct pour mon manager
+fr: Comment annoncer à mon supérieur que je quitte définitivement mon emploi ?
+fr: Prépare le courrier pour {destinataire} : je quitte mes fonctions de ma propre initiative
+fr: J'ai décidé de changer de vie et de laisser mon travail, il faut prévenir l'employeur
+fr: Envoie-moi une lettre où je renonce à mon poste salarié dans l'entreprise
+fr: Je pars de mon job, le dernier jour sera le {date}, rédige ce qu'il faut pour mon patron
+fr: Aide-moi à écrire ma démission.
+en: Write my resignation letter to {destinataire}.
+en: Draft a resignation letter for my job.
+en: I need a letter to resign from my position.
+en: Write a resignation letter please
+en: I'm quitting my job, can you write the letter?
+en: I need a letter to give my notice to my manager
+en: Resignation letter template with notice period
+en: Draft my resignation to {destinataire}, last day {date}
+en: I found another job and have to resign, write the letter
+en: Prepare a formal resignation email for me
+en: How do I resign? Write me the letter
+en: help me tell my manager I'm leaving the company for good
+en: I can't stand my boss anymore and I want out, write something for HR
+en: I've accepted a job elsewhere and need to tell my current employer I'm leaving
+en: how do I let my company know in writing that I'm quitting my job?
+en: Prepare the letter where I hand in my notice and leave my position
+en: i'm done with this job, write the note telling my boss i'm walking away
+en: My notice period starts soon, I need the formal paper saying I'm leaving the firm
+en: Write to {destinataire} that I am stepping down from my job of my own accord
+en: Draft something to inform my employer I'm ending my employment voluntarily
+en: I want to leave my workplace permanently, help me word it for my supervisor
+en: Help me write my resignation.
+--- fr
+Objet : Démission
+{destinataire|Madame, Monsieur},
+Par la présente, je vous informe de ma décision de démissionner de mon poste de [poste], que j'occupe depuis le [date d'embauche].
+Conformément à mon contrat, j'effectuerai un préavis de [durée], et mon dernier jour de travail sera le {date}.
+Je vous remercie pour la confiance que vous m'avez accordée.
+Je vous prie d'agréer, {destinataire|Madame, Monsieur}, l'expression de mes salutations distinguées.
+[Votre nom]
+--- en
+Subject: Resignation
+{destinataire|Dear Sir or Madam},
+Please accept this letter as formal notice of my resignation from my position as [job title], which I have held since [start date].
+In line with my contract, I will work a notice period of [duration], and my last working day will be {date}.
+Thank you for the trust you have placed in me.
+Kind regards,
+[Your name]
+
+=== travail.motivation
+titre: Lettre de motivation | Cover letter
+fr: Rédige une lettre de motivation pour l'offre de {destinataire}.
+fr: Écris-moi une lettre de motivation pour un poste.
+fr: J'ai besoin d'une lettre de motivation stp, je réponds à une annonce.
+fr: Prépare ma lettre de motivation pour répondre à une offre d'emploi.
+fr: lettre de motivation stp
+fr: Lettre de motivation pour un poste de [poste]
+fr: J'ai vu une annonce d'emploi, écris ma lettre de motivation
+fr: Écris-moi une lettre de motivation pour {destinataire}
+fr: Je postule à une offre, il me faut une lettre de motivation
+fr: Modèle de lettre de motivation pour répondre à une annonce
+fr: Rédige une lettre pour accompagner mon CV
+fr: Peux-tu écrire une lettre de motivation pour un CDI ?
+fr: Je cherche du travail, fais-moi une lettre de motivation
+fr: Lettre de motivation classique et professionnelle
+fr: J'ai besoin d'une lettre de candidature pour une offre d'emploi
+fr: Fais-moi une lettre de motivation pour un stage
+fr: Aide-moi à rédiger ma lettre de motivation
+fr: Candidature à une annonce : rédige le courrier
+fr: Prépare une lettre de motivation convaincante pour ce poste
+fr: J'ai vu une annonce qui me plaît, il faut que j'explique pourquoi je suis la bonne personne pour le poste
+fr: je postule a une offre d'emploi, ecris le texte qui accompagne mon CV
+fr: Une boîte recrute pour un poste qui me correspond, aide-moi à les convaincre de me prendre
+fr: Rédige le courrier qui va avec mon CV pour répondre à l'annonce
+fr: Comment je montre au recruteur que j'ai le profil pour ce job publié sur un site d'emploi ?
+fr: Je réponds à une offre parue en ligne, il faut présenter mes compétences et mon envie
+fr: aide moi a me vendre pour ce poste que j'ai trouvé sur indeed
+fr: Prépare le texte de présentation à joindre à ma candidature pour l'offre de {destinataire}
+fr: L'annonce demande CV plus lettre, écris la partie lettre pour moi
+fr: Je veux décrocher ce poste affiché par l'entreprise, rédige pourquoi ils devraient me recruter
+fr: Il faut que j'envoie ma candidature à une offre avec un texte qui donne envie de m'embaucher
+fr: J'ai repéré un job qui me correspond pile, écris ce qui expliquera ma motivation au recruteur
+fr: ecris le courrier d'accompagnement pour postuler a cette annonce de vendeur
+fr: Rédigez-moi le texte qui présente mon parcours au recruteur pour une offre publiée
+fr: Mon CV est prêt mais il manque le texte qui explique pourquoi je postule à cette annonce
+fr: Aide-moi à postuler : il me faut une lettre pour accompagner mon CV.
+en: Write a cover letter for the job at {destinataire}.
+en: Draft a cover letter for a job offer, please.
+en: I need a cover letter to apply for a position.
+en: Cover letter please
+en: Write me a cover letter for a job posting
+en: I'm applying for a job, I need a cover letter
+en: Draft a cover letter for {destinataire}
+en: Cover letter template for a job application
+en: Can you write a motivation letter to go with my resume?
+en: I saw a job ad and want to apply, write my letter
+en: Prepare a professional cover letter for the position
+en: I found a job posting I love, help me explain why I'm the right fit
+en: write the letter that goes with my CV for this advertised position
+en: I'm applying to a vacancy online and need to sell my skills to the recruiter
+en: The ad asks for a CV and a letter, please write the letter part
+en: Help me convince the hiring manager at {destinataire} to pick me for the role they posted
+en: i saw an opening that matches my profile, write why they should hire me
+en: Prepare the text to send with my application for this job advert
+en: How do I tell a recruiter why I want the advertised job and why I'm qualified?
+en: Draft the accompanying letter for my application to the posted vacancy
+en: I need something to attach to my resume when I answer this job offer
+en: Can you put together a letter to go with my CV for a job ad?
+--- fr
+Objet : Candidature au poste de [poste]
+{destinataire|Madame, Monsieur},
+Votre annonce pour le poste de [poste] a retenu toute mon attention, et je souhaite vous proposer ma candidature.
+Après [expérience ou formation], j'ai acquis des compétences en [compétences] qui correspondent à votre besoin.
+Motivé(e) par [raison de l'intérêt pour l'entreprise], je suis convaincu(e) de pouvoir contribuer à vos projets.
+Je serais ravi(e) de vous rencontrer pour échanger sur ma candidature.
+Je vous prie d'agréer, {destinataire|Madame, Monsieur}, l'expression de mes salutations distinguées.
+[Votre nom]
+--- en
+Subject: Application for the position of [job title]
+{destinataire|Dear Sir or Madam},
+Your job advertisement for the position of [job title] caught my attention, and I would like to submit my application.
+After [experience or education], I have developed skills in [skills] that match your needs.
+Motivated by [reason for interest in the company], I am confident that I can contribute to your projects.
+I would be delighted to meet you to discuss my application.
+Kind regards,
+[Your name]
+
+=== travail.candidature_spontanee
+titre: Candidature spontanée | Unsolicited application
+fr: Écris une candidature spontanée pour {destinataire}.
+fr: Rédige une lettre de candidature spontanée.
+fr: J'ai besoin d'une candidature spontanée stp, il n'y a pas d'annonce.
+fr: Prépare-moi un courrier pour proposer mes services à une entreprise.
+fr: candidature spontanée stp
+fr: Lettre de candidature spontanée pour {destinataire}
+fr: Je voudrais travailler dans une entreprise qui n'a pas publié d'annonce, écris-moi une lettre
+fr: Écris une candidature spontanée pour un poste de [poste]
+fr: Modèle de candidature spontanée
+fr: Fais-moi un mail de candidature spontanée
+fr: Je veux envoyer mon CV sans annonce, aide-moi avec la lettre
+fr: Rédige un courrier pour proposer ma candidature à une entreprise sans offre
+fr: Peux-tu écrire une lettre de candidature spontanée ?
+fr: Candidature spontanée pour un stage ou une alternance
+fr: Je démarche des entreprises, il me faut un message de candidature spontanée
+fr: Prépare une lettre pour me présenter à une société qui ne recrute pas
+fr: Courrier de candidature sans offre d'emploi
+fr: Comment postuler sans annonce ? Écris le courrier
+fr: Aide-moi à rédiger une candidature spontanée
+fr: Il n'y a aucune offre publiée mais j'aimerais vraiment bosser dans cette entreprise, écris-leur
+fr: je veux proposer mon profil a une boite meme si elle recrute pas
+fr: Aide-moi à contacter une société qui me plaît pour leur demander s'ils auraient un poste pour moi
+fr: Rédige un courrier pour offrir mes compétences à une entreprise sans répondre à une annonce
+fr: J'envoie mon CV au hasard à des entreprises de ma région, il me faut un texte
+fr: Comment me présenter à {destinataire} alors qu'ils n'ont publié aucune offre ?
+fr: Prépare une lettre pour me faire connaître d'un employeur qui n'a pas d'annonce en cours
+fr: j'aimerais travailler chez eux mais y'a pas de poste ouvert, aide moi a leur ecrire quand meme
+fr: Écrivez une prise de contact pour savoir si un restaurant aurait besoin de quelqu'un comme moi
+fr: Je cible une entreprise précise pour y travailler, sans offre d'emploi, rédige le message
+fr: Il faut que j'envoie ma candidature à des sociétés qui ne recrutent pas officiellement
+fr: Prépare un mail pour proposer mes services à une agence, au cas où ils chercheraient quelqu'un
+fr: Je veux tenter ma chance chez un employeur qui n'a rien publié, écris le courrier
+fr: Aide-moi à démarcher des entreprises pour trouver un emploi sans passer par les annonces
+fr: ecris a cette entreprise pour leur dire que je serais dispo si un poste se libere
+fr: Aide-moi à écrire à une société qui ne recrute pas officiellement.
+en: Write an unsolicited application to {destinataire}.
+en: Draft a speculative application letter.
+en: I need a spontaneous job application, please, there is no vacancy posted.
+en: Unsolicited application please
+en: Write a spontaneous application letter
+en: I want to apply to a company with no job ad, write the letter
+en: Draft a speculative application for {destinataire}
+en: Template for an unsolicited job application
+en: Can you write an email to introduce myself to a company that isn't hiring?
+en: Prepare a cold application letter with my CV
+en: Speculative application letter for an internship
+en: There's no job posted but I'd love to work at this company, write to them anyway
+en: help me reach out to firms that aren't hiring to offer my profile
+en: I want to send my CV cold to companies in my area, draft the letter
+en: Write to {destinataire} asking if they might have a role for someone like me, no vacancy listed
+en: How do I approach an employer that hasn't advertised any position?
+en: Prepare an email offering my skills to a business in case they need someone
+en: i'm targeting one company i really like, they have no opening, write my intro
+en: Draft a cold application to a shop that isn't currently recruiting
+en: I'd like to try my luck with employers that haven't published offers
+en: Help me pitch myself to an agency without answering any job ad
+en: Can you help me write to a company that isn't advertising a job?
+--- fr
+Objet : Candidature spontanée
+{destinataire|Madame, Monsieur},
+Bien qu'aucune offre ne soit actuellement publiée, je me permets de vous adresser ma candidature pour un poste de [poste].
+Titulaire de [diplôme ou expérience], je maîtrise [compétences] et je souhaite les mettre à votre service.
+Votre entreprise m'intéresse particulièrement pour [raison].
+Mon CV est joint à ce courrier, et je reste disponible pour un entretien à votre convenance.
+Je vous prie d'agréer, {destinataire|Madame, Monsieur}, l'expression de mes salutations distinguées.
+[Votre nom]
+--- en
+Subject: Unsolicited application
+{destinataire|Dear Sir or Madam},
+Although no vacancy is currently advertised, I am writing to apply for a position as [job title].
+Holding [degree or experience], I am skilled in [skills] and would like to put them at your service.
+Your company is of particular interest to me because of [reason].
+My CV is attached to this letter, and I am available for an interview at your convenience.
+Kind regards,
+[Your name]
+
+=== travail.conges
+titre: Demande de congés | Leave request
+fr: Rédige une demande de congés pour {destinataire}.
+fr: Écris-moi un mail pour poser des congés du [date] au [date].
+fr: J'ai besoin d'une demande de congés payés stp
+fr: Prépare un courrier pour demander mes vacances à mon employeur.
+fr: demande de congés stp
+fr: Je veux poser des vacances du {date}, écris la demande
+fr: Écris un mail pour poser des jours de congé
+fr: Demande de congés payés à mon responsable
+fr: Rédige une demande de RTT pour {destinataire}
+fr: Je voudrais prendre quelques jours off, peux-tu écrire la demande ?
+fr: Courrier pour demander des vacances à mon employeur
+fr: Modèle de demande de congés payés
+fr: J'ai besoin de poser une semaine de repos, aide-moi à l'écrire
+fr: Fais-moi un message pour demander mes congés d'été
+fr: Demande de jours de congé du [date] au [date]
+fr: Je pars en vacances, il me faut un mail pour prévenir mon chef et demander l'accord
+fr: Peux-tu rédiger une demande de congé exceptionnel ?
+fr: Écris-moi un mail pour poser un jour de RTT
+fr: Prépare une demande de congés annuels
+fr: Je voudrais partir une semaine en vacances cet été, il faut demander l'accord de mon chef
+fr: aide moi a poser des jours de repos aupres de mon responsable
+fr: Rédige un mail à mon manager pour réserver mes jours de vacances en août
+fr: J'ai besoin de quelques jours off pour souffler, comment je le demande à mon employeur ?
+fr: Prépare la demande pour que je puisse prendre mes congés payés à partir du {date}
+fr: Il faut que je fasse valider mes dates de vacances par la direction
+fr: je veux poser mes RTT la semaine prochaine, ecris le message pour mon boss
+fr: Comment demander à mon supérieur de m'accorder des jours de congé pour un voyage ?
+fr: Écrivez à {destinataire} pour réserver deux semaines de vacances au printemps
+fr: Mon solde de congés est encore plein, aide-moi à demander à les prendre
+fr: J'aimerais m'absenter pour les fêtes de fin d'année, rédige la demande à mon chef
+fr: Prépare un message pour faire accepter mes jours de vacances par les RH
+fr: je pars en voyage, il faut que mon responsable valide mes jours, ecris le mail
+fr: Rédige une demande pour prendre un pont et quelques jours de repos
+fr: Aide-moi à demander l'autorisation de partir en vacances pendant les vacances scolaires
+fr: Aide-moi à demander quelques jours de repos à mon responsable.
+en: Write a leave request to {destinataire}.
+en: Draft a request for paid time off, please.
+en: I need to ask for holiday leave, can you write it?
+en: Leave request please
+en: I want to book some vacation days, write the request
+en: Write a paid time off request to {destinataire}
+en: Request for holiday leave starting {date}
+en: Draft an email asking my manager for a week off
+en: Template for a vacation leave request
+en: Can you write a message to request PTO?
+en: I'd like to take a few days off, help me ask
+en: I'd like to take a week off this summer, I need my boss to approve it
+en: help me book some vacation days with my manager
+en: Write to HR asking to use my paid time off next month
+en: How do I ask my supervisor for a few days off to travel?
+en: Draft a message so my holiday dates get approved, starting {date}
+en: i need a break, write a note asking for some days of annual leave
+en: Prepare an email to get my time off over the holidays signed off
+en: I still have unused leave days, help me request to take them
+en: Write to my team lead asking for two weeks of holiday in spring
+en: Ask my employer for permission to be away on vacation for a few days
+en: Help me ask my manager for some days off.
+--- fr
+Objet : Demande de congés
+{destinataire|Madame, Monsieur},
+Je souhaite poser des congés payés du [date de début] au [date de fin] inclus, soit [nombre] jours ouvrés.
+Je reprendrai mon poste le {date}.
+Je veillerai à transmettre mes dossiers en cours avant mon départ afin d'assurer la continuité du service.
+Je vous remercie de bien vouloir me confirmer votre accord.
+Cordialement,
+[Votre nom]
+--- en
+Subject: Leave request
+{destinataire|Dear Sir or Madam},
+I would like to request paid leave from [start date] to [end date] inclusive, i.e. [number] working days.
+I will return to work on {date}.
+I will make sure to hand over my ongoing files before I leave to ensure continuity of service.
+Thank you for confirming your approval.
+Kind regards,
+[Your name]
+
+=== travail.augmentation
+titre: Demande d'augmentation | Salary raise request
+fr: Rédige une demande d'augmentation de salaire pour {destinataire}.
+fr: Écris un mail pour demander une augmentation.
+fr: J'ai besoin d'un courrier pour réclamer une augmentation stp
+fr: Prépare-moi une demande de revalorisation salariale.
+fr: demande d'augmentation stp
+fr: Je veux demander une augmentation de salaire à mon patron
+fr: Écris un mail pour réclamer une augmentation de {montant}
+fr: Courrier de demande de revalorisation de salaire
+fr: Modèle de demande d'augmentation
+fr: Rédige une demande de hausse de salaire pour {destinataire}
+fr: Je veux être mieux payé, aide-moi à écrire la demande
+fr: Comment demander une augmentation ? Écris le mail
+fr: Peux-tu écrire une lettre pour négocier mon salaire ?
+fr: Je mérite une augmentation, prépare-moi un courrier
+fr: Demande d'entretien pour discuter de ma rémunération
+fr: Fais-moi un message pour demander un meilleur salaire
+fr: Écris-moi une lettre pour obtenir une augmentation après un an dans l'entreprise
+fr: Mail à mon manager pour une révision de salaire
+fr: Prépare une demande de rehaussement de ma paie
+fr: Je trouve que je ne suis pas assez payé pour ce que je fais, aide-moi à le dire à mon chef
+fr: ca fait trois ans que mon salaire bouge pas, ecris a ma direction pour en parler
+fr: J'ai pris beaucoup de responsabilités, il faudrait que ma paie suive, rédige la demande
+fr: Comment demander à mon employeur de revaloriser ma rémunération ?
+fr: Prépare un courrier pour obtenir un meilleur salaire à mon poste actuel
+fr: je veux gagner plus, aide moi a convaincre mon patron de me payer mieux
+fr: Rédigez une demande pour que mon salaire passe à {montant} brut par an
+fr: Mes collègues gagnent plus que moi pour le même travail, il faut que j'en parle par écrit à la RH
+fr: Il faut que j'envoie à mon manager une demande pour être mieux rémunéré
+fr: Écris à {destinataire} pour solliciter une hausse de ma paie après mes bons résultats
+fr: J'aimerais que mon salaire soit réévalué cette année, prépare le mail
+fr: Mon salaire n'a pas suivi l'inflation, rédige une demande pour le revaloriser
+fr: aide moi a negocier une hausse de mon fixe avec ma boite
+fr: Comment je dis à mon chef que je mérite d'être mieux payé vu mon travail ?
+fr: Prépare ma demande de revalorisation salariale avant l'entretien annuel
+fr: Aide-moi à demander à mon patron de mieux me payer.
+en: Write a salary raise request to {destinataire}.
+en: Draft an email asking for a raise.
+en: I need a letter to request a pay increase, please.
+en: Raise request please
+en: I want to ask my boss for a raise, write the email
+en: Write a request for a salary increase to {destinataire}
+en: Letter asking for a pay rise of {montant}
+en: Template for a salary raise request
+en: Can you draft a message to negotiate my salary?
+en: I think I deserve a raise, help me write to my manager
+en: Request a meeting to discuss my compensation
+en: I feel underpaid for what I do, help me bring it up with my boss
+en: my salary hasn't moved in years, write to management about it
+en: I've taken on a lot more responsibility and want my pay to reflect it
+en: How do I ask my employer to increase my compensation?
+en: Draft an email asking for my salary to go up to {montant}
+en: Colleagues earn more than me for the same work, help me ask HR for better pay
+en: i want to earn more, help me convince my manager to pay me more
+en: Prepare a request to have my wages reviewed upward this year
+en: My pay hasn't kept up with inflation, write a request to adjust it
+en: Help me negotiate a higher salary in my current role before my review
+en: Help me ask my boss for a salary review.
+--- fr
+Objet : Demande de revalorisation salariale
+{destinataire|Madame, Monsieur},
+Je travaille au sein de l'entreprise depuis [durée] en tant que [poste].
+Au cours de cette période, mes responsabilités ont évolué, notamment avec [réalisations ou nouvelles missions].
+Dans ce contexte, je souhaiterais que ma rémunération soit réévaluée à hauteur de {montant}.
+Je serais heureux(se) d'en discuter avec vous lors d'un rendez-vous, à la date qui vous conviendra.
+Je vous remercie de l'attention que vous porterez à ma demande.
+Cordialement,
+[Votre nom]
+--- en
+Subject: Salary review request
+{destinataire|Dear Sir or Madam},
+I have worked for the company for [duration] as [job title].
+Over that time, my responsibilities have grown, in particular with [achievements or new duties].
+In this context, I would like my salary to be reviewed and set at {montant}.
+I would be happy to discuss it with you in a meeting at a time that suits you.
+Thank you for considering my request.
+Kind regards,
+[Your name]
+
+=== travail.absence_maladie
+titre: Prévenir d'un arrêt maladie | Sick leave notice
+fr: Écris un mail pour prévenir {destinataire} de mon arrêt maladie.
+fr: Rédige un message pour informer mon employeur que je suis malade.
+fr: J'ai besoin d'avertir mon patron de mon arrêt de travail stp
+fr: Prépare-moi un courrier d'absence pour maladie.
+fr: arrêt maladie stp, mail à mon patron
+fr: Je suis malade, prévenir mon employeur de mon absence
+fr: Écris un mail pour dire que je suis en arrêt maladie
+fr: Message pour prévenir de mon absence pour maladie
+fr: Modèle de lettre d'arrêt maladie à l'employeur
+fr: Rédige un mail à {destinataire} : je suis en arrêt de travail à partir du {date}
+fr: Je ne peux pas venir travailler, je suis souffrant, écris le message
+fr: Courrier pour prévenir mon employeur de mon arrêt maladie, avec l'arrêt de travail joint
+fr: Mon médecin m'a mis en arrêt, aide-moi à prévenir mon entreprise
+fr: Peux-tu écrire un mail pour signaler que je suis malade ?
+fr: Fais-moi un message d'absence pour cause de maladie
+fr: Prévenir le bureau que je serai absent pour raison de santé
+fr: Je suis grippé, il faut que je prévienne mon chef, écris le mail
+fr: Prolongation d'arrêt maladie : rédige le message à l'employeur
+fr: Prépare un mail d'absence maladie pour mon responsable
+fr: Je suis malade et le médecin m'a arrêté, il faut prévenir mon employeur
+fr: j'ai la grippe, je peux pas aller au boulot, ecris a mon chef
+fr: Mon docteur m'a prescrit plusieurs jours de repos, aide-moi à informer les RH
+fr: Comment dire à mon responsable que je suis en arrêt de travail à partir du {date} ?
+fr: Prépare un message pour signaler mon absence au travail pour raison de santé
+fr: Je me suis blessé et je suis arrêté, rédige le mot pour mon employeur
+fr: je suis cloue au lit, faut que je previenne le boulot que je viens pas
+fr: Rédigez un mail pour avertir {destinataire} que je suis en arrêt médical
+fr: J'ai un certificat d'arrêt du médecin, il faut que j'envoie l'info à mon patron
+fr: Il faut que mon manager sache que je serai absent quelques jours pour maladie
+fr: Écris à la direction que je ne pourrai pas travailler cette semaine, je suis souffrant
+fr: aide moi a dire au travail que je suis en arret, j'envoie le papier du medecin
+fr: Prépare le message pour informer mon entreprise de mon arrêt prescrit par le médecin
+fr: Je suis hospitalisé et ne pourrai pas venir travailler, préviens mon employeur pour moi
+fr: Comment annoncer à mes supérieurs que je suis arrêté par mon médecin ?
+fr: Écris à mon employeur que je suis en arrêt maladie et que je lui transmets l'avis d'arrêt de travail
+fr: Rédige le message pour prévenir mon chef que je ne viendrai pas au bureau, je suis malade
+fr: Je suis salarié et mon médecin m'a arrêté une semaine, aide-moi à avertir les ressources humaines
+fr: Prépare le mail à mon manager pour signaler mon absence au travail pour cause de maladie
+fr: Préviens mon entreprise que mon arrêt de travail est prolongé par le médecin
+fr: Écris à {destinataire} que je suis absent du travail pour maladie à partir du {date}
+fr: Aide-moi à prévenir le bureau que je ne viendrai pas, je suis souffrant.
+en: Write an email to {destinataire} about my sick leave.
+en: Draft a message to tell my employer I am ill.
+en: I need to let my boss know I'm off sick, please.
+en: Sick leave email please
+en: I'm sick and can't come in, write a message to my boss
+en: Write an email to {destinataire} to say I'm on sick leave from {date}
+en: Letter informing my employer of my medical leave
+en: Template for notifying absence due to illness
+en: Can you draft a message saying I'm off sick?
+en: My doctor signed me off work, help me inform my employer
+en: Email to send my sick note to HR
+en: I'm sick and my doctor signed me off, I need to tell my employer
+en: i've got the flu and can't go to work, write to my boss
+en: My GP prescribed several days of rest, help me notify HR
+en: How do I let my manager know I'm off work for medical reasons from {date}?
+en: Prepare a message telling my company I'm absent because I'm unwell
+en: I got injured and I'm signed off, write the note to my employer
+en: i'm stuck in bed, need to tell work i won't be in this week
+en: I have a doctor's note, I need to send the info to my supervisor
+en: Write to my workplace that I'm in hospital and can't come in
+en: Help me inform my team lead that I'm on medical leave for a few days
+en: Write to my employer that I am on sick leave and attach the doctor's sick note
+en: Draft a message telling my boss I won't be at work because I'm ill
+en: My doctor signed me off for a week, help me inform HR
+en: Tell my manager my sick leave has been extended
+en: Help me tell the office I can't come in because of illness.
+--- fr
+Objet : Arrêt maladie
+{destinataire|Madame, Monsieur},
+Je vous informe que, pour raison de santé, je suis dans l'incapacité de me rendre au travail.
+Mon médecin m'a prescrit un arrêt de [durée], à compter du {date}.
+Vous trouverez ci-joint mon certificat d'arrêt de travail.
+Je vous tiendrai informé(e) de toute prolongation éventuelle et reste joignable pour les urgences.
+Cordialement,
+[Votre nom]
+--- en
+Subject: Sick leave
+{destinataire|Dear Sir or Madam},
+I am writing to let you know that, for health reasons, I am unable to come to work.
+My doctor has prescribed sick leave of [duration], starting on {date}.
+Please find my medical certificate attached.
+I will keep you informed of any extension and remain reachable for urgent matters.
+Kind regards,
+[Your name]
+
+=== travail.remerciement_entretien
+titre: Remerciement après entretien | Interview thank-you email
+fr: Écris un mail de remerciement à {destinataire} après mon entretien d'embauche.
+fr: Rédige un message pour remercier le recruteur après l'entretien.
+fr: J'ai besoin d'un mail de remerciement post-entretien stp
+fr: Prépare-moi un petit mot pour dire merci suite à mon entretien.
+fr: mail de remerciement après entretien stp
+fr: Je viens de passer un entretien d'embauche, écris un mail de remerciement
+fr: Remercier le recruteur après mon entretien
+fr: Rédige un message de remerciement à {destinataire} suite à l'entretien du {date}
+fr: Modèle de mail de remerciement post-entretien
+fr: Écris un petit mot pour remercier mon futur employeur après l'entretien
+fr: Peux-tu écrire un mail de suivi après un entretien d'embauche ?
+fr: Courriel pour dire merci après un entretien de recrutement
+fr: Fais-moi un message pour remercier le DRH qui m'a reçu
+fr: Je veux laisser une bonne impression après mon entretien, prépare un mail de remerciement
+fr: Mail de remerciement suite à mon rendez-vous de recrutement
+fr: Aide-moi à écrire un message de remerciement après l'entretien pour le poste
+fr: Prépare un mot de remerciement pour le jury après mon oral d'embauche
+fr: Écris-moi un mail pour confirmer mon intérêt après l'entretien
+fr: Remerciement au recruteur pour le temps accordé
+fr: J'ai passé un entretien hier, je voudrais remercier le recruteur pour son temps
+fr: ecris un petit mot sympa au RH qui m'a recu en entretien
+fr: Après mon rendez-vous d'embauche, il faudrait renvoyer un message pour dire merci
+fr: Comment remercier la personne qui m'a fait passer l'entretien et redire mon intérêt ?
+fr: Prépare un mail pour {destinataire} après notre entrevue de ce matin
+fr: L'entretien s'est bien passé, aide-moi à envoyer un mot de remerciement au manager
+fr: je veux laisser une bonne impression apres mon entretien, fais un message de merci
+fr: Rédige un message pour remercier le jury de recrutement de m'avoir reçu
+fr: Il faut que j'envoie un merci au recruteur suite à notre échange du {date}
+fr: Écrivez un court mail de gratitude après mon entretien d'embauche
+fr: J'ai rencontré l'équipe pour le poste, je veux les remercier pour l'accueil
+fr: aide moi a remercier la recruteuse pour l'entretien de cet aprem
+fr: Prépare un mot après mon entretien pour dire que le poste m'intéresse toujours autant
+fr: Comment dire merci au directeur qui m'a reçu pour un poste ?
+fr: Rédige un message de remerciement après mon entretien en visio
+fr: Aide-moi à remercier la personne qui m'a reçu hier pour le poste.
+en: Write a thank-you email to {destinataire} after my job interview.
+en: Draft a message thanking the recruiter after the interview.
+en: I need a post-interview thank-you email, please.
+en: Thank-you email after interview please
+en: I just had a job interview, write a thank-you message
+en: Write a thank-you note to {destinataire} following the interview on {date}
+en: Template for a post-interview thank-you email
+en: Draft an email thanking the hiring manager for meeting me
+en: Can you write a follow-up thank-you after my interview?
+en: I want to make a good impression after my interview, write a thank-you email
+en: Thank the recruiter for their time
+en: I had a job interview yesterday and want to thank the recruiter for their time
+en: write a nice note to the hiring manager who interviewed me
+en: After my interview, I should send a message to say thank you
+en: How do I thank the interviewer and restate my interest in the role?
+en: Prepare an email to {destinataire} following our interview this morning
+en: the interview went well, help me send a thank-you to the panel
+en: I want to leave a good impression after my interview, write a quick thanks
+en: Draft a short gratitude email after my video interview
+en: I met the team for the position and want to thank them for having me
+en: Help me thank the director who met me for the job
+en: Help me say thanks to the person who interviewed me yesterday.
+--- fr
+Objet : Merci pour notre entretien
+{destinataire|Madame, Monsieur},
+Je tiens à vous remercier pour le temps que vous m'avez consacré lors de notre entretien du {date}.
+Cet échange m'a confirmé mon vif intérêt pour le poste de [poste] et pour votre équipe.
+Je reste à votre disposition pour tout complément d'information.
+Dans l'attente de votre retour, je vous adresse mes cordiales salutations.
+[Votre nom]
+--- en
+Subject: Thank you for our interview
+{destinataire|Dear Sir or Madam},
+Thank you for the time you gave me during our interview on {date}.
+Our conversation confirmed my strong interest in the position of [job title] and in your team.
+I remain at your disposal for any further information.
+I look forward to hearing from you.
+Kind regards,
+[Your name]
+
+=== travail.refus_offre
+titre: Refus d'une offre d'emploi | Declining a job offer
+fr: Rédige un refus poli pour l'offre de {destinataire}.
+fr: Écris un mail pour décliner une proposition d'embauche.
+fr: J'ai besoin de refuser une offre d'emploi gentiment stp
+fr: Prépare-moi une réponse négative à un recruteur, avec tact.
+fr: refus d'offre d'emploi stp
+fr: Je veux refuser une proposition d'embauche, écris le mail
+fr: Décliner poliment une offre de poste
+fr: Rédige un mail pour refuser le poste que {destinataire} m'a proposé
+fr: Modèle de lettre de refus d'une offre d'emploi
+fr: Je ne prends pas le poste, écris une réponse polie au recruteur
+fr: Écris-moi un message pour dire non à une offre d'embauche
+fr: Peux-tu écrire un refus de proposition d'emploi ?
+fr: Courrier pour décliner une offre de travail
+fr: J'ai eu une offre mais je la refuse, aide-moi à répondre
+fr: Fais-moi un mail pour décliner un poste avec élégance
+fr: Je dois répondre non à un recruteur, prépare le message
+fr: Réponse négative à une proposition de CDI
+fr: Prépare un mail pour décliner l'offre sans froisser personne
+fr: Je n'accepte pas cette offre d'emploi, rédige la réponse
+fr: On m'a proposé un poste mais j'ai choisi une autre entreprise, comment leur dire non poliment ?
+fr: je vais pas accepter leur proposition d'embauche, aide moi a leur repondre
+fr: Le salaire proposé ne me convient pas, il faut que je décline le poste qu'ils m'offrent
+fr: Rédige une réponse pour refuser le job que {destinataire} m'a proposé
+fr: J'ai reçu une promesse d'embauche que je ne veux pas accepter, écris la réponse
+fr: Comment annoncer au recruteur que je ne prendrai finalement pas le poste ?
+fr: Prépare un mail courtois pour dire non à une proposition d'emploi
+fr: ils veulent m'embaucher mais j'ai trouve mieux ailleurs, ecris leur gentiment
+fr: Il faut que je décline l'offre qu'on m'a faite après l'entretien
+fr: Écrivez à l'entreprise que je renonce au poste qu'ils m'ont proposé
+fr: Aide-moi à refuser cette embauche sans fermer la porte pour plus tard
+fr: Après réflexion, ce poste n'est pas pour moi, prépare ma réponse au recruteur
+fr: je dois dire non au contrat qu'on me propose, redige un truc poli
+fr: Comment dire à une boîte qui veut me recruter que j'ai accepté une autre offre ?
+fr: Rédige ma réponse négative à la proposition de poste que j'ai reçue
+fr: Je décline l'offre d'emploi que l'entreprise m'a faite, rédige un refus courtois
+fr: Écris au recruteur que je ne donne pas suite à sa proposition de poste
+fr: Prépare une réponse pour renoncer au poste proposé tout en remerciant l'entreprise
+fr: Rédige ma lettre de refus d'une promesse d'embauche, j'ai choisi un autre employeur
+fr: Aide-moi à dire au cabinet de recrutement que je refuse finalement le CDI proposé
+fr: Écris à {destinataire} que je décline son offre d'emploi avec regret
+fr: Aide-moi à dire non à un poste qu'on m'a proposé.
+en: Write a polite refusal to the job offer from {destinataire}.
+en: Draft an email declining a job offer.
+en: I need to turn down a job offer politely, please.
+en: Decline a job offer please
+en: I want to turn down a job offer, write the email
+en: Write a polite rejection of the offer from {destinataire}
+en: Template for declining a job offer
+en: Draft a reply saying I won't take the position
+en: Can you write an email to decline a job proposal?
+en: I got an offer but I'm refusing it, help me respond
+en: Politely say no to a recruiter
+en: I was offered a job but chose another company, how do I say no politely?
+en: i'm not taking their job offer, help me reply
+en: The salary they offered doesn't work for me, I need to turn the position down
+en: Write a reply declining the role {destinataire} offered me
+en: I received an offer letter I don't want to accept, draft the answer
+en: How do I tell the recruiter I won't be taking the job after all?
+en: Prepare a courteous email saying no to an employment offer
+en: they want to hire me but i found something better, write back nicely
+en: Help me reject this offer without burning bridges
+en: After thinking it over the job isn't for me, draft my reply to the hiring manager
+en: I'm turning down the job offer, write a courteous refusal to the company
+en: Tell the recruiter I won't be taking the position they offered
+en: Draft a letter declining an employment offer because I accepted another one
+en: Help me refuse the permanent contract they proposed while thanking them
+en: Help me say no to a position I was offered.
+--- fr
+Objet : Réponse à votre proposition de poste
+{destinataire|Madame, Monsieur},
+Je vous remercie sincèrement pour votre proposition de rejoindre votre entreprise au poste de [poste].
+Après mûre réflexion, je me vois dans l'obligation de décliner cette offre.
+Cette décision n'a pas été facile à prendre, car j'ai beaucoup apprécié nos échanges.
+Je vous souhaite de trouver rapidement le profil qui correspondra à vos attentes.
+Je vous prie d'agréer, {destinataire|Madame, Monsieur}, mes salutations distinguées.
+[Votre nom]
+--- en
+Subject: Reply to your job offer
+{destinataire|Dear Sir or Madam},
+Thank you sincerely for offering me the position of [job title] at your company.
+After careful consideration, I have decided to decline the offer.
+This was not an easy decision, as I greatly enjoyed our conversations.
+I wish you every success in finding the right candidate.
+Kind regards,
+[Your name]
+
+=== travail.acceptation_offre
+titre: Acceptation d'une offre d'emploi | Accepting a job offer
+fr: Rédige l'acceptation de l'offre de {destinataire}.
+fr: Écris un mail pour accepter une proposition d'embauche.
+fr: J'ai besoin d'accepter une offre d'emploi par écrit stp
+fr: Prépare-moi une réponse positive à mon futur employeur.
+fr: acceptation d'offre d'emploi stp
+fr: J'accepte la proposition d'embauche, écris le mail de confirmation
+fr: Confirmer que j'accepte le poste
+fr: Rédige un message pour accepter l'offre de {destinataire} avec une rémunération de {montant}
+fr: Modèle de lettre d'acceptation d'une offre d'emploi
+fr: Je prends le poste, écris une réponse positive au recruteur
+fr: Écris un mail pour dire oui à une proposition de CDI
+fr: Peux-tu écrire une acceptation de proposition d'embauche ?
+fr: Courrier pour accepter une offre de travail
+fr: J'ai reçu une offre et je l'accepte, aide-moi à répondre
+fr: Fais-moi un mail pour confirmer mon embauche et ma date de début le {date}
+fr: Réponse favorable à une offre d'emploi
+fr: Prépare un message pour accepter le poste proposé
+fr: Je suis ravi de la proposition, rédige mon acceptation
+fr: Mail pour valider la proposition de contrat
+fr: On m'a proposé le poste et je dis oui, il faut répondre à l'entreprise
+fr: j'ai eu le job !! aide moi a confirmer que j'accepte
+fr: Rédige un mail pour confirmer que je prends le poste qu'on m'a offert
+fr: Comment répondre favorablement à une promesse d'embauche ?
+fr: Prépare ma réponse pour accepter le contrat proposé par {destinataire}
+fr: Ils m'ont fait une proposition et je veux la valider par écrit
+fr: je commence le {date}, ecris au recruteur que c'est ok pour moi
+fr: Écrivez à l'employeur que j'accepte leur proposition d'emploi aux conditions prévues
+fr: Il faut que je confirme mon arrivée dans l'entreprise après leur offre
+fr: Aide-moi à dire oui officiellement au poste qu'on vient de me proposer
+fr: J'ai reçu l'offre avec un salaire de {montant}, je veux l'accepter, rédige la réponse
+fr: Comment dire au recruteur que je suis ravi de rejoindre l'équipe ?
+fr: Rédige la confirmation que je prends le job et la date où je démarre
+fr: je veux confirmer mon embauche au RH, fais le mail
+fr: Prépare un message pour accepter le poste et remercier pour la confiance
+fr: J'accepte l'offre d'emploi, écris au recruteur pour confirmer que je rejoins l'entreprise
+fr: Rédige mon accord écrit sur la proposition de poste et le salaire proposé
+fr: Prépare une réponse enthousiaste pour dire oui au CDI qu'on m'a proposé
+fr: Confirme à l'employeur que j'accepte le poste et que je commence à la date prévue
+fr: Aide-moi à valider par écrit la promesse d'embauche que j'ai reçue
+fr: Écris que j'accepte le poste avec une rémunération de {montant}
+fr: Aide-moi à dire oui au poste qu'on m'a proposé.
+en: Write my acceptance of the job offer from {destinataire}.
+en: Draft an email accepting a job offer.
+en: I need to accept a job offer in writing, please.
+en: Accept a job offer please
+en: I accept the job offer, write the confirmation email
+en: Write an acceptance of the offer from {destinataire}
+en: Template for accepting an employment offer
+en: Draft a reply saying yes to the position, starting {date}
+en: Can you write an email to confirm I'm taking the job?
+en: I received an offer and I'm accepting it, help me respond
+en: Confirm acceptance of the job with a salary of {montant}
+en: They offered me the role and I'm saying yes, I need to reply to the company
+en: i got the job!! help me confirm i accept
+en: Write an email confirming I'm taking the position I was offered
+en: How do I respond positively to an offer letter?
+en: Prepare my reply accepting the contract offered by {destinataire}
+en: I start on {date}, tell the recruiter that works for me
+en: I want to officially say yes to the job I was just offered
+en: Help me confirm I'm joining the team on the agreed terms
+en: Draft the confirmation that I'm taking the job and when I'll start
+en: Write to HR that I accept their employment offer and thank them
+en: I'm accepting the job offer, write to the recruiter confirming I'll join the company
+en: Draft my written acceptance of the position and the proposed salary
+en: Tell the employer yes, I accept the job and will start on the agreed date
+en: Help me confirm in writing that I accept the employment offer
+en: Help me tell my future employer that I'm taking the job.
+--- fr
+Objet : Acceptation de votre proposition de poste
+{destinataire|Madame, Monsieur},
+Je vous remercie pour votre proposition et suis heureux(se) de vous confirmer que j'accepte le poste de [poste].
+J'accepte les conditions proposées, notamment une rémunération de {montant}.
+Je serai disponible pour commencer le {date}.
+Merci encore pour votre confiance, je me réjouis de rejoindre votre équipe.
+Cordialement,
+[Votre nom]
+--- en
+Subject: Acceptance of your job offer
+{destinataire|Dear Sir or Madam},
+Thank you for your offer; I am pleased to confirm that I accept the position of [job title].
+I accept the terms proposed, including a salary of {montant}.
+I will be available to start on {date}.
+Thank you again for your trust; I look forward to joining your team.
+Kind regards,
+[Your name]
+
+=== travail.recommandation
+titre: Lettre de recommandation | Recommendation letter
+fr: Rédige une lettre de recommandation pour {destinataire}.
+fr: Écris une recommandation pour un ancien collègue.
+fr: J'ai besoin d'une lettre de recommandation pour un ex-employé stp
+fr: Prépare-moi un courrier pour recommander quelqu'un qui a travaillé avec moi.
+fr: lettre de recommandation stp
+fr: Écris une lettre de recommandation pour un ancien salarié
+fr: Je dois recommander une personne qui a travaillé pour moi
+fr: Rédige une lettre de référence pour {destinataire}
+fr: Modèle de lettre de recommandation professionnelle
+fr: Courrier de recommandation pour un ex-collègue
+fr: Peux-tu écrire une recommandation pour quelqu'un qui cherche un emploi ?
+fr: Un ancien stagiaire me demande une lettre de recommandation, aide-moi
+fr: Fais-moi une lettre pour appuyer la candidature d'un ancien collègue
+fr: Rédige un témoignage professionnel sur un ancien employé
+fr: Je veux écrire une lettre de recommandation pour mon ancien collaborateur
+fr: Prépare une lettre de recommandation pour un ancien salarié
+fr: Lettre de référence professionnelle pour un ex-employé
+fr: Écris un courrier pour recommander un ancien membre de mon équipe
+fr: Aide-moi à rédiger une recommandation pour un candidat que je connais bien
+fr: Un ancien employé me demande de témoigner de son sérieux pour son futur employeur, aide-moi
+fr: mon stagiaire part, je veux ecrire un truc pour l'aider a trouver du boulot
+fr: Rédige un courrier où je vante les qualités d'une collègue qui postule ailleurs
+fr: Comment appuyer la candidature d'un ancien salarié auprès d'un recruteur ?
+fr: Prépare un texte qui recommande mon assistant pour son prochain poste
+fr: Je dois écrire pour {destinataire} que cette personne a fait un excellent travail chez nous
+fr: Une de mes anciennes employées a besoin d'une référence écrite, rédige-la
+fr: ecris un temoignage positif sur un ex collegue qui cherche du travail
+fr: Il faut que j'atteste des compétences d'un étudiant que j'ai encadré
+fr: Écrivez un courrier de soutien pour un collaborateur qui veut changer d'entreprise
+fr: J'ai été le manager de quelqu'un et je veux appuyer sa candidature par écrit
+fr: Aide-moi à rédiger une référence élogieuse pour mon ancien apprenti
+fr: Comment dire du bien d'un ancien salarié à l'entreprise qui veut l'embaucher ?
+fr: je veux soutenir la candidature de ma collegue, fais une lettre qui la met en valeur
+fr: Prépare un écrit qui garantit le sérieux et les qualités d'une personne que j'ai dirigée
+fr: Aide-moi à écrire un témoignage élogieux sur un ancien salarié.
+en: Write a recommendation letter for {destinataire}.
+en: Draft a reference letter for a former colleague.
+en: I need a recommendation letter for a former employee, please.
+en: Recommendation letter please
+en: Write a reference letter for a former employee
+en: I need to recommend someone who worked for me
+en: Draft a recommendation letter for {destinataire}
+en: Template for a professional recommendation letter
+en: Can you write a recommendation for a former colleague looking for a job?
+en: A former intern asked me for a reference, help me write it
+en: Prepare a letter vouching for a past coworker
+en: A former employee asked me to vouch for them with their next employer, help me
+en: my intern is leaving and i want to write something to help them get hired
+en: Write a letter praising a colleague who is applying elsewhere
+en: How do I support a former staff member's application to a recruiter?
+en: Prepare a reference for my assistant's next job
+en: I need to tell {destinataire} that this person did excellent work for us
+en: write a glowing reference for an ex coworker looking for work
+en: I managed someone and want to back their application in writing
+en: Help me draft a reference for the student I supervised
+en: Vouch for a team member who wants to move to another company
+en: Help me write a glowing reference for someone who used to work with me.
+--- fr
+Objet : Lettre de recommandation pour [nom de la personne]
+{destinataire|Madame, Monsieur},
+J'ai eu le plaisir de travailler avec [nom de la personne] pendant [durée], en qualité de [poste].
+Durant cette période, j'ai pu apprécier son sérieux, son autonomie et son sens du collectif.
+Elle ou il a notamment mené à bien [réalisation].
+Je recommande donc sans réserve cette personne pour le poste auquel elle ou il postule.
+Je reste à votre disposition pour tout renseignement complémentaire.
+Je vous prie d'agréer, {destinataire|Madame, Monsieur}, mes salutations distinguées.
+[Votre nom]
+--- en
+Subject: Recommendation letter for [person's name]
+{destinataire|Dear Sir or Madam},
+I had the pleasure of working with [person's name] for [duration] as [job title].
+During that time, I came to appreciate their reliability, independence and team spirit.
+They notably carried out [achievement] successfully.
+I therefore recommend them without reservation for the position they are applying for.
+I remain at your disposal for any further information.
+Kind regards,
+[Your name]
+
+=== travail.teletravail
+titre: Demande de télétravail | Remote work request
+fr: Rédige une demande de télétravail pour {destinataire}.
+fr: Écris un mail pour demander à travailler depuis chez moi.
+fr: J'ai besoin de demander du télétravail à mon responsable stp
+fr: Prépare-moi un courrier pour obtenir quelques jours de télétravail par semaine.
+fr: demande de télétravail stp
+fr: Je voudrais travailler de chez moi, écris la demande
+fr: Écris un mail pour demander du télétravail
+fr: Demande de télétravail à mon responsable à partir du {date}
+fr: Modèle de demande de télétravail
+fr: Rédige un courrier pour demander le travail à distance à {destinataire}
+fr: Je veux faire du télétravail deux jours par semaine, aide-moi à l'écrire
+fr: Peux-tu écrire une demande de télétravail ?
+fr: Courriel pour négocier le home office
+fr: Fais-moi un message pour obtenir le télétravail
+fr: Prépare une demande de télétravail régulier
+fr: Je souhaite télétravailler, il me faut un mail pour mon chef
+fr: Demande d'aménagement pour travailler à distance
+fr: Mail à mon manager pour passer en télétravail
+fr: Écris-moi une lettre pour demander à bosser depuis chez moi
+fr: J'aimerais bosser de chez moi deux jours par semaine, comment le demander à mon chef ?
+fr: le trajet me prend trop de temps, je voudrais travailler a la maison, ecris a mon manager
+fr: Rédige une demande pour travailler à distance une partie de la semaine
+fr: Prépare un mail aux RH pour faire du travail depuis mon domicile à partir du {date}
+fr: Je déménage loin du bureau, il faudrait que je puisse travailler de chez moi
+fr: aide moi a demander de faire du remote quelques jours
+fr: Comment convaincre ma direction de me laisser travailler depuis la maison ?
+fr: Écrivez à {destinataire} pour solliciter des journées de travail à domicile
+fr: Il faut que je demande à mon employeur l'autorisation de travailler hors du bureau
+fr: Avec mes enfants, ce serait plus simple de travailler chez moi, rédige la demande
+fr: je veux plus aller au bureau tous les jours, aide moi a demander du travail a distance
+fr: Prépare une demande pour organiser mon travail depuis mon domicile le vendredi
+fr: Rédige un courrier pour passer en partie à distance sur mon poste
+fr: Comment demander à mon responsable d'éviter les trajets en travaillant de la maison ?
+fr: J'ai tout le matériel pour travailler chez moi, écris pour le proposer à mon chef
+fr: Aide-moi à négocier le travail à distance avec mon employeur.
+en: Write a work-from-home request to {destinataire}.
+en: Draft an email asking to work from home.
+en: I need to ask my manager for remote work, please.
+en: Remote work request please
+en: I want to work from home, write the request
+en: Write an email asking for telework
+en: Request to work remotely starting {date}
+en: Draft a message to {destinataire} asking for home office days
+en: Template for a work from home request
+en: Can you write a letter to ask for remote working two days a week?
+en: Prepare a request to my manager for hybrid work
+en: I'd like to work from home two days a week, how do I ask my boss?
+en: my commute is too long, i want to work from my place, write to my manager
+en: Draft a request to work remotely part of the week
+en: Prepare an email to HR to start working from home from {date}
+en: I'm moving far from the office and need to be able to work from home
+en: help me ask to work remote a few days
+en: How do I convince management to let me do my job from my house?
+en: With the kids it would be easier to work from home, write the request
+en: Ask my employer for permission to work outside the office on Fridays
+en: I have all the equipment to work from my flat, propose it to my supervisor
+en: Help me request a few remote days a week from my employer.
+--- fr
+Objet : Demande de télétravail
+{destinataire|Madame, Monsieur},
+Je souhaiterais télétravailler [nombre] jour(s) par semaine, à compter du {date}.
+Mes missions actuelles, notamment [missions], peuvent être menées efficacement à distance.
+Je m'engage à rester joignable et à participer à toutes les réunions nécessaires.
+Je serais heureux(se) d'en discuter avec vous pour définir les modalités les plus adaptées.
+Je vous remercie de votre attention.
+Cordialement,
+[Votre nom]
+--- en
+Subject: Remote work request
+{destinataire|Dear Sir or Madam},
+I would like to work from home [number] day(s) per week, starting on {date}.
+My current duties, in particular [duties], can be carried out effectively remotely.
+I commit to remaining reachable and to attending all necessary meetings.
+I would be happy to discuss it with you to agree on the most suitable arrangements.
+Thank you for your attention.
+Kind regards,
+[Your name]
+
+=== travail.formation
+titre: Demande de formation | Training request
+fr: Rédige une demande de formation pour {destinataire}.
+fr: Écris un mail pour demander à suivre une formation.
+fr: J'ai besoin de demander une formation à mon employeur stp
+fr: Prépare-moi un courrier pour obtenir le financement d'une formation professionnelle.
+fr: demande de formation stp
+fr: Je voudrais suivre une formation, écris la demande à mon employeur
+fr: Écris un mail pour demander une formation professionnelle
+fr: Demande de financement d'une formation de {montant}
+fr: Modèle de demande de formation
+fr: Rédige une demande de formation professionnelle pour {destinataire}
+fr: Peux-tu écrire un courrier pour suivre une formation payée par l'entreprise ?
+fr: Courriel à mon responsable pour une demande de formation
+fr: Je veux me former, aide-moi à demander l'autorisation
+fr: Fais-moi un message pour demander à suivre une formation en [domaine]
+fr: Prépare une demande de congé de formation
+fr: Je voudrais suivre un cours, il me faut un mail pour mon chef
+fr: Demande d'autorisation d'absence pour une formation
+fr: Mail pour demander la prise en charge d'une formation
+fr: Écris-moi une lettre pour obtenir une formation continue
+fr: Je voudrais apprendre un nouveau logiciel pour mon poste, il faut que l'entreprise paie le cours
+fr: aide moi a demander a mon chef de suivre un stage de perfectionnement
+fr: Rédige une demande pour participer à une session pour développer mes compétences
+fr: Comment demander à mon employeur de financer un cours d'anglais ?
+fr: Prépare un mail aux RH pour m'inscrire à un module qui coûte {montant}
+fr: Je veux monter en compétences en gestion, écris à ma direction pour qu'elle me forme
+fr: j'aimerais passer une certification, faut que ma boite accepte, ecris la demande
+fr: Écrivez à {destinataire} pour obtenir l'accord de suivre un cursus professionnel
+fr: Il faut que je demande à mon manager de partir trois jours pour apprendre un nouvel outil
+fr: Aide-moi à demander qu'on me paie un cours pour évoluer dans mon métier
+fr: Rédige un courrier pour utiliser mon CPF avec l'accord de mon employeur
+fr: je veux me former en informatique sur mon temps de travail, aide moi a le demander
+fr: Comment justifier auprès de mon chef qu'un cours me rendrait plus efficace ?
+fr: Prépare une demande pour suivre une formation sécurité proposée par un organisme
+fr: J'ai trouvé un cours qui m'intéresse pour mon poste, rédige la demande à l'entreprise
+fr: Je suis salarié et je voudrais suivre une formation professionnelle, écris la demande à mon employeur
+fr: Rédige ma demande à la direction pour que l'entreprise finance une formation liée à mon poste
+fr: Prépare un mail aux RH pour obtenir l'autorisation de suivre une formation pendant mon temps de travail
+fr: Aide-moi à demander à mon manager l'accord pour une formation continue de quelques jours
+fr: Écris à mon employeur pour qu'il prenne en charge une formation qualifiante dans mon domaine
+fr: Demande à l'entreprise de financer une formation qui coûte {montant}
+fr: Aide-moi à demander l'autorisation de me former.
+en: Write a training request to {destinataire}.
+en: Draft an email asking to attend a training course.
+en: I need to ask my employer to approve a training course, please.
+en: Training request please
+en: I want to take a course, write the request to my employer
+en: Write an email asking to attend a professional training
+en: Request funding for a training course costing {montant}
+en: Draft a training request for {destinataire}
+en: Template for a training approval request
+en: Can you write a message asking my manager to approve a training course?
+en: Prepare a request for training leave
+en: I want to learn new software for my job and need the company to pay for the course
+en: help me ask my boss to attend a professional development session
+en: Draft a request to take a course that improves my skills
+en: How do I ask my employer to fund English lessons?
+en: Prepare an email to HR to enrol in a module that costs {montant}
+en: i'd like to get a certification, need my company to approve it
+en: Ask my manager to let me spend three days learning a new tool
+en: Help me request that work pays for a class to grow in my career
+en: How do I justify to my supervisor that a course would make me more effective?
+en: I found a course relevant to my role, write the request to my company
+en: I'm an employee and want to take a professional training course, write the request to my employer
+en: Ask my company to fund a training course related to my job
+en: Draft an email to HR requesting permission to attend training during working hours
+en: Help me get my manager's approval for a few days of continuing education
+en: Help me request permission and funding for a course.
+--- fr
+Objet : Demande de formation
+{destinataire|Madame, Monsieur},
+Je souhaiterais suivre la formation « [intitulé] », proposée par [organisme], du [dates].
+Cette formation me permettrait de renforcer mes compétences en [domaine], au bénéfice de mes missions actuelles.
+Son coût est de {montant}, et je m'organiserai pour assurer la continuité de mon travail pendant mon absence.
+Je vous remercie de bien vouloir étudier ma demande.
+Cordialement,
+[Votre nom]
+--- en
+Subject: Training request
+{destinataire|Dear Sir or Madam},
+I would like to attend the course "[course title]", offered by [provider], on [dates].
+This training would strengthen my skills in [field], to the benefit of my current duties.
+The cost is {montant}, and I will arrange my work to ensure continuity during my absence.
+Thank you for considering my request.
+Kind regards,
+[Your name]
+
+=== travail.relance_candidature
+titre: Relance de candidature | Application follow-up
+fr: Écris une relance pour ma candidature chez {destinataire}.
+fr: Rédige un mail de relance, je n'ai pas de nouvelles de ma candidature.
+fr: J'ai besoin de relancer un recruteur stp, personne ne m'a répondu.
+fr: Prépare-moi un message pour avoir des nouvelles après mon envoi de CV.
+fr: relance de candidature stp
+fr: Je n'ai pas de réponse à ma candidature, écris une relance
+fr: Écris un mail pour relancer un recruteur
+fr: Relance pour ma candidature envoyée le {date}
+fr: Modèle de mail de relance après une candidature
+fr: Rédige une relance à {destinataire} pour savoir où en est mon dossier
+fr: Peux-tu écrire un message de relance, j'attends une réponse depuis des semaines ?
+fr: Courriel pour relancer une entreprise après l'envoi de mon CV
+fr: Fais-moi un mail pour avoir des nouvelles de ma candidature
+fr: J'ai postulé il y a deux semaines sans retour, aide-moi à relancer
+fr: Prépare un message pour relancer le service recrutement
+fr: Relancer poliment un employeur potentiel
+fr: Je veux relancer une entreprise après ma candidature, écris le mail
+fr: Mail de relance suite à une candidature restée sans réponse
+fr: Écris-moi une lettre de relance pour un poste
+fr: J'ai postulé il y a deux semaines et toujours aucune nouvelle, comment je les relance ?
+fr: j'ai envoye mon CV y'a un moment et rien, ecris un mail pour savoir ou ca en est
+fr: Rédige un message pour demander au recruteur s'il a bien reçu mon dossier
+fr: Prépare un mail pour reprendre contact avec l'entreprise à qui j'ai envoyé ma candidature le {date}
+fr: Toujours pas de réponse à ma candidature, aide-moi à redemander poliment
+fr: Comment savoir si ma candidature est encore étudiée sans paraître insistant ?
+fr: Écrivez à {destinataire} pour connaître l'avancement de mon dossier de candidature
+fr: il faut que je rappelle ma candidature au RH, ils m'ont pas repondu
+fr: Il faut que j'envoie un petit rappel pour l'offre à laquelle j'ai répondu le mois dernier
+fr: Aide-moi à redire mon intérêt pour le poste auquel j'ai postulé, sans réponse depuis
+fr: Rédige une relance courtoise, j'attends un retour sur mon CV depuis longtemps
+fr: je sais pas si ils ont lu ma candidature, fais un message pour leur demander
+fr: Prépare un courrier pour savoir où en est le recrutement pour lequel j'ai postulé
+fr: Comment recontacter une entreprise silencieuse depuis l'envoi de ma candidature ?
+fr: J'ai répondu à une annonce sans retour, écris un mail pour réitérer ma motivation
+fr: Aide-moi à demander où en est mon dossier de candidature.
+en: Write a follow-up on my application to {destinataire}.
+en: Draft a follow-up email, I haven't heard back about my application.
+en: I need to chase a recruiter, please, nobody has replied.
+en: Follow-up on my application please
+en: I haven't heard back about my application, write a follow-up
+en: Write an email to chase a recruiter
+en: Follow up on my application sent on {date}
+en: Template for a follow-up email after applying
+en: Draft a follow-up to {destinataire} asking about the status of my application
+en: Can you write a message to check on my application after two weeks?
+en: Politely remind an employer about my application
+en: I applied two weeks ago and still no news, how do I follow up?
+en: sent my CV a while back and heard nothing, write an email to check in
+en: Draft a message asking the recruiter whether they received my application
+en: Prepare an email to get back in touch about the application I sent on {date}
+en: Still no answer on my application, help me ask again politely
+en: How do I check if my application is still being considered without being pushy?
+en: i don't know if they read my application, write to ask them
+en: Send a short reminder about the job I applied for last month
+en: Help me restate my interest in the role I applied to, no reply yet
+en: Write to ask where the hiring process stands for my application
+en: Help me ask for an update on my job application.
+--- fr
+Objet : Relance – candidature au poste de [poste]
+{destinataire|Madame, Monsieur},
+Je me permets de revenir vers vous au sujet de ma candidature au poste de [poste], envoyée le {date}.
+Je n'ai pas encore reçu de réponse et je souhaitais savoir où en était votre processus de recrutement.
+Ce poste continue de m'intéresser vivement, et je reste disponible pour un entretien.
+Je vous remercie de l'attention portée à ma demande.
+Cordialement,
+[Votre nom]
+--- en
+Subject: Follow-up – application for the position of [job title]
+{destinataire|Dear Sir or Madam},
+I am writing to follow up on my application for the position of [job title], sent on {date}.
+I have not yet received a reply and wanted to ask where your recruitment process stands.
+I remain very interested in this position and am available for an interview.
+Thank you for your attention.
+Kind regards,
+[Your name]
+
+=== travail.retraite
+titre: Annonce de départ en retraite | Retirement announcement
+fr: Écris un mail pour annoncer mon départ en retraite à {destinataire}.
+fr: Rédige un message d'adieu à mes collègues, je pars à la retraite.
+fr: J'ai besoin d'un mot pour annoncer ma retraite à l'équipe stp
+fr: Prépare-moi un courriel de départ à la retraite.
+fr: annonce de départ en retraite stp
+fr: Je prends ma retraite, écris un mail pour l'annoncer
+fr: Écris un message d'adieu pour mon pot de départ à la retraite
+fr: Mail à mes collègues pour annoncer mon départ en retraite le {date}
+fr: Modèle de mail de départ à la retraite
+fr: Rédige un mot pour annoncer que je pars à la retraite à {destinataire}
+fr: Peux-tu écrire un message pour dire au revoir à l'équipe avant la retraite ?
+fr: Courriel de départ à la retraite pour les collègues
+fr: Fais-moi un message pour inviter mes collègues à mon pot de retraite
+fr: Je quitte la vie active, aide-moi à prévenir toute l'entreprise
+fr: Prépare un mail de départ en retraite
+fr: Message d'au revoir à l'équipe, je pars en retraite
+fr: Annoncer ma retraite et remercier mes collègues
+fr: Je veux écrire un mail pour dire que c'est mon dernier jour avant la retraite
+fr: Écris-moi un message pour mon départ à la retraite
+fr: Je vais arrêter de travailler pour profiter de ma retraite, il faut l'annoncer à mon employeur
+fr: j'ai mes trimestres, je pars en retraite, ecris a ma direction
+fr: Rédige un courrier pour informer l'entreprise que je fais valoir mes droits à la retraite
+fr: Comment dire à mon patron que je cesse mon activité pour prendre ma retraite le {date} ?
+fr: Prépare un mail aux RH pour annoncer mon départ à la retraite
+fr: Après quarante ans de carrière, j'arrête, aide-moi à l'écrire à mon employeur
+fr: Écrivez à {destinataire} que je quitte l'entreprise pour partir en retraite
+fr: il est temps pour moi de raccrocher, faut prevenir la boite que je prends ma retraite
+fr: Il faut que j'informe officiellement mon employeur de la fin de ma carrière
+fr: Aide-moi à annoncer mon départ en retraite et à remercier l'équipe
+fr: J'ai l'âge légal, je veux partir, rédige la lettre pour mon employeur
+fr: je pars a la retraite l'an prochain, aide moi a prevenir mon chef par ecrit
+fr: Rédige le courrier qui annonce que je prends ma pension et quitte mon poste
+fr: Comment informer ma hiérarchie que je cesse de travailler pour la retraite ?
+fr: Prépare ma lettre de départ en retraite volontaire à remettre à la direction
+fr: Aide-moi à dire au revoir à mes collègues avant de prendre ma retraite.
+en: Write an email to {destinataire} announcing my retirement.
+en: Draft a farewell message to my colleagues, I'm retiring.
+en: I need a note to announce my retirement to the team, please.
+en: Retirement announcement please
+en: I'm retiring, write an email to tell my colleagues
+en: Write a farewell message for my retirement party
+en: Email to the team announcing my retirement on {date}
+en: Template for a retirement announcement
+en: Draft a note to {destinataire} saying I am retiring
+en: Can you write a goodbye message to my team before I retire?
+en: Prepare an email inviting colleagues to my retirement send-off
+en: I'm going to stop working and enjoy retirement, I need to tell my employer
+en: i've reached retirement age, write to management that i'm retiring
+en: Draft a letter informing the company I'm retiring on {date}
+en: How do I tell my boss I'm ending my career to retire?
+en: Prepare an email to HR announcing that I'm retiring
+en: After forty years of work I'm stopping, help me tell my employer
+en: it's time for me to hang up my boots, let the company know i'm retiring
+en: Help me announce my retirement and thank the team
+en: I'm going on pension next year, help me inform my manager in writing
+en: Write to {destinataire} that I am leaving the firm to retire
+en: Help me say goodbye to my coworkers before I retire.
+--- fr
+Objet : Mon départ à la retraite
+{destinataire|Chers collègues},
+Je souhaite vous annoncer que je prendrai ma retraite à compter du {date}.
+Après [nombre] années passées au sein de l'entreprise, c'est avec une certaine émotion que je tourne cette page.
+Je tiens à vous remercier pour votre soutien, votre bonne humeur et tout ce que nous avons partagé.
+Je vous invite à partager un moment convivial le [date du pot de départ] pour fêter cela ensemble.
+Je vous souhaite à toutes et à tous une belle continuation.
+[Votre nom]
+--- en
+Subject: My retirement
+{destinataire|Dear colleagues},
+I would like to let you know that I will retire on {date}.
+After [number] years with the company, it is with some emotion that I turn this page.
+I want to thank you for your support, your good spirits and everything we have shared.
+I invite you to a get-together on [farewell date] to celebrate it together.
+I wish you all the very best for the future.
+[Your name]
+
+=== travail.rupture_conventionnelle
+titre: Demande de rupture conventionnelle | Mutual termination agreement request
+fr: Rédige une demande de rupture conventionnelle pour {destinataire}.
+fr: Écris un courrier pour demander un entretien de rupture conventionnelle.
+fr: J'ai besoin de proposer une rupture conventionnelle à mon employeur stp
+fr: Prépare-moi une lettre pour négocier mon départ d'un commun accord.
+fr: rupture conventionnelle stp
+fr: Je veux demander une rupture conventionnelle, écris la lettre
+fr: Écris un mail pour proposer une rupture conventionnelle
+fr: Demande d'entretien pour une rupture conventionnelle à partir du {date}
+fr: Modèle de lettre de demande de rupture conventionnelle
+fr: Rédige un courrier de rupture conventionnelle pour {destinataire}
+fr: Je veux quitter mon entreprise d'un commun accord, aide-moi à l'écrire
+fr: Peux-tu écrire une demande de rupture conventionnelle de CDI ?
+fr: Courrier pour négocier mon départ avec indemnités
+fr: Fais-moi un message pour demander une rupture amiable de mon contrat
+fr: Prépare une demande d'entretien préalable à une rupture conventionnelle
+fr: Je voudrais partir avec une rupture conventionnelle plutôt que démissionner
+fr: Mail à mon employeur pour proposer un départ négocié
+fr: Demande de rupture du contrat de travail d'un commun accord
+fr: Écris-moi une lettre pour solliciter une rupture conventionnelle
+fr: Je veux partir mais en touchant le chômage, il faut proposer un départ négocié à mon employeur
+fr: j'aimerais qu'on se separe d'un commun accord avec ma boite, ecris la demande
+fr: Rédige un courrier pour proposer à mon patron une séparation à l'amiable
+fr: Comment demander à mon employeur de mettre fin à mon CDI d'un commun accord ?
+fr: Prépare une demande d'entretien pour discuter d'une rupture négociée de mon contrat
+fr: Je ne veux pas démissionner pour garder mes droits, aide-moi à proposer un accord de départ
+fr: Écrivez à {destinataire} pour solliciter une fin de contrat négociée entre nous
+fr: on s'entend plus avec mon employeur, je voudrais partir a l'amiable avec les indemnites
+fr: Il faut que je demande à la direction d'envisager une rupture amiable de mon contrat
+fr: Aide-moi à proposer à mon entreprise qu'on se quitte d'un commun accord à partir du {date}
+fr: J'ai un projet perso et je veux partir avec une indemnité, rédige la demande à mon chef
+fr: je veux quitter mon cdi sans demissionner, comment je le demande a mon patron ?
+fr: Rédige le courrier pour demander un entretien en vue d'une séparation conventionnelle
+fr: Comment proposer une fin de contrat à l'amiable sans braquer mon employeur ?
+fr: Prépare ma demande de départ négocié avec indemnités et droits au chômage
+fr: Aide-moi à demander à mon patron de quitter l'entreprise à l'amiable.
+en: Write a request for a mutual termination agreement to {destinataire}.
+en: Draft a letter asking to discuss a mutually agreed termination.
+en: I need to ask my employer for a mutual termination agreement, please.
+en: Mutual termination agreement request please
+en: I want to ask for a rupture conventionnelle, write the letter
+en: Write an email proposing a mutually agreed termination
+en: Request a meeting about a mutual termination agreement starting {date}
+en: Template for a mutual termination request
+en: Draft a letter to {destinataire} asking for an amicable end of my contract
+en: Can you write a request to negotiate my exit by mutual agreement?
+en: Prepare a message asking my employer for a negotiated departure
+en: I want to leave but keep unemployment benefits, so I need to propose a negotiated exit to my employer
+en: i'd like to part ways with my company by mutual agreement, write the request
+en: Draft a letter asking my boss for an amicable separation
+en: How do I ask my employer to end my permanent contract by mutual consent?
+en: Prepare a request for a meeting to discuss a negotiated termination of my contract
+en: I don't want to resign and lose my rights, help me propose a departure agreement
+en: Write to {destinataire} asking to end our employment relationship by mutual agreement
+en: things aren't working with my employer, i want to leave amicably with severance
+en: Help me suggest to my company that we part ways on agreed terms
+en: How do I propose a friendly end to my contract without upsetting my employer?
+en: Help me request an amicable exit from my company.
+--- fr
+Objet : Demande d'entretien en vue d'une rupture conventionnelle
+{destinataire|Madame, Monsieur},
+Employé(e) en tant que [poste] depuis le [date d'embauche], je souhaite envisager la fin de mon contrat de travail.
+Je vous propose donc d'organiser un entretien afin d'échanger sur une rupture conventionnelle.
+Je suis disponible à partir du {date}, et je pourrai me faire assister conformément à la procédure.
+Je reste à votre écoute pour définir ensemble les modalités de ce départ.
+Je vous prie d'agréer, {destinataire|Madame, Monsieur}, l'expression de mes salutations distinguées.
+[Votre nom]
+--- en
+Subject: Request to discuss a mutual termination agreement
+{destinataire|Dear Sir or Madam},
+Having been employed as [job title] since [start date], I wish to consider the end of my employment contract.
+I therefore suggest holding a meeting to discuss a mutual termination agreement.
+I am available from {date}, and I may be accompanied in accordance with the procedure.
+I remain open to defining the terms of this departure together.
+Kind regards,
+[Your name]

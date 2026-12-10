@@ -1,0 +1,3909 @@
+# © 2026 Tony dev web. Licence PolyForm Noncommercial 1.0.0 (voir LICENSE).
+# Modèles de code de Pioupiou (src/code.rs). Chaque modèle : un titre, des demandes d'exemple
+# (fr: / en:, la dernière de chaque langue est gardée pour le banc), puis le code dans chaque
+# langage connu (« --- python », « --- javascript », « --- rust », « --- bash », « --- sql »,
+# « --- html », « --- css », « --- json », « --- php », « --- c », « --- csharp »). Le premier langage est celui donné quand la demande n'en nomme
+# aucun. {fichier} est remplacé par le nom de fichier de la demande s'il y en a un.
+# Chaque code est vérifié par les tests (compilé, ou exécuté pour le SQL).
+
+=== lire_fichier
+titre: Lire un fichier texte ligne par ligne | Read a text file line by line
+fr: écris un code pour lire un fichier texte en {langue}
+fr: comment lire un fichier ligne par ligne en {langue}
+fr: fais-moi un script qui affiche le contenu d'un fichier
+fr: code pour ouvrir un fichier et lire chaque ligne
+fr: je veux lire le contenu d'un fichier texte en {langue}
+fr: afficher chaque ligne d'un fichier en {langue}
+fr: lire tout le texte d'un fichier
+fr: boucle sur les lignes d'un fichier
+fr: programme qui lit un fichier et affiche ses lignes
+en: write code to read a text file in {langue}
+en: how do I read a file line by line in {langue}
+en: script that prints the contents of a file
+en: print every line of a file in {langue}
+en: read the whole text of a file
+en: loop over the lines of a file
+en: code to open a file and read each line
+--- python
+with open("{fichier}", encoding="utf-8") as f:
+    for ligne in f:
+        print(ligne.rstrip("\n"))
+--- javascript
+const fs = require("fs");
+const lignes = fs.readFileSync("{fichier}", "utf8").split("\n");
+for (const ligne of lignes) {
+  console.log(ligne);
+}
+--- rust
+use std::fs::File;
+use std::io::{BufRead, BufReader};
+
+fn main() -> std::io::Result<()> {
+    let f = BufReader::new(File::open("{fichier}")?);
+    for ligne in f.lines() {
+        println!("{}", ligne?);
+    }
+    Ok(())
+}
+--- bash
+while IFS= read -r ligne; do
+  echo "$ligne"
+done < "{fichier}"
+--- php
+<?php
+foreach (file("{fichier}", FILE_IGNORE_NEW_LINES) as $ligne) {
+    echo $ligne, PHP_EOL;
+}
+--- csharp
+using System;
+using System.IO;
+
+class Programme
+{
+    static void Main()
+    {
+        foreach (string ligne in File.ReadLines("{fichier}"))
+            Console.WriteLine(ligne);
+    }
+}
+
+
+=== ecrire_fichier
+titre: Écrire du texte dans un fichier | Write text to a file
+fr: écris un code pour écrire du texte dans un fichier en {langue}
+fr: comment enregistrer du texte dans un fichier
+fr: script qui crée un fichier et écrit dedans
+fr: code pour sauvegarder une chaîne dans un fichier en {langue}
+fr: ajouter une ligne à la fin d'un fichier
+fr: écrire une chaîne dans un fichier texte en {langue}
+fr: créer un fichier avec du contenu
+fr: ajouter du texte à la fin d'un fichier
+fr: programme qui écrit des lignes dans un fichier texte
+en: write code to save text to a file in {langue}
+en: how to write a string to a file
+en: script that creates a file and writes to it
+en: write a string into a text file in {langue}
+en: create a file with some content
+en: append text at the end of a file
+en: code to append a line to a file
+--- python
+with open("{fichier}", "w", encoding="utf-8") as f:
+    f.write("Bonjour\n")
+    f.write("Deuxième ligne\n")
+--- javascript
+const fs = require("fs");
+fs.writeFileSync("{fichier}", "Bonjour\nDeuxième ligne\n", "utf8");
+--- rust
+use std::fs;
+
+fn main() -> std::io::Result<()> {
+    fs::write("{fichier}", "Bonjour\nDeuxième ligne\n")?;
+    Ok(())
+}
+--- bash
+echo "Bonjour" > "{fichier}"
+echo "Deuxième ligne" >> "{fichier}"
+--- php
+<?php
+file_put_contents("{fichier}", "Bonjour\nDeuxième ligne\n");
+file_put_contents("{fichier}", "Ligne ajoutée\n", FILE_APPEND);
+
+
+=== lire_csv
+titre: Lire un fichier CSV | Read a CSV file
+fr: écris un code pour lire un fichier CSV en {langue}
+fr: comment lire un fichier csv
+fr: script qui ouvre un tableau csv et affiche les colonnes
+fr: parcourir les lignes d'un fichier CSV en {langue}
+fr: lire un csv avec des en-têtes
+fr: ouvrir un fichier csv en {langue}
+fr: lire les colonnes d'un csv
+fr: importer un fichier CSV
+fr: programme qui lit un fichier csv ligne par ligne
+en: write code to read a CSV file in {langue}
+en: how to read a csv file
+en: loop over the rows of a CSV file with headers
+en: open a csv file in {langue}
+en: read the columns of a csv
+en: import a CSV file
+en: script that parses a csv file
+--- python
+import csv
+
+with open("{fichier}", newline="", encoding="utf-8") as f:
+    for ligne in csv.DictReader(f):
+        print(ligne)
+--- javascript
+const fs = require("fs");
+const [entete, ...lignes] = fs.readFileSync("{fichier}", "utf8").trim().split("\n");
+const colonnes = entete.split(",");
+for (const ligne of lignes) {
+  const valeurs = ligne.split(",");
+  const objet = Object.fromEntries(colonnes.map((c, i) => [c, valeurs[i]]));
+  console.log(objet);
+}
+--- php
+<?php
+$f = fopen("{fichier}", "r");
+$entetes = fgetcsv($f, null, ",", "\"", "");
+while (($valeurs = fgetcsv($f, null, ",", "\"", "")) !== false) {
+    print_r(array_combine($entetes, $valeurs));
+}
+fclose($f);
+
+
+=== lire_json
+titre: Lire un fichier JSON | Read a JSON file
+fr: écris un code pour lire un fichier JSON en {langue}
+fr: comment charger un fichier json
+fr: lire un json et afficher son contenu
+fr: script qui ouvre un fichier JSON en {langue}
+fr: parser un fichier json
+fr: charger des données json en {langue}
+fr: lire un fichier .json
+fr: ouvrir un json et récupérer les données
+fr: programme qui lit des données JSON depuis un fichier
+en: write code to read a JSON file in {langue}
+en: how to load a json file
+en: parse a json file and print it
+en: load json data in {langue}
+en: read a .json file
+en: open a json file and get the data
+en: script that loads JSON data from a file
+--- python
+import json
+
+with open("{fichier}", encoding="utf-8") as f:
+    donnees = json.load(f)
+print(donnees)
+--- javascript
+const fs = require("fs");
+const donnees = JSON.parse(fs.readFileSync("{fichier}", "utf8"));
+console.log(donnees);
+--- php
+<?php
+$donnees = json_decode(file_get_contents("{fichier}"), true);
+print_r($donnees);
+
+
+=== requete_http
+titre: Télécharger une page web (requête GET) | Download a web page (GET request)
+fr: écris un code pour faire une requête HTTP GET en {langue}
+fr: comment télécharger une page web
+fr: script qui récupère le contenu d'une URL
+fr: appeler une API en GET en {langue}
+fr: faire une requête http vers un site
+fr: télécharger le contenu d'une url en {langue}
+fr: faire un appel http
+fr: récupérer une page html depuis internet
+fr: programme qui télécharge une page internet
+en: write code to make an HTTP GET request in {langue}
+en: how to download a web page
+en: call an API with a GET request
+en: download the content of a url in {langue}
+en: make an http call
+en: fetch a web page from the internet
+en: script that fetches the content of a URL
+--- python
+from urllib.request import urlopen
+
+with urlopen("https://example.com") as reponse:
+    print(reponse.read().decode("utf-8"))
+--- javascript
+async function telecharger() {
+  const reponse = await fetch("https://example.com");
+  console.log(await reponse.text());
+}
+telecharger();
+--- bash
+curl -s "https://example.com"
+--- php
+<?php
+echo file_get_contents("https://example.com");
+
+
+=== trier_liste
+titre: Trier une liste | Sort a list
+fr: écris un code pour trier une liste en {langue}
+fr: comment trier un tableau de nombres
+fr: trier une liste par ordre croissant
+fr: code pour ranger des valeurs de la plus petite à la plus grande en {langue}
+fr: trier une liste dans l'ordre décroissant
+fr: trier des nombres en {langue}
+fr: ordonner une liste
+fr: classer les valeurs d'un tableau
+fr: programme qui trie des nombres
+en: write code to sort a list in {langue}
+en: how to sort an array of numbers
+en: sort a list in descending order
+en: sort numbers in {langue}
+en: order a list
+en: sort the values of an array
+en: code that sorts numbers in ascending order
+--- python
+nombres = [5, 2, 9, 1, 7]
+croissant = sorted(nombres)
+decroissant = sorted(nombres, reverse=True)
+print(croissant, decroissant)
+--- javascript
+const nombres = [5, 2, 9, 1, 7];
+const croissant = [...nombres].sort((a, b) => a - b);
+const decroissant = [...nombres].sort((a, b) => b - a);
+console.log(croissant, decroissant);
+--- rust
+fn main() {
+    let mut nombres = vec![5, 2, 9, 1, 7];
+    nombres.sort();
+    println!("{:?}", nombres);
+    nombres.reverse();
+    println!("{:?}", nombres);
+}
+--- php
+<?php
+$nombres = [5, 2, 9, 1, 7];
+sort($nombres);
+print_r($nombres);
+rsort($nombres);
+print_r($nombres);
+--- csharp
+using System;
+using System.Linq;
+
+class Programme
+{
+    static void Main()
+    {
+        int[] nombres = { 5, 2, 9, 1, 7 };
+        Console.WriteLine(string.Join(", ", nombres.OrderBy(n => n)));
+        Console.WriteLine(string.Join(", ", nombres.OrderByDescending(n => n)));
+    }
+}
+
+
+=== inverser_chaine
+titre: Inverser une chaîne de caractères | Reverse a string
+fr: écris un code pour inverser une chaîne en {langue}
+fr: comment retourner un mot à l'envers
+fr: inverser l'ordre des lettres d'un texte
+fr: fonction qui renverse une chaîne de caractères en {langue}
+fr: écrire un mot à l'envers en code
+fr: mettre un mot à l'envers en {langue}
+fr: inverser un texte
+fr: retourner une chaîne
+fr: programme qui inverse une chaîne
+en: write code to reverse a string in {langue}
+en: how to reverse a word
+en: function that reverses the characters of a string
+en: reverse a word in {langue}
+en: reverse a text
+en: print a string backwards
+en: program that prints a string backwards
+--- python
+def inverser(texte):
+    return texte[::-1]
+
+print(inverser("bonjour"))
+--- javascript
+function inverser(texte) {
+  return [...texte].reverse().join("");
+}
+console.log(inverser("bonjour"));
+--- rust
+fn inverser(texte: &str) -> String {
+    texte.chars().rev().collect()
+}
+
+fn main() {
+    println!("{}", inverser("bonjour"));
+}
+--- php
+<?php
+function inverser(string $texte): string {
+    return implode("", array_reverse(mb_str_split($texte)));
+}
+echo inverser("bonjour"), PHP_EOL;
+--- c
+#include <stdio.h>
+#include <string.h>
+
+void inverser(char *texte) {
+    size_t n = strlen(texte);
+    for (size_t i = 0; i < n / 2; i++) {
+        char t = texte[i];
+        texte[i] = texte[n - 1 - i];
+        texte[n - 1 - i] = t;
+    }
+}
+
+int main(void) {
+    char mot[] = "bonjour";
+    inverser(mot);
+    printf("%s\n", mot);
+    return 0;
+}
+--- csharp
+using System;
+
+class Programme
+{
+    static string Inverser(string texte)
+    {
+        char[] lettres = texte.ToCharArray();
+        Array.Reverse(lettres);
+        return new string(lettres);
+    }
+
+    static void Main() => Console.WriteLine(Inverser("bonjour"));
+}
+
+
+=== palindrome
+titre: Tester si un mot est un palindrome | Check whether a word is a palindrome
+fr: écris un code pour tester un palindrome en {langue}
+fr: comment savoir si un mot est un palindrome
+fr: fonction qui vérifie si une phrase se lit dans les deux sens
+fr: vérifier qu'un mot est un palindrome en {langue}
+fr: code palindrome
+fr: vérifier un palindrome en {langue}
+fr: est-ce que ce mot se lit pareil dans les deux sens
+fr: détecter si une phrase est un palindrome
+fr: programme qui détecte les palindromes
+en: write code to check a palindrome in {langue}
+en: how to know if a word is a palindrome
+en: function that checks if a string reads the same backwards
+en: check a palindrome in {langue}
+en: does this word read the same both ways
+en: detect whether a sentence is a palindrome
+en: palindrome checker program
+--- python
+def est_palindrome(texte):
+    lettres = [c.lower() for c in texte if c.isalnum()]
+    return lettres == lettres[::-1]
+
+print(est_palindrome("Esope reste ici et se repose"))
+--- javascript
+function estPalindrome(texte) {
+  const lettres = texte.toLowerCase().replace(/[^a-z0-9]/g, "");
+  return lettres === [...lettres].reverse().join("");
+}
+console.log(estPalindrome("Esope reste ici et se repose"));
+--- rust
+fn est_palindrome(texte: &str) -> bool {
+    let lettres: Vec<char> = texte.chars().filter(|c| c.is_alphanumeric()).flat_map(|c| c.to_lowercase()).collect();
+    lettres.iter().eq(lettres.iter().rev())
+}
+
+fn main() {
+    println!("{}", est_palindrome("Esope reste ici et se repose"));
+}
+--- php
+<?php
+function est_palindrome(string $texte): bool {
+    $lettres = strtolower(preg_replace('/[^a-z0-9]/i', '', $texte));
+    return $lettres === strrev($lettres);
+}
+var_dump(est_palindrome("Esope reste ici et se repose"));
+
+
+=== factorielle
+titre: Calculer une factorielle | Compute a factorial
+fr: écris une fonction factorielle en {langue}
+fr: comment calculer la factorielle d'un nombre
+fr: code pour calculer n factorielle
+fr: fonction récursive factorielle en {langue}
+fr: calculer 5! en programmation
+fr: calculer une factorielle en {langue}
+fr: factorielle de 10
+fr: fonction n!
+fr: programme qui calcule une factorielle
+en: write a factorial function in {langue}
+en: how to compute the factorial of a number
+en: recursive factorial function
+en: compute a factorial in {langue}
+en: factorial of 10
+en: n! function
+en: program that calculates n factorial
+--- python
+def factorielle(n):
+    resultat = 1
+    for i in range(2, n + 1):
+        resultat *= i
+    return resultat
+
+print(factorielle(5))
+--- javascript
+function factorielle(n) {
+  let resultat = 1;
+  for (let i = 2; i <= n; i++) resultat *= i;
+  return resultat;
+}
+console.log(factorielle(5));
+--- rust
+fn factorielle(n: u64) -> u64 {
+    (1..=n).product()
+}
+
+fn main() {
+    println!("{}", factorielle(5));
+}
+--- php
+<?php
+function factorielle(int $n): int {
+    $resultat = 1;
+    for ($i = 2; $i <= $n; $i++) {
+        $resultat *= $i;
+    }
+    return $resultat;
+}
+echo factorielle(5), PHP_EOL;
+--- c
+#include <stdio.h>
+
+unsigned long long factorielle(unsigned n) {
+    unsigned long long r = 1;
+    for (unsigned i = 2; i <= n; i++) r *= i;
+    return r;
+}
+
+int main(void) {
+    printf("%llu\n", factorielle(5));
+    return 0;
+}
+--- csharp
+using System;
+
+class Programme
+{
+    static long Factorielle(int n)
+    {
+        long r = 1;
+        for (int i = 2; i <= n; i++) r *= i;
+        return r;
+    }
+
+    static void Main() => Console.WriteLine(Factorielle(5));
+}
+
+
+=== fibonacci
+titre: Suite de Fibonacci | Fibonacci sequence
+fr: écris un code pour la suite de Fibonacci en {langue}
+fr: comment afficher les nombres de fibonacci
+fr: fonction fibonacci
+fr: calculer les 10 premiers termes de Fibonacci en {langue}
+fr: programme de la suite de fibonacci
+fr: afficher fibonacci en {langue}
+fr: les termes de la suite de fibonacci
+fr: nombres de fibonacci jusqu'à n
+fr: générer la suite de Fibonacci
+en: write code for the Fibonacci sequence in {langue}
+en: how to print fibonacci numbers
+en: fibonacci function
+en: print fibonacci in {langue}
+en: terms of the fibonacci sequence
+en: fibonacci numbers up to n
+en: generate the first terms of the Fibonacci sequence
+--- python
+def fibonacci(n):
+    a, b = 0, 1
+    termes = []
+    for _ in range(n):
+        termes.append(a)
+        a, b = b, a + b
+    return termes
+
+print(fibonacci(10))
+--- javascript
+function fibonacci(n) {
+  const termes = [];
+  let [a, b] = [0, 1];
+  for (let i = 0; i < n; i++) {
+    termes.push(a);
+    [a, b] = [b, a + b];
+  }
+  return termes;
+}
+console.log(fibonacci(10));
+--- rust
+fn fibonacci(n: usize) -> Vec<u64> {
+    let (mut a, mut b) = (0u64, 1u64);
+    let mut termes = Vec::with_capacity(n);
+    for _ in 0..n {
+        termes.push(a);
+        (a, b) = (b, a + b);
+    }
+    termes
+}
+
+fn main() {
+    println!("{:?}", fibonacci(10));
+}
+--- php
+<?php
+function fibonacci(int $n): array {
+    $termes = [];
+    [$a, $b] = [0, 1];
+    for ($i = 0; $i < $n; $i++) {
+        $termes[] = $a;
+        [$a, $b] = [$b, $a + $b];
+    }
+    return $termes;
+}
+echo implode(", ", fibonacci(10)), PHP_EOL;
+--- c
+#include <stdio.h>
+
+int main(void) {
+    unsigned long long a = 0, b = 1;
+    for (int i = 0; i < 10; i++) {
+        printf("%llu ", a);
+        unsigned long long t = a + b;
+        a = b;
+        b = t;
+    }
+    printf("\n");
+    return 0;
+}
+--- csharp
+using System;
+using System.Collections.Generic;
+
+class Programme
+{
+    static List<long> Fibonacci(int n)
+    {
+        var termes = new List<long>();
+        long a = 0, b = 1;
+        for (int i = 0; i < n; i++)
+        {
+            termes.Add(a);
+            (a, b) = (b, a + b);
+        }
+        return termes;
+    }
+
+    static void Main() => Console.WriteLine(string.Join(", ", Fibonacci(10)));
+}
+
+
+=== fizzbuzz
+titre: FizzBuzz | FizzBuzz
+fr: écris un fizzbuzz en {langue}
+fr: comment faire le fizzbuzz
+fr: code fizz buzz de 1 à 100
+fr: programme fizzbuzz en {langue}
+fr: afficher fizz pour 3 et buzz pour 5
+fr: fizzbuzz en {langue}
+fr: le jeu fizz buzz en code
+fr: multiples de 3 et de 5 fizz buzz
+fr: exercice fizzbuzz
+en: write fizzbuzz in {langue}
+en: how to do fizzbuzz
+en: fizz buzz from 1 to 100
+en: fizzbuzz in {langue}
+en: the fizz buzz game in code
+en: multiples of 3 and 5 fizz buzz
+en: fizzbuzz program
+--- python
+for i in range(1, 101):
+    if i % 15 == 0:
+        print("FizzBuzz")
+    elif i % 3 == 0:
+        print("Fizz")
+    elif i % 5 == 0:
+        print("Buzz")
+    else:
+        print(i)
+--- javascript
+for (let i = 1; i <= 100; i++) {
+  if (i % 15 === 0) console.log("FizzBuzz");
+  else if (i % 3 === 0) console.log("Fizz");
+  else if (i % 5 === 0) console.log("Buzz");
+  else console.log(i);
+}
+--- rust
+fn main() {
+    for i in 1..=100 {
+        match (i % 3, i % 5) {
+            (0, 0) => println!("FizzBuzz"),
+            (0, _) => println!("Fizz"),
+            (_, 0) => println!("Buzz"),
+            _ => println!("{}", i),
+        }
+    }
+}
+--- php
+<?php
+for ($i = 1; $i <= 100; $i++) {
+    if ($i % 15 === 0) {
+        echo "FizzBuzz\n";
+    } elseif ($i % 3 === 0) {
+        echo "Fizz\n";
+    } elseif ($i % 5 === 0) {
+        echo "Buzz\n";
+    } else {
+        echo $i, "\n";
+    }
+}
+--- c
+#include <stdio.h>
+
+int main(void) {
+    for (int i = 1; i <= 100; i++) {
+        if (i % 15 == 0) puts("FizzBuzz");
+        else if (i % 3 == 0) puts("Fizz");
+        else if (i % 5 == 0) puts("Buzz");
+        else printf("%d\n", i);
+    }
+    return 0;
+}
+--- csharp
+using System;
+
+class Programme
+{
+    static void Main()
+    {
+        for (int i = 1; i <= 100; i++)
+        {
+            if (i % 15 == 0) Console.WriteLine("FizzBuzz");
+            else if (i % 3 == 0) Console.WriteLine("Fizz");
+            else if (i % 5 == 0) Console.WriteLine("Buzz");
+            else Console.WriteLine(i);
+        }
+    }
+}
+
+
+=== nombre_premier
+titre: Tester si un nombre est premier | Check whether a number is prime
+fr: écris un code pour tester si un nombre est premier en {langue}
+fr: comment savoir si un nombre est premier
+fr: fonction qui vérifie les nombres premiers
+fr: afficher les nombres premiers jusqu'à 100 en {langue}
+fr: test de primalité
+fr: nombres premiers en {langue}
+fr: vérifier si 17 est premier
+fr: liste des nombres premiers
+fr: programme qui dit si un entier est premier
+en: write code to check if a number is prime in {langue}
+en: how to know if a number is prime
+en: print prime numbers up to 100
+en: prime numbers in {langue}
+en: check if 17 is prime
+en: list of prime numbers
+en: primality test function
+--- python
+def est_premier(n):
+    if n < 2:
+        return False
+    i = 2
+    while i * i <= n:
+        if n % i == 0:
+            return False
+        i += 1
+    return True
+
+print([n for n in range(100) if est_premier(n)])
+--- javascript
+function estPremier(n) {
+  if (n < 2) return false;
+  for (let i = 2; i * i <= n; i++) {
+    if (n % i === 0) return false;
+  }
+  return true;
+}
+console.log([...Array(100).keys()].filter(estPremier));
+--- rust
+fn est_premier(n: u64) -> bool {
+    if n < 2 {
+        return false;
+    }
+    let mut i = 2;
+    while i * i <= n {
+        if n % i == 0 {
+            return false;
+        }
+        i += 1;
+    }
+    true
+}
+
+fn main() {
+    let premiers: Vec<u64> = (0..100).filter(|&n| est_premier(n)).collect();
+    println!("{:?}", premiers);
+}
+--- php
+<?php
+function est_premier(int $n): bool {
+    if ($n < 2) {
+        return false;
+    }
+    for ($i = 2; $i * $i <= $n; $i++) {
+        if ($n % $i === 0) {
+            return false;
+        }
+    }
+    return true;
+}
+echo implode(", ", array_filter(range(0, 99), 'est_premier')), PHP_EOL;
+--- c
+#include <stdio.h>
+
+int est_premier(int n) {
+    if (n < 2) return 0;
+    for (int i = 2; i * i <= n; i++) {
+        if (n % i == 0) return 0;
+    }
+    return 1;
+}
+
+int main(void) {
+    for (int n = 0; n < 100; n++) {
+        if (est_premier(n)) printf("%d ", n);
+    }
+    printf("\n");
+    return 0;
+}
+--- csharp
+using System;
+using System.Linq;
+
+class Programme
+{
+    static bool EstPremier(int n)
+    {
+        if (n < 2) return false;
+        for (int i = 2; i * i <= n; i++)
+            if (n % i == 0) return false;
+        return true;
+    }
+
+    static void Main() => Console.WriteLine(string.Join(" ", Enumerable.Range(0, 100).Where(EstPremier)));
+}
+
+
+=== compter_mots
+titre: Compter les mots d'un texte | Count the words in a text
+fr: écris un code pour compter les mots d'un texte en {langue}
+fr: comment compter les occurrences de chaque mot
+fr: script qui compte les mots les plus fréquents
+fr: compter combien de fois chaque mot apparaît en {langue}
+fr: fréquence des mots dans une phrase
+fr: compter les mots en {langue}
+fr: nombre de mots dans un texte
+fr: occurrences des mots d'une phrase
+fr: fréquence des mots d'un petit texte
+fr: programme qui compte les mots
+en: write code to count the words in a text in {langue}
+en: how to count word occurrences
+en: script that finds the most frequent words
+en: count words in {langue}
+en: number of words in a text
+en: word occurrences in a sentence
+en: word frequency in a sentence
+en: word count of a short text
+en: word frequency program
+--- python
+from collections import Counter
+
+texte = "le chat et le chien et le lapin"
+compte = Counter(texte.lower().split())
+print(len(texte.split()), "mots")
+print(compte.most_common(3))
+--- javascript
+const texte = "le chat et le chien et le lapin";
+const compte = {};
+for (const mot of texte.toLowerCase().split(/\s+/)) {
+  compte[mot] = (compte[mot] || 0) + 1;
+}
+console.log(texte.split(/\s+/).length, "mots");
+console.log(Object.entries(compte).sort((a, b) => b[1] - a[1]).slice(0, 3));
+--- php
+<?php
+$texte = "le chat et le chien et le lapin";
+echo str_word_count($texte), " mots", PHP_EOL;
+$compte = array_count_values(explode(" ", strtolower($texte)));
+arsort($compte);
+print_r(array_slice($compte, 0, 3, true));
+
+
+=== dedoublonner
+titre: Supprimer les doublons d'une liste | Remove duplicates from a list
+fr: écris un code pour supprimer les doublons d'une liste en {langue}
+fr: comment enlever les éléments en double d'un tableau
+fr: garder les valeurs uniques d'une liste
+fr: dédoublonner une liste en {langue}
+fr: retirer les doublons en gardant l'ordre
+fr: enlever les doublons en {langue}
+fr: valeurs uniques d'un tableau
+fr: supprimer les répétitions d'une liste
+fr: programme qui enlève les doublons
+en: write code to remove duplicates from a list in {langue}
+en: how to remove duplicate items from an array
+en: keep only unique values in a list
+en: remove duplicates in {langue}
+en: unique values of an array
+en: remove repeated items from a list
+en: deduplicate a list while keeping order
+--- python
+valeurs = [3, 1, 3, 2, 1]
+uniques = list(dict.fromkeys(valeurs))
+print(uniques)
+--- javascript
+const valeurs = [3, 1, 3, 2, 1];
+const uniques = [...new Set(valeurs)];
+console.log(uniques);
+--- rust
+use std::collections::HashSet;
+
+fn main() {
+    let valeurs = vec![3, 1, 3, 2, 1];
+    let mut vus = HashSet::new();
+    let uniques: Vec<i32> = valeurs.into_iter().filter(|v| vus.insert(*v)).collect();
+    println!("{:?}", uniques);
+}
+--- php
+<?php
+$valeurs = [3, 1, 3, 2, 1];
+print_r(array_values(array_unique($valeurs)));
+--- csharp
+using System;
+using System.Linq;
+
+class Programme
+{
+    static void Main()
+    {
+        int[] valeurs = { 3, 1, 3, 2, 1 };
+        Console.WriteLine(string.Join(", ", valeurs.Distinct()));
+    }
+}
+
+
+=== somme_moyenne
+titre: Somme et moyenne d'une liste de nombres | Sum and average of a list of numbers
+fr: écris un code pour calculer la moyenne d'une liste en {langue}
+fr: comment faire la somme d'un tableau de nombres
+fr: calculer la somme et la moyenne de valeurs
+fr: moyenne d'une liste de notes en {langue}
+fr: additionner tous les nombres d'une liste
+fr: faire une moyenne en {langue}
+fr: somme des éléments d'une liste
+fr: calculer la moyenne de nombres
+fr: programme qui calcule une moyenne
+en: write code to compute the average of a list in {langue}
+en: how to sum an array of numbers
+en: compute the sum and mean of values
+en: compute an average in {langue}
+en: sum of the items of a list
+en: mean of some numbers
+en: average of a list of grades
+--- python
+notes = [12, 15, 9, 18]
+somme = sum(notes)
+moyenne = somme / len(notes)
+print(somme, moyenne)
+--- javascript
+const notes = [12, 15, 9, 18];
+const somme = notes.reduce((a, b) => a + b, 0);
+const moyenne = somme / notes.length;
+console.log(somme, moyenne);
+--- rust
+fn main() {
+    let notes = [12.0, 15.0, 9.0, 18.0];
+    let somme: f64 = notes.iter().sum();
+    let moyenne = somme / notes.len() as f64;
+    println!("{} {}", somme, moyenne);
+}
+--- php
+<?php
+$notes = [12, 15, 9, 18];
+$somme = array_sum($notes);
+$moyenne = $somme / count($notes);
+echo $somme, " ", $moyenne, PHP_EOL;
+--- c
+#include <stdio.h>
+
+int main(void) {
+    double notes[] = {12, 15, 9, 18};
+    int n = sizeof notes / sizeof notes[0];
+    double somme = 0;
+    for (int i = 0; i < n; i++) somme += notes[i];
+    printf("%g %g\n", somme, somme / n);
+    return 0;
+}
+--- csharp
+using System;
+using System.Linq;
+
+class Programme
+{
+    static void Main()
+    {
+        double[] notes = { 12, 15, 9, 18 };
+        Console.WriteLine($"{notes.Sum()} {notes.Average()}");
+    }
+}
+
+
+=== maximum_liste
+titre: Plus grand et plus petit élément d'une liste | Largest and smallest item of a list
+fr: écris un code pour trouver le maximum d'une liste en {langue}
+fr: comment trouver le plus grand nombre d'un tableau
+fr: trouver le minimum et le maximum de valeurs
+fr: plus grande valeur d'une liste en {langue}
+fr: chercher le plus petit élément d'une liste
+fr: valeur maximale en {langue}
+fr: trouver le minimum d'un tableau
+fr: le plus grand élément d'une liste
+fr: programme qui trouve le max
+en: write code to find the maximum of a list in {langue}
+en: how to find the largest number in an array
+en: find the min and max of values
+en: maximum value in {langue}
+en: find the minimum of an array
+en: largest item of a list
+en: get the smallest item of a list
+--- python
+valeurs = [4, 17, 8, 2]
+print(max(valeurs), min(valeurs))
+--- javascript
+const valeurs = [4, 17, 8, 2];
+console.log(Math.max(...valeurs), Math.min(...valeurs));
+--- rust
+fn main() {
+    let valeurs = [4, 17, 8, 2];
+    println!("{:?} {:?}", valeurs.iter().max(), valeurs.iter().min());
+}
+--- php
+<?php
+$valeurs = [4, 17, 8, 2];
+echo max($valeurs), " ", min($valeurs), PHP_EOL;
+--- c
+#include <stdio.h>
+
+int main(void) {
+    int v[] = {4, 17, 8, 2};
+    int n = sizeof v / sizeof v[0], max = v[0], min = v[0];
+    for (int i = 1; i < n; i++) {
+        if (v[i] > max) max = v[i];
+        if (v[i] < min) min = v[i];
+    }
+    printf("%d %d\n", max, min);
+    return 0;
+}
+
+
+=== date_du_jour
+titre: Afficher la date et l'heure actuelles | Show the current date and time
+fr: écris un code pour afficher la date du jour en {langue}
+fr: comment obtenir la date et l'heure actuelles
+fr: script qui affiche l'heure
+fr: récupérer la date d'aujourd'hui en {langue}
+fr: formater la date au format jour/mois/année
+fr: date d'aujourd'hui en {langue}
+fr: afficher l'heure actuelle
+fr: obtenir la date courante
+fr: programme qui donne la date et l'heure
+en: write code to print today's date in {langue}
+en: how to get the current date and time
+en: format the date as day/month/year
+en: today's date in {langue}
+en: show the current time
+en: get the current date
+en: script that shows the current time
+--- python
+from datetime import datetime
+
+maintenant = datetime.now()
+print(maintenant.strftime("%d/%m/%Y %H:%M"))
+--- javascript
+const maintenant = new Date();
+console.log(maintenant.toLocaleString("fr-FR"));
+--- bash
+date "+%d/%m/%Y %H:%M"
+--- php
+<?php
+echo date("d/m/Y H:i"), PHP_EOL;
+
+
+=== lister_dossier
+titre: Lister les fichiers d'un dossier | List the files in a folder
+fr: écris un code pour lister les fichiers d'un dossier en {langue}
+fr: comment afficher les fichiers d'un répertoire
+fr: parcourir un dossier et afficher les noms
+fr: script qui liste le contenu d'un répertoire en {langue}
+fr: obtenir la liste des fichiers d'un dossier
+fr: lister un répertoire en {langue}
+fr: afficher les fichiers d'un dossier
+fr: parcourir les fichiers d'un répertoire
+fr: programme qui liste un dossier
+en: write code to list the files in a folder in {langue}
+en: how to list a directory
+en: loop over the files of a folder
+en: list a directory in {langue}
+en: show the files of a folder
+en: iterate over the files of a directory
+en: script that prints the contents of a directory
+--- python
+import os
+
+for nom in sorted(os.listdir(".")):
+    print(nom)
+--- javascript
+const fs = require("fs");
+for (const nom of fs.readdirSync(".").sort()) {
+  console.log(nom);
+}
+--- rust
+use std::fs;
+
+fn main() -> std::io::Result<()> {
+    for entree in fs::read_dir(".")? {
+        println!("{}", entree?.file_name().to_string_lossy());
+    }
+    Ok(())
+}
+--- bash
+for f in *; do
+  echo "$f"
+done
+--- php
+<?php
+foreach (scandir(".") as $nom) {
+    if ($nom !== "." && $nom !== "..") {
+        echo $nom, PHP_EOL;
+    }
+}
+
+
+=== valider_email
+titre: Vérifier une adresse e-mail (expression régulière) | Validate an email address (regular expression)
+fr: écris un code pour vérifier une adresse email en {langue}
+fr: expression régulière pour valider un e-mail
+fr: regex email
+fr: tester si une adresse mail est valide en {langue}
+fr: fonction qui contrôle le format d'un email
+fr: valider un email en {langue}
+fr: regex pour une adresse e-mail
+fr: vérifier le format d'une adresse mail
+fr: programme qui valide une adresse électronique
+en: write code to validate an email address in {langue}
+en: regular expression to check an email
+en: regex for email addresses
+en: validate an email in {langue}
+en: regex for an email address
+en: check the format of an email address
+en: function that checks the format of an email
+--- python
+import re
+
+MOTIF = re.compile(r"^[^@\s]+@[^@\s]+\.[a-zA-Z]{2,}$")
+
+def email_valide(adresse):
+    return bool(MOTIF.match(adresse))
+
+print(email_valide("nom@exemple.fr"), email_valide("pas un email"))
+--- javascript
+const MOTIF = /^[^@\s]+@[^@\s]+\.[a-zA-Z]{2,}$/;
+function emailValide(adresse) {
+  return MOTIF.test(adresse);
+}
+console.log(emailValide("nom@exemple.fr"), emailValide("pas un email"));
+--- php
+<?php
+function email_valide(string $adresse): bool {
+    return filter_var($adresse, FILTER_VALIDATE_EMAIL) !== false;
+}
+var_dump(email_valide("nom@exemple.fr"), email_valide("pas un email"));
+
+
+=== renommer_fichiers
+titre: Renommer des fichiers en lot | Batch rename files
+fr: écris un script pour renommer plusieurs fichiers en {langue}
+fr: comment changer l'extension de tous les fichiers
+fr: renommer tous les .txt en .md
+fr: renommer des fichiers en masse en {langue}
+fr: script de renommage de fichiers
+fr: renommer des fichiers en {langue}
+fr: changer l'extension de plusieurs fichiers
+fr: renommer tous les fichiers d'un dossier
+fr: programme qui renomme les fichiers d'un dossier
+en: write a script to rename several files in {langue}
+en: how to change the extension of all files
+en: rename every .txt file to .md
+en: rename files in {langue}
+en: change the extension of several files
+en: rename all the files in a folder
+en: batch file renaming script
+--- bash
+for f in *.txt; do
+  [ -e "$f" ] || continue
+  mv -- "$f" "${f%.txt}.md"
+done
+--- python
+from pathlib import Path
+
+for f in Path(".").glob("*.txt"):
+    f.rename(f.with_suffix(".md"))
+--- php
+<?php
+foreach (glob("*.txt") as $f) {
+    rename($f, substr($f, 0, -4) . ".md");
+}
+
+
+=== serveur_web
+titre: Petit serveur web | Small web server
+fr: écris un serveur web en {langue}
+fr: comment lancer un petit serveur http
+fr: code d'un serveur web qui répond bonjour
+fr: créer un serveur local en {langue}
+fr: serveur http minimal
+fr: serveur http en {langue}
+fr: lancer un serveur sur localhost
+fr: petit serveur qui répond à une requête
+fr: programme qui sert une page sur localhost
+en: write a web server in {langue}
+en: how to start a small http server
+en: create a local server that says hello
+en: http server in {langue}
+en: start a server on localhost
+en: small server that answers requests
+en: minimal http server
+--- python
+from http.server import BaseHTTPRequestHandler, HTTPServer
+
+class Gestionnaire(BaseHTTPRequestHandler):
+    def do_GET(self):
+        self.send_response(200)
+        self.send_header("Content-Type", "text/plain; charset=utf-8")
+        self.end_headers()
+        self.wfile.write("Bonjour !".encode("utf-8"))
+
+HTTPServer(("127.0.0.1", 8000), Gestionnaire).serve_forever()
+--- javascript
+const http = require("http");
+http.createServer((requete, reponse) => {
+  reponse.writeHead(200, { "Content-Type": "text/plain; charset=utf-8" });
+  reponse.end("Bonjour !");
+}).listen(8000, "127.0.0.1");
+--- php
+<?php
+// Lancer avec : php -S 127.0.0.1:8000 serveur.php
+header("Content-Type: text/plain; charset=utf-8");
+echo "Bonjour !";
+
+
+=== nombre_aleatoire
+titre: Tirer un nombre au hasard | Pick a random number
+fr: écris un code pour tirer un nombre au hasard en {langue}
+fr: comment générer un nombre aléatoire
+fr: nombre aléatoire entre 1 et 100
+fr: choisir un élément au hasard dans une liste en {langue}
+fr: simuler un lancer de dé
+fr: nombre au hasard en {langue}
+fr: tirer au sort un nombre
+fr: générer un entier aléatoire
+fr: programme qui donne un nombre au hasard
+en: write code to pick a random number in {langue}
+en: how to generate a random number
+en: random number between 1 and 100
+en: random number in {langue}
+en: draw a number at random
+en: generate a random integer
+en: simulate a dice roll
+--- python
+import random
+
+print(random.randint(1, 100))
+print(random.choice(["pile", "face"]))
+--- javascript
+const nombre = Math.floor(Math.random() * 100) + 1;
+console.log(nombre);
+--- bash
+echo $(( RANDOM % 100 + 1 ))
+--- php
+<?php
+echo random_int(1, 100), PHP_EOL;
+echo ["pile", "face"][random_int(0, 1)], PHP_EOL;
+
+
+=== attendre
+titre: Faire une pause (attendre quelques secondes) | Pause (wait a few seconds)
+fr: écris un code pour attendre 5 secondes en {langue}
+fr: comment faire une pause dans un programme
+fr: mettre le programme en pause
+fr: attendre quelques secondes avant de continuer en {langue}
+fr: fonction sleep
+fr: faire une pause en {langue}
+fr: attendre deux secondes
+fr: mettre en pause le script
+fr: programme qui attend avant d'afficher
+en: write code to wait 5 seconds in {langue}
+en: how to pause a program
+en: sleep for a few seconds before continuing
+en: pause in {langue}
+en: wait two seconds
+en: pause the script
+en: sleep function
+--- python
+import time
+
+time.sleep(5)
+print("Fini")
+--- javascript
+setTimeout(() => {
+  console.log("Fini");
+}, 5000);
+--- rust
+use std::{thread, time::Duration};
+
+fn main() {
+    thread::sleep(Duration::from_secs(5));
+    println!("Fini");
+}
+--- bash
+sleep 5
+echo "Fini"
+--- php
+<?php
+sleep(5);
+echo "Fini", PHP_EOL;
+
+
+=== sql_select
+titre: Sélectionner des lignes avec un filtre (SQL) | Select rows with a filter (SQL)
+fr: écris une requête sql pour sélectionner les clients d'une ville
+fr: requête SQL avec un WHERE
+fr: comment filtrer des lignes en sql
+fr: sélectionner les lignes d'une table selon une condition
+fr: requête select triée par nom
+fr: requête select en sql
+fr: sélectionner des lignes avec une condition
+fr: filtrer une table par ville
+fr: afficher certaines colonnes d'une table en sql
+en: write an SQL query to select customers from a city
+en: SQL query with a WHERE clause
+en: how to filter rows in sql
+en: select query in sql
+en: select rows with a condition
+en: filter a table by city
+en: select the rows of a table that match a condition
+--- sql
+SELECT id, nom, ville
+FROM clients
+WHERE ville = 'Paris'
+ORDER BY nom;
+
+=== sql_jointure
+titre: Jointure entre deux tables (SQL) | Join two tables (SQL)
+fr: écris une requête sql avec une jointure
+fr: comment faire un JOIN entre deux tables
+fr: joindre la table clients et la table commandes
+fr: requête sql qui relie deux tables
+fr: jointure interne en sql
+fr: jointure sql entre clients et commandes
+fr: requête avec inner join
+fr: combiner deux tables en sql
+fr: afficher les commandes avec le nom du client
+en: write an SQL query with a join
+en: how to join two tables
+en: join the customers and orders tables
+en: sql join between customers and orders
+en: query with an inner join
+en: combine two tables in sql
+en: inner join in sql
+--- sql
+SELECT clients.nom, commandes.id, commandes.montant
+FROM commandes
+JOIN clients ON clients.id = commandes.client_id
+ORDER BY clients.nom;
+
+=== sql_compter_groupe
+titre: Compter et additionner par groupe (SQL GROUP BY) | Count and sum by group (SQL GROUP BY)
+fr: écris une requête sql pour compter par groupe
+fr: requête GROUP BY
+fr: comment compter les commandes par client en sql
+fr: total des montants par client
+fr: nombre de lignes par catégorie en sql
+fr: requête sql avec group by
+fr: compter par catégorie en sql
+fr: somme des montants par client
+fr: requête sql avec count et sum
+en: write an SQL query to count by group
+en: GROUP BY query
+en: how to count orders per customer in sql
+en: sql query with group by
+en: count per category in sql
+en: sum of amounts per customer
+en: total amount per customer
+--- sql
+SELECT client_id, COUNT(*) AS nombre, SUM(montant) AS total
+FROM commandes
+GROUP BY client_id
+ORDER BY total DESC;
+
+=== sql_creer_table
+titre: Créer une table (SQL) | Create a table (SQL)
+fr: écris une requête sql pour créer une table
+fr: comment créer une table en sql
+fr: CREATE TABLE pour des clients
+fr: créer une table avec une clé primaire
+fr: définir une table de base de données
+fr: créer une table en sql
+fr: requête create table
+fr: table avec un identifiant et un nom
+fr: script sql qui crée une table
+en: write an SQL query to create a table
+en: how to create a table in sql
+en: CREATE TABLE for customers
+en: create a table in sql
+en: create table query
+en: table with an id and a name
+en: create a table with a primary key
+--- sql
+CREATE TABLE clients (
+    id INTEGER PRIMARY KEY,
+    nom TEXT NOT NULL,
+    ville TEXT,
+    cree_le DATE DEFAULT CURRENT_DATE
+);
+
+=== page_html
+titre: Page HTML de base | Basic HTML page
+fr: écris une page html de base
+fr: code d'une page web simple
+fr: squelette html
+fr: modèle de page HTML vide
+fr: structure d'une page html
+fr: page html simple
+fr: structure de base d'une page web
+fr: document html vide
+fr: page web minimale en html
+en: write a basic html page
+en: code for a simple web page
+en: html boilerplate
+en: simple html page
+en: basic structure of a web page
+en: empty html document
+en: minimal web page in html
+--- html
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ma page</title>
+</head>
+<body>
+  <h1>Bonjour</h1>
+  <p>Mon premier paragraphe.</p>
+</body>
+</html>
+
+=== formulaire_html
+titre: Formulaire de contact HTML | HTML contact form
+fr: écris un formulaire de contact en html
+fr: code d'un formulaire html avec nom et email
+fr: formulaire html
+fr: créer un formulaire avec un bouton envoyer
+fr: champ email et message dans un formulaire
+fr: formulaire en html
+fr: formulaire avec un champ email
+fr: formulaire de contact pour un site
+fr: formulaire web de contact
+en: write a contact form in html
+en: html form with name and email
+en: create a form with a submit button
+en: form in html
+en: form with an email field
+en: contact form for a website
+en: web contact form
+--- html
+<form action="/contact" method="post">
+  <label>Nom <input type="text" name="nom" required></label>
+  <label>E-mail <input type="email" name="email" required></label>
+  <label>Message <textarea name="message" rows="5" required></textarea></label>
+  <button type="submit">Envoyer</button>
+</form>
+
+=== centrer_css
+titre: Centrer un élément (CSS) | Center an element (CSS)
+fr: comment centrer une div en css
+fr: centrer un élément horizontalement et verticalement
+fr: code css pour centrer un bloc
+fr: centrer du contenu au milieu de la page
+fr: css centrer avec flexbox
+fr: centrer un bloc en css
+fr: centrer une div au milieu de l'écran
+fr: alignement au centre avec flexbox
+fr: mettre un élément au centre en css
+en: how to center a div in css
+en: center an element horizontally and vertically
+en: center content in the middle of the page
+en: center a block in css
+en: center a div in the middle of the screen
+en: center alignment with flexbox
+en: css flexbox centering
+--- css
+.conteneur {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+=== bouton_css
+titre: Style d'un bouton (CSS) | Button style (CSS)
+fr: écris le css d'un joli bouton
+fr: styliser un bouton en css
+fr: bouton arrondi avec effet au survol
+fr: code css pour un bouton moderne
+fr: changer la couleur d'un bouton au survol
+fr: css d'un bouton
+fr: bouton coloré en css
+fr: effet de survol sur un bouton
+fr: style de bouton en css
+en: write css for a nice button
+en: style a button in css
+en: rounded button with a hover effect
+en: css for a button
+en: coloured button in css
+en: hover effect on a button
+en: change a button colour on hover
+--- css
+.bouton {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.bouton:hover {
+  background: #1d4ed8;
+}
+
+=== json_objet
+titre: Exemple d'objet JSON (une personne) | Sample JSON object (a person)
+fr: donne-moi un exemple d'objet json
+fr: structure json pour un utilisateur
+fr: écris un objet json avec un nom, un âge et un email
+fr: exemple de json pour une personne
+fr: format json d'un contact
+fr: objet JSON qui décrit un client
+fr: à quoi ressemble un objet json
+fr: modèle json pour un profil
+fr: écris un exemple json d'utilisateur
+en: give me a sample json object
+en: json structure for a user
+en: write a json object with a name, an age and an email
+en: json example for a person
+en: json format of a contact
+en: what does a json object look like
+en: json object describing a customer
+--- json
+{
+  "nom": "Marie Dupont",
+  "age": 34,
+  "email": "marie.dupont@exemple.fr",
+  "abonne": true,
+  "adresse": {
+    "rue": "12 rue des Lilas",
+    "ville": "Lyon",
+    "code_postal": "69003"
+  },
+  "telephones": ["06 12 34 56 78"]
+}
+
+=== json_liste
+titre: Liste d'objets en JSON (des produits) | JSON list of objects (products)
+fr: exemple de tableau json d'objets
+fr: liste de produits au format json
+fr: écris une liste d'objets en json
+fr: structure json pour plusieurs articles
+fr: tableau JSON avec des prix
+fr: format json d'un catalogue
+fr: exemple json d'une liste de produits
+fr: plusieurs objets json dans un tableau
+en: sample json array of objects
+en: list of products in json format
+en: write a list of objects in json
+en: json structure for several items
+en: json array with prices
+en: json example of a product catalogue
+--- json
+[
+  { "id": 1, "nom": "Chaise", "prix": 49.9, "stock": 12 },
+  { "id": 2, "nom": "Table", "prix": 189.0, "stock": 3 },
+  { "id": 3, "nom": "Lampe", "prix": 24.5, "stock": 0 }
+]
+
+=== json_config
+titre: Fichier de configuration JSON | JSON configuration file
+fr: exemple de fichier de configuration json
+fr: écris un fichier config json
+fr: configuration d'une application en json
+fr: structure json pour des réglages
+fr: fichier de paramètres au format json
+fr: config json avec un port et une base de données
+fr: exemple json de configuration
+en: sample json configuration file
+en: write a json config file
+en: application settings in json
+en: json structure for settings
+en: json config with a port and a database
+--- json
+{
+  "nom": "mon-application",
+  "version": "1.0.0",
+  "serveur": {
+    "hote": "127.0.0.1",
+    "port": 8080
+  },
+  "base_de_donnees": {
+    "type": "sqlite",
+    "fichier": "donnees.db"
+  },
+  "journal": {
+    "niveau": "info",
+    "fichier": "app.log"
+  }
+}
+
+=== json_reponse_api
+titre: Réponse d'une API en JSON | API response in JSON
+fr: exemple de réponse d'api en json
+fr: format json d'une réponse de serveur
+fr: écris une réponse api json avec des données et une pagination
+fr: structure json d'une réponse d'erreur
+fr: réponse json d'une api rest
+fr: exemple json renvoyé par une api
+fr: modèle de réponse json pour une api
+en: sample api response in json
+en: json format of a server response
+en: write a json api response with data and pagination
+en: json structure of an error response
+en: example json returned by a rest api
+--- json
+{
+  "statut": "ok",
+  "donnees": [
+    { "id": 1, "titre": "Premier article" },
+    { "id": 2, "titre": "Deuxième article" }
+  ],
+  "pagination": {
+    "page": 1,
+    "par_page": 2,
+    "total": 14
+  },
+  "erreurs": []
+}
+
+=== pair_impair
+titre: Tester si un nombre est pair ou impair | Check whether a number is even or odd
+fr: écris une fonction qui teste si un nombre est pair en {langue}
+fr: comment savoir si un nombre est pair ou impair
+fr: fonction pair impair
+fr: vérifier qu'un entier est pair en {langue}
+fr: tester la parité d'un nombre
+fr: dire si un nombre est impair
+fr: programme qui dit si un nombre est pair
+en: write a function that checks if a number is even in {langue}
+en: how to know if a number is even or odd
+en: even or odd function
+en: check the parity of an integer
+en: program that tells if a number is odd
+--- python
+def est_pair(n):
+    return n % 2 == 0
+
+for n in [4, 7]:
+    print(n, "pair" if est_pair(n) else "impair")
+--- javascript
+function estPair(n) {
+  return n % 2 === 0;
+}
+for (const n of [4, 7]) {
+  console.log(n, estPair(n) ? "pair" : "impair");
+}
+--- rust
+fn est_pair(n: i64) -> bool {
+    n % 2 == 0
+}
+
+fn main() {
+    for n in [4, 7] {
+        println!("{} {}", n, if est_pair(n) { "pair" } else { "impair" });
+    }
+}
+--- php
+<?php
+function est_pair(int $n): bool {
+    return $n % 2 === 0;
+}
+foreach ([4, 7] as $n) {
+    echo $n, " ", est_pair($n) ? "pair" : "impair", PHP_EOL;
+}
+--- c
+#include <stdio.h>
+
+int est_pair(int n) {
+    return n % 2 == 0;
+}
+
+int main(void) {
+    int nombres[] = {4, 7};
+    for (int i = 0; i < 2; i++) printf("%d %s\n", nombres[i], est_pair(nombres[i]) ? "pair" : "impair");
+    return 0;
+}
+
+
+=== pgcd
+titre: Plus grand commun diviseur (PGCD) | Greatest common divisor (GCD)
+fr: écris une fonction pgcd en {langue}
+fr: comment calculer le pgcd de deux nombres
+fr: algorithme d'Euclide
+fr: plus grand commun diviseur en {langue}
+fr: calculer le pgcd et le ppcm
+fr: fonction qui donne le PGCD
+fr: programme du pgcd de deux entiers
+en: write a gcd function in {langue}
+en: how to compute the gcd of two numbers
+en: euclidean algorithm
+en: greatest common divisor and least common multiple
+en: function that returns the GCD
+--- python
+def pgcd(a, b):
+    while b:
+        a, b = b, a % b
+    return a
+
+def ppcm(a, b):
+    return a * b // pgcd(a, b)
+
+print(pgcd(48, 18), ppcm(4, 6))
+--- javascript
+function pgcd(a, b) {
+  while (b !== 0) {
+    [a, b] = [b, a % b];
+  }
+  return a;
+}
+function ppcm(a, b) {
+  return (a * b) / pgcd(a, b);
+}
+console.log(pgcd(48, 18), ppcm(4, 6));
+--- rust
+fn pgcd(mut a: u64, mut b: u64) -> u64 {
+    while b != 0 {
+        (a, b) = (b, a % b);
+    }
+    a
+}
+
+fn ppcm(a: u64, b: u64) -> u64 {
+    a * b / pgcd(a, b)
+}
+
+fn main() {
+    println!("{} {}", pgcd(48, 18), ppcm(4, 6));
+}
+--- php
+<?php
+function pgcd(int $a, int $b): int {
+    while ($b !== 0) {
+        [$a, $b] = [$b, $a % $b];
+    }
+    return $a;
+}
+function ppcm(int $a, int $b): int {
+    return intdiv($a * $b, pgcd($a, $b));
+}
+echo pgcd(48, 18), " ", ppcm(4, 6), PHP_EOL;
+--- c
+#include <stdio.h>
+
+unsigned pgcd(unsigned a, unsigned b) {
+    while (b != 0) {
+        unsigned t = a % b;
+        a = b;
+        b = t;
+    }
+    return a;
+}
+
+int main(void) {
+    printf("%u %u\n", pgcd(48, 18), 4 * 6 / pgcd(4, 6));
+    return 0;
+}
+--- csharp
+using System;
+
+class Programme
+{
+    static int Pgcd(int a, int b)
+    {
+        while (b != 0) (a, b) = (b, a % b);
+        return a;
+    }
+
+    static void Main() => Console.WriteLine(Pgcd(48, 18));
+}
+
+
+=== convertir_temperature
+titre: Convertir des degrés Celsius et Fahrenheit | Convert Celsius and Fahrenheit
+fr: écris une fonction pour convertir des celsius en fahrenheit en {langue}
+fr: comment convertir une température
+fr: conversion de degrés celsius en fahrenheit
+fr: transformer des fahrenheit en celsius en {langue}
+fr: fonction de conversion de température
+fr: programme qui convertit les degrés
+en: write a function to convert celsius to fahrenheit in {langue}
+en: how to convert a temperature
+en: fahrenheit to celsius conversion
+en: temperature conversion function
+--- python
+def celsius_vers_fahrenheit(c):
+    return c * 9 / 5 + 32
+
+def fahrenheit_vers_celsius(f):
+    return (f - 32) * 5 / 9
+
+print(celsius_vers_fahrenheit(100), round(fahrenheit_vers_celsius(98.6), 1))
+--- javascript
+function celsiusVersFahrenheit(c) {
+  return (c * 9) / 5 + 32;
+}
+function fahrenheitVersCelsius(f) {
+  return ((f - 32) * 5) / 9;
+}
+console.log(celsiusVersFahrenheit(100), fahrenheitVersCelsius(98.6).toFixed(1));
+--- rust
+fn celsius_vers_fahrenheit(c: f64) -> f64 {
+    c * 9.0 / 5.0 + 32.0
+}
+
+fn fahrenheit_vers_celsius(f: f64) -> f64 {
+    (f - 32.0) * 5.0 / 9.0
+}
+
+fn main() {
+    println!("{} {:.1}", celsius_vers_fahrenheit(100.0), fahrenheit_vers_celsius(98.6));
+}
+--- php
+<?php
+function celsius_vers_fahrenheit(float $c): float {
+    return $c * 9 / 5 + 32;
+}
+function fahrenheit_vers_celsius(float $f): float {
+    return ($f - 32) * 5 / 9;
+}
+echo celsius_vers_fahrenheit(100), " ", round(fahrenheit_vers_celsius(98.6), 1), PHP_EOL;
+
+=== compter_voyelles
+titre: Compter les voyelles d'un texte | Count the vowels in a text
+fr: écris une fonction qui compte les voyelles en {langue}
+fr: comment compter les voyelles d'un mot
+fr: nombre de voyelles dans une phrase
+fr: compter les lettres a e i o u en {langue}
+fr: fonction qui compte les voyelles d'une chaîne
+fr: programme qui compte les voyelles
+en: write a function that counts vowels in {langue}
+en: how to count the vowels in a word
+en: number of vowels in a sentence
+en: function that counts the vowels of a string
+--- python
+def compter_voyelles(texte):
+    return sum(1 for c in texte.lower() if c in "aeiouy")
+
+print(compter_voyelles("Bonjour tout le monde"))
+--- javascript
+function compterVoyelles(texte) {
+  return [...texte.toLowerCase()].filter((c) => "aeiouy".includes(c)).length;
+}
+console.log(compterVoyelles("Bonjour tout le monde"));
+--- rust
+fn compter_voyelles(texte: &str) -> usize {
+    texte.to_lowercase().chars().filter(|c| "aeiouy".contains(*c)).count()
+}
+
+fn main() {
+    println!("{}", compter_voyelles("Bonjour tout le monde"));
+}
+--- php
+<?php
+function compter_voyelles(string $texte): int {
+    return preg_match_all('/[aeiouy]/i', $texte);
+}
+echo compter_voyelles("Bonjour tout le monde"), PHP_EOL;
+
+=== filtrer_liste
+titre: Filtrer une liste (garder les nombres pairs) | Filter a list (keep even numbers)
+fr: écris un code pour filtrer une liste en {langue}
+fr: comment garder seulement les nombres pairs d'une liste
+fr: filtrer les éléments d'un tableau selon une condition
+fr: utiliser filter en {langue}
+fr: enlever les nombres impairs d'une liste
+fr: programme qui filtre une liste
+en: write code to filter a list in {langue}
+en: how to keep only the even numbers of a list
+en: filter array items with a condition
+en: remove odd numbers from a list
+--- python
+nombres = [1, 2, 3, 4, 5, 6]
+pairs = [n for n in nombres if n % 2 == 0]
+print(pairs)
+--- javascript
+const nombres = [1, 2, 3, 4, 5, 6];
+const pairs = nombres.filter((n) => n % 2 === 0);
+console.log(pairs);
+--- rust
+fn main() {
+    let nombres = vec![1, 2, 3, 4, 5, 6];
+    let pairs: Vec<i32> = nombres.into_iter().filter(|n| n % 2 == 0).collect();
+    println!("{:?}", pairs);
+}
+--- php
+<?php
+$nombres = [1, 2, 3, 4, 5, 6];
+$pairs = array_values(array_filter($nombres, fn($n) => $n % 2 === 0));
+print_r($pairs);
+
+=== carres_liste
+titre: Appliquer une fonction à chaque élément (carrés) | Apply a function to each item (squares)
+fr: écris un code pour mettre au carré chaque élément d'une liste en {langue}
+fr: comment appliquer une fonction à tous les éléments d'un tableau
+fr: utiliser map en {langue}
+fr: transformer chaque élément d'une liste
+fr: calculer le carré de chaque nombre
+fr: programme qui double chaque valeur d'une liste
+en: write code to square each item of a list in {langue}
+en: how to apply a function to every array item
+en: use map in {langue}
+en: double every value of a list
+--- python
+nombres = [1, 2, 3, 4]
+carres = [n * n for n in nombres]
+doubles = list(map(lambda n: n * 2, nombres))
+print(carres, doubles)
+--- javascript
+const nombres = [1, 2, 3, 4];
+const carres = nombres.map((n) => n * n);
+const doubles = nombres.map((n) => n * 2);
+console.log(carres, doubles);
+--- rust
+fn main() {
+    let nombres = vec![1, 2, 3, 4];
+    let carres: Vec<i32> = nombres.iter().map(|n| n * n).collect();
+    let doubles: Vec<i32> = nombres.iter().map(|n| n * 2).collect();
+    println!("{:?} {:?}", carres, doubles);
+}
+--- php
+<?php
+$nombres = [1, 2, 3, 4];
+$carres = array_map(fn($n) => $n * $n, $nombres);
+$doubles = array_map(fn($n) => $n * 2, $nombres);
+print_r($carres);
+print_r($doubles);
+
+=== remplacer_texte
+titre: Remplacer un mot dans un texte | Replace a word in a text
+fr: écris un code pour remplacer un mot dans un texte en {langue}
+fr: comment remplacer une partie d'une chaîne
+fr: remplacer toutes les occurrences d'un mot
+fr: chercher et remplacer dans une chaîne en {langue}
+fr: fonction replace
+fr: programme qui remplace du texte
+en: write code to replace a word in a text in {langue}
+en: how to replace part of a string
+en: replace all occurrences of a word
+en: search and replace in a string
+--- python
+texte = "le chat dort, le chat mange"
+print(texte.replace("chat", "chien"))
+--- javascript
+const texte = "le chat dort, le chat mange";
+console.log(texte.replaceAll("chat", "chien"));
+--- rust
+fn main() {
+    let texte = "le chat dort, le chat mange";
+    println!("{}", texte.replace("chat", "chien"));
+}
+--- php
+<?php
+$texte = "le chat dort, le chat mange";
+echo str_replace("chat", "chien", $texte), PHP_EOL;
+
+=== decouper_chaine
+titre: Découper une chaîne et la recoller | Split a string and join it back
+fr: écris un code pour découper une chaîne en {langue}
+fr: comment séparer une phrase en mots
+fr: découper un texte avec une virgule
+fr: split et join en {langue}
+fr: transformer une liste en chaîne de caractères
+fr: programme qui coupe une chaîne en morceaux
+en: write code to split a string in {langue}
+en: how to split a sentence into words
+en: split a text on commas
+en: turn a list into a string
+--- python
+ligne = "pomme,poire,banane"
+fruits = ligne.split(",")
+print(fruits)
+print(" | ".join(fruits))
+--- javascript
+const ligne = "pomme,poire,banane";
+const fruits = ligne.split(",");
+console.log(fruits);
+console.log(fruits.join(" | "));
+--- rust
+fn main() {
+    let ligne = "pomme,poire,banane";
+    let fruits: Vec<&str> = ligne.split(',').collect();
+    println!("{:?}", fruits);
+    println!("{}", fruits.join(" | "));
+}
+--- php
+<?php
+$ligne = "pomme,poire,banane";
+$fruits = explode(",", $ligne);
+print_r($fruits);
+echo implode(" | ", $fruits), PHP_EOL;
+
+=== parcourir_dictionnaire
+titre: Parcourir un dictionnaire (clés et valeurs) | Loop over a dictionary (keys and values)
+fr: écris un code pour parcourir un dictionnaire en {langue}
+fr: comment boucler sur les clés et les valeurs
+fr: afficher chaque clé et sa valeur
+fr: parcourir un tableau associatif en {langue}
+fr: utiliser une map clé valeur
+fr: programme qui parcourt un dictionnaire
+en: write code to loop over a dictionary in {langue}
+en: how to iterate over keys and values
+en: print each key and its value
+en: iterate over an associative array
+--- python
+prix = {"pain": 1.2, "lait": 0.95, "oeufs": 2.5}
+for produit, valeur in prix.items():
+    print(produit, valeur)
+--- javascript
+const prix = { pain: 1.2, lait: 0.95, oeufs: 2.5 };
+for (const [produit, valeur] of Object.entries(prix)) {
+  console.log(produit, valeur);
+}
+--- rust
+use std::collections::BTreeMap;
+
+fn main() {
+    let prix = BTreeMap::from([("pain", 1.2), ("lait", 0.95), ("oeufs", 2.5)]);
+    for (produit, valeur) in &prix {
+        println!("{} {}", produit, valeur);
+    }
+}
+--- php
+<?php
+$prix = ["pain" => 1.2, "lait" => 0.95, "oeufs" => 2.5];
+foreach ($prix as $produit => $valeur) {
+    echo $produit, " ", $valeur, PHP_EOL;
+}
+
+=== recherche_dichotomique
+titre: Recherche dichotomique dans une liste triée | Binary search in a sorted list
+fr: écris une recherche dichotomique en {langue}
+fr: comment chercher un élément dans une liste triée rapidement
+fr: algorithme de recherche binaire
+fr: fonction de recherche par dichotomie en {langue}
+fr: trouver la position d'une valeur dans un tableau trié
+fr: programme de recherche dichotomique
+en: write a binary search in {langue}
+en: how to quickly find an item in a sorted list
+en: binary search algorithm
+en: find the index of a value in a sorted array
+--- python
+def recherche_dichotomique(liste, cible):
+    debut, fin = 0, len(liste) - 1
+    while debut <= fin:
+        milieu = (debut + fin) // 2
+        if liste[milieu] == cible:
+            return milieu
+        if liste[milieu] < cible:
+            debut = milieu + 1
+        else:
+            fin = milieu - 1
+    return -1
+
+print(recherche_dichotomique([1, 3, 5, 7, 9, 11], 7))
+--- javascript
+function rechercheDichotomique(liste, cible) {
+  let debut = 0;
+  let fin = liste.length - 1;
+  while (debut <= fin) {
+    const milieu = Math.floor((debut + fin) / 2);
+    if (liste[milieu] === cible) return milieu;
+    if (liste[milieu] < cible) debut = milieu + 1;
+    else fin = milieu - 1;
+  }
+  return -1;
+}
+console.log(rechercheDichotomique([1, 3, 5, 7, 9, 11], 7));
+--- rust
+fn recherche_dichotomique(liste: &[i32], cible: i32) -> Option<usize> {
+    let (mut debut, mut fin) = (0usize, liste.len());
+    while debut < fin {
+        let milieu = (debut + fin) / 2;
+        if liste[milieu] == cible {
+            return Some(milieu);
+        }
+        if liste[milieu] < cible {
+            debut = milieu + 1;
+        } else {
+            fin = milieu;
+        }
+    }
+    None
+}
+
+fn main() {
+    println!("{:?}", recherche_dichotomique(&[1, 3, 5, 7, 9, 11], 7));
+}
+--- php
+<?php
+function recherche_dichotomique(array $liste, int $cible): int {
+    $debut = 0;
+    $fin = count($liste) - 1;
+    while ($debut <= $fin) {
+        $milieu = intdiv($debut + $fin, 2);
+        if ($liste[$milieu] === $cible) {
+            return $milieu;
+        }
+        if ($liste[$milieu] < $cible) {
+            $debut = $milieu + 1;
+        } else {
+            $fin = $milieu - 1;
+        }
+    }
+    return -1;
+}
+echo recherche_dichotomique([1, 3, 5, 7, 9, 11], 7), PHP_EOL;
+--- c
+#include <stdio.h>
+
+int recherche_dichotomique(const int *t, int n, int cible) {
+    int debut = 0, fin = n - 1;
+    while (debut <= fin) {
+        int milieu = debut + (fin - debut) / 2;
+        if (t[milieu] == cible) return milieu;
+        if (t[milieu] < cible) debut = milieu + 1;
+        else fin = milieu - 1;
+    }
+    return -1;
+}
+
+int main(void) {
+    int t[] = {1, 3, 5, 7, 9, 11};
+    printf("%d\n", recherche_dichotomique(t, 6, 7));
+    return 0;
+}
+--- csharp
+using System;
+
+class Programme
+{
+    static int RechercheDichotomique(int[] t, int cible)
+    {
+        int debut = 0, fin = t.Length - 1;
+        while (debut <= fin)
+        {
+            int milieu = debut + (fin - debut) / 2;
+            if (t[milieu] == cible) return milieu;
+            if (t[milieu] < cible) debut = milieu + 1;
+            else fin = milieu - 1;
+        }
+        return -1;
+    }
+
+    static void Main() => Console.WriteLine(RechercheDichotomique(new[] { 1, 3, 5, 7, 9, 11 }, 7));
+}
+
+
+=== tri_bulles
+titre: Tri à bulles | Bubble sort
+fr: écris un tri à bulles en {langue}
+fr: comment fonctionne le tri à bulles
+fr: algorithme de tri à bulles
+fr: implémenter un tri à bulles en {langue}
+fr: trier une liste sans fonction toute faite
+fr: programme de tri à bulles
+en: write a bubble sort in {langue}
+en: how does bubble sort work
+en: bubble sort algorithm
+en: sort a list without a built-in function
+--- python
+def tri_bulles(liste):
+    l = list(liste)
+    for i in range(len(l)):
+        for j in range(len(l) - 1 - i):
+            if l[j] > l[j + 1]:
+                l[j], l[j + 1] = l[j + 1], l[j]
+    return l
+
+print(tri_bulles([5, 2, 9, 1, 7]))
+--- javascript
+function triBulles(liste) {
+  const l = [...liste];
+  for (let i = 0; i < l.length; i++) {
+    for (let j = 0; j < l.length - 1 - i; j++) {
+      if (l[j] > l[j + 1]) [l[j], l[j + 1]] = [l[j + 1], l[j]];
+    }
+  }
+  return l;
+}
+console.log(triBulles([5, 2, 9, 1, 7]));
+--- rust
+fn tri_bulles(liste: &mut [i32]) {
+    let n = liste.len();
+    for i in 0..n {
+        for j in 0..n.saturating_sub(1 + i) {
+            if liste[j] > liste[j + 1] {
+                liste.swap(j, j + 1);
+            }
+        }
+    }
+}
+
+fn main() {
+    let mut l = [5, 2, 9, 1, 7];
+    tri_bulles(&mut l);
+    println!("{:?}", l);
+}
+--- php
+<?php
+function tri_bulles(array $l): array {
+    $n = count($l);
+    for ($i = 0; $i < $n; $i++) {
+        for ($j = 0; $j < $n - 1 - $i; $j++) {
+            if ($l[$j] > $l[$j + 1]) {
+                [$l[$j], $l[$j + 1]] = [$l[$j + 1], $l[$j]];
+            }
+        }
+    }
+    return $l;
+}
+print_r(tri_bulles([5, 2, 9, 1, 7]));
+--- c
+#include <stdio.h>
+
+void tri_bulles(int *t, int n) {
+    for (int i = 0; i < n; i++) {
+        for (int j = 0; j < n - 1 - i; j++) {
+            if (t[j] > t[j + 1]) {
+                int x = t[j];
+                t[j] = t[j + 1];
+                t[j + 1] = x;
+            }
+        }
+    }
+}
+
+int main(void) {
+    int t[] = {5, 2, 9, 1, 7};
+    tri_bulles(t, 5);
+    for (int i = 0; i < 5; i++) printf("%d ", t[i]);
+    printf("\n");
+    return 0;
+}
+--- csharp
+using System;
+
+class Programme
+{
+    static void TriBulles(int[] t)
+    {
+        for (int i = 0; i < t.Length; i++)
+            for (int j = 0; j < t.Length - 1 - i; j++)
+                if (t[j] > t[j + 1]) (t[j], t[j + 1]) = (t[j + 1], t[j]);
+    }
+
+    static void Main()
+    {
+        int[] t = { 5, 2, 9, 1, 7 };
+        TriBulles(t);
+        Console.WriteLine(string.Join(", ", t));
+    }
+}
+
+
+=== majuscules
+titre: Mettre un texte en majuscules ou en minuscules | Convert a text to upper or lower case
+fr: écris un code pour mettre un texte en majuscules en {langue}
+fr: comment convertir une chaîne en minuscules
+fr: mettre la première lettre en majuscule
+fr: passer un mot en majuscules en {langue}
+fr: changer la casse d'un texte
+fr: programme qui met un texte en capitales
+en: write code to convert a text to upper case in {langue}
+en: how to convert a string to lower case
+en: capitalize the first letter
+en: change the case of a text
+--- python
+texte = "bonjour le monde"
+print(texte.upper())
+print(texte.lower())
+print(texte.capitalize())
+--- javascript
+const texte = "bonjour le monde";
+console.log(texte.toUpperCase());
+console.log(texte.toLowerCase());
+console.log(texte.charAt(0).toUpperCase() + texte.slice(1));
+--- rust
+fn main() {
+    let texte = "bonjour le monde";
+    println!("{}", texte.to_uppercase());
+    println!("{}", texte.to_lowercase());
+    let mut c = texte.chars();
+    let premiere = c.next().map(|p| p.to_uppercase().collect::<String>() + c.as_str()).unwrap_or_default();
+    println!("{}", premiere);
+}
+--- php
+<?php
+$texte = "bonjour le monde";
+echo strtoupper($texte), PHP_EOL;
+echo strtolower($texte), PHP_EOL;
+echo ucfirst($texte), PHP_EOL;
+
+=== liste_taches
+titre: Gestionnaire de tâches (ajouter, terminer, lister) | Task manager (add, complete, list)
+fr: écris un gestionnaire de tâches en {langue}
+fr: programme de liste de tâches à faire
+fr: application todo list avec des fonctions
+fr: créer une liste de tâches avec ajouter et supprimer en {langue}
+fr: gestion de tâches avec une classe
+fr: petit programme de to-do
+fr: code d'une todo liste
+en: write a task manager in {langue}
+en: to-do list program
+en: todo app with functions to add and complete tasks
+en: task list with a class
+en: small to-do program
+--- python
+class ListeDeTaches:
+    def __init__(self):
+        self.taches = []
+
+    def ajouter(self, titre):
+        self.taches.append({"titre": titre, "faite": False})
+
+    def terminer(self, numero):
+        if 0 <= numero < len(self.taches):
+            self.taches[numero]["faite"] = True
+
+    def lister(self):
+        for i, t in enumerate(self.taches):
+            print(f"{i}. [{'x' if t['faite'] else ' '}] {t['titre']}")
+
+
+liste = ListeDeTaches()
+liste.ajouter("Acheter du pain")
+liste.ajouter("Appeler le garage")
+liste.terminer(0)
+liste.lister()
+--- javascript
+class ListeDeTaches {
+  constructor() {
+    this.taches = [];
+  }
+  ajouter(titre) {
+    this.taches.push({ titre, faite: false });
+  }
+  terminer(numero) {
+    if (this.taches[numero]) this.taches[numero].faite = true;
+  }
+  lister() {
+    this.taches.forEach((t, i) => console.log(`${i}. [${t.faite ? "x" : " "}] ${t.titre}`));
+  }
+}
+
+const liste = new ListeDeTaches();
+liste.ajouter("Acheter du pain");
+liste.ajouter("Appeler le garage");
+liste.terminer(0);
+liste.lister();
+--- rust
+struct Tache {
+    titre: String,
+    faite: bool,
+}
+
+struct ListeDeTaches {
+    taches: Vec<Tache>,
+}
+
+impl ListeDeTaches {
+    fn new() -> Self {
+        ListeDeTaches { taches: Vec::new() }
+    }
+
+    fn ajouter(&mut self, titre: &str) {
+        self.taches.push(Tache { titre: titre.to_string(), faite: false });
+    }
+
+    fn terminer(&mut self, numero: usize) {
+        if let Some(t) = self.taches.get_mut(numero) {
+            t.faite = true;
+        }
+    }
+
+    fn lister(&self) {
+        for (i, t) in self.taches.iter().enumerate() {
+            println!("{}. [{}] {}", i, if t.faite { "x" } else { " " }, t.titre);
+        }
+    }
+}
+
+fn main() {
+    let mut liste = ListeDeTaches::new();
+    liste.ajouter("Acheter du pain");
+    liste.ajouter("Appeler le garage");
+    liste.terminer(0);
+    liste.lister();
+}
+--- php
+<?php
+class ListeDeTaches {
+    private array $taches = [];
+
+    public function ajouter(string $titre): void {
+        $this->taches[] = ["titre" => $titre, "faite" => false];
+    }
+
+    public function terminer(int $numero): void {
+        if (isset($this->taches[$numero])) {
+            $this->taches[$numero]["faite"] = true;
+        }
+    }
+
+    public function lister(): void {
+        foreach ($this->taches as $i => $t) {
+            echo $i, ". [", $t["faite"] ? "x" : " ", "] ", $t["titre"], PHP_EOL;
+        }
+    }
+}
+
+$liste = new ListeDeTaches();
+$liste->ajouter("Acheter du pain");
+$liste->ajouter("Appeler le garage");
+$liste->terminer(0);
+$liste->lister();
+--- csharp
+using System;
+using System.Collections.Generic;
+
+class ListeDeTaches
+{
+    private readonly List<(string Titre, bool Faite)> taches = new();
+
+    public void Ajouter(string titre) => taches.Add((titre, false));
+
+    public void Terminer(int numero)
+    {
+        if (numero >= 0 && numero < taches.Count) taches[numero] = (taches[numero].Titre, true);
+    }
+
+    public void Lister()
+    {
+        for (int i = 0; i < taches.Count; i++)
+            Console.WriteLine($"{i}. [{(taches[i].Faite ? "x" : " ")}] {taches[i].Titre}");
+    }
+}
+
+class Programme
+{
+    static void Main()
+    {
+        var liste = new ListeDeTaches();
+        liste.Ajouter("Acheter du pain");
+        liste.Ajouter("Appeler le garage");
+        liste.Terminer(0);
+        liste.Lister();
+    }
+}
+
+
+=== calculatrice
+titre: Calculatrice (quatre opérations, division par zéro gérée) | Calculator (four operations, division by zero handled)
+fr: écris une calculatrice en {langue}
+fr: programme de calculatrice avec addition soustraction multiplication division
+fr: calculatrice simple avec des fonctions
+fr: faire une calculatrice qui gère la division par zéro en {langue}
+fr: code d'une petite calculatrice
+fr: fonction qui calcule selon un opérateur
+en: write a calculator in {langue}
+en: calculator program with add subtract multiply divide
+en: simple calculator with functions
+en: calculator that handles division by zero
+--- python
+def calculer(a, operateur, b):
+    if operateur == "+":
+        return a + b
+    if operateur == "-":
+        return a - b
+    if operateur == "*":
+        return a * b
+    if operateur == "/":
+        if b == 0:
+            raise ZeroDivisionError("division par zéro")
+        return a / b
+    raise ValueError(f"opérateur inconnu : {operateur}")
+
+
+for a, op, b in [(6, "+", 4), (6, "/", 4), (6, "/", 0)]:
+    try:
+        print(a, op, b, "=", calculer(a, op, b))
+    except (ZeroDivisionError, ValueError) as e:
+        print("erreur :", e)
+--- javascript
+function calculer(a, operateur, b) {
+  switch (operateur) {
+    case "+": return a + b;
+    case "-": return a - b;
+    case "*": return a * b;
+    case "/":
+      if (b === 0) throw new Error("division par zéro");
+      return a / b;
+    default:
+      throw new Error(`opérateur inconnu : ${operateur}`);
+  }
+}
+
+for (const [a, op, b] of [[6, "+", 4], [6, "/", 4], [6, "/", 0]]) {
+  try {
+    console.log(a, op, b, "=", calculer(a, op, b));
+  } catch (e) {
+    console.log("erreur :", e.message);
+  }
+}
+--- rust
+fn calculer(a: f64, operateur: char, b: f64) -> Result<f64, String> {
+    match operateur {
+        '+' => Ok(a + b),
+        '-' => Ok(a - b),
+        '*' => Ok(a * b),
+        '/' if b == 0.0 => Err("division par zéro".to_string()),
+        '/' => Ok(a / b),
+        _ => Err(format!("opérateur inconnu : {}", operateur)),
+    }
+}
+
+fn main() {
+    for (a, op, b) in [(6.0, '+', 4.0), (6.0, '/', 4.0), (6.0, '/', 0.0)] {
+        match calculer(a, op, b) {
+            Ok(r) => println!("{} {} {} = {}", a, op, b, r),
+            Err(e) => println!("erreur : {}", e),
+        }
+    }
+}
+--- php
+<?php
+function calculer(float $a, string $operateur, float $b): float {
+    return match ($operateur) {
+        "+" => $a + $b,
+        "-" => $a - $b,
+        "*" => $a * $b,
+        "/" => $b == 0 ? throw new DivisionByZeroError("division par zéro") : $a / $b,
+        default => throw new InvalidArgumentException("opérateur inconnu : $operateur"),
+    };
+}
+
+foreach ([[6, "+", 4], [6, "/", 4], [6, "/", 0]] as [$a, $op, $b]) {
+    try {
+        echo "$a $op $b = ", calculer($a, $op, $b), PHP_EOL;
+    } catch (Throwable $e) {
+        echo "erreur : ", $e->getMessage(), PHP_EOL;
+    }
+}
+--- c
+#include <stdio.h>
+
+int calculer(double a, char operateur, double b, double *resultat) {
+    switch (operateur) {
+    case '+': *resultat = a + b; return 0;
+    case '-': *resultat = a - b; return 0;
+    case '*': *resultat = a * b; return 0;
+    case '/':
+        if (b == 0) return -1;
+        *resultat = a / b;
+        return 0;
+    default: return -2;
+    }
+}
+
+int main(void) {
+    double r;
+    if (calculer(6, '/', 4, &r) == 0) printf("6 / 4 = %g\n", r);
+    if (calculer(6, '/', 0, &r) != 0) printf("erreur : division par zéro\n");
+    return 0;
+}
+
+=== statistiques_notes
+titre: Statistiques d'une liste de notes (moyenne, médiane, min, max) | Statistics of a list of grades (mean, median, min, max)
+fr: écris un programme de statistiques sur des notes en {langue}
+fr: calculer la moyenne, la médiane, le minimum et le maximum
+fr: fonctions de statistiques sur une liste de nombres
+fr: calculer la médiane d'une liste en {langue}
+fr: programme qui analyse des notes d'élèves
+fr: statistiques simples avec des fonctions
+en: write a statistics program for grades in {langue}
+en: compute the mean, median, min and max
+en: statistics functions on a list of numbers
+en: compute the median of a list
+--- python
+def moyenne(valeurs):
+    return sum(valeurs) / len(valeurs)
+
+def mediane(valeurs):
+    v = sorted(valeurs)
+    milieu = len(v) // 2
+    return v[milieu] if len(v) % 2 else (v[milieu - 1] + v[milieu]) / 2
+
+notes = [12, 15, 9, 18, 14]
+print("moyenne", moyenne(notes))
+print("médiane", mediane(notes))
+print("min", min(notes), "max", max(notes))
+--- javascript
+function moyenne(valeurs) {
+  return valeurs.reduce((a, b) => a + b, 0) / valeurs.length;
+}
+function mediane(valeurs) {
+  const v = [...valeurs].sort((a, b) => a - b);
+  const milieu = Math.floor(v.length / 2);
+  return v.length % 2 ? v[milieu] : (v[milieu - 1] + v[milieu]) / 2;
+}
+
+const notes = [12, 15, 9, 18, 14];
+console.log("moyenne", moyenne(notes));
+console.log("médiane", mediane(notes));
+console.log("min", Math.min(...notes), "max", Math.max(...notes));
+--- rust
+fn moyenne(valeurs: &[f64]) -> f64 {
+    valeurs.iter().sum::<f64>() / valeurs.len() as f64
+}
+
+fn mediane(valeurs: &[f64]) -> f64 {
+    let mut v = valeurs.to_vec();
+    v.sort_by(|a, b| a.total_cmp(b));
+    let milieu = v.len() / 2;
+    if v.len() % 2 == 1 { v[milieu] } else { (v[milieu - 1] + v[milieu]) / 2.0 }
+}
+
+fn main() {
+    let notes = [12.0, 15.0, 9.0, 18.0, 14.0];
+    println!("moyenne {}", moyenne(&notes));
+    println!("médiane {}", mediane(&notes));
+    let min = notes.iter().cloned().fold(f64::INFINITY, f64::min);
+    let max = notes.iter().cloned().fold(f64::NEG_INFINITY, f64::max);
+    println!("min {} max {}", min, max);
+}
+--- php
+<?php
+function moyenne(array $valeurs): float {
+    return array_sum($valeurs) / count($valeurs);
+}
+function mediane(array $valeurs): float {
+    sort($valeurs);
+    $milieu = intdiv(count($valeurs), 2);
+    return count($valeurs) % 2 ? $valeurs[$milieu] : ($valeurs[$milieu - 1] + $valeurs[$milieu]) / 2;
+}
+
+$notes = [12, 15, 9, 18, 14];
+echo "moyenne ", moyenne($notes), PHP_EOL;
+echo "médiane ", mediane($notes), PHP_EOL;
+echo "min ", min($notes), " max ", max($notes), PHP_EOL;
+
+=== compte_bancaire
+titre: Compte bancaire (classe : déposer, retirer, solde) | Bank account (class: deposit, withdraw, balance)
+fr: écris une classe compte bancaire en {langue}
+fr: programme de compte en banque avec dépôt et retrait
+fr: classe avec des méthodes déposer et retirer
+fr: créer un objet compte bancaire en {langue}
+fr: exemple de programmation orientée objet
+fr: compte bancaire qui refuse un retrait trop grand
+en: write a bank account class in {langue}
+en: bank account program with deposit and withdraw
+en: class with deposit and withdraw methods
+en: object-oriented programming example
+--- python
+class CompteBancaire:
+    def __init__(self, titulaire, solde=0.0):
+        self.titulaire = titulaire
+        self.solde = solde
+
+    def deposer(self, montant):
+        if montant <= 0:
+            raise ValueError("montant invalide")
+        self.solde += montant
+
+    def retirer(self, montant):
+        if montant > self.solde:
+            raise ValueError("solde insuffisant")
+        self.solde -= montant
+
+
+compte = CompteBancaire("Marie", 100)
+compte.deposer(50)
+compte.retirer(30)
+print(compte.titulaire, compte.solde)
+--- javascript
+class CompteBancaire {
+  constructor(titulaire, solde = 0) {
+    this.titulaire = titulaire;
+    this.solde = solde;
+  }
+  deposer(montant) {
+    if (montant <= 0) throw new Error("montant invalide");
+    this.solde += montant;
+  }
+  retirer(montant) {
+    if (montant > this.solde) throw new Error("solde insuffisant");
+    this.solde -= montant;
+  }
+}
+
+const compte = new CompteBancaire("Marie", 100);
+compte.deposer(50);
+compte.retirer(30);
+console.log(compte.titulaire, compte.solde);
+--- rust
+struct CompteBancaire {
+    titulaire: String,
+    solde: f64,
+}
+
+impl CompteBancaire {
+    fn new(titulaire: &str, solde: f64) -> Self {
+        CompteBancaire { titulaire: titulaire.to_string(), solde }
+    }
+
+    fn deposer(&mut self, montant: f64) -> Result<(), String> {
+        if montant <= 0.0 {
+            return Err("montant invalide".to_string());
+        }
+        self.solde += montant;
+        Ok(())
+    }
+
+    fn retirer(&mut self, montant: f64) -> Result<(), String> {
+        if montant > self.solde {
+            return Err("solde insuffisant".to_string());
+        }
+        self.solde -= montant;
+        Ok(())
+    }
+}
+
+fn main() -> Result<(), String> {
+    let mut compte = CompteBancaire::new("Marie", 100.0);
+    compte.deposer(50.0)?;
+    compte.retirer(30.0)?;
+    println!("{} {}", compte.titulaire, compte.solde);
+    Ok(())
+}
+--- php
+<?php
+class CompteBancaire {
+    public function __construct(public string $titulaire, private float $solde = 0.0) {}
+
+    public function deposer(float $montant): void {
+        if ($montant <= 0) {
+            throw new InvalidArgumentException("montant invalide");
+        }
+        $this->solde += $montant;
+    }
+
+    public function retirer(float $montant): void {
+        if ($montant > $this->solde) {
+            throw new RuntimeException("solde insuffisant");
+        }
+        $this->solde -= $montant;
+    }
+
+    public function solde(): float {
+        return $this->solde;
+    }
+}
+
+$compte = new CompteBancaire("Marie", 100);
+$compte->deposer(50);
+$compte->retirer(30);
+echo $compte->titulaire, " ", $compte->solde(), PHP_EOL;
+--- csharp
+using System;
+
+class CompteBancaire
+{
+    public string Titulaire { get; }
+    public decimal Solde { get; private set; }
+
+    public CompteBancaire(string titulaire, decimal solde = 0)
+    {
+        Titulaire = titulaire;
+        Solde = solde;
+    }
+
+    public void Deposer(decimal montant)
+    {
+        if (montant <= 0) throw new ArgumentException("montant invalide");
+        Solde += montant;
+    }
+
+    public void Retirer(decimal montant)
+    {
+        if (montant > Solde) throw new InvalidOperationException("solde insuffisant");
+        Solde -= montant;
+    }
+}
+
+class Programme
+{
+    static void Main()
+    {
+        var compte = new CompteBancaire("Marie", 100);
+        compte.Deposer(50);
+        compte.Retirer(30);
+        Console.WriteLine($"{compte.Titulaire} {compte.Solde}");
+    }
+}
+
+
+=== csv_vers_json
+titre: Convertir un fichier CSV en JSON | Convert a CSV file to JSON
+fr: écris un code pour convertir un csv en json en {langue}
+fr: transformer un fichier csv en fichier json
+fr: convertir des données csv au format json
+fr: exporter un csv en json en {langue}
+fr: programme de conversion csv vers json
+fr: lire un csv et écrire un json
+en: write code to convert a csv to json in {langue}
+en: turn a csv file into a json file
+en: convert csv data to json format
+en: read a csv and write a json
+--- python
+import csv
+import json
+
+with open("{fichier}", newline="", encoding="utf-8") as f:
+    lignes = list(csv.DictReader(f))
+
+with open("donnees.json", "w", encoding="utf-8") as f:
+    json.dump(lignes, f, ensure_ascii=False, indent=2)
+--- javascript
+const fs = require("fs");
+const [entete, ...lignes] = fs.readFileSync("{fichier}", "utf8").trim().split("\n");
+const colonnes = entete.split(",");
+const objets = lignes.map((l) => Object.fromEntries(l.split(",").map((v, i) => [colonnes[i], v])));
+fs.writeFileSync("donnees.json", JSON.stringify(objets, null, 2));
+--- php
+<?php
+$f = fopen("{fichier}", "r");
+$entetes = fgetcsv($f, null, ",", "\"", "");
+$lignes = [];
+while (($valeurs = fgetcsv($f, null, ",", "\"", "")) !== false) {
+    $lignes[] = array_combine($entetes, $valeurs);
+}
+fclose($f);
+file_put_contents("donnees.json", json_encode($lignes, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE));
+
+=== mots_frequents_fichier
+titre: Mots les plus fréquents d'un fichier | Most frequent words in a file
+fr: écris un programme qui trouve les mots les plus fréquents d'un fichier en {langue}
+fr: compter les mots d'un fichier texte et afficher le top 10
+fr: fréquence des mots dans un fichier
+fr: analyser un fichier et compter chaque mot en {langue}
+fr: les 10 mots qui reviennent le plus dans un texte
+fr: programme de statistiques de mots sur un fichier
+en: write a program that finds the most frequent words in a file in {langue}
+en: count the words of a text file and show the top 10
+en: word frequency in a file
+en: the 10 words that appear most in a text
+--- python
+from collections import Counter
+import re
+
+def mots(texte):
+    return re.findall(r"\w+", texte.lower())
+
+def plus_frequents(chemin, n=10):
+    with open(chemin, encoding="utf-8") as f:
+        return Counter(mots(f.read())).most_common(n)
+
+for mot, nombre in plus_frequents("{fichier}"):
+    print(mot, nombre)
+--- javascript
+const fs = require("fs");
+
+function plusFrequents(chemin, n = 10) {
+  const compte = {};
+  for (const mot of fs.readFileSync(chemin, "utf8").toLowerCase().match(/\p{L}+/gu) || []) {
+    compte[mot] = (compte[mot] || 0) + 1;
+  }
+  return Object.entries(compte).sort((a, b) => b[1] - a[1]).slice(0, n);
+}
+
+for (const [mot, nombre] of plusFrequents("{fichier}")) {
+  console.log(mot, nombre);
+}
+--- rust
+use std::collections::HashMap;
+use std::fs;
+
+fn plus_frequents(chemin: &str, n: usize) -> std::io::Result<Vec<(String, usize)>> {
+    let texte = fs::read_to_string(chemin)?.to_lowercase();
+    let mut compte: HashMap<String, usize> = HashMap::new();
+    for mot in texte.split(|c: char| !c.is_alphanumeric()).filter(|m| !m.is_empty()) {
+        *compte.entry(mot.to_string()).or_insert(0) += 1;
+    }
+    let mut v: Vec<(String, usize)> = compte.into_iter().collect();
+    v.sort_by(|a, b| b.1.cmp(&a.1).then(a.0.cmp(&b.0)));
+    v.truncate(n);
+    Ok(v)
+}
+
+fn main() -> std::io::Result<()> {
+    for (mot, nombre) in plus_frequents("{fichier}", 10)? {
+        println!("{} {}", mot, nombre);
+    }
+    Ok(())
+}
+--- php
+<?php
+function plus_frequents(string $chemin, int $n = 10): array {
+    preg_match_all('/\p{L}+/u', mb_strtolower(file_get_contents($chemin)), $m);
+    $compte = array_count_values($m[0]);
+    arsort($compte);
+    return array_slice($compte, 0, $n, true);
+}
+
+foreach (plus_frequents("{fichier}") as $mot => $nombre) {
+    echo $mot, " ", $nombre, PHP_EOL;
+}
+
+=== jeu_devine_nombre
+titre: Jeu « devine le nombre » | "Guess the number" game
+fr: écris un jeu devine le nombre en {langue}
+fr: jeu où l'ordinateur choisit un nombre et on doit le deviner
+fr: programme plus grand plus petit
+fr: petit jeu de devinette de nombre en {langue}
+fr: jeu du nombre mystère
+fr: programme qui fait deviner un nombre au hasard
+en: write a guess the number game in {langue}
+en: game where the computer picks a number to guess
+en: higher or lower game
+en: mystery number game
+--- python
+import random
+
+def jouer():
+    secret = random.randint(1, 100)
+    essais = 0
+    while True:
+        essai = int(input("Votre nombre : "))
+        essais += 1
+        if essai < secret:
+            print("C'est plus grand")
+        elif essai > secret:
+            print("C'est plus petit")
+        else:
+            print(f"Bravo, trouvé en {essais} essais !")
+            break
+
+jouer()
+--- rust
+use std::io::{self, Write};
+
+fn main() {
+    let secret = (std::time::SystemTime::now().duration_since(std::time::UNIX_EPOCH).unwrap().subsec_nanos() % 100 + 1) as i32;
+    let mut essais = 0;
+    loop {
+        print!("Votre nombre : ");
+        io::stdout().flush().unwrap();
+        let mut ligne = String::new();
+        if io::stdin().read_line(&mut ligne).unwrap() == 0 {
+            break;
+        }
+        let Ok(essai) = ligne.trim().parse::<i32>() else { continue };
+        essais += 1;
+        if essai < secret {
+            println!("C'est plus grand");
+        } else if essai > secret {
+            println!("C'est plus petit");
+        } else {
+            println!("Bravo, trouvé en {} essais !", essais);
+            break;
+        }
+    }
+}
+--- c
+#include <stdio.h>
+#include <stdlib.h>
+#include <time.h>
+
+int main(void) {
+    srand((unsigned) time(NULL));
+    int secret = rand() % 100 + 1, essai, essais = 0;
+    while (printf("Votre nombre : "), scanf("%d", &essai) == 1) {
+        essais++;
+        if (essai < secret) puts("C'est plus grand");
+        else if (essai > secret) puts("C'est plus petit");
+        else {
+            printf("Bravo, trouvé en %d essais !\n", essais);
+            break;
+        }
+    }
+    return 0;
+}
+
+=== tri_rapide
+titre: Tri rapide (quicksort) | Quicksort
+fr: écris un tri rapide en {langue}
+fr: algorithme quicksort
+fr: implémenter le tri rapide avec un pivot
+fr: tri rapide récursif en {langue}
+fr: comment fonctionne quicksort
+fr: programme de tri rapide
+en: write a quicksort in {langue}
+en: quicksort algorithm
+en: recursive quick sort with a pivot
+en: how does quicksort work
+--- python
+def tri_rapide(liste):
+    if len(liste) <= 1:
+        return liste
+    pivot, reste = liste[0], liste[1:]
+    return tri_rapide([x for x in reste if x < pivot]) + [pivot] + tri_rapide([x for x in reste if x >= pivot])
+
+print(tri_rapide([5, 2, 9, 1, 7, 3]))
+--- javascript
+function triRapide(liste) {
+  if (liste.length <= 1) return liste;
+  const [pivot, ...reste] = liste;
+  return [...triRapide(reste.filter((x) => x < pivot)), pivot, ...triRapide(reste.filter((x) => x >= pivot))];
+}
+console.log(triRapide([5, 2, 9, 1, 7, 3]));
+--- rust
+fn tri_rapide(liste: &mut [i32]) {
+    if liste.len() <= 1 {
+        return;
+    }
+    let pivot = liste[liste.len() - 1];
+    let mut i = 0;
+    for j in 0..liste.len() - 1 {
+        if liste[j] < pivot {
+            liste.swap(i, j);
+            i += 1;
+        }
+    }
+    let fin = liste.len() - 1;
+    liste.swap(i, fin);
+    let (gauche, droite) = liste.split_at_mut(i);
+    tri_rapide(gauche);
+    tri_rapide(&mut droite[1..]);
+}
+
+fn main() {
+    let mut l = [5, 2, 9, 1, 7, 3];
+    tri_rapide(&mut l);
+    println!("{:?}", l);
+}
+--- php
+<?php
+function tri_rapide(array $liste): array {
+    if (count($liste) <= 1) {
+        return $liste;
+    }
+    $pivot = array_shift($liste);
+    $petits = array_filter($liste, fn($x) => $x < $pivot);
+    $grands = array_filter($liste, fn($x) => $x >= $pivot);
+    return [...tri_rapide(array_values($petits)), $pivot, ...tri_rapide(array_values($grands))];
+}
+print_r(tri_rapide([5, 2, 9, 1, 7, 3]));
+--- c
+#include <stdio.h>
+
+static void echanger(int *a, int *b) {
+    int t = *a;
+    *a = *b;
+    *b = t;
+}
+
+static void tri_rapide(int *t, int debut, int fin) {
+    if (debut >= fin) return;
+    int pivot = t[fin], i = debut;
+    for (int j = debut; j < fin; j++) {
+        if (t[j] < pivot) echanger(&t[i++], &t[j]);
+    }
+    echanger(&t[i], &t[fin]);
+    tri_rapide(t, debut, i - 1);
+    tri_rapide(t, i + 1, fin);
+}
+
+int main(void) {
+    int t[] = {5, 2, 9, 1, 7, 3};
+    int n = sizeof t / sizeof t[0];
+    tri_rapide(t, 0, n - 1);
+    for (int i = 0; i < n; i++) printf("%d ", t[i]);
+    printf("\n");
+    return 0;
+}
+
+=== tri_fusion
+titre: Tri fusion (merge sort) | Merge sort
+fr: écris un tri fusion en {langue}
+fr: algorithme merge sort
+fr: trier une liste en la coupant en deux puis en fusionnant
+fr: tri fusion récursif en {langue}
+fr: comment fonctionne le tri par fusion
+fr: programme de tri fusion
+en: write a merge sort in {langue}
+en: merge sort algorithm
+en: sort a list by splitting it in half and merging
+en: recursive merge sort
+--- python
+def fusionner(a, b):
+    resultat, i, j = [], 0, 0
+    while i < len(a) and j < len(b):
+        if a[i] <= b[j]:
+            resultat.append(a[i])
+            i += 1
+        else:
+            resultat.append(b[j])
+            j += 1
+    return resultat + a[i:] + b[j:]
+
+def tri_fusion(liste):
+    if len(liste) <= 1:
+        return liste
+    milieu = len(liste) // 2
+    return fusionner(tri_fusion(liste[:milieu]), tri_fusion(liste[milieu:]))
+
+print(tri_fusion([5, 2, 9, 1, 7, 3]))
+--- javascript
+function fusionner(a, b) {
+  const resultat = [];
+  let i = 0;
+  let j = 0;
+  while (i < a.length && j < b.length) resultat.push(a[i] <= b[j] ? a[i++] : b[j++]);
+  return [...resultat, ...a.slice(i), ...b.slice(j)];
+}
+function triFusion(liste) {
+  if (liste.length <= 1) return liste;
+  const milieu = Math.floor(liste.length / 2);
+  return fusionner(triFusion(liste.slice(0, milieu)), triFusion(liste.slice(milieu)));
+}
+console.log(triFusion([5, 2, 9, 1, 7, 3]));
+--- rust
+fn tri_fusion(liste: &[i32]) -> Vec<i32> {
+    if liste.len() <= 1 {
+        return liste.to_vec();
+    }
+    let milieu = liste.len() / 2;
+    let (a, b) = (tri_fusion(&liste[..milieu]), tri_fusion(&liste[milieu..]));
+    let (mut i, mut j, mut r) = (0, 0, Vec::with_capacity(liste.len()));
+    while i < a.len() && j < b.len() {
+        if a[i] <= b[j] {
+            r.push(a[i]);
+            i += 1;
+        } else {
+            r.push(b[j]);
+            j += 1;
+        }
+    }
+    r.extend_from_slice(&a[i..]);
+    r.extend_from_slice(&b[j..]);
+    r
+}
+
+fn main() {
+    println!("{:?}", tri_fusion(&[5, 2, 9, 1, 7, 3]));
+}
+--- php
+<?php
+function tri_fusion(array $liste): array {
+    if (count($liste) <= 1) {
+        return $liste;
+    }
+    $milieu = intdiv(count($liste), 2);
+    $a = tri_fusion(array_slice($liste, 0, $milieu));
+    $b = tri_fusion(array_slice($liste, $milieu));
+    $r = [];
+    while ($a && $b) {
+        $r[] = $a[0] <= $b[0] ? array_shift($a) : array_shift($b);
+    }
+    return array_merge($r, $a, $b);
+}
+print_r(tri_fusion([5, 2, 9, 1, 7, 3]));
+
+=== parcours_graphe
+titre: Parcourir un graphe en largeur (BFS) | Breadth-first search of a graph (BFS)
+fr: écris un parcours en largeur d'un graphe en {langue}
+fr: algorithme BFS
+fr: parcourir un graphe avec une file
+fr: parcours en largeur en {langue}
+fr: trouver les voisins de proche en proche dans un graphe
+fr: programme de parcours de graphe
+en: write a breadth-first search of a graph in {langue}
+en: BFS algorithm
+en: traverse a graph with a queue
+en: breadth first traversal
+--- python
+from collections import deque
+
+def parcours_largeur(graphe, depart):
+    vus, file, ordre = {depart}, deque([depart]), []
+    while file:
+        noeud = file.popleft()
+        ordre.append(noeud)
+        for voisin in graphe.get(noeud, []):
+            if voisin not in vus:
+                vus.add(voisin)
+                file.append(voisin)
+    return ordre
+
+graphe = {"A": ["B", "C"], "B": ["D"], "C": ["D", "E"], "D": [], "E": []}
+print(parcours_largeur(graphe, "A"))
+--- javascript
+function parcoursLargeur(graphe, depart) {
+  const vus = new Set([depart]);
+  const file = [depart];
+  const ordre = [];
+  while (file.length) {
+    const noeud = file.shift();
+    ordre.push(noeud);
+    for (const voisin of graphe[noeud] || []) {
+      if (!vus.has(voisin)) {
+        vus.add(voisin);
+        file.push(voisin);
+      }
+    }
+  }
+  return ordre;
+}
+const graphe = { A: ["B", "C"], B: ["D"], C: ["D", "E"], D: [], E: [] };
+console.log(parcoursLargeur(graphe, "A"));
+--- rust
+use std::collections::{HashMap, HashSet, VecDeque};
+
+fn parcours_largeur<'a>(graphe: &HashMap<&'a str, Vec<&'a str>>, depart: &'a str) -> Vec<&'a str> {
+    let mut vus = HashSet::from([depart]);
+    let mut file = VecDeque::from([depart]);
+    let mut ordre = Vec::new();
+    while let Some(noeud) = file.pop_front() {
+        ordre.push(noeud);
+        for &voisin in graphe.get(noeud).into_iter().flatten() {
+            if vus.insert(voisin) {
+                file.push_back(voisin);
+            }
+        }
+    }
+    ordre
+}
+
+fn main() {
+    let graphe = HashMap::from([("A", vec!["B", "C"]), ("B", vec!["D"]), ("C", vec!["D", "E"]), ("D", vec![]), ("E", vec![])]);
+    println!("{:?}", parcours_largeur(&graphe, "A"));
+}
+--- php
+<?php
+function parcours_largeur(array $graphe, string $depart): array {
+    $vus = [$depart => true];
+    $file = [$depart];
+    $ordre = [];
+    while ($file) {
+        $noeud = array_shift($file);
+        $ordre[] = $noeud;
+        foreach ($graphe[$noeud] ?? [] as $voisin) {
+            if (!isset($vus[$voisin])) {
+                $vus[$voisin] = true;
+                $file[] = $voisin;
+            }
+        }
+    }
+    return $ordre;
+}
+$graphe = ["A" => ["B", "C"], "B" => ["D"], "C" => ["D", "E"], "D" => [], "E" => []];
+print_r(parcours_largeur($graphe, "A"));
+
+=== crible_eratosthene
+titre: Crible d'Ératosthène (nombres premiers) | Sieve of Eratosthenes (prime numbers)
+fr: écris le crible d'ératosthène en {langue}
+fr: algorithme du crible pour trouver les nombres premiers
+fr: tous les nombres premiers jusqu'à n avec un crible
+fr: crible d'Eratosthène en {langue}
+fr: programme du crible
+fr: trouver vite les nombres premiers inférieurs à 100
+en: write the sieve of eratosthenes in {langue}
+en: sieve algorithm to find prime numbers
+en: all primes up to n with a sieve
+en: quickly find primes below 100
+--- python
+def crible(n):
+    premier = [True] * (n + 1)
+    premier[0:2] = [False, False]
+    for i in range(2, int(n ** 0.5) + 1):
+        if premier[i]:
+            for j in range(i * i, n + 1, i):
+                premier[j] = False
+    return [i for i, p in enumerate(premier) if p]
+
+print(crible(100))
+--- javascript
+function crible(n) {
+  const premier = new Array(n + 1).fill(true);
+  premier[0] = premier[1] = false;
+  for (let i = 2; i * i <= n; i++) {
+    if (premier[i]) for (let j = i * i; j <= n; j += i) premier[j] = false;
+  }
+  return premier.flatMap((p, i) => (p ? [i] : []));
+}
+console.log(crible(100));
+--- rust
+fn crible(n: usize) -> Vec<usize> {
+    let mut premier = vec![true; n + 1];
+    premier[0] = false;
+    if n >= 1 {
+        premier[1] = false;
+    }
+    let mut i = 2;
+    while i * i <= n {
+        if premier[i] {
+            let mut j = i * i;
+            while j <= n {
+                premier[j] = false;
+                j += i;
+            }
+        }
+        i += 1;
+    }
+    (0..=n).filter(|&i| premier[i]).collect()
+}
+
+fn main() {
+    println!("{:?}", crible(100));
+}
+--- php
+<?php
+function crible(int $n): array {
+    $premier = array_fill(0, $n + 1, true);
+    $premier[0] = $premier[1] = false;
+    for ($i = 2; $i * $i <= $n; $i++) {
+        if ($premier[$i]) {
+            for ($j = $i * $i; $j <= $n; $j += $i) {
+                $premier[$j] = false;
+            }
+        }
+    }
+    return array_keys(array_filter($premier));
+}
+echo implode(" ", crible(100)), PHP_EOL;
+--- c
+#include <stdio.h>
+#include <string.h>
+
+int main(void) {
+    enum { N = 100 };
+    char premier[N + 1];
+    memset(premier, 1, sizeof premier);
+    premier[0] = premier[1] = 0;
+    for (int i = 2; i * i <= N; i++) {
+        if (premier[i]) {
+            for (int j = i * i; j <= N; j += i) premier[j] = 0;
+        }
+    }
+    for (int i = 2; i <= N; i++) {
+        if (premier[i]) printf("%d ", i);
+    }
+    printf("\n");
+    return 0;
+}
+
+=== recursivite
+titre: La récursivité (une fonction qui s'appelle elle-même) | Recursion (a function that calls itself)
+fr: explique-moi la récursivité avec un exemple en {langue}
+fr: exemple de fonction récursive
+fr: comment écrire une fonction qui s'appelle elle-même
+fr: concept de récursion en {langue}
+fr: somme des chiffres d'un nombre de façon récursive
+fr: exemple simple de récursivité
+en: show me recursion with an example in {langue}
+en: example of a recursive function
+en: how to write a function that calls itself
+en: recursion concept example
+--- python
+def somme_chiffres(n):
+    # Cas de base : un seul chiffre.
+    if n < 10:
+        return n
+    # Cas récursif : le dernier chiffre + la somme des autres.
+    return n % 10 + somme_chiffres(n // 10)
+
+print(somme_chiffres(12345))
+--- javascript
+function sommeChiffres(n) {
+  // Cas de base : un seul chiffre.
+  if (n < 10) return n;
+  // Cas récursif : le dernier chiffre + la somme des autres.
+  return (n % 10) + sommeChiffres(Math.floor(n / 10));
+}
+console.log(sommeChiffres(12345));
+--- rust
+fn somme_chiffres(n: u64) -> u64 {
+    // Cas de base : un seul chiffre.
+    if n < 10 {
+        return n;
+    }
+    // Cas récursif : le dernier chiffre + la somme des autres.
+    n % 10 + somme_chiffres(n / 10)
+}
+
+fn main() {
+    println!("{}", somme_chiffres(12345));
+}
+--- php
+<?php
+function somme_chiffres(int $n): int {
+    // Cas de base : un seul chiffre.
+    if ($n < 10) {
+        return $n;
+    }
+    // Cas récursif : le dernier chiffre + la somme des autres.
+    return $n % 10 + somme_chiffres(intdiv($n, 10));
+}
+echo somme_chiffres(12345), PHP_EOL;
+--- c
+#include <stdio.h>
+
+unsigned somme_chiffres(unsigned n) {
+    /* Cas de base : un seul chiffre. */
+    if (n < 10) return n;
+    /* Cas récursif : le dernier chiffre + la somme des autres. */
+    return n % 10 + somme_chiffres(n / 10);
+}
+
+int main(void) {
+    printf("%u\n", somme_chiffres(12345));
+    return 0;
+}
+
+=== heritage
+titre: L'héritage entre classes (programmation objet) | Class inheritance (object-oriented programming)
+fr: exemple d'héritage entre classes en {langue}
+fr: comment faire hériter une classe d'une autre
+fr: classe animal et classes chien et chat
+fr: concept d'héritage et de polymorphisme en {langue}
+fr: redéfinir une méthode dans une classe fille
+fr: exemple de polymorphisme
+en: class inheritance example in {langue}
+en: how to make a class inherit from another
+en: animal class with dog and cat subclasses
+en: inheritance and polymorphism concept
+--- python
+class Animal:
+    def __init__(self, nom):
+        self.nom = nom
+
+    def parler(self):
+        return "..."
+
+
+class Chien(Animal):
+    def parler(self):
+        return "Ouaf"
+
+
+class Chat(Animal):
+    def parler(self):
+        return "Miaou"
+
+
+for a in [Chien("Rex"), Chat("Tom")]:
+    print(a.nom, a.parler())
+--- javascript
+class Animal {
+  constructor(nom) {
+    this.nom = nom;
+  }
+  parler() {
+    return "...";
+  }
+}
+class Chien extends Animal {
+  parler() {
+    return "Ouaf";
+  }
+}
+class Chat extends Animal {
+  parler() {
+    return "Miaou";
+  }
+}
+for (const a of [new Chien("Rex"), new Chat("Tom")]) {
+  console.log(a.nom, a.parler());
+}
+--- rust
+trait Animal {
+    fn nom(&self) -> &str;
+    fn parler(&self) -> &str;
+}
+
+struct Chien(String);
+struct Chat(String);
+
+impl Animal for Chien {
+    fn nom(&self) -> &str {
+        &self.0
+    }
+    fn parler(&self) -> &str {
+        "Ouaf"
+    }
+}
+
+impl Animal for Chat {
+    fn nom(&self) -> &str {
+        &self.0
+    }
+    fn parler(&self) -> &str {
+        "Miaou"
+    }
+}
+
+fn main() {
+    let animaux: Vec<Box<dyn Animal>> = vec![Box::new(Chien("Rex".into())), Box::new(Chat("Tom".into()))];
+    for a in &animaux {
+        println!("{} {}", a.nom(), a.parler());
+    }
+}
+--- php
+<?php
+abstract class Animal {
+    public function __construct(public string $nom) {}
+    abstract public function parler(): string;
+}
+
+class Chien extends Animal {
+    public function parler(): string {
+        return "Ouaf";
+    }
+}
+
+class Chat extends Animal {
+    public function parler(): string {
+        return "Miaou";
+    }
+}
+
+foreach ([new Chien("Rex"), new Chat("Tom")] as $a) {
+    echo $a->nom, " ", $a->parler(), PHP_EOL;
+}
+--- csharp
+using System;
+
+abstract class Animal
+{
+    public string Nom { get; }
+    protected Animal(string nom) => Nom = nom;
+    public abstract string Parler();
+}
+
+class Chien : Animal
+{
+    public Chien(string nom) : base(nom) { }
+    public override string Parler() => "Ouaf";
+}
+
+class Chat : Animal
+{
+    public Chat(string nom) : base(nom) { }
+    public override string Parler() => "Miaou";
+}
+
+class Programme
+{
+    static void Main()
+    {
+        foreach (Animal a in new Animal[] { new Chien("Rex"), new Chat("Tom") })
+            Console.WriteLine($"{a.Nom} {a.Parler()}");
+    }
+}
+
+
+=== gestion_erreurs
+titre: Gérer les erreurs (exceptions) | Handling errors (exceptions)
+fr: comment gérer les erreurs en {langue}
+fr: exemple de try catch
+fr: attraper une exception quand une conversion échoue
+fr: gestion des exceptions en {langue}
+fr: lever une erreur et la rattraper
+fr: exemple de gestion d'erreur
+en: how to handle errors in {langue}
+en: try catch example
+en: catch an exception when a conversion fails
+en: raise an error and catch it
+--- python
+def lire_age(texte):
+    try:
+        age = int(texte)
+    except ValueError:
+        raise ValueError(f"« {texte} » n'est pas un nombre")
+    if age < 0:
+        raise ValueError("un âge ne peut pas être négatif")
+    return age
+
+for t in ["42", "abc", "-3"]:
+    try:
+        print(lire_age(t))
+    except ValueError as e:
+        print("erreur :", e)
+--- javascript
+function lireAge(texte) {
+  const age = Number.parseInt(texte, 10);
+  if (Number.isNaN(age)) throw new Error(`« ${texte} » n'est pas un nombre`);
+  if (age < 0) throw new Error("un âge ne peut pas être négatif");
+  return age;
+}
+for (const t of ["42", "abc", "-3"]) {
+  try {
+    console.log(lireAge(t));
+  } catch (e) {
+    console.log("erreur :", e.message);
+  }
+}
+--- rust
+fn lire_age(texte: &str) -> Result<u32, String> {
+    let age: i64 = texte.parse().map_err(|_| format!("« {} » n'est pas un nombre", texte))?;
+    if age < 0 {
+        return Err("un âge ne peut pas être négatif".to_string());
+    }
+    Ok(age as u32)
+}
+
+fn main() {
+    for t in ["42", "abc", "-3"] {
+        match lire_age(t) {
+            Ok(a) => println!("{}", a),
+            Err(e) => println!("erreur : {}", e),
+        }
+    }
+}
+--- php
+<?php
+function lire_age(string $texte): int {
+    if (!is_numeric($texte)) {
+        throw new InvalidArgumentException("« $texte » n'est pas un nombre");
+    }
+    $age = (int) $texte;
+    if ($age < 0) {
+        throw new RangeException("un âge ne peut pas être négatif");
+    }
+    return $age;
+}
+foreach (["42", "abc", "-3"] as $t) {
+    try {
+        echo lire_age($t), PHP_EOL;
+    } catch (Exception $e) {
+        echo "erreur : ", $e->getMessage(), PHP_EOL;
+    }
+}
+--- csharp
+using System;
+
+class Programme
+{
+    static int LireAge(string texte)
+    {
+        if (!int.TryParse(texte, out int age)) throw new FormatException($"« {texte} » n'est pas un nombre");
+        if (age < 0) throw new ArgumentOutOfRangeException(nameof(texte), "un âge ne peut pas être négatif");
+        return age;
+    }
+
+    static void Main()
+    {
+        foreach (string t in new[] { "42", "abc", "-3" })
+        {
+            try { Console.WriteLine(LireAge(t)); }
+            catch (Exception e) { Console.WriteLine($"erreur : {e.Message}"); }
+        }
+    }
+}
+
+
+=== asynchrone
+titre: Code asynchrone (async / await) | Asynchronous code (async / await)
+fr: exemple de code asynchrone en {langue}
+fr: comment utiliser async et await
+fr: lancer deux tâches en même temps et attendre leur fin
+fr: programmation asynchrone en {langue}
+fr: concept de promesse et d'attente
+fr: exemple simple d'async await
+en: asynchronous code example in {langue}
+en: how to use async and await
+en: run two tasks at the same time and wait for both
+en: promise and await concept
+--- python
+import asyncio
+
+async def tache(nom, secondes):
+    await asyncio.sleep(secondes)
+    return f"{nom} fini après {secondes} s"
+
+async def principal():
+    resultats = await asyncio.gather(tache("A", 1), tache("B", 2))
+    for r in resultats:
+        print(r)
+
+asyncio.run(principal())
+--- javascript
+function attendre(ms) {
+  return new Promise((resoudre) => setTimeout(resoudre, ms));
+}
+async function tache(nom, secondes) {
+  await attendre(secondes * 1000);
+  return `${nom} fini après ${secondes} s`;
+}
+async function principal() {
+  const resultats = await Promise.all([tache("A", 1), tache("B", 2)]);
+  resultats.forEach((r) => console.log(r));
+}
+principal();
+--- csharp
+using System;
+using System.Threading.Tasks;
+
+class Programme
+{
+    static async Task<string> Tache(string nom, int secondes)
+    {
+        await Task.Delay(secondes * 1000);
+        return $"{nom} fini après {secondes} s";
+    }
+
+    static async Task Main()
+    {
+        string[] resultats = await Task.WhenAll(Tache("A", 1), Tache("B", 2));
+        foreach (string r in resultats) Console.WriteLine(r);
+    }
+}
+
+
+=== fermeture
+titre: Les fermetures (fonctions qui gardent leur contexte) | Closures (functions that keep their context)
+fr: exemple de fermeture en {langue}
+fr: qu'est-ce qu'une closure
+fr: fonction qui renvoie une fonction
+fr: concept de closure en {langue}
+fr: créer un compteur avec une fermeture
+fr: fonction anonyme qui garde une variable
+en: closure example in {langue}
+en: what is a closure
+en: function that returns a function
+en: make a counter with a closure
+--- python
+def creer_compteur():
+    compte = 0
+
+    def suivant():
+        nonlocal compte
+        compte += 1
+        return compte
+
+    return suivant
+
+compteur = creer_compteur()
+print(compteur(), compteur(), compteur())
+--- javascript
+function creerCompteur() {
+  let compte = 0;
+  return () => ++compte;
+}
+const compteur = creerCompteur();
+console.log(compteur(), compteur(), compteur());
+--- rust
+fn creer_compteur() -> impl FnMut() -> u32 {
+    let mut compte = 0;
+    move || {
+        compte += 1;
+        compte
+    }
+}
+
+fn main() {
+    let mut compteur = creer_compteur();
+    println!("{} {} {}", compteur(), compteur(), compteur());
+}
+--- php
+<?php
+function creer_compteur(): Closure {
+    $compte = 0;
+    return function () use (&$compte): int {
+        return ++$compte;
+    };
+}
+$compteur = creer_compteur();
+echo $compteur(), " ", $compteur(), " ", $compteur(), PHP_EOL;
+
+=== html_tableau
+titre: Tableau HTML | HTML table
+fr: écris un tableau en html
+fr: code html d'un tableau avec des en-têtes
+fr: tableau html avec des lignes et des colonnes
+fr: faire un tableau de prix en html
+fr: balise table en html
+fr: tableau de données sur une page web
+en: write a table in html
+en: html table with headers
+en: html table with rows and columns
+en: price table in html
+--- html
+<table>
+  <thead>
+    <tr><th>Produit</th><th>Prix</th><th>Stock</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Chaise</td><td>49,90 €</td><td>12</td></tr>
+    <tr><td>Table</td><td>189,00 €</td><td>3</td></tr>
+  </tbody>
+</table>
+
+=== html_navigation
+titre: Menu de navigation HTML | HTML navigation menu
+fr: écris un menu de navigation en html
+fr: barre de menu html avec des liens
+fr: code html d'un menu
+fr: créer une navigation pour un site
+fr: liste de liens dans un menu html
+fr: entête de site avec un menu
+en: write a navigation menu in html
+en: html menu bar with links
+en: create a website navigation
+en: site header with a menu
+--- html
+<header>
+  <nav>
+    <ul>
+      <li><a href="/">Accueil</a></li>
+      <li><a href="/services">Services</a></li>
+      <li><a href="/contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+=== css_grille
+titre: Mise en page en grille (CSS grid) | Grid layout (CSS grid)
+fr: comment faire une grille en css
+fr: css grid avec trois colonnes
+fr: mise en page en grille
+fr: grille de cartes en css
+fr: display grid exemple
+fr: aligner des blocs en colonnes avec css
+en: how to make a grid in css
+en: css grid with three columns
+en: card grid in css
+en: display grid example
+--- css
+.grille {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.carte {
+  padding: 16px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+=== css_responsive
+titre: Page adaptée au téléphone (media query) | Mobile-friendly page (media query)
+fr: comment rendre une page responsive en css
+fr: media query pour les téléphones
+fr: adapter la mise en page aux petits écrans
+fr: css responsive
+fr: changer le style sur mobile
+fr: passer à une seule colonne sur téléphone
+en: how to make a page responsive in css
+en: media query for phones
+en: adapt the layout to small screens
+en: switch to one column on mobile
+--- css
+.colonnes {
+  display: flex;
+  gap: 24px;
+}
+
+@media (max-width: 600px) {
+  .colonnes {
+    flex-direction: column;
+  }
+}
+
+=== css_animation
+titre: Animation CSS | CSS animation
+fr: écris une animation en css
+fr: faire clignoter un élément en css
+fr: animation css avec keyframes
+fr: faire tourner une icône en css
+fr: transition et animation css
+fr: faire bouger un bouton avec une animation
+fr: animation d'un bouton en css
+fr: animer une icône en {langue}
+fr: animer un élément de la page
+fr: animer une image qui grossit
+fr: animer un bouton en css
+en: write a css animation
+en: css animation with keyframes
+en: rotate an icon in css
+en: button animation in css
+en: make a button move with an animation
+en: animate a button in css
+--- css
+@keyframes tourner {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.chargement {
+  width: 32px;
+  height: 32px;
+  border: 4px solid #ddd;
+  border-top-color: #2563eb;
+  border-radius: 50%;
+  animation: tourner 1s linear infinite;
+}
+
+=== json_schema
+titre: Schéma JSON (valider des données) | JSON Schema (validate data)
+fr: écris un schéma json
+fr: exemple de json schema pour un utilisateur
+fr: valider un json avec un schéma
+fr: structure json schema avec des champs obligatoires
+fr: schéma de validation json
+fr: définir les types d'un json
+en: write a json schema
+en: json schema example for a user
+en: validate json with a schema
+en: json schema with required fields
+--- json
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Utilisateur",
+  "type": "object",
+  "properties": {
+    "nom": { "type": "string" },
+    "age": { "type": "integer", "minimum": 0 },
+    "email": { "type": "string", "format": "email" }
+  },
+  "required": ["nom", "email"]
+}

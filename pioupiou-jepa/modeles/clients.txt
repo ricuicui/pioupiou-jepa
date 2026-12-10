@@ -1,0 +1,1255 @@
+# © 2026 Tony dev web. Licence PolyForm Noncommercial 1.0.0 (voir LICENSE).
+
+=== client.envoi_devis
+titre: Envoi d'un devis | Sending a quote
+fr: Écris un mail pour envoyer le devis {reference} à {destinataire}.
+fr: Rédige un e-mail d'accompagnement pour mon devis de {montant}.
+fr: Prépare un message pour transmettre un devis à un client stp
+fr: Fais-moi un mail qui accompagne le devis en pièce jointe.
+fr: Envoie le devis {reference} à mon client
+fr: Mail pour envoyer une estimation à {destinataire}
+fr: Rédige le mail qui accompagne mon chiffrage
+fr: Je dois envoyer un devis à un client, peux-tu me rédiger le message ?
+fr: Message d'accompagnement de devis
+fr: Écris-moi un e-mail pour joindre mon devis de {montant} à ma réponse
+fr: Aide-moi à écrire le mail d'envoi de mon devis
+fr: Je viens de finir le devis, écris un mail pour le transmettre à {destinataire}
+fr: Rédige un courriel pour envoyer une estimation chiffrée suite à notre rendez-vous
+fr: Mail devis client
+fr: Peux-tu écrire le texte du mail pour transmettre mon devis en PDF ?
+fr: Prépare l'e-mail d'envoi d'une offre de prix à un prospect
+fr: Un message pour envoyer mon devis valable jusqu'au {date} stp
+fr: Le client m'a demandé un devis, écris le mail pour le lui envoyer
+fr: Rédige-moi le mot qui part avec le devis
+fr: Un prospect attend mon chiffrage pour la rénovation, il faut que je lui envoie avec un petit mot
+fr: j'ai calculé le prix de la prestation, comment je présente ça au client par mail ?
+fr: Le client veut savoir combien ça va lui coûter, j'ai fait le document, écris le message qui va avec
+fr: aide moi a envoyer ma proposition de prix au client qui m'a contacte hier
+fr: Je joins mon estimation des travaux en PDF, rédige quelques lignes polies pour le client
+fr: Comment j'accompagne le devis que je viens de faire pour {destinataire} ?
+fr: On s'est vus pour son projet, maintenant je dois lui faire parvenir le prix détaillé par mail
+fr: Prépare le texte pour transmettre notre première proposition tarifaire à une entreprise intéressée
+fr: tu peux m'écrire le mail qui part avec mon devis tout neuf, je l'ai pas encore envoyé
+fr: Je suis artisan, le client attend le prix du chantier, écris-lui un courriel avec le document joint
+fr: Il faut que j'envoie le chiffrage demandé par la mairie, rédige le message d'accompagnement
+fr: Vous pouvez me préparer un mail pour présenter notre offre chiffrée à ce nouveau contact ?
+fr: le devis est pret, il manque juste le mail pour l'envoyer au client
+fr: Rédige un message pour faire parvenir au client le détail des coûts qu'il m'a demandé
+fr: J'ai enfin fini de chiffrer le projet du client, aide-moi à lui envoyer proprement
+fr: J'ai besoin d'un petit mot pour envoyer ma proposition chiffrée au client.
+en: Write an email to send quote {reference} to {destinataire}.
+en: Draft a cover email for my quote of {montant}.
+en: Prepare a message to send a quote to a customer.
+en: Send the quote {reference} to my customer
+en: Email to send an estimate to {destinataire}
+en: Write the email that goes with my quote
+en: I have to send a quote to a client, can you write the message?
+en: Cover message for a quote
+en: Help me write the email to send my quote of {montant}
+en: I just finished the estimate, write an email to send it to a prospect please
+en: Draft an email sending a quote valid until {date}
+en: A prospect is waiting for my pricing, write the note that goes with the document
+en: I've worked out the cost of the job, how do I send it to the client by email?
+en: The customer wants to know how much it will cost, help me send them the breakdown
+en: I'm a contractor and the client asked for a price, write the email with the estimate attached
+en: Help me email our first price proposal to a company that contacted us
+en: The quote is ready, I just need the email to send it out
+en: We met about their project, now I need to send them the detailed pricing
+en: how do i present my estimate to {destinataire} in an email
+en: Write a few polite lines to go with the cost breakdown I'm attaching
+en: I finally priced the client's project, help me send it over professionally
+en: I need a short note to go with the price proposal I'm sending.
+--- fr
+Objet : Votre devis n° {reference}
+Bonjour {destinataire|Madame, Monsieur},
+Suite à notre échange, vous trouverez ci-joint notre devis n° {reference} d'un montant de {montant}.
+Ce devis est valable jusqu'au {date}.
+Je reste à votre disposition pour toute question ou adaptation.
+Cordialement,
+[Votre nom]
+--- en
+Subject: Your quote no. {reference}
+Hello {destinataire|Dear customer},
+Following our conversation, please find attached our quote no. {reference} for a total of {montant}.
+This quote is valid until {date}.
+I remain at your disposal for any question or adjustment.
+Kind regards,
+[Your name]
+
+=== client.envoi_facture
+titre: Envoi d'une facture | Sending an invoice
+fr: Écris un mail pour envoyer la facture {reference} à {destinataire}.
+fr: Rédige un e-mail pour transmettre ma facture de {montant}.
+fr: Prépare un message d'accompagnement pour une facture, stp
+fr: Fais-moi un mail pour joindre la facture à un client.
+fr: Envoie la facture {reference} à mon client
+fr: Mail pour transmettre une facture à {destinataire}
+fr: Rédige le message d'envoi de ma facture
+fr: Je dois envoyer ma facture, écris le mail qui va avec
+fr: Écris-moi un e-mail pour joindre ma facture de {montant}
+fr: Message d'accompagnement de facture
+fr: Aide-moi à écrire le mail pour envoyer la facture à régler avant le {date}
+fr: Prépare un courriel pour transmettre une facture en pièce jointe
+fr: Facture à envoyer à un client, rédige le mail stp
+fr: Peux-tu écrire le texte pour adresser ma facture à un client ?
+fr: Mail facture client avec demande de règlement
+fr: Rédige un e-mail pour envoyer la facture de la prestation terminée
+fr: J'ai émis la facture, fais-moi le mail pour la lui envoyer
+fr: Un message pour envoyer la facture et rappeler les modalités de paiement
+fr: Écris le mot qui accompagne la facture
+fr: J'ai terminé la mission, il faut maintenant que le client me paie, écris le mail avec la facture
+fr: Le chantier est fini, aide-moi à transmettre la note au client
+fr: comment j'envoie ma facture a un client sans paraitre trop sec ?
+fr: La prestation est livrée, rédige le message qui accompagne la facture jointe
+fr: Je dois facturer {destinataire} pour le travail du mois, prépare le mail
+fr: Prépare un courriel pour faire parvenir au client ce qu'il me doit pour la commande
+fr: le boulot est fait, faut que j'envoie la facture au client avec un mot sympa
+fr: Vous pouvez écrire le mail d'envoi de notre facture avec la date limite de règlement ?
+fr: J'ai édité la facture de fin de chantier, rédige quelques lignes pour l'envoyer
+fr: Il faut que je transmette la facture du mois à mon client régulier, écris le message
+fr: Rédige un mail pour envoyer la note d'honoraires à mon client
+fr: La livraison a eu lieu, il faut que le client reçoive sa facture avec mes coordonnées bancaires
+fr: aide moi a ecrire le mail qui accompagne ma premiere facture de freelance
+fr: Écris un e-mail pour adresser la facture de la prestation, payable avant le {date}
+fr: Je viens de générer la facture, écris le petit mot pour l'envoyer au client
+fr: J'ai besoin d'un mot pour envoyer à mon client la note à régler pour sa commande.
+en: Write an email to send invoice {reference} to {destinataire}.
+en: Draft an email to forward my invoice for {montant}.
+en: Please prepare a cover message for an invoice.
+en: Send invoice {reference} to my customer
+en: Email to forward an invoice to {destinataire}
+en: Write the message that goes with my invoice
+en: I need to send my invoice, can you write the email?
+en: Cover message for an invoice
+en: Help me write the email to send an invoice payable by {date}
+en: Draft an email attaching my invoice of {montant}
+en: Invoice to send to a client, please write the email
+en: The job is done, now I need the client to pay, write the email with the invoice attached
+en: How do I send my invoice to a client without sounding pushy?
+en: The work is delivered, write the message that goes with the bill
+en: I need to bill {destinataire} for this month's work, draft the email
+en: help me send my first freelance invoice to a client
+en: Write the email that sends our bill, payable before the due date
+en: The delivery happened, the customer now needs to receive the invoice
+en: I just generated the invoice, write a short note to send it
+en: Prepare an email to send my fee note to the client
+en: Draft the message that goes with the end-of-project invoice
+en: I need a short note to send the bill to my customer for their order.
+--- fr
+Objet : Votre facture n° {reference}
+Bonjour {destinataire|Madame, Monsieur},
+Veuillez trouver ci-joint la facture n° {reference} d'un montant de {montant}.
+Le règlement est attendu avant le {date}.
+Vous trouverez nos coordonnées bancaires en bas de la facture.
+N'hésitez pas à me contacter si vous avez la moindre question.
+Je vous remercie de votre confiance.
+Cordialement,
+[Votre nom]
+--- en
+Subject: Your invoice no. {reference}
+Hello {destinataire|Dear customer},
+Please find attached invoice no. {reference} for an amount of {montant}.
+Payment is due by {date}.
+Our bank details are at the bottom of the invoice.
+Please do not hesitate to contact me if you have any questions.
+Thank you for your trust.
+Kind regards,
+[Your name]
+
+=== client.relance_devis
+titre: Relance d'un devis | Following up on a quote
+fr: Écris un mail pour relancer {destinataire} sur le devis {reference}.
+fr: Rédige une relance pour mon devis de {montant} resté sans réponse.
+fr: Prépare un message de relance pour un devis pas encore signé stp
+fr: Aide-moi à écrire un rappel poli à un client qui n'a pas répondu à ma proposition.
+fr: Relance le client pour le devis {reference}
+fr: Le client n'a pas répondu à mon devis depuis 15 jours, relance-le
+fr: Mail de relance pour une estimation restée sans réponse
+fr: Écris à {destinataire} pour savoir s'il a vu mon devis
+fr: Rédige une relance commerciale suite à mon devis de {montant}
+fr: Mon devis est sans nouvelles, aide-moi à relancer poliment
+fr: Prépare un e-mail de rappel : le devis expire le {date}
+fr: Message pour relancer un prospect qui ne répond plus après mon devis
+fr: Relance devis client
+fr: Peux-tu écrire un mail pour demander où en est la décision du client sur mon devis ?
+fr: Rédige un courriel de suivi après l'envoi d'un devis sans réponse
+fr: Comment relancer un client qui n'a pas signé le devis ? Écris le mail
+fr: Un petit rappel poli pour mon devis non signé, stp
+fr: Écris-moi une relance douce, le prospect ne donne plus signe de vie depuis le devis
+fr: Je voudrais savoir si {destinataire} a pris sa décision, écris-lui un mail de relance
+fr: J'ai envoyé un devis il y a deux semaines et toujours pas de nouvelles, aide-moi à relancer le client
+fr: le client ne m'a jamais répondu pour mon devis, comment je le recontacte gentiment ?
+fr: Ma proposition chiffrée est restée sans réponse, écris un mail pour savoir s'il l'a regardée
+fr: Rédige un petit rappel pour un prospect qui n'a pas donné suite à mon devis
+fr: Il faut que je revienne vers {destinataire} au sujet du devis que je lui ai envoyé
+fr: Prépare un message pour demander au client s'il a pu étudier mon estimation
+fr: j'ai pas de retour sur mon devis et il expire bientot, faut que je relance
+fr: Vous pouvez écrire un mail pour rappeler à un client que notre offre de prix arrive à échéance ?
+fr: Aide-moi à demander des nouvelles du devis envoyé le mois dernier sans être lourd
+fr: Le prospect a reçu mon chiffrage mais silence radio, rédige une relance polie
+fr: Écris un mail de suivi pour savoir si mon devis convient ou s'il faut l'ajuster
+fr: Comment je recontacte un client qui hésite encore sur mon devis ?
+fr: Rédige une relance pour le devis {reference} resté sans réponse
+fr: pas de nouvelles du client depuis que je lui ai fait mon prix, ecris un mail de relance
+fr: Je voudrais savoir où en est la décision du client sur ma proposition chiffrée, prépare le message
+fr: Peux-tu écrire un petit mail pour reprendre contact au sujet d'une offre restée sans suite ?
+en: Write an email to follow up with {destinataire} on quote {reference}.
+en: Draft a reminder about my quote of {montant} that got no reply.
+en: Help me write a polite follow-up to a customer who hasn't answered my quote, please.
+en: Follow up with the customer about quote {reference}
+en: The client hasn't answered my quote for two weeks, write a reminder
+en: Reminder email for an estimate that got no reply
+en: Write to {destinataire} to ask if they saw my quote
+en: Draft a sales follow-up after my quote of {montant}
+en: My quote has had no response, help me chase it politely
+en: Prepare a reminder email: the quote expires on {date}
+en: Message to chase a prospect who stopped replying after my quote
+en: I sent a quote two weeks ago and heard nothing back, help me follow up with the client
+en: The client never replied about my estimate, how do I get back to them nicely?
+en: Write a gentle reminder to a prospect who hasn't answered my quote
+en: My price proposal got no response, write an email asking if they had a look
+en: no news on my quote and it expires soon, i need to chase them
+en: Draft a follow-up asking whether my quote suits them or needs adjusting
+en: Help me check in on the estimate I sent last month without being pushy
+en: The prospect went silent after receiving my pricing, write a polite nudge
+en: Remind {destinataire} that our quote is about to expire
+en: How do I follow up with a client who is still hesitating about my quote?
+en: Can you write a short message to check in about an offer that has gone unanswered?
+--- fr
+Objet : Relance – votre devis n° {reference}
+Bonjour {destinataire|Madame, Monsieur},
+Je me permets de revenir vers vous au sujet de notre devis n° {reference} d'un montant de {montant}.
+Avez-vous eu l'occasion de l'examiner ?
+Pour rappel, il reste valable jusqu'au {date}.
+Je peux l'adapter à vos besoins si vous le souhaitez.
+Dans l'attente de votre retour, je vous souhaite une excellente journée.
+Cordialement,
+[Votre nom]
+--- en
+Subject: Follow-up – your quote no. {reference}
+Hello {destinataire|Dear customer},
+I am writing to follow up on our quote no. {reference} for {montant}.
+Have you had a chance to review it?
+As a reminder, it remains valid until {date}.
+I would be happy to adjust it to your needs if you wish.
+I look forward to hearing from you and wish you a great day.
+Kind regards,
+[Your name]
+
+=== client.confirmation_rdv
+titre: Confirmation de rendez-vous | Appointment confirmation
+fr: Écris un mail pour confirmer le rendez-vous du {date} avec {destinataire}.
+fr: Rédige un message de confirmation de rendez-vous.
+fr: Prépare-moi une confirmation de rdv pour un client stp
+fr: Fais-moi un mail pour confirmer à un client qu'on se voit bientôt.
+fr: Confirme le rendez-vous avec {destinataire}
+fr: Mail de confirmation de rdv pour le {date}
+fr: Rédige un message pour confirmer l'heure et le lieu de notre rencontre
+fr: Écris un e-mail de rappel de rendez-vous à mon client
+fr: Je dois confirmer un rdv client, aide-moi
+fr: Prépare la confirmation de notre rendez-vous de {date}
+fr: Confirmation de rdv par mail
+fr: Peux-tu écrire un courriel pour valider le créneau de mardi avec un client ?
+fr: Rappelle à mon client son rendez-vous et donne-lui l'adresse
+fr: Message pour confirmer la venue d'un client à notre rendez-vous
+fr: Rédige un mail qui confirme le jour, l'heure et le lieu du rendez-vous
+fr: Écris un petit mail pour dire que c'est bon pour le rendez-vous
+fr: Mon client doit passer à l'atelier, confirme-lui le rendez-vous par mail
+fr: Texte de confirmation d'un rendez-vous pris par téléphone
+fr: Envoie une confirmation de rdv à {destinataire}
+fr: J'ai calé un rendez-vous avec un client, écris-lui un mail pour lui redonner l'heure et l'adresse
+fr: Comment je confirme par écrit le rdv que j'ai fixé avec ma cliente, avec les papiers à apporter ?
+fr: le client vient au cabinet la semaine prochaine, envoie lui un message pour valider le rendez vous
+fr: Rédige un mail pour rappeler à {destinataire} notre rendez-vous et où il se passe
+fr: On a convenu d'un rendez-vous par téléphone, il faut que je le confirme par mail
+fr: Prépare un message pour dire au client que c'est bon pour notre rencontre, avec le lieu
+fr: J'accueille un nouveau client à l'agence, écris le mail qui récapitule date, heure et adresse
+fr: aide moi a confirmer le rendez vous de demain avec un client et lui dire quoi apporter
+fr: Vous pouvez rédiger la confirmation de notre rendez-vous du {date} pour le client ?
+fr: Le rendez-vous est fixé, écris un petit mot au client pour que tout soit clair
+fr: Rédige un e-mail pour valider le créneau que le client a réservé chez moi
+fr: il faut que j'envoie au client un recap de notre rdv : jour, heure, adresse
+fr: Écris un message pour confirmer la visite prévue chez le client et lui demander de prévenir s'il a un empêchement
+fr: Je veux que ma cliente ait une trace écrite de notre rendez-vous, prépare le mail
+fr: Comment je dis au client que notre entrevue est bien maintenue et où on se retrouve ?
+fr: J'ai besoin d'un petit mot pour valider le créneau convenu avec ma cliente.
+en: Write an email to confirm the appointment on {date} with {destinataire}.
+en: Draft an appointment confirmation message.
+en: Please prepare a confirmation for a customer meeting.
+en: Confirm the appointment with {destinataire}
+en: Appointment confirmation email for {date}
+en: Write a message to confirm the time and place of our meeting
+en: Write an appointment reminder email to my customer
+en: I need to confirm a client appointment, help me
+en: Prepare the confirmation for our appointment on {date}
+en: Email to confirm Tuesday's time slot with a client
+en: Remind my customer of their appointment and give them the address
+en: I booked an appointment with a client, email them the time and address
+en: How do I confirm in writing the meeting I set with my customer, including what to bring?
+en: The client is coming to the office next week, send a message to lock in the appointment
+en: We agreed on a meeting over the phone, now I need to confirm it by email
+en: Write a recap for the client of our appointment: day, time and place
+en: help me confirm tomorrow's appointment with a client and tell them what documents to bring
+en: I want my customer to have a written record of our appointment, draft the email
+en: Confirm our appointment on {date} with {destinataire}
+en: Let the client know our meeting is still on and where we meet
+en: Write an email validating the slot the client booked with me
+en: I need a quick note to confirm the time slot I agreed with my client.
+--- fr
+Objet : Confirmation de votre rendez-vous du {date}
+Bonjour {destinataire|Madame, Monsieur},
+Je vous confirme notre rendez-vous le {date} à [heure].
+Il aura lieu à l'adresse suivante : [lieu].
+Merci de vous munir de [documents éventuels].
+Si vous avez un empêchement, prévenez-moi dès que possible afin que nous trouvions un autre créneau.
+Je me réjouis de vous accueillir.
+À bientôt,
+[Votre nom]
+--- en
+Subject: Confirmation of your appointment on {date}
+Hello {destinataire|Dear customer},
+I am writing to confirm our appointment on {date} at [time].
+It will take place at the following address: [place].
+Please bring [any documents needed].
+If you cannot make it, let me know as soon as possible so that we can find another slot.
+I look forward to welcoming you.
+See you soon,
+[Your name]
+
+=== client.annulation_rdv
+titre: Annulation de rendez-vous | Appointment cancellation
+fr: Écris un mail pour annuler notre rendez-vous du {date} avec {destinataire}.
+fr: Rédige un message pour annuler un rendez-vous client.
+fr: Prépare un mail d'annulation de rdv, je suis désolé, stp
+fr: Aide-moi à écrire à un client pour lui dire que je ne pourrai pas le recevoir.
+fr: Annule le rendez-vous du {date} avec {destinataire}
+fr: Mail pour annuler un rdv client
+fr: Rédige un message d'annulation, je ne peux pas honorer le rendez-vous
+fr: Écris un e-mail pour prévenir mon client que le rendez-vous n'a plus lieu
+fr: J'ai un empêchement, annule mon rdv avec un client par mail
+fr: Prépare l'annulation de notre rendez-vous de {date}
+fr: Annulation de rdv par e-mail
+fr: Peux-tu écrire un courriel pour annuler la rencontre de demain avec un client ?
+fr: Je suis malade, écris à mon client pour annuler notre rendez-vous
+fr: Message d'excuses pour un rendez-vous annulé
+fr: Rédige un mail poli pour annuler un rendez-vous commercial
+fr: Prévenir un client que son rendez-vous est annulé, écris le message
+fr: Écris le texte d'annulation d'un rdv pris avec un client
+fr: Il faut que j'annule le rendez-vous, aide-moi à le dire gentiment
+fr: Mail pour dire à {destinataire} que le rdv est annulé
+fr: J'ai un imprévu et je ne pourrai pas recevoir mon client, il faut annuler notre rendez-vous
+fr: Comment je dis à un client que notre rendez-vous n'aura pas lieu et que je le recontacte ?
+fr: je suis malade, faut que j'annule le rdv avec le client de jeudi
+fr: Rédige un mail pour prévenir {destinataire} que je dois supprimer notre rendez-vous
+fr: Écris un message d'excuses au client car je dois annuler notre rencontre, sans proposer de date pour l'instant
+fr: Mon planning a sauté, aide-moi à décommander un rendez-vous client
+fr: Prépare un mail pour annoncer à une cliente que je ne peux plus la recevoir à la date prévue
+fr: Vous pouvez écrire au client que notre réunion est annulée et que je reviens vers lui ?
+fr: il faut que je previenne le client que le rendez vous tombe a l'eau
+fr: Rédige un courriel pour annuler le rendez-vous du {date} avec un client, désolé du contretemps
+fr: Un empêchement de dernière minute m'oblige à annuler le rendez-vous avec le client, écris-lui
+fr: Comment je décommande poliment une rencontre prévue avec un prospect ?
+fr: Aide-moi à informer le client que je ne serai pas disponible pour notre rendez-vous et que je le rappellerai
+fr: Je dois laisser tomber le rdv de demain avec un client, rédige le message
+fr: Écris au client que je suis contraint d'annuler notre entrevue et que je m'en excuse
+fr: Peux-tu écrire un petit mot pour décommander la rencontre prévue avec mon client ?
+en: Write an email to cancel our appointment on {date} with {destinataire}.
+en: Draft a message to cancel a customer appointment.
+en: Prepare an appointment cancellation email, I'm sorry, please.
+en: Cancel the appointment on {date} with {destinataire}
+en: Email to cancel a client appointment
+en: Write a cancellation message, I can't keep the appointment
+en: Write an email to tell my customer the appointment is off
+en: I have a conflict, cancel my client meeting by email
+en: Prepare the cancellation of our appointment on {date}
+en: Can you write an email to cancel tomorrow's meeting with a client?
+en: I'm sick, write to my customer to cancel our appointment
+en: Something came up and I can't see my client, I need to cancel our appointment
+en: How do I tell a customer our appointment won't happen and I'll get back to them?
+en: i'm sick, i have to cancel thursday's meeting with a client
+en: Write an apology to the client because I must cancel our meeting, no new date yet
+en: My schedule fell apart, help me call off a client appointment
+en: Tell {destinataire} that our appointment is cancelled and I'll be in touch
+en: A last-minute problem forces me to cancel with the client, write to them
+en: How do I politely call off a meeting planned with a prospect?
+en: Let the customer know I won't be available for our appointment and I'll call back
+en: Draft the email cancelling tomorrow's appointment with a client
+en: Help me write to a client to say I won't be able to see them.
+--- fr
+Objet : Annulation de notre rendez-vous du {date}
+Bonjour {destinataire|Madame, Monsieur},
+Je suis au regret de devoir annuler notre rendez-vous prévu le {date}.
+Un imprévu m'empêche de vous recevoir à cette date.
+Je vous prie de bien vouloir excuser ce désagrément.
+Je reviens vers vous très vite pour vous proposer un nouveau créneau.
+Merci de votre compréhension.
+Cordialement,
+[Votre nom]
+--- en
+Subject: Cancellation of our appointment on {date}
+Hello {destinataire|Dear customer},
+I regret to inform you that I have to cancel our appointment scheduled for {date}.
+An unforeseen matter prevents me from seeing you on that day.
+Please accept my apologies for the inconvenience.
+I will get back to you very soon to offer you a new time slot.
+Thank you for your understanding.
+Kind regards,
+[Your name]
+
+=== client.report_rdv
+titre: Report de rendez-vous | Rescheduling an appointment
+fr: Écris un mail pour décaler notre rendez-vous du {date} avec {destinataire}.
+fr: Rédige un message pour reporter un rendez-vous à une autre date.
+fr: Prépare un mail pour changer l'heure d'un rdv client stp
+fr: Fais-moi un mail pour proposer un nouveau créneau à un client.
+fr: Reporte le rendez-vous du {date} avec {destinataire}
+fr: Mail pour décaler un rdv client
+fr: Rédige un message pour repousser notre rencontre à plus tard
+fr: Écris un e-mail pour changer la date du rendez-vous
+fr: Je dois déplacer un rendez-vous avec un client, aide-moi
+fr: Prépare le report de notre rendez-vous de {date}
+fr: Report de rdv par mail
+fr: Peux-tu écrire un courriel pour avancer ou retarder le rendez-vous d'un client ?
+fr: Mon client ne peut plus venir à l'heure prévue, écris un mail pour fixer une autre date
+fr: Message pour reprogrammer un rendez-vous
+fr: Rédige un mail poli pour demander de changer l'horaire du rdv
+fr: Écris à {destinataire} pour lui proposer un autre jour pour notre rendez-vous
+fr: Je souhaite replanifier un rdv, écris le message
+fr: Texte pour proposer un nouveau créneau suite à un rendez-vous impossible
+fr: Décale mon rdv de lundi à jeudi et préviens le client
+fr: Je ne peux pas voir mon client à la date prévue, il faut décaler notre rendez-vous à un autre jour
+fr: Comment je propose au client de repousser notre rendez-vous à la semaine d'après ?
+fr: faut que je bouge le rdv avec le client, ecris lui pour proposer une nouvelle date
+fr: Rédige un mail pour dire à {destinataire} que je dois déplacer notre rendez-vous et lui proposer un autre créneau
+fr: Mon agenda a changé, aide-moi à reprogrammer le rendez-vous avec une cliente
+fr: Prépare un message pour décaler notre réunion avec le client et lui demander si le nouveau créneau lui va
+fr: Vous pouvez écrire au client que je souhaite avancer ou reculer notre rendez-vous ?
+fr: Je dois changer la date du rendez-vous client, écris le mail avec une proposition
+fr: Écris au client que notre rencontre du {date} est reportée et propose-lui un autre jour
+fr: il faut repousser le rendez vous avec le client, mais pas l'annuler, aide moi
+fr: Rédige un courriel pour reporter un rendez-vous client et m'excuser du changement
+fr: Comment je demande au client de bouger notre entrevue à une date qui l'arrange ?
+fr: J'ai un conflit d'agenda, il faut que je décale le client de mardi, prépare le message
+fr: Aide-moi à proposer une nouvelle date de rendez-vous au client car je ne suis plus libre
+fr: Écris un mot pour reprogrammer la visite chez le client et lui demander ses disponibilités
+fr: Je suis prestataire et je dois reporter le rendez-vous avec mon client, écris-lui pour proposer un autre créneau
+fr: Rédige un mail professionnel pour décaler la réunion prévue avec un client à une nouvelle date
+fr: Prépare un message à un client pour reprogrammer notre rendez-vous commercial
+fr: Aide-moi à prévenir une cliente que notre rencontre doit être repoussée et à lui proposer d'autres disponibilités
+fr: Écris au client que je dois déplacer notre rendez-vous de travail en m'excusant
+fr: Reporte mon rendez-vous du {date} avec un client et propose une autre date
+fr: J'ai besoin d'un mot pour déplacer la rencontre prévue et suggérer une autre date.
+en: Write an email to reschedule our appointment on {date} with {destinataire}.
+en: Draft a message to postpone an appointment to another date.
+en: Prepare an email to move a client meeting to a different time, please.
+en: Postpone the appointment on {date} with {destinataire}
+en: Email to reschedule a client appointment
+en: Write a message to push our meeting back
+en: Write an email to change the date of the appointment
+en: I need to move an appointment with a client, help me
+en: Prepare the rescheduling of our appointment on {date}
+en: My client can no longer come at the planned time, write an email to set another date
+en: Message to reschedule a meeting
+en: I can't see my client on the planned date, I need to move our appointment to another day
+en: How do I suggest to the customer that we push our meeting to the following week?
+en: i have to move the meeting with the client, write to them proposing a new date
+en: My calendar changed, help me reschedule an appointment with a client
+en: Write to {destinataire} that our appointment must be moved and suggest another slot
+en: I need to change the date of the client meeting, draft the email with a proposal
+en: Push back the meeting with the client but don't cancel it
+en: I have a scheduling conflict, I need to move Tuesday's client, write the message
+en: Ask the client for their availability because I must shift our appointment
+en: Write an email postponing a client meeting and apologising for the change
+en: I'm a contractor and need to postpone a meeting with my client, write to propose another slot
+en: Draft a professional email moving a client meeting to a new date
+en: Help me tell a customer our appointment has to be pushed back and offer other times
+en: Write to the client rescheduling our business meeting with an apology
+en: I need a note to push back the planned meeting and suggest another date.
+--- fr
+Objet : Report de notre rendez-vous du {date}
+Bonjour {destinataire|Madame, Monsieur},
+Je dois malheureusement reporter notre rendez-vous initialement prévu le {date}.
+Je vous propose de le décaler au [nouvelle date] à [heure].
+Ce créneau vous conviendrait-il ?
+Dans le cas contraire, n'hésitez pas à m'indiquer vos disponibilités.
+Je vous prie de m'excuser pour ce changement.
+Cordialement,
+[Votre nom]
+--- en
+Subject: Rescheduling our appointment on {date}
+Hello {destinataire|Dear customer},
+Unfortunately, I have to postpone our appointment originally planned for {date}.
+I suggest moving it to [new date] at [time].
+Would this slot suit you?
+If not, please let me know your availability.
+I apologise for the change.
+Kind regards,
+[Your name]
+
+=== client.retard_livraison
+titre: Retard de livraison | Late delivery apology
+fr: Écris un mail pour m'excuser du retard de livraison de la commande {reference}.
+fr: Rédige un message d'excuses à {destinataire} pour une livraison en retard.
+fr: Prépare un mail pour prévenir un client que sa commande arrivera plus tard stp
+fr: Aide-moi à écrire à un client dont le colis n'est pas arrivé à temps.
+fr: Excuse-toi auprès de {destinataire} pour le retard de sa commande
+fr: Mail pour prévenir d'un retard de livraison
+fr: Rédige un message : la commande {reference} arrivera en retard
+fr: Écris un e-mail d'excuses pour un colis en retard
+fr: Livraison retardée, écris au client pour m'excuser
+fr: Prépare un courriel pour informer qu'une livraison est repoussée au {date}
+fr: Retard de livraison, message d'excuses au client
+fr: Peux-tu écrire un mail pour expliquer pourquoi la commande n'est pas partie à temps ?
+fr: Mon fournisseur a du retard, informe mon client que sa livraison sera décalée
+fr: Message pour présenter mes excuses suite à un délai non respecté
+fr: Rédige un mail pour dire à un client que son colis est bloqué et sera livré plus tard
+fr: Le transporteur est en retard, écris au client pour le tenir informé
+fr: Écris un mot d'excuses pour une commande livrée tardivement
+fr: Comment annoncer à un client que sa livraison aura du retard ? Rédige le mail
+fr: Prévenir le client du retard de la commande {reference}
+fr: La commande d'un client ne partira pas à temps, comment je le préviens ?
+fr: Notre fournisseur a du retard, il faut dire au client que sa livraison arrivera plus tard
+fr: le colis du client va avoir du retard, ecris lui pour s'excuser et donner la nouvelle date
+fr: Rédige un mail pour informer {destinataire} que sa commande sera livrée en retard
+fr: Aide-moi à annoncer à une cliente que son colis n'arrivera pas à la date promise
+fr: Prépare un message d'excuses pour une livraison repoussée à cause d'une rupture de stock
+fr: Vous pouvez écrire aux clients que leurs commandes partiront avec quelques jours de décalage ?
+fr: il faut prevenir le client que sa commande est bloquee chez le transporteur
+fr: Écris au client que la commande {reference} aura du retard et qu'on le tient au courant
+fr: Comment j'explique au client que sa marchandise ne sera pas là avant la semaine prochaine ?
+fr: Rédige un courriel pour avertir le client d'un retard d'expédition et donner la nouvelle date prévue
+fr: La production a pris du retard, il faut que le client sache quand il recevra sa commande
+fr: Aide-moi à m'excuser auprès d'un client pour une commande qui tarde à arriver
+fr: Je dois annoncer un délai supplémentaire sur la livraison d'un client, prépare le message
+fr: Écris un mail pour prévenir que le colis attendu le {date} arrivera finalement plus tard
+fr: Peux-tu écrire un petit mot pour présenter mes regrets : la marchandise sera livrée après la date promise ?
+en: Write an email to apologise for the late delivery of order {reference}.
+en: Draft an apology message to {destinataire} for a delayed delivery.
+en: Prepare an email to let a customer know their order will arrive late, please.
+en: Apologise to {destinataire} for the delay of their order
+en: Email to warn about a delivery delay
+en: Write a message: order {reference} will arrive late
+en: Write an apology email for a late parcel
+en: Delayed delivery, write to the customer to apologise
+en: Prepare an email to say a delivery is pushed back to {date}
+en: My supplier is late, tell my customer their delivery will be delayed
+en: Draft an email explaining why the order did not ship on time
+en: A customer's order won't ship on time, how do I let them know?
+en: Our supplier is late, I need to tell the customer their delivery will arrive later
+en: the customer's parcel is delayed, write to apologise and give the new date
+en: Help me tell a customer their package won't arrive on the promised date
+en: Write an apology for a delivery pushed back because of a stock shortage
+en: Let {destinataire} know that order {reference} will be late and we'll keep them posted
+en: How do I explain to the client that their goods won't be there before next week?
+en: Production fell behind, the customer needs to know when they'll get their order
+en: The shipment is stuck with the carrier, write to warn the customer
+en: Draft an email announcing extra delay on a customer's delivery
+en: Can you write a note of regret to a client whose parcel did not arrive on time?
+--- fr
+Objet : Retard de livraison de votre commande n° {reference}
+Bonjour {destinataire|Madame, Monsieur},
+Nous vous prions de nous excuser : votre commande n° {reference} ne sera pas livrée à la date prévue.
+Ce retard est dû à [motif du retard].
+Nous attendons désormais la livraison pour le {date}.
+Nous mettons tout en œuvre pour l'accélérer et vous tiendrons informé(e) de toute évolution.
+Nous vous remercions de votre patience et de votre compréhension.
+Cordialement,
+[Votre nom]
+--- en
+Subject: Delay in the delivery of your order no. {reference}
+Hello {destinataire|Dear customer},
+We apologise: your order no. {reference} will not be delivered on the planned date.
+This delay is due to [reason for the delay].
+Delivery is now expected on {date}.
+We are doing everything we can to speed it up and will keep you informed of any change.
+Thank you for your patience and understanding.
+Kind regards,
+[Your name]
+
+=== client.reponse_reclamation
+titre: Réponse à une réclamation | Reply to a complaint
+fr: Écris une réponse à la réclamation de {destinataire}.
+fr: Rédige un mail pour répondre à un client mécontent de sa commande.
+fr: Prépare une réponse à une plainte client stp
+fr: Aide-moi à écrire à un client insatisfait pour trouver une solution.
+fr: Réponds à la réclamation de {destinataire}
+fr: Mail de réponse à un client mécontent
+fr: Rédige une réponse à une plainte concernant une commande
+fr: Écris un e-mail pour répondre à un avis négatif et proposer une solution
+fr: Un client se plaint, aide-moi à lui répondre
+fr: Prépare une réponse à une réclamation reçue le {date}
+fr: Réponse à réclamation client
+fr: Peux-tu écrire un courriel pour traiter la plainte d'un client avec empathie ?
+fr: Mon client est furieux, écris-lui une réponse calme et professionnelle
+fr: Message pour s'excuser d'un défaut de produit et proposer un remboursement
+fr: Rédige un mail de gestion de litige avec un client
+fr: Écris la réponse à un client qui reproche un mauvais service
+fr: Réponds à un mail de réclamation en proposant un geste commercial
+fr: Je dois répondre à une plainte client, rédige le message
+fr: Texte pour répondre à un client déçu de son achat
+fr: Un client est furieux de notre service, il faut lui répondre et proposer une solution
+fr: Comment je réponds à une cliente mécontente qui s'est plainte par mail ?
+fr: un client a rale sur la qualite de notre prestation, aide moi a lui repondre poliment
+fr: Rédige une réponse à {destinataire} qui n'est pas satisfait, avec un geste commercial
+fr: Un client nous a laissé un message très énervé, écris une réponse apaisante avec une solution
+fr: Prépare une réponse d'excuses à un client déçu en lui proposant un remboursement ou un échange
+fr: Vous pouvez rédiger notre réponse à la plainte d'un client concernant sa commande ?
+fr: le client se plaint d'un produit abime, faut lui repondre et proposer de le remplacer
+fr: Écris un mail pour calmer un client mécontent et lui dire ce qu'on va faire pour arranger ça
+fr: Comment je m'excuse auprès d'un client insatisfait tout en lui proposant une compensation ?
+fr: Aide-moi à répondre à un client qui trouve notre service nul, sans être sur la défensive
+fr: Rédige la réponse à un client qui a écrit pour se plaindre, solution mise en place avant le {date}
+fr: J'ai reçu un mail de reproches d'une cliente, prépare une réponse qui regagne sa confiance
+fr: il faut que je reponde a un client pas content du tout, ecris quelque chose de pro
+fr: Écris notre réponse à un client qui a eu un souci et qu'on veut garder
+fr: Peux-tu écrire un message pour traiter le mécontentement d'un acheteur avec tact ?
+en: Write a reply to the complaint from {destinataire}.
+en: Draft an email answering an unhappy customer about their order.
+en: Prepare a response to a customer complaint, please.
+en: Reply to the complaint from {destinataire}
+en: Reply email to an unhappy customer
+en: Write a response to a complaint about an order
+en: Write an email answering a negative review and offering a solution
+en: A customer is complaining, help me reply
+en: Prepare a response to a complaint received on {date}
+en: My customer is furious, write a calm and professional reply
+en: Message to apologise for a faulty product and offer a refund
+en: A customer is furious about our service, I need to reply and offer a fix
+en: How do I answer an unhappy customer who complained by email?
+en: a client moaned about the quality of our work, help me answer politely
+en: Write an apology to a disappointed customer offering a refund or an exchange
+en: Draft our response to a customer's complaint about their order
+en: The customer says the product arrived damaged, reply and offer a replacement
+en: Help me calm down an angry client and explain how we'll make it right
+en: Write back to {destinataire} who is not satisfied, with a goodwill gesture
+en: I got a reproachful email from a customer, write a reply that wins back their trust
+en: Answer a client who had a problem and whom we want to keep
+en: Help me write to a dissatisfied client and offer a solution.
+--- fr
+Objet : Réponse à votre réclamation
+Bonjour {destinataire|Madame, Monsieur},
+Nous avons bien reçu votre message et nous vous remercions de nous avoir fait part de votre mécontentement.
+Nous sommes sincèrement désolés de la gêne occasionnée.
+Après vérification, nous vous proposons [solution : remplacement, remboursement, geste commercial].
+Nous la mettrons en œuvre dès votre accord, au plus tard le {date}.
+Votre satisfaction est notre priorité et nous tenons à retrouver votre confiance.
+Je reste joignable pour en discuter.
+Cordialement,
+[Votre nom]
+--- en
+Subject: Reply to your complaint
+Hello {destinataire|Dear customer},
+We have received your message and thank you for letting us know about your dissatisfaction.
+We are truly sorry for the inconvenience caused.
+After checking, we would like to offer you [solution: replacement, refund, goodwill gesture].
+We will put it into action as soon as you agree, and no later than {date}.
+Your satisfaction is our priority and we want to earn back your trust.
+I am available to discuss it.
+Kind regards,
+[Your name]
+
+=== client.bienvenue
+titre: Message de bienvenue | Welcome message
+fr: Écris un mail de bienvenue pour {destinataire}, notre nouveau client.
+fr: Rédige un message pour accueillir un nouveau client.
+fr: Prépare un petit mail de bienvenue pour un client qui vient de s'inscrire stp
+fr: Aide-moi à écrire un mot d'accueil à quelqu'un qui devient client chez nous.
+fr: Souhaite la bienvenue à {destinataire}
+fr: Mail de bienvenue pour un nouveau client
+fr: Rédige un message d'accueil pour un client qui vient de nous rejoindre
+fr: Écris un e-mail pour remercier un nouveau client de sa première commande
+fr: Un nouveau client vient de s'inscrire, rédige un mot de bienvenue
+fr: Prépare un courriel d'accueil à envoyer aux nouveaux clients
+fr: Message de bienvenue client
+fr: Peux-tu écrire un e-mail pour présenter notre entreprise à un nouveau client ?
+fr: Bienvenue à notre nouvelle cliente, écris-lui un message sympa
+fr: Rédige un mail d'intégration pour accueillir un client
+fr: Écris un texte de bienvenue pour un client qui a signé chez nous
+fr: Je voudrais accueillir chaleureusement une personne qui devient cliente
+fr: Mot de bienvenue après la création d'un compte client
+fr: Envoie un message de bienvenue à mon nouveau client
+fr: Texte d'accueil pour une première commande
+fr: Un nouveau client vient de signer chez nous, je veux lui envoyer un petit mot pour l'accueillir
+fr: Comment je souhaite la bienvenue à quelqu'un qui vient de devenir client ?
+fr: on a un nouveau client, ecris lui un message chaleureux pour le remercier de nous avoir choisis
+fr: Rédige le premier mail qu'on envoie à {destinataire} après son inscription chez nous
+fr: Prépare un message d'accueil pour les personnes qui ouvrent un compte dans notre boutique
+fr: Aide-moi à remercier un nouveau client de sa confiance et lui donner nos coordonnées
+fr: Vous pouvez écrire le mail automatique pour accueillir chaque nouveau client ?
+fr: quelqu'un vient de passer sa premiere commande, je veux lui dire qu'on est content de l'avoir
+fr: Écris un mot pour accueillir un nouveau client de l'entreprise et lui dire comment nous joindre
+fr: Rédige un message pour dire à un client qui nous rejoint qu'on est ravis de travailler avec lui
+fr: Il faut que j'envoie un mail sympa aux nouveaux clients pour démarrer la relation
+fr: Comment je fais sentir à un nouveau client qu'il est le bienvenu chez nous ?
+fr: Prépare le message de premier contact après la signature du contrat d'un client
+fr: Écris le mail d'accueil pour une entreprise qui vient de nous confier son dossier
+fr: Je veux accueillir chaleureusement une nouvelle cliente, rédige le texte
+fr: Notre entreprise vient de gagner un nouveau client, écris le mail commercial pour l'accueillir
+fr: Rédige le message de bienvenue envoyé par la boutique après le premier achat d'un client
+fr: Je gère une agence, il faut accueillir un client qui vient de signer son contrat de prestation
+fr: Prépare l'e-mail de la société pour remercier un nouveau client de nous avoir choisis comme fournisseur
+fr: Écris au nom de mon entreprise un mot d'accueil pour une cliente qui a ouvert son compte en ligne
+fr: Aide-moi à souhaiter la bienvenue à {destinataire}, client qui vient de passer commande chez nous
+fr: Peux-tu écrire un message chaleureux pour remercier une personne qui nous rejoint comme cliente ?
+en: Write a welcome email for {destinataire}, our new customer.
+en: Draft a message to welcome a new customer.
+en: Prepare a short welcome email for a customer who just signed up, please.
+en: Welcome {destinataire} to our company
+en: Welcome email for a new customer
+en: Write a greeting message for a client who just joined us
+en: Write an email to thank a new customer for their first order
+en: A new customer has just signed up, write a welcome note
+en: Prepare an onboarding email to send to new customers
+en: Welcome message for a new client
+en: Write a text welcoming someone who just signed with us
+en: A new customer just signed with us, I want to send a note to welcome them
+en: How do I greet someone who just became a client?
+en: we have a new client, write a warm message thanking them for choosing us
+en: Write the first email we send after someone signs up with us
+en: Prepare a greeting message for people who open an account in our shop
+en: Help me thank a new customer for their trust and share our contact details
+en: someone just placed their first order, tell them we're glad to have them
+en: Write the onboarding email for {destinataire} who just joined us
+en: How do I make a new client feel at home with us?
+en: Draft the first-contact message after a client signs the contract
+en: Our company just signed a new customer, write the welcome email from the business
+en: Draft the shop's welcome message for a customer after their first purchase
+en: Write a welcome email from our firm to a client who just opened an account with us
+en: Prepare a message thanking a new customer for choosing our company as their supplier
+en: Help me write a friendly note to someone who has become a client of ours.
+--- fr
+Objet : Bienvenue chez [nom de l'entreprise]
+Bonjour {destinataire|Madame, Monsieur},
+Nous sommes ravis de vous compter parmi nos clients.
+Merci d'avoir choisi [nom de l'entreprise] : votre confiance nous touche.
+Nous nous engageons à vous offrir un service de qualité, à votre écoute.
+Pour toute question, vous pouvez nous joindre au [numéro de téléphone] ou répondre à ce message.
+Au plaisir de vous accompagner.
+Chaleureusement,
+[Votre nom]
+--- en
+Subject: Welcome to [company name]
+Hello {destinataire|Dear customer},
+We are delighted to count you among our customers.
+Thank you for choosing [company name]: your trust means a lot to us.
+We are committed to offering you a quality service that listens to your needs.
+For any question, you can reach us at [phone number] or reply to this message.
+We look forward to working with you.
+Warm regards,
+[Your name]
+
+=== client.nouveaux_tarifs
+titre: Annonce de nouveaux tarifs | Announcing new prices
+fr: Écris un mail pour annoncer nos nouveaux tarifs à {destinataire}.
+fr: Rédige un message pour prévenir mes clients d'une hausse de prix au {date}.
+fr: Prépare une annonce de changement de tarifs stp
+fr: Aide-moi à écrire à mes clients que nos prix vont changer.
+fr: Annonce nos nouveaux prix à {destinataire}
+fr: Mail pour informer les clients d'une augmentation des tarifs
+fr: Rédige un message : nos prix changent à partir du {date}
+fr: Écris un e-mail pour annoncer une hausse de prix à ma clientèle
+fr: Je dois prévenir mes clients que mes tarifs augmentent, aide-moi
+fr: Prépare un courriel de communication sur la nouvelle grille de prix
+fr: Annonce de changement de tarifs
+fr: Peux-tu écrire un mail pour expliquer pourquoi nos prix évoluent ?
+fr: Mes prix vont monter, écris un message pour le dire à mes clients
+fr: Information client sur une révision des tarifs
+fr: Rédige un mail d'annonce d'une nouvelle politique tarifaire
+fr: Écris le texte qui prévient d'une modification des prix de nos prestations
+fr: Comment annoncer une augmentation à mes clients ? Rédige le message
+fr: Envoie à mes clients les nouveaux tarifs en vigueur le {date}
+fr: Courrier pour annoncer la hausse de nos tarifs
+fr: Nos prix vont augmenter le mois prochain, il faut prévenir les clients
+fr: Comment j'annonce une hausse de prix à mes clients sans les faire fuir ?
+fr: les couts ont explose, faut que j'informe les clients que mes prix changent
+fr: Rédige un mail pour informer la clientèle de notre nouvelle grille tarifaire
+fr: Prépare un message pour dire aux clients que nos prix seront revus à partir du {date}
+fr: Aide-moi à expliquer aux clients pourquoi nos tarifs évoluent
+fr: Vous pouvez écrire aux clients que les prix changent mais que les commandes en cours gardent l'ancien tarif ?
+fr: je dois augmenter mes prix, comment je le dis a {destinataire} ?
+fr: Écris un courriel pour annoncer la mise à jour de nos prix avec la nouvelle grille en pièce jointe
+fr: Il faut que les clients sachent que ça va coûter un peu plus cher dès l'an prochain, rédige le message
+fr: Rédige l'annonce de nos nouveaux prix pour les clients fidèles
+fr: Comment je présente une revalorisation tarifaire à mes clients professionnels ?
+fr: Prépare un mail pour prévenir les abonnés que le prix de l'abonnement va changer
+fr: je change mes prix, ecris aux clients pour les prevenir a l'avance
+fr: Écris un message pour annoncer nos nouveaux prix liés à la hausse des matières premières
+fr: Peux-tu écrire une information client sur l'évolution de ma grille tarifaire ?
+en: Write an email to announce our new prices to {destinataire}.
+en: Draft a message to tell my customers about a price increase on {date}.
+en: Prepare a price change announcement, please.
+en: Announce our new prices to {destinataire}
+en: Email to inform customers about a price rise
+en: Write a message: our prices change from {date}
+en: Write an email announcing a price increase to my clientele
+en: I have to warn my customers that my prices are going up, help me
+en: Prepare an email about the new price list
+en: My prices are going up, write a message to tell my customers
+en: Draft a letter announcing our new rates
+en: Our prices are going up next month, I need to warn customers
+en: How do I announce a price increase to my clients without losing them?
+en: costs went through the roof, I must tell clients my prices are changing
+en: Write an email informing customers of our new price list
+en: Help me explain to clients why our rates are changing
+en: Tell customers prices change but current orders keep the old rate
+en: Announce our updated prices with the new rate sheet attached
+en: Customers need to know it will cost a bit more from next year
+en: Let {destinataire} know our rates change from {date}
+en: Warn subscribers that the subscription price is changing
+en: Help me write to my customers to say our rates are changing.
+--- fr
+Objet : Évolution de nos tarifs au {date}
+Bonjour {destinataire|Madame, Monsieur},
+Nous vous informons que nos tarifs évolueront à compter du {date}.
+Cette mise à jour est liée à [raison : hausse des coûts, nouveaux services].
+Vous trouverez ci-joint la nouvelle grille tarifaire.
+Les commandes passées avant cette date restent facturées au tarif actuel.
+Nous restons à votre écoute pour répondre à vos questions.
+Merci de votre fidélité.
+Cordialement,
+[Votre nom]
+--- en
+Subject: Changes to our prices from {date}
+Hello {destinataire|Dear customer},
+We are writing to inform you that our prices will change from {date}.
+This update is due to [reason: higher costs, new services].
+Please find the new price list attached.
+Orders placed before that date will remain invoiced at the current rate.
+We remain at your disposal to answer any questions.
+Thank you for your loyalty.
+Kind regards,
+[Your name]
+
+=== client.fermeture
+titre: Annonce de fermeture exceptionnelle | Closure announcement
+fr: Écris un mail pour prévenir mes clients de notre fermeture jusqu'au {date}.
+fr: Rédige un message pour annoncer nos congés.
+fr: Prépare une annonce de fermeture exceptionnelle de la boutique stp
+fr: Aide-moi à écrire à mes clients que nous serons fermés quelques jours.
+fr: Prévenez mes clients de la fermeture jusqu'au {date}
+fr: Mail pour annoncer que nous sommes fermés pendant les vacances
+fr: Rédige un message de fermeture exceptionnelle de la boutique
+fr: Écris un e-mail pour informer que l'entreprise sera fermée cet été
+fr: Nous fermons quelques jours, aide-moi à prévenir les clients
+fr: Prépare un avis de congés annuels pour ma clientèle
+fr: Annonce de fermeture
+fr: Peux-tu écrire un courriel pour dire que nos bureaux sont fermés et quand on réouvre ?
+fr: Je pars en vacances, écris un message pour informer mes clients
+fr: Message d'absence pour fermeture de l'entreprise
+fr: Rédige un mail pour une fermeture pour travaux
+fr: Écris un texte pour avertir d'une fermeture exceptionnelle du magasin
+fr: Fermeture du cabinet pendant les congés, rédige l'annonce
+fr: Informe {destinataire} que nous serons fermés pour une période
+fr: Avis de fermeture pour les jours fériés
+fr: On ferme la boutique deux semaines cet été, il faut prévenir les clients
+fr: Comment je dis aux clients que le magasin sera fermé pendant les travaux ?
+fr: le bureau sera ferme pour les fetes, ecris un message aux clients
+fr: Rédige un mail pour informer la clientèle que nous serons fermés jusqu'au {date}
+fr: Prépare une annonce pour dire aux clients qu'on ne sera pas ouverts pendant l'inventaire
+fr: Aide-moi à prévenir les clients d'une fermeture pour congés avec un numéro en cas d'urgence
+fr: Vous pouvez écrire aux clients que nos locaux restent clos quelques jours ?
+fr: je pars en vacances et l'atelier sera ferme, comment je previens mes clients ?
+fr: Écris un message pour annoncer que l'agence sera exceptionnellement fermée et quand on rouvre
+fr: Il faut que les clients sachent qu'on ferme pour un déménagement de nos locaux, rédige le mot
+fr: Rédige l'annonce de fermeture temporaire du restaurant pour nos habitués
+fr: Comment j'informe mes clients que le salon sera fermé la semaine prochaine ?
+fr: Prépare un mail pour dire que les commandes ne seront pas traitées pendant notre fermeture estivale
+fr: on sera fermes pour le pont, previens les clients stp
+fr: Écris un message pour prévenir que le cabinet ferme exceptionnellement et que les mails seront traités au retour
+fr: Écris aux clients que la boutique sera fermée quelques jours et indique la date de réouverture
+fr: Rédige l'annonce de fermeture exceptionnelle de notre magasin pour congés annuels
+fr: Préviens notre clientèle que l'entreprise ferme ses portes pendant les travaux et rouvre bientôt
+fr: Prépare un avis pour dire aux clients que le cabinet sera fermé et que les messages attendront notre retour
+fr: Aide-moi à informer les clients d'une fermeture temporaire de l'atelier avec un numéro d'urgence
+fr: Annonce aux clients que nous serons fermés jusqu'au {date} inclus
+fr: Peux-tu écrire un avis pour dire que l'entreprise est en vacances et quand nous rouvrons ?
+en: Write an email to tell my customers we are closed until {date}.
+en: Draft a message announcing our holidays.
+en: Prepare an exceptional closure announcement for the shop, please.
+en: Warn my customers about the closure until {date}
+en: Email to announce we are closed for the holidays
+en: Write a message about the shop's exceptional closure
+en: Write an email to say the company will be closed this summer
+en: We are closing for a few days, help me notify the customers
+en: Prepare a holiday closing notice for my clientele
+en: I'm going on vacation, write a message to let my customers know
+en: Draft an email for a closure due to renovation work
+en: We're closing the shop for two weeks this summer, I need to tell customers
+en: How do I let clients know the store will be closed during renovations?
+en: the office will be closed over the holidays, write a message to customers
+en: Announce to customers that we're closed until {date}
+en: Help me warn clients about a holiday closure with an emergency number
+en: I'm going on vacation and the workshop will be shut, how do I tell my customers?
+en: Write a notice that the agency will be exceptionally closed and when we reopen
+en: Customers need to know we're closed while we move premises
+en: Let our regulars know the restaurant is temporarily closed
+en: Orders won't be processed during our summer break, write the email
+en: Write to customers that the shop will be closed for a few days and when we reopen
+en: Draft a notice announcing our store's temporary closure for annual leave
+en: Tell our clients the office will be closed and messages will be handled when we return
+en: Help me inform customers that the workshop is closed for renovation, with an emergency number
+en: Help me write to my customers that we will be closed for a few days.
+--- fr
+Objet : Fermeture exceptionnelle de [nom de l'entreprise]
+Bonjour {destinataire|chers clients},
+Nous vous informons que nos locaux seront fermés du [date de début] au {date} inclus.
+Pendant cette période, les messages seront traités dès notre retour.
+En cas d'urgence, vous pouvez nous joindre au [numéro de téléphone].
+Nous reprendrons notre activité normale le [date de réouverture].
+Merci de votre compréhension, et bonne continuation à vous.
+Cordialement,
+[Votre nom]
+--- en
+Subject: Exceptional closure of [company name]
+Hello {destinataire|dear customers},
+Please note that our premises will be closed from [start date] to {date} inclusive.
+During this period, messages will be handled as soon as we are back.
+In case of emergency, you can reach us at [phone number].
+We will resume normal activity on [reopening date].
+Thank you for your understanding, and all the best to you.
+Kind regards,
+[Your name]
+
+=== client.voeux
+titre: Vœux aux clients | Season's greetings to customers
+fr: Écris un mail de vœux de bonne année pour mes clients.
+fr: Rédige un message de vœux pour {destinataire}.
+fr: Prépare-moi des vœux pour la nouvelle année à envoyer à ma clientèle stp
+fr: Aide-moi à écrire un petit mot de fin d'année pour remercier mes clients.
+fr: Souhaite une bonne année à mes clients
+fr: Mail de vœux pour la nouvelle année
+fr: Rédige un message de meilleurs vœux pour {destinataire}
+fr: Écris un e-mail de fin d'année à ma clientèle
+fr: Je veux envoyer mes vœux à mes clients, aide-moi
+fr: Prépare un courriel de bonne année avec un remerciement
+fr: Vœux clients
+fr: Peux-tu écrire un message de joyeuses fêtes pour mes clients ?
+fr: Carte de vœux professionnelle à envoyer par mail
+fr: Rédige un texte de vœux pour la nouvelle année de la part de l'équipe
+fr: Écris un petit message pour souhaiter de bonnes fêtes à notre clientèle
+fr: Joyeux Noël et bonne année à nos clients, rédige le mail
+fr: Meilleurs vœux pour la nouvelle année, écris le message
+fr: Mail de nouvel an pour remercier les clients de leur fidélité
+fr: Envoie des vœux chaleureux à mes clients
+fr: C'est bientôt le nouvel an, je veux souhaiter une bonne année à tous mes clients
+fr: Comment je souhaite une belle année à la clientèle au nom de l'entreprise ?
+fr: ecris un message de bonne annee pour nos clients, chaleureux mais pro
+fr: Rédige la carte de vœux qu'on envoie aux clients en janvier
+fr: Prépare un mail pour remercier les clients de l'année écoulée et leur souhaiter le meilleur
+fr: Aide-moi à écrire nos souhaits de nouvelle année pour {destinataire}
+fr: Vous pouvez rédiger les vœux de l'équipe pour nos partenaires et clients ?
+fr: janvier arrive, faut envoyer les voeux aux clients
+fr: Écris un message de fin d'année pour souhaiter santé et réussite à nos clients
+fr: Il faut que je souhaite une bonne année à mes clients fidèles, rédige quelque chose de sincère
+fr: Rédige un mot de nouvel an pour souhaiter une bonne année à la clientèle
+fr: Comment je présente les vœux de la boutique à mes clients ?
+fr: Prépare le message de bonne année pour la newsletter clients
+fr: on veut dire merci et bonne annee a tous nos clients, ecris le texte
+fr: Écris nos vœux annuels pour les clients au nom de toute l'équipe
+fr: Écris la carte de vœux de l'entreprise pour souhaiter une bonne année à nos clients
+fr: Rédige un message de meilleurs vœux pour la nouvelle année à envoyer à notre clientèle fidèle
+fr: Prépare les vœux de fin d'année de la boutique avec un merci pour la confiance de nos clients
+fr: Aide-moi à souhaiter santé et réussite pour l'année nouvelle à tous les clients du cabinet
+fr: Rédige un mail de vœux chaleureux pour les fêtes de fin d'année au nom de toute l'équipe
+fr: Envoie nos vœux de bonne année à {destinataire}
+fr: Peux-tu écrire une carte de meilleurs vœux pour les personnes qui nous font confiance ?
+en: Write a New Year greetings email for my customers.
+en: Draft a season's greetings message for {destinataire}.
+en: Prepare New Year wishes to send to my clientele, please.
+en: Wish my customers a happy new year
+en: New Year greetings email
+en: Write a message of best wishes for {destinataire}
+en: Write a year-end email to my clientele
+en: I want to send my greetings to my customers, help me
+en: Prepare a happy new year email with a thank-you
+en: Can you write a happy holidays message for my customers?
+en: Professional greeting card to send by email
+en: It's almost New Year, I want to wish all my customers a happy new year
+en: How do I send season's greetings to clients on behalf of the company?
+en: write a happy new year message for our customers, warm but professional
+en: Write the greeting card we send clients in January
+en: Thank customers for the past year and wish them all the best
+en: Help me write the team's new year wishes for clients and partners
+en: january is coming, we need to send greetings to customers
+en: Write our annual wishes to {destinataire}
+en: I want to wish my loyal customers a happy new year, write something sincere
+en: Prepare the happy new year message for the customer newsletter
+en: Write the company's New Year card wishing our customers a happy year
+en: Draft season's greetings for our loyal clients on behalf of the whole team
+en: Help me send New Year wishes to all the shop's customers with a thank-you for their trust
+en: Prepare a warm holiday greetings email for our clientele
+en: Help me write a short end-of-year note to thank my customers.
+--- fr
+Objet : Meilleurs vœux de la part de [nom de l'entreprise]
+Bonjour {destinataire|chers clients},
+Toute l'équipe de [nom de l'entreprise] vous souhaite une très belle année.
+Que cette nouvelle année vous apporte santé, bonheur et réussite dans vos projets.
+Nous vous remercions pour votre confiance tout au long de l'année écoulée.
+Nous serons heureux de continuer à vous accompagner.
+Nos locaux sont fermés du [date de début] au [date de fin].
+Avec nos meilleurs vœux,
+[Votre nom]
+--- en
+Subject: Best wishes from [company name]
+Hello {destinataire|dear customers},
+The whole team at [company name] wishes you a wonderful year.
+May this new year bring you health, happiness and success in your projects.
+Thank you for your trust throughout the past year.
+We will be happy to keep supporting you.
+Our premises are closed from [start date] to [end date].
+With our best wishes,
+[Your name]
+
+=== client.invitation_evenement
+titre: Invitation à un événement | Event invitation
+fr: Écris un mail pour inviter {destinataire} à notre journée portes ouvertes.
+fr: Rédige une invitation à une soirée de lancement le {date}.
+fr: Prépare une invitation client pour un événement stp
+fr: Aide-moi à écrire à mes clients pour les convier à notre inauguration.
+fr: Invite {destinataire} à notre événement
+fr: Mail d'invitation à une journée portes ouvertes
+fr: Rédige une invitation pour le lancement de notre produit le {date}
+fr: Écris un e-mail pour convier mes clients à une soirée
+fr: Nous organisons un événement, aide-moi à inviter les clients
+fr: Prépare un courriel d'invitation à l'inauguration de notre boutique
+fr: Invitation client à un événement
+fr: Peux-tu écrire un message pour inviter ma clientèle à une dégustation ?
+fr: Rédige un texte pour inviter mes clients à un atelier
+fr: Écris l'invitation à notre soirée de lancement
+fr: Message pour convier les clients à nos portes ouvertes du {date}
+fr: Faire-part d'invitation pour une présentation de nouveautés
+fr: Je veux inviter mes clients à venir fêter l'anniversaire de l'entreprise
+fr: Mail pour inviter à un salon ou une journée spéciale
+fr: Envoie une invitation à un événement à mes clients
+fr: On organise une soirée portes ouvertes au magasin, je veux inviter les clients
+fr: Comment j'invite mes clients au lancement de notre nouvelle collection ?
+fr: on fait une degustation a la boutique, ecris une invitation pour les clients
+fr: Rédige un mail pour convier nos clients à notre événement du {date}
+fr: Prépare une invitation pour nos meilleurs clients à une démonstration en avant-première
+fr: Aide-moi à inviter la clientèle à l'inauguration de nos nouveaux locaux
+fr: Vous pouvez écrire aux clients pour les inviter à notre salon et leur demander de confirmer ?
+fr: je veux faire venir mes clients a notre fete des 10 ans, ecris le message
+fr: Écris une invitation pour un cocktail client avec le programme et le lieu
+fr: Il faut que les clients viennent à notre journée découverte, rédige l'invitation
+fr: Rédige un mail pour inviter {destinataire} à notre soirée de remerciement
+fr: Comment je convie mes clients à un atelier gratuit dans ma boutique ?
+fr: Prépare le message d'invitation à notre vente privée réservée aux clients
+fr: on organise un petit evenement pour les clients, aide moi a les inviter
+fr: Écris une invitation pour faire venir les clients à la présentation de notre nouveau produit
+fr: Peux-tu écrire un message pour convier ma clientèle à une présentation de nos nouveautés ?
+en: Write an email to invite {destinataire} to our open day.
+en: Draft an invitation to a launch party on {date}.
+en: Prepare a customer invitation for an event, please.
+en: Invite {destinataire} to our event
+en: Invitation email for an open day
+en: Write an invitation for our product launch on {date}
+en: Write an email to invite my customers to an evening
+en: We are organising an event, help me invite the customers
+en: Prepare an email inviting people to the opening of our shop
+en: Can you write a message inviting my clientele to a tasting?
+en: Write the invitation to our launch party
+en: We're hosting an open house at the store, I want to invite customers
+en: How do I invite my clients to the launch of our new collection?
+en: we're doing a tasting at the shop, write an invitation for customers
+en: Invite our best clients to an exclusive preview demonstration
+en: Help me invite customers to the opening of our new premises
+en: I want my clients to come to our 10th anniversary party, write the message
+en: Write an invitation to a client cocktail with the programme and venue
+en: Invite {destinataire} to our event on {date}
+en: How do I invite customers to a free workshop in my shop?
+en: Prepare the invitation to our private sale for customers only
+en: Help me write to my customers to invite them to our opening.
+--- fr
+Objet : Invitation – [nom de l'événement]
+Bonjour {destinataire|chers clients},
+Nous avons le plaisir de vous inviter à [nom de l'événement], le {date} à [heure].
+L'événement aura lieu à l'adresse suivante : [lieu].
+Au programme : [présentation, dégustation, démonstration].
+L'entrée est libre, mais merci de nous confirmer votre présence avant le [date limite].
+Ce sera l'occasion de vous remercier de votre fidélité.
+Nous espérons vous y retrouver nombreux.
+À très bientôt,
+[Votre nom]
+--- en
+Subject: Invitation – [event name]
+Hello {destinataire|dear customers},
+We are delighted to invite you to [event name] on {date} at [time].
+The event will take place at the following address: [place].
+On the programme: [presentation, tasting, demonstration].
+Entry is free, but please confirm your attendance before [deadline].
+It will be a chance to thank you for your loyalty.
+We hope to see you there in great numbers.
+See you very soon,
+[Your name]
+
+=== client.demande_avis
+titre: Demande d'avis client | Asking for a review
+fr: Écris un mail pour demander son avis à {destinataire}.
+fr: Rédige un message pour demander à un client de laisser un commentaire.
+fr: Prépare une demande d'avis pour un client satisfait stp
+fr: Aide-moi à écrire à un client pour qu'il note notre service.
+fr: Demande son avis à {destinataire}
+fr: Mail pour demander à un client de laisser un commentaire
+fr: Rédige un message pour obtenir un avis en ligne après une commande
+fr: Écris un e-mail pour demander une évaluation de notre service
+fr: Je veux collecter des avis clients, aide-moi à les solliciter
+fr: Prépare un courriel de demande de témoignage
+fr: Demande d'avis client
+fr: Peux-tu écrire un mail pour inviter un client à noter son expérience ?
+fr: Mon client est content, écris-lui pour lui demander un avis
+fr: Message pour recueillir la satisfaction après la commande {reference}
+fr: Rédige un mail pour demander une note et un commentaire sur Google
+fr: Écris un texte pour demander un retour d'expérience à un client
+fr: Sollicite un avis après la prestation
+fr: Un petit mail pour demander de laisser une évaluation en ligne
+fr: Questionnaire de satisfaction à envoyer à un client, rédige le message
+fr: La prestation est terminée, j'aimerais que le client laisse une note sur notre page
+fr: Comment je demande à mes clients de donner leur avis sur Google ?
+fr: je veux des commentaires de clients contents, ecris un mail pour leur demander
+fr: Rédige un message pour savoir si le client a été satisfait et l'inviter à laisser un avis
+fr: Prépare un mail après livraison pour demander une évaluation au client
+fr: Aide-moi à demander à {destinataire} ce qu'il a pensé de notre service
+fr: Vous pouvez écrire un mail pour inciter les clients à nous laisser quelques étoiles ?
+fr: faut que je recolte des avis clients, comment je leur demande gentiment ?
+fr: Écris un message pour demander un retour d'expérience sur la commande {reference}
+fr: Il faut que nos clients nous disent ce qu'ils ont aimé ou pas, rédige la demande
+fr: Rédige un mail court avec un lien pour noter notre prestation
+fr: Comment je sollicite un témoignage d'un client satisfait ?
+fr: Prépare un message pour demander au client deux minutes pour laisser son avis en ligne
+fr: on aimerait plus d'avis en ligne, ecris un mail pour les clients recents
+fr: Écris une demande d'avis pour les clients qui ont reçu leur colis
+fr: Écris aux clients de notre boutique pour leur demander de laisser un avis sur notre site
+fr: Rédige le mail de l'entreprise qui invite un client à noter sa commande en quelques clics
+fr: Prépare un message pour inciter nos acheteurs à publier une évaluation de notre prestation
+fr: Aide-moi à demander à un client de mon salon de partager son expérience sur Google
+fr: Mon entreprise veut plus de témoignages clients, écris un mail pour en solliciter
+fr: Demande au client un avis sur sa commande {reference}
+fr: Peux-tu écrire un petit mail pour recueillir le ressenti d'un acheteur après sa commande {reference} ?
+en: Write an email asking {destinataire} for their feedback.
+en: Draft a message asking a customer to leave a review.
+en: Prepare a review request for a satisfied customer, please.
+en: Ask {destinataire} for their opinion
+en: Email asking a customer to leave a comment
+en: Write a message to get an online review after an order
+en: Write an email asking for a rating of our service
+en: I want to collect customer reviews, help me ask for them
+en: Prepare a testimonial request email
+en: My customer is happy, write to ask them for a review
+en: Message to gather satisfaction feedback after order {reference}
+en: The job is finished, I'd like the client to leave a rating on our page
+en: How do I ask my customers to review us on Google?
+en: i want feedback from happy customers, write an email asking for it
+en: Send a post-delivery email asking the customer for a rating
+en: Help me ask {destinataire} what they thought of our service
+en: Write an email encouraging customers to leave us a few stars
+en: I need to collect customer reviews, how do I ask nicely?
+en: Write a short email with a link to rate our service
+en: How do I ask a satisfied client for a testimonial?
+en: We'd like more online reviews, write an email for recent customers
+en: Write to our shop's customers asking them to leave a review on our website
+en: Draft a company email inviting a customer to rate their order
+en: Help me ask a client to share their experience of our service online
+en: Our business wants more customer testimonials, write an email asking for them
+en: Help me write to a client so that they rate our service.
+--- fr
+Objet : Votre avis nous intéresse
+Bonjour {destinataire|Madame, Monsieur},
+Merci d'avoir fait appel à [nom de l'entreprise] pour votre commande n° {reference}.
+Nous espérons que vous êtes satisfait(e) de notre prestation.
+Pourriez-vous prendre deux minutes pour nous laisser un avis ?
+Vous pouvez le faire en suivant ce lien : [lien].
+Vos retours nous aident à progresser et à mieux vous servir.
+Nous vous remercions chaleureusement pour votre aide.
+Cordialement,
+[Votre nom]
+--- en
+Subject: We value your feedback
+Hello {destinataire|Dear customer},
+Thank you for choosing [company name] for your order no. {reference}.
+We hope you are satisfied with our service.
+Could you take two minutes to leave us a review?
+You can do so by following this link: [link].
+Your feedback helps us improve and serve you better.
+Thank you warmly for your help.
+Kind regards,
+[Your name]
+
+=== client.partenariat
+titre: Proposition de partenariat | Partnership proposal
+fr: Écris un mail pour proposer un partenariat à {destinataire}.
+fr: Rédige un message à une autre entreprise pour envisager une collaboration.
+fr: Prépare une proposition de partenariat commercial stp
+fr: Aide-moi à écrire à un confrère pour lui suggérer de travailler ensemble.
+fr: Propose un partenariat à {destinataire}
+fr: Mail pour suggérer une collaboration à une autre entreprise
+fr: Rédige un message pour proposer de s'associer avec un confrère
+fr: Écris un e-mail de prospection pour un partenariat commercial
+fr: Je veux collaborer avec une entreprise voisine, aide-moi à la contacter
+fr: Prépare un courriel de proposition de collaboration
+fr: Proposition de partenariat
+fr: Peux-tu écrire un message pour proposer des recommandations croisées à une autre société ?
+fr: Écris à un autre commerçant pour lui proposer une offre commune
+fr: Courrier pour proposer une collaboration entre deux entreprises
+fr: Rédige un mail pour démarcher un futur partenaire
+fr: Mon activité complète celle d'un autre professionnel, écris-lui pour travailler ensemble
+fr: Message pour proposer un partenariat gagnant-gagnant
+fr: Contacte une société pour envisager un partenariat
+fr: Texte pour proposer un rapprochement entre nos deux commerces
+fr: J'aimerais travailler avec une entreprise qui fait un métier complémentaire au mien, comment je la contacte ?
+fr: Je veux proposer à une autre boutique de faire des promotions ensemble
+fr: ecris un mail pour proposer une collaboration a une entreprise du coin
+fr: Rédige une prise de contact pour suggérer à {destinataire} qu'on s'associe sur une offre commune
+fr: Prépare un message pour proposer des recommandations croisées à un autre professionnel
+fr: Aide-moi à approcher une marque pour monter un projet ensemble
+fr: Vous pouvez écrire à une société pour lui proposer qu'on unisse nos forces ?
+fr: je voudrais m'associer avec un traiteur pour mes evenements, comment je lui ecris ?
+fr: Écris un mail pour proposer un événement partagé à une entreprise voisine
+fr: Il faut que je convainque une autre structure qu'on a intérêt à collaborer, rédige le message
+fr: Rédige une proposition de coopération commerciale à une entreprise complémentaire
+fr: Comment je propose à un autre indépendant de travailler main dans la main ?
+fr: Prépare un mail pour demander un rendez-vous à une entreprise avec qui on pourrait faire affaire ensemble
+fr: on cherche des partenaires locaux, ecris un message de prise de contact
+fr: Écris à un commerçant pour lui proposer un partenariat gagnant-gagnant
+fr: Peux-tu écrire un courrier pour proposer à une société voisine de s'associer avec nous ?
+en: Write an email to propose a partnership to {destinataire}.
+en: Draft a message to another company to suggest a collaboration.
+en: Prepare a business partnership proposal, please.
+en: Propose a partnership to {destinataire}
+en: Email to suggest a collaboration to another company
+en: Write a message to propose teaming up with another business
+en: Write a prospecting email for a business partnership
+en: I want to collaborate with a neighbouring business, help me contact them
+en: Prepare a collaboration proposal email
+en: Can you write a message suggesting mutual referrals to another company?
+en: Write to another shopkeeper to suggest a joint offer
+en: I'd like to work with a company whose business complements mine, how do I reach out?
+en: I want to suggest to another shop that we run promotions together
+en: write an email proposing a collaboration to a local business
+en: Help me approach a brand to build a joint project
+en: Write to a company suggesting we join forces
+en: I'd like to team up with a caterer for my events, how do I write to them?
+en: Propose a shared event to a neighbouring business
+en: Suggest to {destinataire} that we cross-refer clients
+en: How do I propose to another freelancer that we work hand in hand?
+en: We're looking for local partners, write a first-contact message
+en: Help me write to a fellow business owner to suggest working together.
+--- fr
+Objet : Proposition de partenariat
+Bonjour {destinataire|Madame, Monsieur},
+Je dirige [nom de l'entreprise], spécialisée dans [activité].
+Nos activités me semblent complémentaires et je pense que nous pourrions en tirer un bénéfice mutuel.
+Je vous propose par exemple [idée : recommandations croisées, offre commune, événement partagé].
+Seriez-vous disposé(e) à en discuter lors d'un rendez-vous ou d'un appel ?
+Je suis disponible à la date qui vous conviendra.
+Dans l'attente de votre réponse, je vous adresse mes cordiales salutations.
+[Votre nom]
+--- en
+Subject: Partnership proposal
+Hello {destinataire|Dear Sir or Madam},
+I run [company name], which specialises in [activity].
+Our businesses seem complementary and I believe we could both benefit from working together.
+For example, I suggest [idea: mutual referrals, joint offer, shared event].
+Would you be willing to discuss it in a meeting or over a call?
+I am available whenever suits you.
+I look forward to your reply and send you my kind regards.
+[Your name]

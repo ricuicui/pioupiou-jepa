@@ -1,0 +1,590 @@
+# © 2026 Tony dev web. Licence PolyForm Noncommercial 1.0.0 (voir LICENSE).
+# Famille « appli » : Ouvrir une page ou une graine, notes, tableaux, schémas, impression, voix, téléphone.
+# Format : voir taches/LISEZMOI.txt. « test » = phrase réservée au test (jamais vue à l'entraînement).
+
+groupe: Le reste de l'appli
+
+tache: page.ouvrir
+fr: Ouvre {page}.
+fr: Affiche {page}.
+fr: Montre {page}.
+fr: Emmène-moi dans {page}.
+fr: Ouvre-moi {page}.
+fr: Ouvre la page de l'historique.
+fr: Affiche les paramètres de l'appli.
+test fr: Va dans {page}.
+en: Open {page}.
+en: Take me to {page}.
+en: Bring up {page}.
+en: Open the history page.
+en: Show me the settings page.
+en: Bring up my bookmarks page.
+test en: Show me {page}.
+
+tache: graine.ouvrir
+fr: Ouvre la graine {graine}.
+fr: Lance la graine {graine}.
+fr: Ouvre-moi la graine {graine}.
+fr: Va dans la graine {graine}.
+fr: Affiche la graine {graine}.
+fr: Lance-moi la graine {graine}.
+fr: J'ai besoin de la graine {graine}.
+test fr: Démarre la graine {graine}.
+en: Open the {graine} seed.
+en: Start the {graine} seed.
+en: Run the {graine} seed.
+en: Open up the {graine} seed.
+test en: Launch the {graine} seed.
+
+tache: note.ecrire
+fr: Écris une note : {fait}.
+fr: Note ça : {fait}.
+fr: Prends note : {fait}.
+fr: Crée une note : {fait}.
+fr: Mets dans mes notes : {fait}.
+fr: Nouvelle note : {fait}.
+fr: Ajoute à mes notes que {fait}.
+fr: Note bien : {fait}.
+fr: Enregistre ça dans mes notes : {fait}.
+fr: Range ce résumé dans mes notes.
+fr: Sauvegarde ça dans mes notes.
+fr: Mets le résultat dans une note.
+fr: Conserve ce texte dans mes notes.
+test fr: Ajoute une note, {fait}.
+en: Write a note: {fait}.
+en: Make a note: {fait}.
+en: New note: {fait}.
+en: Add to my notes: {fait}.
+en: Jot this down: {fait}.
+en: Save this to my notes: {fait}.
+en: Keep this in my notes.
+en: Put the summary in my notes.
+en: Store the result in a note.
+test en: Take a note: {fait}.
+
+tache: fait.retenir
+fr: Retiens que {fait}.
+fr: Souviens-toi que {fait}.
+fr: Mémorise que {fait}.
+fr: Garde en tête que {fait}.
+fr: N'oublie pas que {fait}.
+fr: Enregistre dans ta mémoire que {fait}.
+test fr: Garde en mémoire que {fait}.
+en: Remember that {fait}.
+en: Memorise that {fait}.
+en: Don't forget that {fait}.
+en: Bear in mind that {fait}.
+test en: Keep in mind that {fait}.
+
+tache: tableau.creer
+fr: Crée un tableau avec les colonnes {colonnes}.
+fr: Fais-moi un tableau : {colonnes}.
+fr: Crée-moi un tableau : {colonnes}.
+fr: Fais un tableau avec les colonnes {colonnes}.
+fr: Prépare un tableau avec {colonnes}.
+fr: Monte un tableau : {colonnes}.
+fr: J'ai besoin d'un tableau avec {colonnes}.
+test fr: Nouveau tableau avec {colonnes}.
+en: Create a table with the columns {colonnes}.
+en: Build a table with {colonnes}.
+en: Make a table with the columns {colonnes}.
+en: Set up a table with {colonnes}.
+en: Create a spreadsheet with the columns {colonnes}.
+test en: Make me a table: {colonnes}.
+
+tache: schema
+fr: Fais un schéma de {processus}.
+fr: Dessine un schéma : {processus}.
+fr: Fais-moi un schéma de {processus}.
+fr: Crée un diagramme de {processus}.
+fr: Un schéma pour {processus} stp.
+fr: Dessine {processus}.
+fr: Montre {processus} sous forme de schéma.
+fr: Mets {processus} en schéma.
+fr: Fais {processus} en diagramme.
+test fr: Représente {processus} en schéma.
+en: Draw a diagram of {processus}.
+en: Make a diagram of {processus}.
+en: Draw {processus}.
+en: Create a flowchart of {processus}.
+en: Turn {processus} into a diagram.
+test en: Make a chart showing {processus}.
+
+tache: pdf.exporter
+fr: Exporte {document} en PDF.
+fr: Fais un PDF de {document}.
+fr: Convertis {document} en PDF.
+fr: Exporte {document} au format PDF.
+fr: Sors {document} en PDF.
+fr: Je veux {document} en PDF.
+fr: Génère un PDF de {document}.
+fr: Transforme {document} en PDF.
+test fr: Enregistre {document} en PDF.
+en: Export {document} as a PDF.
+en: Convert {document} to PDF.
+en: Make a PDF of {document}.
+en: Export {document} to PDF.
+en: Turn {document} into a PDF.
+test en: Save {document} as PDF.
+
+tache: imprimer
+fr: Imprime {document}.
+fr: Lance l'impression de {document}.
+fr: Imprime-moi {document}.
+fr: Envoie {document} à l'imprimante.
+fr: Sors {document} sur papier.
+fr: Une impression de {document} stp.
+fr: Je veux {document} imprimé.
+fr: Peux-tu imprimer {document} ?
+fr: Lance l'imprimante pour {document}.
+fr: Envoie {document} à l'impression.
+fr: Envoie {document} vers l'imprimante.
+fr: Fais imprimer {document}.
+fr: Passe {document} à l'imprimante.
+test fr: Tu peux imprimer {document} ?
+en: Print {document}.
+en: Print out {document}.
+en: Print me {document}.
+en: I need a printed copy of {document}.
+en: Get {document} printed.
+en: Use the printer for {document}.
+en: Printer please: {document}.
+en: Can you print {document}?
+en: Send {document} for printing.
+en: Have {document} printed.
+en: Print a copy of {document}.
+en: Send {document} off to print.
+en: Print {document} for me.
+test en: Send {document} to the printer.
+
+tache: lire_voix
+fr: Lis-moi {document} à voix haute.
+fr: Lis {document} à haute voix.
+fr: Lis {document} à voix haute.
+fr: Lis-moi {document}.
+fr: Fais-moi la lecture de {document}.
+fr: Lecture vocale de {document}.
+fr: Dis {document} à voix haute.
+fr: Peux-tu me lire {document} ?
+fr: Lis-moi {document} stp.
+fr: Je veux écouter {document}.
+fr: Fais-moi entendre {document}.
+fr: Tu peux me lire ça ?
+fr: Lis la page à voix haute.
+test fr: Tu peux me lire {document} ?
+en: Read {document} aloud.
+en: Read me {document} out loud.
+en: Read {document} to me.
+en: Read out {document}.
+en: Read out {document} please.
+en: I want to listen to {document}.
+en: Could you read {document} out loud?
+en: Can you read me this?
+en: Read me {document} please.
+test en: Can you read me {document}?
+
+tache: dicter
+fr: Je veux dicter.
+fr: Passe en dictée.
+fr: Je vais te dicter un texte.
+fr: Mode dictée.
+fr: Active la dictée.
+fr: Je dicte, tu écris.
+test fr: Lance la dictée.
+en: Start dictation.
+en: Turn on dictation.
+en: I'll dictate, you type.
+test en: I want to dictate.
+
+tache: telephone.appeler
+fr: Appelle {personne}.
+fr: Passe un coup de fil à {personne}.
+fr: Appelle {personne} au téléphone.
+fr: Compose le numéro de {personne}.
+fr: Lance un appel vers {personne}.
+fr: Je veux parler à {personne}, appelle-le.
+fr: Fais sonner le téléphone de {personne}.
+fr: Fais un appel à {personne}.
+fr: Appelle {personne} maintenant.
+fr: Téléphone à {personne}.
+test fr: Téléphone à {personne} avec le téléphone relié.
+en: Call {personne}.
+en: Phone {personne}.
+en: Ring {personne} on the phone.
+en: Place a call to {personne}.
+en: Phone {personne} now.
+en: Make a call to {personne}.
+en: Dial {personne}.
+en: Give {personne} a call.
+en: Ring {personne}.
+en: Give {personne} a phone call.
+en: Give {personne} a buzz.
+en: Phone {personne} please.
+test en: Give {personne} a ring.
+
+tache: telephone.sms
+fr: Envoie un SMS à {personne} : {message}
+fr: Texto à {personne} : {message}
+fr: Écris un SMS à {personne} : {message}
+fr: Envoie un texto à {personne} pour dire {message}
+fr: SMS à {personne} : {message}
+fr: Un SMS pour {personne} : {message}
+fr: Envoie un SMS à {personne} pour dire {message}
+fr: Texto à {personne} pour lui dire {message}
+test fr: SMS à {personne} pour dire {message}
+en: Text {personne}: {message}
+en: Message {personne} by SMS: {message}
+en: Send a text to {personne} saying {message}
+en: Text {personne} to say {message}
+en: SMS {personne}: {message}
+test en: Send an SMS to {personne}: {message}
+
+tache: telephone.raccrocher
+fr: Raccroche.
+fr: Termine l'appel.
+fr: Coupe l'appel.
+fr: Mets fin à l'appel.
+fr: Raccroche le téléphone.
+fr: Arrête l'appel en cours.
+fr: Fin de l'appel stp.
+fr: Termine la communication.
+fr: Raccroche, c'est fini.
+fr: Coupe la communication.
+fr: Tu peux terminer l'appel ?
+fr: Peux-tu couper la communication ?
+test fr: Tu peux raccrocher ?
+en: Hang up.
+en: End the call.
+en: End the call now.
+en: Hang up the phone.
+en: Stop the call.
+en: Finish the call.
+en: Cut the call.
+en: Can you end the call?
+en: Could you hang up the phone?
+test en: Could you hang up?
+
+tache: telephone.decrocher
+disponible: non
+prevu: court
+fr: Décroche.
+fr: Décroche le téléphone.
+fr: Réponds à l'appel.
+fr: Prends l'appel.
+fr: Décroche, c'est {personne} qui appelle.
+fr: Tu peux décrocher le téléphone ?
+fr: Peux-tu prendre l'appel de {personne} ?
+fr: Accepte l'appel entrant.
+fr: Ça sonne, décroche.
+fr: Le téléphone sonne, réponds vite.
+fr: Je veux répondre à cet appel.
+fr: J'aimerais prendre l'appel sur l'ordinateur.
+fr: Réponds au téléphone s'il te plaît.
+fr: Décroche l'appel de {client}.
+fr: Accepte l'appel.
+fr: Prends l'appel en haut-parleur.
+fr: Vas-y, décroche, j'ai les mains prises.
+fr: Répondre à l'appel entrant.
+fr: Merci de décrocher quand ça sonne.
+fr: Quelqu'un appelle, prends-le.
+fr: Ça sonne, prends l'appel.
+fr: On m'appelle, réponds à ma place.
+fr: J'entends la sonnerie, décroche pour moi.
+fr: Je suis en train de cuisiner, réponds au téléphone.
+fr: Prends la communication, c'est sûrement {client}.
+fr: J'aimerais que tu acceptes l'appel qui arrive.
+fr: Dis-moi qui appelle et décroche.
+fr: Allô ? Prends l'appel, je suis occupé.
+fr: S'il te plaît, accepte la communication de {personne}.
+test fr: Quelqu'un appelle, tu peux prendre l'appel pour moi ?
+en: Answer the call.
+en: Pick up the phone.
+en: Pick up.
+en: Take the call.
+en: Accept the incoming call.
+en: Can you answer the phone?
+en: Could you pick up the call from {personne}?
+en: The phone is ringing, answer it.
+en: I want to take this call.
+en: Answer the phone, please.
+en: Accept the call from {client}.
+en: Take the call on speaker.
+en: It's ringing, get that for me.
+en: There's an incoming call, can you answer it?
+en: I'm driving, please take the call.
+en: Get the phone, it's probably {client}.
+en: I'd like you to accept the call coming in.
+en: Please answer, I've got my hands full.
+test en: Someone's calling, could you pick it up for me?
+
+tache: telephone.messagerie
+disponible: non
+prevu: court
+fr: Écoute ma messagerie.
+fr: Messagerie vocale.
+fr: Mes messages vocaux.
+fr: Lis-moi mes messages vocaux.
+fr: Fais-moi écouter la messagerie vocale.
+fr: Tu peux consulter ma messagerie ?
+fr: Peux-tu me passer les nouveaux messages vocaux ?
+fr: J'ai des messages sur mon répondeur ?
+fr: Consulte le répondeur.
+fr: Je veux écouter mes messages vocaux.
+fr: J'aimerais savoir qui m'a laissé un message vocal.
+fr: Est-ce que {personne} m'a laissé un message vocal ?
+fr: Passe le dernier message vocal.
+fr: Fais défiler les messages du répondeur.
+fr: Combien de messages vocaux j'ai ?
+fr: Écoute le message vocal de {client}.
+fr: Ouvre la boîte vocale.
+fr: Mets-moi la messagerie du téléphone, s'il te plaît.
+fr: Nouveaux messages vocaux ?
+fr: Quelqu'un m'a laissé un message sur le répondeur ?
+fr: J'ai vu l'icône du répondeur, fais-moi écouter.
+fr: Dis-moi ce que contiennent mes messages vocaux.
+fr: J'aimerais réécouter le message vocal de ce matin.
+fr: Je rentre de réunion, des messages sur ma boîte vocale ?
+fr: Lis-moi la transcription du message vocal de {personne}.
+fr: Interroge ma messagerie, s'il te plaît.
+fr: Le répondeur clignote, qu'est-ce qu'il y a ?
+fr: Mets le dernier message laissé sur le répondeur.
+fr: Consulter la boîte vocale.
+test fr: Peux-tu ouvrir mon répondeur et me faire écouter les messages ?
+en: Play my voicemail.
+en: Voicemail.
+en: Check my voicemail.
+en: Any new voicemails?
+en: Can you play my voice messages?
+en: Could you check if {personne} left me a voicemail?
+en: I want to listen to my voicemail.
+en: Play the latest voice message.
+en: How many voicemails do I have?
+en: Open my voice mailbox.
+en: Play back the voicemail from {client}.
+en: I'd like to hear my messages on the answering machine.
+en: Did anyone leave me a voicemail?
+en: Tell me what's on my voicemail.
+en: I'd like to replay this morning's voice message.
+en: Just got out of a meeting, any voicemails waiting?
+en: Please read me the transcript of the voicemail from {personne}.
+en: Check the answerphone for me.
+en: The answerphone light is blinking, what's on it?
+test en: Could you play back the voice messages people left me?
+
+tache: telephone.historique
+disponible: non
+prevu: court
+fr: Historique des appels.
+fr: Appels manqués.
+fr: Montre l'historique des appels.
+fr: Affiche mes appels manqués.
+fr: Qui m'a appelé ?
+fr: Qui a essayé de m'appeler ce matin ?
+fr: Tu peux me montrer les derniers appels ?
+fr: Peux-tu afficher la liste des appels récents ?
+fr: J'ai raté des appels ?
+fr: Liste des appels reçus.
+fr: Je veux voir mes appels manqués.
+fr: J'aimerais voir le journal des appels.
+fr: Est-ce que {personne} m'a appelé aujourd'hui ?
+fr: Quand est-ce que j'ai appelé {client} la dernière fois ?
+fr: Montre les appels passés et reçus de la semaine.
+fr: Combien d'appels manqués j'ai ?
+fr: Ouvre le journal d'appels du téléphone.
+fr: Derniers appels.
+fr: Affiche les appels d'hier, s'il te plaît.
+fr: Qui a cherché à me joindre ?
+fr: Qui a essayé de me joindre pendant mon absence ?
+fr: Qui m'a appelé ce matin ?
+fr: Pendant ma réunion, quelqu'un a appelé ?
+fr: J'avais laissé le téléphone dans la voiture, qui m'a téléphoné ?
+fr: Dis-moi qui m'a appelé pendant que j'étais sorti.
+fr: Le numéro qui m'a appelé tout à l'heure, c'était qui ?
+fr: J'ai vu un appel en absence, de qui ?
+fr: Appels en absence.
+fr: Liste les coups de fil manqués depuis {jour}.
+fr: J'aimerais retrouver le numéro qui a appelé hier soir.
+test fr: Peux-tu me dire qui a cherché à me joindre pendant que j'étais absent ?
+en: Call history.
+en: Missed calls.
+en: Show my call history.
+en: Who called me?
+en: Show me my missed calls.
+en: Can you list my recent calls?
+en: Could you open the call log?
+en: Did I miss any calls?
+en: Did {personne} call me today?
+en: When did I last call {client}?
+en: I want to see the calls from yesterday.
+en: Recent calls.
+en: Who tried to reach me?
+en: Who rang me while I was out?
+en: Who tried to get hold of me this morning?
+en: Did anyone ring while I was in the meeting?
+en: Tell me who called while I was away.
+en: Any missed calls while my phone was on silent?
+en: I'd like to find the number that rang me last night.
+test en: Could you tell me who tried to reach me by phone this morning?
+
+tache: voix.vitesse
+disponible: non
+prevu: court
+fr: Parle plus vite.
+fr: Parle plus lentement.
+fr: Lis plus vite.
+fr: Lis moins vite.
+fr: Ralentis la voix.
+fr: Accélère la voix.
+fr: Moins vite, s'il te plaît.
+fr: Plus lentement.
+fr: Tu parles trop vite.
+fr: Tu peux lire un peu plus lentement ?
+fr: Peux-tu accélérer le débit de lecture ?
+fr: Je veux que la voix parle plus vite.
+fr: J'aimerais une lecture plus lente.
+fr: Augmente la vitesse de la voix.
+fr: Baisse la vitesse de lecture.
+fr: Règle le débit de la voix un peu plus lent.
+fr: C'est trop lent, va plus vite.
+fr: Vitesse de lecture normale.
+fr: Remets la voix à vitesse normale.
+fr: Ralentis, je n'arrive pas à suivre.
+fr: Je n'arrive pas à suivre, c'est trop rapide.
+fr: C'est trop rapide, je ne comprends rien.
+fr: Doucement, tu débites trop vite.
+fr: Ton débit est trop rapide pour moi.
+fr: J'aimerais que tu parles posément.
+fr: Tu lis à toute allure, calme-toi un peu.
+fr: On dirait que tu récites, prends ton temps pour lire.
+fr: Tu traînes, on va y passer la journée, accélère.
+fr: La voix est trop lente, c'est soporifique.
+fr: Diminue le débit de parole, s'il te plaît.
+fr: Débit de la voix plus rapide.
+test fr: Peux-tu réduire un peu le débit, la voix va trop vite pour moi ?
+en: Speak faster.
+en: Talk slower.
+en: Slow down.
+en: Read a bit faster.
+en: You're talking too fast.
+en: Can you speak more slowly?
+en: Could you speed up the voice?
+en: I want the reading speed faster.
+en: Lower the speech rate.
+en: Set the voice speed back to normal.
+en: Too slow, speed it up.
+en: Reading speed.
+en: I can't keep up.
+en: I can't keep up, you're going too quickly.
+en: Please slow down the speech, it's too quick for me.
+en: You're dragging, pick up the pace.
+en: I'd like the voice to talk more slowly.
+en: The narration is too slow, can you speed it up a bit?
+test en: Could you slow the voice down a little, I can't keep up?
+
+tache: telephone.traduire
+disponible: non
+prevu: long
+fr: Appelle {personne} et traduis en {langue}.
+fr: Traduis l'appel en direct.
+fr: Traduis l'appel en {langue}.
+fr: Traduction de l'appel en direct.
+fr: Appel traduit en {langue}.
+fr: Tu peux traduire mon appel avec {client} ?
+fr: Peux-tu traduire en direct pendant que je téléphone à {personne} ?
+fr: Je veux appeler {client} avec la traduction en {langue}.
+fr: J'aimerais une traduction simultanée de cet appel.
+fr: Fais l'interprète pendant l'appel.
+fr: Sers d'interprète au téléphone avec {personne}.
+fr: Traduis ce que dit mon correspondant au téléphone.
+fr: Appelle l'hôtel à {ville} et traduis la conversation.
+fr: Traduis la conversation téléphonique en temps réel.
+fr: Passe un appel traduit à {personne}.
+fr: Pendant l'appel, traduis en {langue} ce que je dis.
+fr: Il ne parle pas français, traduis l'appel.
+fr: Lance la traduction en direct de l'appel en cours.
+fr: Téléphone à {client} en traduisant en {langue}.
+fr: Mon fournisseur à {ville} ne parle qu'anglais, appelle-le et traduis.
+fr: Je ne parle pas sa langue, interprète l'appel avec {personne}.
+fr: J'aimerais que tu traduises à voix haute pendant que je téléphone.
+fr: Dis-moi en français ce qu'il raconte au téléphone.
+fr: Fais la traduction orale de mon coup de fil en {langue}.
+fr: Interprétariat téléphonique avec {client}.
+fr: Je dois appeler un médecin à l'étranger, traduis pour moi.
+fr: Traduis en {langue} au fil de l'appel.
+fr: On ne se comprend pas au téléphone, sers de traducteur.
+fr: S'il te plaît, joue l'interprète sur cet appel en {langue}.
+test fr: Je dois téléphoner à un fournisseur étranger, tu peux traduire en direct pendant l'appel ?
+en: Call {personne} and translate into {langue}.
+en: Translate the call live.
+en: Translate this phone call into {langue}.
+en: Live call translation.
+en: Can you translate my call with {client}?
+en: Could you interpret during my phone call with {personne}?
+en: I want to call {client} with live translation into {langue}.
+en: Act as an interpreter on the call.
+en: Translate the phone conversation in real time.
+en: Start live translation for the current call.
+en: He doesn't speak English, translate the call.
+en: Phone the hotel in {ville} and translate for me.
+en: My supplier in {ville} only speaks {langue}, call them and translate.
+en: I don't speak her language, interpret the call with {personne}.
+en: Tell me in English what he's saying on the phone.
+en: I'd like a live interpreter for my call to {client}.
+en: We can't understand each other on the phone, translate for us.
+en: Please translate both sides of this call into {langue}.
+en: Phone interpreting with {client}.
+test en: I need to ring a supplier abroad, could you translate the call as we talk?
+
+tache: telephone.compte_rendu
+disponible: non
+prevu: long
+fr: Fais le compte rendu de l'appel.
+fr: Compte rendu de l'appel.
+fr: Résume l'appel que je viens de passer.
+fr: Résumé de l'appel.
+fr: Qu'est-ce qu'on s'est dit au téléphone ?
+fr: Tu peux résumer mon appel avec {personne} ?
+fr: Peux-tu faire un compte rendu de l'appel avec {client} ?
+fr: Je veux un résumé de la conversation téléphonique.
+fr: J'aimerais les points clés de l'appel qui vient de finir.
+fr: Note ce qui a été décidé pendant l'appel.
+fr: Rédige le compte rendu du coup de fil avec {personne}.
+fr: Fais la synthèse de l'appel sur {sujet}.
+fr: Liste les décisions prises au téléphone.
+fr: Récapitule l'appel de tout à l'heure.
+fr: Quels sont les points à retenir de l'appel ?
+fr: Prépare un compte rendu d'appel à envoyer à {destinataire}.
+fr: Résume le coup de téléphone avec {client} en quelques lignes.
+fr: Après l'appel, fais-moi un résumé.
+fr: Récap de l'appel.
+fr: Je sors d'un long coup de fil avec {client}, résume-le.
+fr: Le coup de fil est terminé, rédige-moi les notes.
+fr: Dis-moi ce qu'il faut retenir de ce coup de téléphone.
+fr: J'aimerais garder une trace écrite de l'appel avec {personne}.
+fr: Fais un résumé de la communication téléphonique de ce matin.
+fr: Synthèse du coup de fil.
+fr: Quelles actions découlent de l'appel avec {client} ?
+fr: J'ai raccroché, fais le bilan de l'appel.
+fr: Qu'a-t-on décidé pendant le coup de fil avec {personne} ?
+fr: Note les engagements pris au téléphone par {client}.
+test fr: L'appel est terminé, tu peux me dire en bref ce qu'on a décidé ?
+en: Summarise the call.
+en: Call summary.
+en: Write up the call I just had.
+en: Give me a recap of the phone call.
+en: Can you summarize my call with {personne}?
+en: Could you write a report of the call with {client}?
+en: I want the key points from that call.
+en: What did we agree on during the call?
+en: List the action items from the phone call.
+en: Draft call notes to send to {destinataire}.
+en: Recap the call about {sujet}.
+en: Call recap.
+en: I just got off a long call with {client}, sum it up.
+en: The call's over, write up some notes.
+en: Tell me the main takeaways from that phone call.
+en: I'd like a written record of my call with {personne}.
+en: I've hung up, give me a rundown of the call.
+en: What follow-ups came out of the call with {client}?
+en: Phone call write-up, please.
+test en: The call just ended, could you jot down what we decided?

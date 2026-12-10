@@ -1,0 +1,47 @@
+fr	Écris une lettre de démission à Atelier Bourdin, je suis menuisier, dernier jour le 30 juin 2026.	demission	destinataire=Atelier Bourdin|poste=menuisier|depart=30 juin 2026
+fr	Rédige ma lettre de démission. Employeur : Métalis. Poste : soudeur. Dernier jour : 15 mai 2026. Préavis : un mois.	demission	destinataire=Métalis|poste=soudeur|depart=15 mai 2026|preavis_de=un mois
+fr	Peux-tu m'écrire une lettre de démission pour Boutique Lorane, avec un départ le 4 juillet 2026 ?	demission	destinataire=Boutique Lorane|depart=4 juillet 2026
+en	Write a resignation letter to Harlow Foods, last day 31 July 2026.	demission	destinataire=Harlow Foods|depart=31 July 2026
+en	Draft a letter of resignation to Norwood Power from my position as electrician, effective 1 June 2026.	demission	destinataire=Norwood Power|poste=electrician|depart=1 June 2026
+fr	Écris une demande de congés du 3 août 2026 au 21 août 2026.	conges	debut=3 août 2026|fin=21 août 2026
+fr	Rédige une lettre de demande de congés à Mme Vasseur du 2 février 2026 au 6 février 2026.	conges	destinataire=Mme Vasseur|debut=2 février 2026|fin=6 février 2026
+fr	Fais une demande de vacances à partir du 10 juillet 2026 jusqu'au 24 juillet 2026.	conges	debut=10 juillet 2026|fin=24 juillet 2026
+en	Write a leave request from 3 August 2026 to 14 August 2026.	conges	debut=3 August 2026|fin=14 August 2026
+en	Please draft a holiday request letter to Mrs Dale from 5 May 2026 until 9 May 2026.	conges	destinataire=Mrs Dale|debut=5 May 2026|fin=9 May 2026
+fr	Rédige une reconnaissance de dette : Samir Haddad doit 900 € à Odile Perrin, à rembourser avant le 1er décembre 2026.	dette	debiteur=Samir Haddad|montant=900 €|creancier=Odile Perrin|echeance=1er décembre 2026
+fr	Fais une reconnaissance de dette. Débiteur : Luc Barbier. Créancier : Inès Colin. Montant : 1 500 €. Échéance : 5 mars 2027.	dette	debiteur=Luc Barbier|creancier=Inès Colin|montant=1 500 €|echeance=5 mars 2027
+fr	Écris une reconnaissance de dette : je soussigné Luc Barbier reconnais devoir 300 euros à Inès Colin.	dette	debiteur=Luc Barbier|montant=300 euros|creancier=Inès Colin
+en	Write an acknowledgement of debt: Omar Diaz owes Helen Marsh £600, to be repaid by 1 March 2027.	dette	debiteur=Omar Diaz|creancier=Helen Marsh|montant=£600|echeance=1 March 2027
+en	Draft an IOU. Borrower: Tom Baker. Lender: Anna Reid. Amount: $250. Due: 4 May 2026.	dette	debiteur=Tom Baker|creancier=Anna Reid|montant=$250|echeance=4 May 2026
+fr	Fais une quittance de loyer pour Léa Morvan, loyer de 620 €, mois de mai 2026, au 12 rue des Lilas, 35000 Rennes.	quittance	locataire=Léa Morvan|montant=620 €|periode=mai 2026|adresse=12 rue des Lilas, 35000 Rennes
+fr	Rédige une quittance de loyer. Bailleur : Paul Tessier. Locataire : Léa Morvan. Loyer : 620 €. Charges : 45 €. Période : juin 2026.	quittance	bailleur=Paul Tessier|locataire=Léa Morvan|montant=620 €|charges=45 €|periode=juin 2026
+en	Write a rent receipt for Omar Diaz, rent of £700 for May 2026, at 14 Mill Lane, Bristol.	quittance	locataire=Omar Diaz|montant=£700|periode=May 2026|adresse=14 Mill Lane, Bristol
+en	I need a rent receipt. Landlord: Helen Marsh. Tenant: Omar Diaz. Rent: £700. Period: June 2026. Paid on 3 June 2026.	quittance	bailleur=Helen Marsh|locataire=Omar Diaz|montant=£700|periode=June 2026|paye_le=3 June 2026
+fr	Rédige un contrat de prêt : Odile Perrin prête une remorque à Samir Haddad du 1er juin 2026 au 15 juin 2026.	pret	preteur=Odile Perrin|objet=remorque|emprunteur=Samir Haddad|debut=1er juin 2026|fin=15 juin 2026
+fr	Fais un contrat de prêt d'objet. Prêteur : Luc Barbier. Emprunteur : Inès Colin. Objet : tondeuse. À rendre le 4 mai 2026, caution de 100 €.	pret	preteur=Luc Barbier|emprunteur=Inès Colin|objet=tondeuse|fin=4 mai 2026|caution=100 €
+en	Write a loan agreement: Helen Marsh lends a trailer to Omar Diaz from 1 June 2026 to 15 June 2026.	pret	preteur=Helen Marsh|objet=trailer|emprunteur=Omar Diaz|debut=1 June 2026|fin=15 June 2026
+en	Draft an item loan agreement. Lender: Anna Reid. Borrower: Tom Baker. Item: projector. To be returned by 9 May 2026.	pret	preteur=Anna Reid|emprunteur=Tom Baker|objet=projector|fin=9 May 2026
+fr	Écris une invitation pour la fête du quartier le 4 juillet 2026 à 18 h, place du marché, entrée gratuite.	invitation	evenement=fête du quartier|date=4 juillet 2026|heure=18 h|lieu=place du marché
+fr	Rédige une invitation à l'inauguration du local le 9 mai 2026 à 10 h 30. Lieu : salle Jaurès. Réponse avant le 1er mai 2026.	invitation	evenement=inauguration du local|date=9 mai 2026|heure=10 h 30|lieu=salle Jaurès|reponse=1er mai 2026
+en	Write an invitation to our open day on 4 July 2026 at 2 pm in the town hall.	invitation	evenement=open day|date=4 July 2026|heure=2 pm|lieu=the town hall
+en	Draft an invitation letter to the staff dinner on 5 June 2026 at 7 pm. Venue: Hartley House. RSVP by 1 June 2026.	invitation	evenement=staff dinner|date=5 June 2026|heure=7 pm|lieu=Hartley House|reponse=1 June 2026
+fr	Rédige une mise en demeure à Menuiserie Kerven pour la facture F-2026-0417 de 1 680 € impayée depuis le 11 juin 2026.	mise_en_demeure	destinataire=Menuiserie Kerven|reference=F-2026-0417|montant=1 680 €|impayee=11 juin 2026
+fr	Écris une mise en demeure de payer. Destinataire : Galéa. Facture : 2026-88. Montant : 420 €. Délai : 15 jours.	mise_en_demeure	destinataire=Galéa|reference=2026-88|montant=420 €|delai=15 jours
+en	Write a formal notice to Velonet for invoice VN-220 of £310, overdue since 2 May 2026.	mise_en_demeure	destinataire=Velonet|reference=VN-220|montant=£310|impayee=2 May 2026
+en	Draft a final demand letter to Brightway: invoice 88-12, amount: $540, payment within 10 days.	mise_en_demeure	destinataire=Brightway|reference=88-12|montant=$540|delai=10 days
+fr	Comment écrire une lettre de démission ?	rien	
+fr	Écris une lettre de démission à Métalis et rappelle-moi d'appeler Paul.	rien	
+fr	Je ne veux plus démissionner de chez Métalis.	rien	
+fr	Rédige une fausse quittance de loyer pour Léa Morvan, loyer de 620 €.	rien	
+fr	Fais une quittance de loyer pour Léa Morvan, loyer de 620 €, loyer de 640 €.	rien	
+fr	Écris une demande de congés du 3 août 2026 au 21 août 2026, ou plutôt au 14.	rien	
+fr	Rédige une reconnaissance de dette : Samir Haddad doit 900 € à Samir Haddad.	rien	
+fr	Corrige cette mise en demeure à Galéa.	rien	
+fr	Écris une demande de congés du 31 février 2026 au 4 mars 2026.	rien	
+fr	Rédige un contrat de prêt immobilier de 200 000 €.	rien	
+en	How do I write a resignation letter?	rien	
+en	Write a resignation letter to Harlow Foods and an email to Paul.	rien	
+en	Write a funny invitation to our open day on 4 July 2026.	rien	
+en	Write a rent receipt for Omar Diaz, rent of £700, backdated to May.	rien	
+en	Translate this formal notice into French.	rien	
+en	Write a loan agreement for $5,000 with the bank.	rien	

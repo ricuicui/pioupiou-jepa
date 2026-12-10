@@ -1,0 +1,971 @@
+# © 2026 Tony dev web. Licence PolyForm Noncommercial 1.0.0 (voir LICENSE).
+
+=== banque.opposition_carte
+titre: Confirmation d'opposition sur carte bancaire | Bank card blocking confirmation
+fr: Rédige une lettre de confirmation d'opposition sur ma carte bancaire.
+fr: J'ai perdu ma carte bleue, écris le courrier pour confirmer l'opposition à {destinataire}.
+fr: On m'a volé ma carte bancaire, j'ai besoin d'une lettre de confirmation d'opposition
+fr: Prépare-moi un courrier pour confirmer par écrit le blocage de ma carte
+fr: opposition carte bancaire lettre stp
+fr: J'ai fait opposition par téléphone, il me faut maintenant la confirmation écrite pour la banque
+fr: Carte perdue hier, peux-tu écrire à ma banque pour confirmer l'opposition ?
+fr: Modèle de lettre de confirmation d'opposition carte volée
+fr: Écris à la banque pour confirmer le blocage de ma carte, dossier {reference}
+fr: Courrier de confirmation de perte de carte bancaire
+fr: Ma CB a été avalée puis perdue, fais-moi la lettre d'opposition
+fr: Il me faut une lettre pour confirmer l'opposition faite le {date}
+fr: Aide-moi à écrire à ma banque après le vol de ma carte
+fr: Lettre à la banque : carte volée, opposition faite par téléphone
+fr: Peux-tu me préparer un courrier de confirmation d'opposition carte ?
+fr: Rédige un mail pour confirmer à ma banque que ma carte est bloquée
+fr: Confirmation écrite d'opposition de carte bancaire pour {destinataire}
+fr: Fais-moi un courrier simple pour dire que ma carte a été volée et bloquée
+fr: Je dois valider par écrit la mise en opposition de ma carte
+fr: Je me suis fait pickpocketer dans le métro avec ma CB, j'ai appelé la banque et il faut confirmer par courrier
+fr: ma carte a disparu au resto, j'ai bloqué sur l'appli, ecris a la banque pour que ce soit officiel
+fr: Quelqu'un a utilisé ma carte bancaire sur internet, je l'ai fait bloquer, il faut l'écrire à l'agence
+fr: Comment je confirme à ma conseillère que ma carte bleue est bien en opposition depuis hier soir ?
+fr: Le distributeur a gardé ma carte et je l'ai fait mettre en opposition, prépare le courrier de confirmation
+fr: Il faut que j'envoie un mot à ma banque après avoir appelé le centre d'opposition pour ma carte perdue
+fr: On m'a arraché mon sac avec ma carte Visa, j'ai appelé le numéro d'urgence, rédige la lettre qui suit
+fr: ma cb est perdue en vacances, opposition faite, maintenant faut ecrire
+fr: Écris à ma banque pour dire que j'ai fait bloquer ma carte de paiement suite à un vol et que j'ai porté plainte
+fr: Je crois que ma carte a été copiée, je l'ai fait opposer, aide-moi à le confirmer par écrit
+fr: Rédige le courrier qui confirme que ma Mastercard est bloquée depuis le {date}
+fr: J'ai fait opposer la carte de notre compte joint après l'avoir égarée, écris à la banque pour le confirmer
+fr: Aide-moi à dire à ma banque par écrit que j'ai stoppé ma carte après le cambriolage
+fr: Prépare une lettre pour que la banque ait une trace écrite du blocage de ma carte volée
+fr: Ma carte bancaire n'est plus dans mon portefeuille, je l'ai fait désactiver, il faut confirmer à l'agence
+fr: Mon moyen de paiement a disparu, j'ai demandé à le désactiver, rédige la lettre qui officialise la demande
+en: Write a letter confirming that I blocked my bank card.
+en: I lost my card, draft the confirmation letter to {destinataire}.
+en: My bank card was stolen, I need a written confirmation of the block
+en: Prepare a letter to confirm the blocking of my card in writing
+en: bank card blocking confirmation letter please
+en: I blocked my card by phone, now I need the written confirmation for the bank
+en: Can you write to my bank to confirm my lost card is blocked?
+en: Letter template confirming a stolen card was cancelled, reference {reference}
+en: Draft an email to my bank confirming I reported my card on {date}
+en: Help me write to my bank after my debit card got stolen
+en: Write a short note to confirm my credit card has been stopped
+en: I got pickpocketed on the tube with my debit card, I called the bank and need to confirm in writing
+en: my card disappeared at a restaurant, I froze it in the app, write to the bank to make it official
+en: Someone used my bank card online, I had it blocked, now I need to put it in writing to the branch
+en: The cash machine swallowed my card and I had it cancelled, prepare the confirmation letter
+en: My bag was snatched with my Visa in it, I rang the emergency line, write the follow-up letter
+en: lost my card on holiday, already blocked it, now i need to write to them
+en: I think my card was skimmed, I had it stopped, help me confirm it in writing
+en: Write to my bank saying I blocked my payment card after a theft and filed a police report
+en: I blocked the card on our joint account after misplacing it, write to confirm with the bank
+en: Prepare a letter so the bank has a written record that my stolen card was blocked
+en: I misplaced my payment card and asked for it to be deactivated, write the letter that makes the request official
+--- fr
+Objet : Confirmation d'opposition sur ma carte bancaire
+{destinataire|Madame, Monsieur},
+Je vous confirme par la présente avoir fait opposition à ma carte bancaire n° [numéro de la carte] le {date}, suite à sa perte ou à son vol.
+Je vous demande de bloquer définitivement cette carte et de m'en adresser une nouvelle.
+Je vous prie également de me signaler toute opération frauduleuse constatée depuis cette date.
+Mon compte porte la référence {reference}.
+Je vous prie d'agréer, {destinataire|Madame, Monsieur}, l'expression de mes salutations distinguées.
+[Votre nom]
+--- en
+Subject: Confirmation of the blocking of my bank card
+{destinataire|Dear Sir or Madam},
+I hereby confirm that I reported my bank card no. [card number] as lost or stolen on {date} and had it blocked.
+Please cancel this card permanently and send me a replacement.
+Please also let me know of any fraudulent transaction recorded since that date.
+My account reference is {reference}.
+Kind regards,
+[Your name]
+
+=== banque.contestation_prelevement
+titre: Contestation d'un prélèvement ou paiement | Dispute of a debit or card payment
+fr: Rédige une lettre pour contester un prélèvement sur mon compte.
+fr: Je ne reconnais pas un prélèvement de {montant}, écris à {destinataire} pour le contester.
+fr: J'ai besoin d'une lettre de contestation de paiement par carte
+fr: Prépare-moi un courrier pour contester un prélèvement non autorisé
+fr: contestation prélèvement stp
+fr: Un prélèvement frauduleux est passé sur mon compte, fais-moi la lettre pour la banque
+fr: Ma banque m'a débité deux fois le même prélèvement, écris-lui pour contester l'opération
+fr: Modèle de lettre pour contester un prélèvement SEPA
+fr: Écris à ma banque : prélèvement du {date} de {montant} que je conteste
+fr: Courrier de contestation d'un paiement par carte bancaire
+fr: Je n'ai jamais autorisé ce prélèvement, aide-moi à écrire à la banque
+fr: Débit bizarre sur mon relevé, rédige une contestation, réf {reference}
+fr: Peux-tu écrire une lettre pour faire opposer un prélèvement indu ?
+fr: Mail à la banque pour contester une opération sur mon compte
+fr: Je veux me faire rembourser un prélèvement que je n'ai pas validé
+fr: Lettre de réclamation pour un débit non autorisé
+fr: Fais-moi un courrier pour contester un paiement CB frauduleux
+fr: Prélèvement injustifié de {montant}, il me faut une lettre de contestation
+fr: Aide-moi à demander l'annulation d'un prélèvement
+fr: Je vois sur mon relevé un paiement à un site que je ne connais pas, il faut que la banque me rende l'argent
+fr: un abonnement que j'ai jamais pris me pompe de l'argent chaque mois, aide moi a contester aupres de la banque
+fr: J'ai résilié ma salle de sport mais ils continuent à me débiter, écris à ma banque pour contester ces opérations
+fr: Comment je dis à ma banque qu'un achat en ligne a été payé avec ma carte sans mon accord ?
+fr: Un commerçant m'a débité par carte plus que ce que j'avais accepté, rédige la contestation à la banque
+fr: Il faut que j'envoie une lettre à la banque : une société m'a prélevé sans aucun mandat signé
+fr: Des paiements à l'étranger apparaissent sur mon compte alors que je n'ai pas bougé, écris pour les contester
+fr: Mon opérateur m'a prélevé alors que j'avais déjà payé, prépare une lettre pour que la banque annule l'opération
+fr: jai ete debite pour une commande jamais recue, je veux contester le paiement par carte
+fr: Écris à la banque pour récupérer {montant} pris sur mon compte par un organisme inconnu
+fr: Quelqu'un a piraté mon compte et fait des achats, je veux les contester auprès de ma banque
+fr: Aide-moi à demander à la banque de recréditer un débit que je n'ai jamais accepté
+fr: La même opération est passée trois fois sur mon compte, rédige un courrier pour contester les doublons
+fr: Je ne comprends pas ce débit d'un fournisseur d'énergie chez qui je n'ai jamais eu de contrat, écris à ma banque
+fr: Rédige une lettre à mon agence pour refuser une opération carte que je n'ai pas faite
+fr: Écris à ma banque pour contester un prélèvement que je n'ai jamais autorisé sur mon compte
+fr: Rédige une lettre à mon conseiller bancaire pour faire opposition à un débit non autorisé
+fr: Prépare la réclamation à la banque pour un paiement par carte effectué sans mon consentement
+fr: Une société inconnue a prélevé mon compte sans mandat, demande à ma banque de me recréditer
+fr: Aide-moi à signaler à mon agence un débit frauduleux et à bloquer les prochains prélèvements de ce créancier
+fr: Écris à la banque pour contester le prélèvement de {montant} non autorisé
+fr: Une somme a quitté mon compte sans mon accord, rédige le courrier pour la récupérer
+en: Write a letter to dispute a direct debit on my account.
+en: I don't recognise a charge of {montant}, write to {destinataire} to dispute it.
+en: I need a letter disputing a card payment
+en: Draft a letter to contest an unauthorised debit
+en: dispute direct debit letter please
+en: A fraudulent payment went through on my account, write the letter to my bank
+en: I was charged twice, can you write to ask for a refund?
+en: Letter template to dispute a direct debit, reference {reference}
+en: Write to my bank about the {date} transaction that I'm challenging
+en: Help me write to my bank, I never authorised this payment
+en: Prepare an email contesting an unauthorised card transaction
+en: I see a payment to a website I don't know on my statement, I need the bank to give me the money back
+en: a subscription I never signed up for takes money every month, help me dispute it with the bank
+en: I cancelled my gym but they keep debiting me, write to my bank to contest those payments
+en: How do I tell my bank an online purchase was paid with my card without my consent?
+en: Payments abroad show up on my account although I haven't travelled, write to dispute them
+en: A company is taking money from my account without any signed mandate, write to the bank
+en: i got charged for an order that never came, i want to dispute the card payment
+en: Help me ask the bank to refund a debit I never agreed to
+en: The same transaction went through three times on my account, draft a letter disputing the duplicates
+en: Write to my branch to reject a card transaction I didn't make
+en: Write to my bank to dispute a direct debit I never authorised
+en: Draft a letter asking my bank to reverse an unauthorised card payment
+en: An unknown company debited my account without a mandate, ask the bank to refund it
+en: Help me report a fraudulent debit to my bank and block future debits from that creditor
+en: Some money left my account without my consent, draft the letter to get it back
+--- fr
+Objet : Contestation d'un prélèvement
+{destinataire|Madame, Monsieur},
+Je constate sur mon compte {reference} un prélèvement de {montant} en date du {date}, au profit de [nom du bénéficiaire].
+Je n'ai donné aucune autorisation pour cette opération, que je conteste formellement.
+Je vous demande de bien vouloir procéder à son remboursement dans les meilleurs délais.
+Je vous prie également de bloquer tout nouveau prélèvement de ce bénéficiaire.
+Je reste à votre disposition pour fournir tout justificatif utile.
+Je vous prie d'agréer, {destinataire|Madame, Monsieur}, l'expression de mes salutations distinguées.
+[Votre nom]
+--- en
+Subject: Dispute of a direct debit
+{destinataire|Dear Sir or Madam},
+I have noticed on my account {reference} a debit of {montant} dated {date}, in favour of [payee name].
+I gave no authorisation for this transaction, which I formally dispute.
+Please refund this amount as soon as possible.
+Please also block any further debits from this payee.
+I remain available to provide any supporting document.
+Kind regards,
+[Your name]
+
+=== banque.cloture_compte
+titre: Clôture de compte bancaire | Bank account closure
+fr: Rédige une lettre pour clôturer mon compte bancaire.
+fr: Je veux fermer mon compte chez {destinataire}, écris-moi le courrier.
+fr: J'ai besoin d'une lettre de clôture de compte stp
+fr: Prépare-moi un courrier pour changer de banque et fermer mon compte
+fr: clôture de compte bancaire lettre
+fr: Je quitte ma banque, peux-tu écrire la lettre de fermeture du compte ?
+fr: Modèle de lettre de clôture de compte courant
+fr: Écris à ma banque pour clôturer le compte n° {reference}
+fr: Courrier pour fermer un compte et transférer le solde
+fr: Je change de banque, fais-moi la lettre de résiliation du compte
+fr: Aide-moi à écrire pour fermer mon livret et mon compte
+fr: Lettre recommandée de clôture de compte
+fr: Je veux clôturer mon compte au {date}, rédige la demande
+fr: Peux-tu rédiger un mail pour fermer mon compte en banque ?
+fr: Demande de fermeture de compte avec virement du solde
+fr: Je ne veux plus de compte dans cette agence, écris la lettre
+fr: Fais-moi un courrier simple pour clore mon compte bancaire
+fr: Lettre à la banque pour mettre fin à ma relation bancaire
+fr: Je souhaite fermer mon compte joint, aide-moi à rédiger
+fr: Ma banque me coûte trop cher, je veux partir et ne plus rien avoir chez eux
+fr: j'en ai marre de cette banque, aide moi a tout fermer et recuperer mes sous
+fr: J'ai ouvert un compte dans une banque en ligne, comment je dis à l'ancienne que je m'en vais ?
+fr: Mon compte ne sert plus à rien depuis des mois, écris pour le supprimer
+fr: Je pars vivre à l'étranger et je n'ai plus besoin de mon compte en France, rédige la lettre
+fr: Il faut que j'envoie un courrier à mon agence pour arrêter mon compte et qu'ils virent ce qui reste sur mon nouveau
+fr: On se sépare avec mon conjoint, il faut fermer notre compte commun, prépare la lettre
+fr: je veux plus de compte chez eux, ecris leur que c'est fini
+fr: Écris à la banque pour solder mon livret A et le fermer définitivement
+fr: Rédige un courrier pour que la banque supprime mon compte courant et annule ma carte et mon chéquier
+fr: Aide-moi à dire à mon banquier que je ne veux plus de compte chez lui, sans fâcher personne
+fr: Le compte de mon fils mineur n'est plus utilisé, écris pour le clore
+fr: J'ai trouvé une banque avec moins de frais, je ferme tout chez l'ancienne, fais la lettre
+fr: Prépare la lettre pour vider et clore mon compte au {date}
+fr: Comment je mets fin à mon compte en banque proprement ?
+fr: Je tourne la page avec mon établissement actuel, rédige ma demande de départ avec restitution des fonds
+en: Write a letter to close my bank account.
+en: I want to close my account with {destinataire}, write the letter.
+en: I need an account closure letter please
+en: Prepare a letter to switch banks and close my account
+en: bank account closure letter
+en: I'm leaving my bank, can you write the closing letter?
+en: Letter template to close a current account, number {reference}
+en: Draft a request to close my account on {date}
+en: Help me write to close my savings and current accounts
+en: Write an email asking my bank to shut my account and transfer the balance
+en: I want to close my joint account, help me draft the request
+en: My bank is too expensive, I want to leave and have nothing left with them
+en: sick of this bank, help me shut everything and get my money out
+en: I opened an account with an online bank, how do I tell the old one I'm leaving?
+en: My account hasn't been used for months, write to get it shut down
+en: I'm moving abroad and won't need my account here, draft the letter
+en: My partner and I are splitting up, we need to close our shared account, prepare the letter
+en: Write to the bank to empty my savings account and close it for good
+en: My underage son's account is no longer used, write to close it
+en: Ask my bank to shut my current account and cancel the card and chequebook
+en: how do i end my bank account properly
+en: I'm moving on from my current bank, write my request to leave and have the funds returned
+--- fr
+Objet : Demande de clôture de compte
+{destinataire|Madame, Monsieur},
+Je vous prie de bien vouloir clôturer mon compte n° {reference}, ouvert à mon nom dans votre établissement.
+Cette clôture prendra effet le {date}.
+Je vous demande de virer le solde sur le compte suivant : [IBAN du nouveau compte].
+Je vous remercie de me restituer les chéquiers et cartes bancaires associés, ou de les détruire.
+Merci de me confirmer la clôture par écrit.
+Je vous prie d'agréer, {destinataire|Madame, Monsieur}, l'expression de mes salutations distinguées.
+[Votre nom]
+--- en
+Subject: Request to close my account
+{destinataire|Dear Sir or Madam},
+Please close my account no. {reference}, held in my name at your bank.
+The closure should take effect on {date}.
+Please transfer the remaining balance to the following account: [new account IBAN].
+Please cancel any chequebooks and bank cards linked to this account.
+Kindly confirm the closure in writing.
+Kind regards,
+[Your name]
+
+=== banque.rdv_conseiller
+titre: Demande de rendez-vous avec le conseiller bancaire | Request for a meeting with the bank advisor
+fr: Rédige un mail pour demander un rendez-vous à mon conseiller bancaire.
+fr: J'ai un projet de prêt, écris à {destinataire} pour prendre rendez-vous.
+fr: J'ai besoin d'un courrier pour demander un rdv avec mon conseiller à la banque
+fr: Prépare-moi une demande de rendez-vous pour un crédit immobilier
+fr: rdv conseiller bancaire stp
+fr: Je voudrais rencontrer mon conseiller pour un projet, peux-tu écrire le message ?
+fr: Modèle de demande de rendez-vous à la banque
+fr: Écris à mon conseiller, j'aimerais le voir autour du {date}
+fr: Message pour solliciter un entretien avec ma banque au sujet d'un emprunt
+fr: Je veux discuter d'un prêt auto avec mon conseiller, fais-moi le mail
+fr: Aide-moi à écrire pour fixer un rendez-vous à l'agence
+fr: Courrier pour demander un entretien avec mon banquier
+fr: Mon projet d'achat nécessite un financement, rédige une demande de rdv
+fr: Peux-tu me rédiger une prise de rendez-vous avec le conseiller ?
+fr: Demande de rencontre avec la banque pour un projet immobilier
+fr: Je cherche à voir mon chargé de clientèle, écris-lui un mot
+fr: Fais-moi un message poli pour avoir un rendez-vous bancaire
+fr: Besoin d'un rendez-vous avec mon conseiller pour un prêt travaux
+fr: J'aimerais échanger avec mon banquier d'un financement, écris la demande
+fr: Je voudrais faire le point sur mes placements avec quelqu'un de mon agence
+fr: on veut acheter une maison avec ma copine, faut qu'on voie le banquier, ecris lui
+fr: Comment je demande à ma conseillère de me recevoir pour parler de mon épargne ?
+fr: J'ai des soucis d'argent en ce moment et je voudrais en discuter de vive voix avec mon conseiller
+fr: Il faut que j'envoie un mail à l'agence pour qu'on m'accorde un entretien sur l'ouverture d'un plan d'épargne
+fr: Je monte ma petite entreprise et j'aimerais en parler avec mon conseiller, prépare un mot pour le rencontrer
+fr: Aide-moi à demander un créneau à la banque pour renégocier les conditions de mon crédit
+fr: j'aimerais voir quelqu'un a la banque pour preparer ma retraite
+fr: Écris à mon banquier : je voudrais passer à l'agence discuter d'un prêt étudiant
+fr: Mon conseiller a changé, je voudrais faire sa connaissance, rédige le message
+fr: Rédige un mail à {destinataire} pour convenir d'un rendez-vous à l'agence
+fr: On attend un héritage et je voudrais savoir quoi en faire avec la banque, demande un entretien
+fr: Prépare un message pour rencontrer un conseiller au sujet d'une assurance-vie
+fr: Peux-tu écrire à ma banque que j'aimerais un rendez-vous en visio avec mon gestionnaire ?
+fr: Je dois augmenter mon découvert autorisé, je veux en parler en face à face, écris pour fixer une date
+fr: Je souhaite m'asseoir avec la personne qui gère mon compte afin d'étudier le montage d'un emprunt, rédige ma sollicitation
+en: Write an email asking my bank advisor for a meeting.
+en: I have a loan project, write to {destinataire} to book an appointment.
+en: I need a letter requesting a meeting with my bank advisor
+en: Prepare a meeting request for a mortgage
+en: bank advisor appointment request please
+en: I'd like to meet my advisor about a project, can you write the message?
+en: Template for requesting an appointment at the bank
+en: Write to my advisor, I'd like to see them around {date}
+en: Draft a message to ask for a meeting about a car loan
+en: Help me write to schedule an appointment at my branch
+en: I need to discuss financing with my banker, write the request
+en: I'd like to review my investments with someone at my branch
+en: my girlfriend and I want to buy a house, we need to see the banker, write to them
+en: How do I ask my advisor to see me to talk about my savings?
+en: I'm starting a small business and want to talk it over with my bank advisor, write to set up a meeting
+en: i'd like to see someone at the bank to plan for my retirement
+en: My advisor has changed and I'd like to meet the new one, write the message
+en: Help me ask the bank for a slot to renegotiate my mortgage terms
+en: Can you write to my bank saying I'd like a video call with my account manager?
+en: I need a higher overdraft limit and want to discuss it face to face, write to arrange a time
+en: Write to my banker, I'd like to come in to discuss a student loan
+en: I'd like to sit down with the person handling my account to look at setting up a borrowing plan, draft my request
+--- fr
+Objet : Demande de rendez-vous
+{destinataire|Madame, Monsieur},
+Dans le cadre d'un projet de [nature du projet], je souhaiterais rencontrer mon conseiller afin d'étudier les solutions de financement possibles.
+Je suis disponible [vos disponibilités], notamment autour du {date}.
+Je vous remercie de bien vouloir me proposer un créneau qui vous convienne.
+Je viendrai muni des justificatifs nécessaires à l'étude de mon dossier.
+Je vous prie d'agréer, {destinataire|Madame, Monsieur}, l'expression de mes salutations distinguées.
+[Votre nom]
+--- en
+Subject: Request for a meeting
+{destinataire|Dear Sir or Madam},
+I am planning a [type of project] and would like to meet my advisor to discuss the available financing options.
+I am available [your availability], in particular around {date}.
+Please suggest a time slot that suits you.
+I will bring the documents needed to review my file.
+Kind regards,
+[Your name]
+
+=== banque.changement_rib
+titre: Communication de nouvelles coordonnées bancaires | Notice of new bank details
+fr: Rédige une lettre pour communiquer mon nouveau RIB.
+fr: J'ai changé de banque, écris à {destinataire} pour donner mes nouvelles coordonnées bancaires.
+fr: J'ai besoin d'un courrier pour transmettre mon nouvel IBAN à mon employeur
+fr: Prépare-moi un mail pour informer d'un changement de RIB
+fr: changement de RIB lettre stp
+fr: Mon compte a changé, peux-tu écrire à mon fournisseur pour lui donner le nouvel IBAN ?
+fr: Modèle de lettre de changement de coordonnées bancaires
+fr: Écris pour prévenir que mon RIB change à partir du {date}
+fr: Courrier pour demander de verser mon salaire sur un autre compte
+fr: Je veux que mes prestations soient versées sur mon nouveau compte, fais-moi la lettre
+fr: Aide-moi à écrire pour notifier mes nouvelles coordonnées bancaires
+fr: Message à un organisme pour modifier mon IBAN, dossier {reference}
+fr: Je change de banque, il faut prévenir mes prélèvements, rédige le courrier
+fr: Peux-tu écrire un mail pour envoyer mon nouveau relevé d'identité bancaire ?
+fr: Lettre pour mettre à jour mes informations de virement
+fr: Rédige un courrier à la caisse pour changer mon compte de versement
+fr: Fais-moi un message simple pour donner mon nouveau RIB
+fr: Merci de rédiger ma demande de modification de compte bancaire pour les virements
+fr: Il faut que je signale mon nouvel IBAN à mon employeur
+fr: J'ai ouvert un compte ailleurs, il faut que la CAF verse mes aides sur le nouveau
+fr: mon proprio doit me rembourser sur mon nouveau compte, ecris lui mes nouvelles coordonnées
+fr: Comment je préviens mon fournisseur d'électricité qu'il doit maintenant prélever sur un autre compte ?
+fr: Je ferme mon ancien compte, il faut que tous ceux qui me versent de l'argent aient le nouveau, prépare un mot
+fr: Il faut que j'envoie mon nouvel IBAN à la caisse de retraite pour ma pension
+fr: Mes clients me paient encore sur l'ancien compte, écris-leur pour donner les bonnes coordonnées
+fr: Aide-moi à dire à ma mutuelle de faire ses virements sur mon nouveau compte bancaire
+fr: j'ai une nouvelle banque, faut changer le compte pour mon loyer preleve, ecris a l'agence immo
+fr: Rédige un courrier pour France Travail : mes allocations doivent arriver sur mon nouveau compte
+fr: Je veux que mon opérateur téléphonique utilise mes nouvelles coordonnées bancaires dès le mois prochain
+fr: Écris à {destinataire} que mon compte bancaire a changé et joins mon nouveau RIB
+fr: Prépare un message pour les impôts afin de mettre à jour le compte de prélèvement de mon impôt
+fr: Mon assurance auto doit prélever sur mon nouveau compte, rédige le mot pour leur donner les infos
+fr: Comment je dis à l'école de ma fille de prélever la cantine sur un autre compte désormais ?
+fr: Il faudrait que mes prélèvements d'eau passent sur mon nouveau compte, écris au service des eaux
+fr: Mes remboursements doivent atterrir ailleurs désormais, écris le mot qui indique où verser les fonds
+en: Write a letter giving my new bank details.
+en: I changed banks, write to {destinataire} with my new bank details.
+en: I need a letter sending my new IBAN to my employer
+en: Prepare an email to inform about a change of bank account
+en: change of bank details letter please
+en: My account changed, can you write to my supplier with the new IBAN?
+en: Template letter for updating bank account details, reference {reference}
+en: Write to notify that my bank details change as of {date}
+en: Draft a note asking to pay my salary into a different account
+en: Help me write to share my new account details
+en: I switched banks, I need to tell the people who pay me, write the letter
+en: I opened an account elsewhere, the family benefits office needs to pay into the new one
+en: How do I tell my electricity supplier to take payments from a different account now?
+en: I need to send my new IBAN to the pension fund for my pension payments
+en: My clients still pay into my old account, write to them with the correct details
+en: new bank, so the rent direct debit has to change, write to the letting agency
+en: I want my phone provider to use my new bank details from next month
+en: Write to {destinataire} that my bank account has changed and attach my new details
+en: My car insurer must debit my new account, write the note giving them the info
+en: How do I tell my daughter's school to take canteen payments from another account now?
+en: My unemployment benefits have to go into my new account, write to the job centre
+en: My refunds must land elsewhere from now on, write the note saying where to send the funds
+--- fr
+Objet : Changement de coordonnées bancaires
+{destinataire|Madame, Monsieur},
+Je vous informe que mes coordonnées bancaires ont changé.
+À compter du {date}, merci de verser toute somme me concernant sur le compte suivant :
+IBAN : [IBAN] / BIC : [BIC]
+Ce changement concerne mon dossier {reference}.
+Je vous remercie de le prendre en compte et de me confirmer sa bonne réception.
+Je vous prie d'agréer, {destinataire|Madame, Monsieur}, l'expression de mes salutations distinguées.
+[Votre nom]
+--- en
+Subject: Change of bank details
+{destinataire|Dear Sir or Madam},
+Please note that my bank details have changed.
+As of {date}, please pay any amount due to me into the following account:
+IBAN: [IBAN] / BIC: [BIC]
+This change applies to my file {reference}.
+Please take it into account and confirm receipt of this message.
+Kind regards,
+[Your name]
+
+=== banque.declaration_sinistre
+titre: Déclaration de sinistre à l'assureur | Insurance claim declaration
+fr: Rédige une déclaration de sinistre pour mon assurance.
+fr: J'ai un dégât des eaux chez moi, écris à {destinataire} pour déclarer le sinistre.
+fr: J'ai besoin d'une lettre pour déclarer un cambriolage à mon assureur
+fr: Prépare-moi un courrier de déclaration d'accident à l'assurance
+fr: déclaration de sinistre stp
+fr: Mon appartement a eu une fuite, peux-tu écrire la déclaration à l'assurance habitation ?
+fr: Modèle de lettre de déclaration de sinistre
+fr: Écris à mon assureur pour déclarer le sinistre survenu le {date}, contrat {reference}
+fr: Courrier pour déclarer un vol à mon assurance
+fr: J'ai eu un accrochage avec ma voiture, fais-moi la déclaration à l'assureur
+fr: Aide-moi à écrire pour déclarer un dégât des eaux
+fr: Lettre recommandée de déclaration de sinistre habitation
+fr: Mon logement a été cambriolé hier, rédige la lettre à mon assurance
+fr: Peux-tu rédiger un mail pour déclarer un sinistre à ma compagnie d'assurance ?
+fr: Déclaration d'un sinistre avec estimation des dommages de {montant}
+fr: Je dois prévenir mon assurance d'un accident, écris le courrier
+fr: Fais-moi une lettre pour signaler des dégâts à mon assureur
+fr: Besoin d'une déclaration à l'assurance pour un incendie chez moi
+fr: Je veux ouvrir un dossier sinistre auprès de mon assurance, rédige la demande
+fr: La tempête a arraché une partie de mon toit cette nuit, il faut prévenir mon assureur
+fr: mon voisin du dessus a inondé ma salle de bain, faut que l assurance soit au courant
+fr: Quelqu'un a rayé et cabossé ma voiture sur le parking, comment je le signale à mon assurance ?
+fr: On a fracturé ma porte et volé ma télé, aide-moi à écrire à l'assurance habitation
+fr: Il faut que j'envoie un courrier à ma compagnie : la grêle a abîmé ma voiture
+fr: Un court-circuit a fait brûler une partie de ma cuisine, rédige la lettre pour l'assureur
+fr: J'ai cassé l'écran de mon téléphone assuré, préviens l'assurance pour ouvrir un dossier
+fr: je me suis fait rentrer dedans au feu rouge, je dois envoyer le constat a mon assureur
+fr: Une canalisation a éclaté dans le mur et tout est mouillé, écris à mon assurance pour l'informer
+fr: Mon vélo a été volé dans le local de l'immeuble, il me faut le courrier pour l'assurance
+fr: La foudre a grillé mes appareils électriques, fais la lettre à ma compagnie d'assurance
+fr: Rédige un mail à {destinataire} pour signaler les dégâts causés par l'orage chez moi
+fr: Mon pare-brise s'est fendu sur l'autoroute, prépare la déclaration à l'assureur auto
+fr: Des fissures sont apparues sur les murs de ma maison après la sécheresse, aide-moi à prévenir mon assurance
+fr: Un arbre est tombé sur ma clôture, comment j'en informe mon assureur ?
+fr: Il m'est arrivé un pépin dans mon logement et je dois en informer ma couverture, écris le courrier qui relate les faits
+en: Write an insurance claim declaration for me.
+en: I have water damage at home, write to {destinataire} to report the claim.
+en: I need a letter to report a burglary to my insurer
+en: Prepare a letter reporting an accident to my insurance
+en: insurance claim letter please
+en: My flat had a leak, can you write the claim to my home insurance?
+en: Template letter to declare a claim, policy {reference}
+en: Write to my insurer about the incident that happened on {date}
+en: Draft a letter to report a theft to my insurance company
+en: Help me write to declare water damage
+en: I had a minor car accident, write the claim to my insurer
+en: The storm tore off part of my roof last night, I need to tell my insurer
+en: my upstairs neighbour flooded my bathroom, the insurance has to know
+en: Someone scratched and dented my car in the car park, how do I report it to my insurer?
+en: They broke my door and stole my TV, help me write to my home insurance
+en: Hail damaged my car, I have to send a letter to my insurance company
+en: A short circuit burned part of my kitchen, write the letter to the insurer
+en: got rear-ended at a red light, i need to send the accident report to my insurer
+en: A pipe burst inside the wall and everything is soaked, write to my insurance to let them know
+en: My bike was stolen from the building's storage room, I need the letter for the insurance
+en: Lightning fried my electrical appliances, write to my insurer
+en: Something happened in my home and I must inform my cover, write the letter that tells the story
+--- fr
+Objet : Déclaration de sinistre - contrat n° {reference}
+{destinataire|Madame, Monsieur},
+Je vous déclare un sinistre survenu le {date} à l'adresse suivante : [adresse].
+Il s'agit de [nature du sinistre : dégât des eaux, vol, accident...] dont les circonstances sont les suivantes : [description].
+Les dommages constatés sont : [liste des dommages], pour un montant estimé à {montant}.
+Vous trouverez ci-joint les justificatifs : photos, factures et, le cas échéant, dépôt de plainte.
+Je vous remercie de bien vouloir ouvrir un dossier et de m'indiquer la suite à donner.
+Je vous prie d'agréer, {destinataire|Madame, Monsieur}, l'expression de mes salutations distinguées.
+[Votre nom]
+--- en
+Subject: Claim declaration - policy no. {reference}
+{destinataire|Dear Sir or Madam},
+I wish to report a claim that occurred on {date} at the following address: [address].
+It is a [type of claim: water damage, theft, accident...] and the circumstances were as follows: [description].
+The damage observed is: [list of damage], with an estimated cost of {montant}.
+Please find attached the supporting documents: photos, invoices and, if applicable, the police report.
+Kindly open a file and let me know the next steps.
+Kind regards,
+[Your name]
+
+=== banque.resiliation_assurance
+titre: Résiliation de contrat d'assurance | Insurance contract termination
+fr: Rédige une lettre de résiliation de mon assurance auto.
+fr: Je veux résilier mon assurance habitation, écris à {destinataire}.
+fr: J'ai besoin d'un courrier pour résilier mon contrat d'assurance
+fr: Prépare-moi une lettre de résiliation d'assurance voiture
+fr: résiliation assurance stp
+fr: Je change d'assureur, peux-tu écrire la lettre pour résilier mon ancien contrat ?
+fr: Modèle de lettre de résiliation de contrat d'assurance à l'échéance
+fr: Écris pour résilier le contrat d'assurance n° {reference} au {date}
+fr: Courrier pour mettre fin à mon assurance auto
+fr: J'ai vendu ma voiture, fais-moi la lettre de résiliation de l'assurance
+fr: Aide-moi à écrire pour résilier mon assurance logement
+fr: Lettre recommandée pour résilier mon assureur
+fr: Je veux quitter mon assurance à la date d'échéance, rédige le courrier
+fr: Peux-tu rédiger un mail pour arrêter mon contrat d'assurance ?
+fr: Résiliation de mon assurance suite à un déménagement
+fr: Je trouve mon assurance trop chère, écris la lettre pour la résilier
+fr: Fais-moi un courrier simple pour annuler mon assurance
+fr: Besoin d'une résiliation de contrat d'assurance habitation
+fr: Mettre fin à mon contrat d'assurance, rédige la demande
+fr: Mon assureur auto a encore augmenté la prime, je ne veux plus rester chez eux
+fr: j'ai plus de voiture donc plus besoin de l'assurance, ecris pour arreter
+fr: Je pars vivre chez mon copain, mon assurance habitation ne sert plus à rien, aide-moi à y mettre fin
+fr: Comment je dis à mon assureur que je ne veux plus de mon contrat moto ?
+fr: Il faut que j'envoie un courrier pour arrêter l'assurance de mon scooter que j'ai vendu
+fr: La banque m'a vendu une assurance pour mon téléphone que je ne veux plus, rédige la lettre pour l'annuler
+fr: J'ai trouvé une meilleure offre pour assurer mon logement, écris à l'ancien assureur que je pars
+fr: Après mon accident ils m'ont augmenté, je veux me barrer de cette assurance auto, fais le courrier
+fr: Ma voiture est partie à la casse, il faut stopper le contrat, prépare la lettre
+fr: Je n'ai plus besoin de mon assurance protection juridique, aide-moi à m'en défaire
+fr: Rédige une lettre pour mettre un terme à mon assurance emprunteur, j'en ai trouvé une moins chère
+fr: Écris à {destinataire} que je ne renouvelle pas mon contrat d'assurance auto
+fr: Je m'installe dans un meublé déjà assuré par le propriétaire, je veux arrêter mon assurance habitation
+fr: On a deux assurances pour la même maison depuis notre mariage, il faut en arrêter une
+fr: Mon assurance animaux coûte trop cher, comment je m'en désengage ?
+fr: Je ne souhaite plus être couvert par ma compagnie actuelle, écris la lettre qui rompt le contrat
+en: Write a letter to cancel my car insurance.
+en: I want to terminate my home insurance, write to {destinataire}.
+en: I need a letter to cancel my insurance contract
+en: Prepare a car insurance termination letter
+en: insurance cancellation letter please
+en: I'm switching insurers, can you write the letter to end my old policy?
+en: Template letter to terminate an insurance policy at renewal
+en: Write to cancel insurance policy no. {reference} as of {date}
+en: Draft a letter to end my car insurance
+en: Help me write to cancel my home insurance
+en: I sold my car, write the letter to cancel the insurance
+en: My car insurer raised the premium again, I don't want to stay with them
+en: no car any more so no need for the insurance, write to stop it
+en: I'm moving in with my boyfriend so my home insurance is pointless, help me end it
+en: How do I tell my insurer I don't want my motorbike policy any more?
+en: The bank sold me phone insurance I don't want, write the letter to stop it
+en: After my accident they put my car insurance price up, I want to get out, write the letter
+en: My car was scrapped, the policy has to stop, prepare the letter
+en: Write a letter to end my loan insurance, I found a cheaper one
+en: We have two policies on the same house since we got married, one has to go
+en: My pet insurance costs too much, how do I get out of it?
+en: I no longer want to be covered by my present company, write the letter that ends the policy
+--- fr
+Objet : Résiliation de mon contrat d'assurance n° {reference}
+{destinataire|Madame, Monsieur},
+Je vous informe de ma décision de résilier mon contrat d'assurance [auto / habitation] n° {reference}.
+Cette résiliation prendra effet le {date}, ou à la plus proche échéance autorisée.
+Le motif de cette demande est le suivant : [motif].
+Je vous demande de m'adresser un avis de résiliation et, le cas échéant, le remboursement de la part de cotisation non consommée.
+Je vous remercie de me confirmer la prise en compte de ma demande.
+Je vous prie d'agréer, {destinataire|Madame, Monsieur}, l'expression de mes salutations distinguées.
+[Votre nom]
+--- en
+Subject: Termination of my insurance policy no. {reference}
+{destinataire|Dear Sir or Madam},
+I am writing to inform you that I wish to terminate my [car / home] insurance policy no. {reference}.
+The termination should take effect on {date}, or at the earliest renewal date allowed.
+The reason for this request is: [reason].
+Please send me a termination notice and, where applicable, a refund of the unused part of my premium.
+Kindly confirm that my request has been taken into account.
+Kind regards,
+[Your name]
+
+=== banque.delai_impots
+titre: Demande de délai de paiement aux impôts | Tax office payment extension request
+fr: Rédige une demande de délai de paiement pour mes impôts.
+fr: Je n'arrive pas à payer mes impôts, écris à {destinataire} pour demander un étalement.
+fr: J'ai besoin d'une lettre pour demander un échéancier au service des impôts
+fr: Prépare-moi un courrier pour obtenir un délai de paiement au fisc
+fr: délai de paiement impôts stp
+fr: Je dois {montant} aux impôts et je ne peux pas tout payer, peux-tu écrire pour demander des mensualités ?
+fr: Modèle de lettre de demande de délai de paiement à l'administration fiscale
+fr: Écris au centre des finances publiques pour étaler ma dette, avis {reference}
+fr: Courrier pour demander à payer mes impôts en plusieurs fois
+fr: J'ai des difficultés financières, fais-moi la lettre pour le trésor public
+fr: Aide-moi à écrire pour demander un report de paiement d'impôt avant le {date}
+fr: Lettre au SIP pour un paiement fractionné de mon impôt sur le revenu
+fr: Je veux un plan de paiement pour ma taxe, rédige la demande
+fr: Peux-tu rédiger un mail pour demander plus de temps pour régler mes impôts ?
+fr: Demande d'échelonnement de ma dette fiscale
+fr: Mes finances sont tendues, écris au service des impôts pour un délai
+fr: Fais-moi un courrier poli pour échelonner mon impôt
+fr: Besoin de repousser le règlement de mon avis d'imposition
+fr: Je souhaite régler mon impôt par petits paiements, rédige la demande
+fr: J'ai perdu mon emploi et l'avis d'impôt tombe ce mois-ci, je ne peux pas payer d'un coup
+fr: le fisc me demande une grosse somme et j'ai pas les moyens, aide moi a demander du temps
+fr: Comment je demande au centre des impôts de me laisser payer un peu chaque mois ?
+fr: Ma taxe foncière arrive en même temps que d'autres factures, il faudrait la régler plus tard, écris aux finances publiques
+fr: Il faut que j'envoie une lettre au trésor public : suite à mon divorce je ne peux pas payer mon impôt à temps
+fr: Je suis malade et mes revenus ont baissé, prépare un courrier pour étaler ce que je dois au fisc
+fr: Je voudrais repousser le paiement de ma taxe d'habitation de quelques mois, rédige la demande
+fr: j'ai une regul d'impot enorme cette annee, je voudrais payer en plusieurs fois
+fr: Écris au service des impôts des particuliers pour obtenir un plan de règlement de mon solde
+fr: Aide-moi à expliquer aux impôts que je paierai mais que j'ai besoin de quelques mois de plus
+fr: Je n'arrive pas à verser {montant} au fisc avant l'échéance, demande-leur un étalement
+fr: Mes revenus d'auto-entrepreneur ont chuté, demande au fisc de me laisser plus de temps pour payer
+fr: Rédige un courrier au comptable public pour éviter les pénalités en payant mon impôt par tranches
+fr: J'ai reçu une relance des impôts mais mon compte est vide, aide-moi à négocier un échéancier
+fr: Comment je dis au fisc que je ne peux pas tout payer ce mois-ci sans me faire majorer ?
+fr: Ma situation ne me permet pas de solder la facture fiscale d'un coup, rédige la requête pour la régler progressivement
+en: Write a request for a tax payment extension.
+en: I can't pay my taxes, write to {destinataire} to ask for instalments.
+en: I need a letter asking the tax office for a payment plan
+en: Prepare a letter to obtain extra time to pay my tax bill
+en: tax payment extension request please
+en: I owe {montant} in taxes and can't pay it all, can you write to ask for monthly payments?
+en: Template letter requesting a tax payment delay, notice {reference}
+en: Write to the tax office to spread my debt over several months
+en: Draft a letter asking to pay my income tax in several instalments
+en: Help me write to postpone my tax payment until {date}
+en: I'm having financial difficulties, write the letter to the revenue service
+en: I lost my job and the tax bill is due this month, I can't pay it all at once
+en: the tax office wants a big sum and I can't afford it, help me ask for more time
+en: How do I ask the tax office to let me pay a bit every month?
+en: My property tax lands at the same time as other bills, I need to pay it later, write to the tax office
+en: I'm ill and my income dropped, prepare a letter to spread what I owe the taxman
+en: huge tax adjustment this year, i'd like to pay it in several goes
+en: Help me explain to the tax people that I'll pay but need a few more months
+en: My self-employed income has collapsed, ask the tax office to give me more time to pay
+en: I got a tax reminder but my account is empty, help me negotiate a payment schedule with them
+en: Write to the public accountant so I can pay my tax in chunks and avoid penalties
+en: My situation doesn't allow me to clear the tax bill in one go, write the request to settle it gradually
+--- fr
+Objet : Demande de délai de paiement - avis n° {reference}
+{destinataire|Madame, Monsieur},
+Je vous écris au sujet de la somme de {montant} qui m'est réclamée au titre de [impôt concerné].
+En raison de [difficultés rencontrées : perte d'emploi, baisse de revenus...], il m'est impossible de la régler en une seule fois à l'échéance.
+Je sollicite donc un délai de paiement ou un étalement en mensualités de [montant de la mensualité], jusqu'au {date}.
+Je joins les justificatifs de ma situation financière.
+Je vous remercie de l'attention portée à ma demande et reste disponible pour tout renseignement.
+Je vous prie d'agréer, {destinataire|Madame, Monsieur}, l'expression de mes salutations distinguées.
+[Votre nom]
+--- en
+Subject: Request for payment extension - notice no. {reference}
+{destinataire|Dear Sir or Madam},
+I am writing about the amount of {montant} that is due for [tax concerned].
+Because of [difficulties encountered: job loss, drop in income...], I cannot pay it in full by the due date.
+I therefore request an extension or a payment plan of [instalment amount] per month, until {date}.
+I enclose documents showing my financial situation.
+Thank you for considering my request; I remain available for any information.
+Kind regards,
+[Your name]
+
+=== banque.reclamation_impots
+titre: Réclamation auprès des impôts | Tax notice dispute
+fr: Rédige une réclamation pour contester mon avis d'imposition.
+fr: Je pense qu'il y a une erreur sur mon impôt, écris à {destinataire} pour la faire corriger.
+fr: J'ai besoin d'une lettre de réclamation au service des impôts
+fr: Prépare-moi un courrier pour contester ma taxe d'habitation ou mon impôt
+fr: réclamation impôts stp
+fr: Mon avis d'imposition est faux, peux-tu écrire pour demander la rectification ?
+fr: Modèle de lettre de réclamation fiscale
+fr: Écris aux impôts pour contester l'avis n° {reference} reçu le {date}
+fr: Courrier pour demander la correction d'une erreur sur mon imposition
+fr: On me demande {montant} d'impôt à tort, fais-moi la lettre de contestation
+fr: Aide-moi à écrire pour demander un dégrèvement
+fr: Lettre au centre des finances publiques pour contester une imposition
+fr: J'ai été imposé en trop, rédige la réclamation
+fr: Peux-tu rédiger un mail pour signaler une erreur sur mon avis d'impôt ?
+fr: Contestation de mon impôt sur le revenu avec pièces justificatives
+fr: Je veux faire rectifier mes revenus déclarés, écris le courrier
+fr: Fais-moi une lettre polie pour contester un avis d'imposition
+fr: Besoin d'une réclamation contentieuse auprès du fisc
+fr: Je n'accepte pas ce calcul d'impôt, rédige la demande de révision
+fr: Les impôts ont oublié de compter mes enfants à charge, il faut leur écrire pour corriger
+fr: on me taxe sur une maison que j'ai vendue l'an dernier, c'est n'importe quoi, ecris au fisc
+fr: Comment je dis aux finances publiques qu'ils n'ont pas pris en compte mes dons aux associations ?
+fr: Je reçois une taxe d'habitation pour un logement que j'ai quitté, aide-moi à la faire annuler
+fr: Il faut que j'envoie un courrier au centre des impôts : ils ont compté deux fois mon salaire
+fr: Mon crédit d'impôt n'apparaît pas sur mon avis, rédige une contestation
+fr: On me réclame une majoration alors que j'ai payé à temps, écris au fisc pour la contester
+fr: je comprends pas mon avis d'impot, il y a une erreur sur mes revenus, aide moi a leur ecrire
+fr: J'ai oublié de déclarer mes frais réels et je paie trop, prépare la demande de correction aux impôts
+fr: Le fisc me considère comme célibataire alors que je suis marié, écris pour rectifier
+fr: Rédige une lettre au service des impôts pour récupérer l'argent payé en trop sur ma taxe foncière
+fr: Écris à {destinataire} : le montant de mon impôt ne correspond pas à ma situation
+fr: Ils m'imposent sur une pension alimentaire que je ne touche plus, aide-moi à contester
+fr: La taxe foncière de mon appartement a doublé sans raison, je veux qu'on la revoie
+fr: Comment je fais revoir mon impôt quand ils se sont trompés sur mon nombre de parts ?
+fr: La somme que me réclame l'administration fiscale ne correspond pas à ma situation, écris la lettre pour obtenir un nouveau calcul
+en: Write a complaint disputing my tax notice.
+en: I think there's an error on my tax, write to {destinataire} to get it corrected.
+en: I need a letter of complaint to the tax office
+en: Prepare a letter to contest my tax assessment
+en: tax dispute letter please
+en: My tax notice is wrong, can you write to ask for a correction?
+en: Template letter for a tax assessment appeal, notice {reference}
+en: Write to the tax office to dispute the notice received on {date}
+en: Draft a letter asking to fix a mistake in my taxation
+en: I've been charged {montant} in tax by mistake, write the dispute letter
+en: Help me write to request a tax reduction
+en: The tax office forgot to count my dependent children, I need to write to fix it
+en: they're taxing me on a house I sold last year, that's nonsense, write to the tax office
+en: I'm getting a council tax bill for a flat I moved out of, help me get it cancelled
+en: They counted my salary twice, I have to send a letter to the tax centre
+en: I'm being charged a late penalty even though I paid on time, write to dispute it with the tax office
+en: i don't get my tax notice, there's a mistake on my income, help me write to them
+en: The tax office treats me as single although I'm married, write to have it corrected
+en: Write to the tax office to get back what I overpaid on my property tax
+en: My flat's property tax doubled for no reason, I want it reviewed
+en: They're taxing me on alimony I no longer receive, help me challenge it
+en: The amount the revenue authority is claiming doesn't match my situation, write the letter to get a new calculation
+--- fr
+Objet : Réclamation - avis d'imposition n° {reference}
+{destinataire|Madame, Monsieur},
+Je me permets de contester l'avis d'imposition reçu le {date} au titre de [année et type d'impôt].
+Cet avis fait apparaître un montant de {montant} qui comporte selon moi l'erreur suivante : [description de l'erreur].
+Je vous demande donc de bien vouloir corriger mon imposition et, le cas échéant, de me rembourser le trop-perçu.
+Vous trouverez ci-joint les pièces justificatives qui appuient ma demande.
+Je reste à votre disposition pour tout complément d'information.
+Je vous prie d'agréer, {destinataire|Madame, Monsieur}, l'expression de mes salutations distinguées.
+[Votre nom]
+--- en
+Subject: Complaint - tax notice no. {reference}
+{destinataire|Dear Sir or Madam},
+I am writing to dispute the tax notice received on {date} for [year and type of tax].
+This notice shows an amount of {montant} which, in my view, contains the following error: [description of the error].
+I therefore ask you to correct my assessment and, where applicable, to refund any overpayment.
+Please find attached the supporting documents for my request.
+I remain at your disposal for any further information.
+Kind regards,
+[Your name]
+
+=== banque.frais_bancaires
+titre: Demande de remboursement de frais bancaires | Bank fees refund request
+fr: Rédige une lettre pour demander le remboursement de frais bancaires.
+fr: Ma banque m'a prélevé des frais injustifiés, écris à {destinataire} pour les contester.
+fr: J'ai besoin d'un courrier pour obtenir le geste commercial sur mes agios
+fr: Prépare-moi une demande de remboursement de frais de tenue de compte
+fr: frais bancaires remboursement stp
+fr: On m'a facturé des commissions d'intervention, peux-tu écrire pour demander leur annulation ?
+fr: Modèle de lettre pour contester des frais bancaires
+fr: Écris à ma banque pour réclamer {montant} de frais prélevés le {date}
+fr: Courrier pour demander la suppression de frais de découvert
+fr: Je veux être remboursé de frais de rejet, fais-moi la lettre
+fr: Aide-moi à écrire pour demander un geste de ma banque sur les frais
+fr: Lettre à la banque pour faire annuler des frais d'incident
+fr: Mes frais de compte sont trop élevés, rédige la demande de remboursement
+fr: Peux-tu rédiger un mail pour demander le remboursement de frais de tenue de compte ?
+fr: Demande d'annulation de frais bancaires, compte {reference}
+fr: Je suis tombé à découvert une fois, écris pour qu'on efface les frais
+fr: Fais-moi un message poli pour récupérer des frais prélevés à tort
+fr: Besoin d'un courrier pour faire rembourser des commissions bancaires
+fr: Réclamation sur des frais bancaires abusifs, aide-moi à rédiger
+fr: Ma banque m'a pris des frais parce que j'étais à découvert de quelques euros, c'est abusé, je veux les récupérer
+fr: un prelevement a ete rejete et la banque m'a facture des frais en plus, aide moi a les faire sauter
+fr: Comment je demande à mon agence d'effacer les agios de ce mois, c'était exceptionnel ?
+fr: On m'a compté des frais pour une lettre d'information que je n'ai jamais demandée, écris à la banque
+fr: Il faut que j'envoie un mail à ma conseillère : les frais de carte ont augmenté sans prévenir, je veux être remboursé
+fr: Je suis client depuis vingt ans et on me fait payer des frais d'incident, rédige un courrier pour qu'ils les annulent
+fr: Ma banque m'a facturé des frais de virement à l'étranger beaucoup trop chers, aide-moi à réclamer
+fr: j'ai des commissions d'intervention tous les mois, je voudrais qu'ils me les rendent
+fr: Écris à la banque pour qu'elle me reverse les frais pris pendant que j'étais à l'hôpital
+fr: Je suis en situation fragile et les frais bancaires dépassent le plafond légal, prépare la réclamation
+fr: Prépare un courrier à {destinataire} pour récupérer les frais de découvert de ce trimestre
+fr: Ma banque continue de me compter la cotisation d'une offre de services que j'avais résiliée, demande le remboursement
+fr: Rédige un mot gentil pour demander à mon banquier un geste sur les pénalités du mois dernier
+fr: Les frais de retrait au distributeur me sont comptés à tort, aide-moi à les récupérer
+fr: Comment je conteste des agios qui me semblent beaucoup trop élevés ?
+fr: Écris à ma banque pour qu'elle rembourse les frais bancaires prélevés sur mon compte
+fr: Rédige une demande à mon conseiller pour annuler les agios et commissions d'intervention du mois
+fr: Prépare un courrier à l'agence bancaire pour contester des frais de découvert excessifs
+fr: Ma banque m'a facturé des frais d'incident de paiement, aide-moi à obtenir un geste commercial
+fr: Demande à l'établissement bancaire de me rendre les frais de tenue de compte injustifiés
+fr: Écris à ma banque pour récupérer les {montant} de frais bancaires prélevés
+fr: Mon établissement m'a ponctionné des sommes pour un incident de paiement, rédige le mot pour qu'il me les rende
+en: Write a letter asking for a refund of bank fees.
+en: My bank charged me unjustified fees, write to {destinataire} to challenge them.
+en: I need a letter asking my bank to waive overdraft charges
+en: Prepare a request to refund account maintenance fees
+en: bank fees refund request please
+en: I was billed intervention fees, can you write to ask for them to be cancelled?
+en: Template letter to dispute bank charges, account {reference}
+en: Write to my bank to claim back {montant} in fees taken on {date}
+en: Draft a letter asking to remove overdraft fees
+en: Help me write to ask my bank for a goodwill gesture on fees
+en: I want a refund of returned payment charges, write the letter
+en: My bank charged me fees for being overdrawn by a few euros, it's outrageous, I want them back
+en: a direct debit bounced and the bank charged extra fees, help me get them removed
+en: How do I ask my branch to wipe this month's overdraft interest, it was a one-off?
+en: My card fees went up without warning, I want a refund, write to my advisor
+en: I've been a customer for twenty years and they charge me incident fees, write to get them cancelled
+en: My bank charged way too much for an international transfer, help me claim it back
+en: i get intervention charges every month, i want them refunded
+en: I'm in a vulnerable situation and the fees exceed the legal cap, prepare the complaint
+en: Write a kind note asking my banker for a gesture on last month's penalties
+en: Cash withdrawal fees were wrongly charged to me, help me get them back
+en: Write to my bank asking them to refund the bank charges taken from my account
+en: Draft a request to my adviser to cancel this month's overdraft fees
+en: Ask the bank for a goodwill gesture on payment incident fees
+en: Help me get my bank to waive unjustified account maintenance fees
+en: My bank took money from me after a payment incident, write the note asking for it back
+--- fr
+Objet : Demande de remboursement de frais bancaires
+{destinataire|Madame, Monsieur},
+Je constate sur mon compte {reference} le prélèvement de frais d'un montant de {montant} en date du {date}, au titre de [nature des frais].
+Ces frais me paraissent injustifiés, ou disproportionnés au regard de ma situation.
+Client fidèle de votre établissement, je vous demande de bien vouloir les annuler ou me les rembourser.
+Je vous remercie de me faire connaître votre décision par écrit.
+Je vous prie d'agréer, {destinataire|Madame, Monsieur}, l'expression de mes salutations distinguées.
+[Votre nom]
+--- en
+Subject: Request for a refund of bank fees
+{destinataire|Dear Sir or Madam},
+I have noticed on my account {reference} a fee of {montant} charged on {date}, described as [type of fee].
+These fees seem unjustified, or disproportionate given my situation.
+As a loyal customer of your bank, I ask you to cancel them or refund me.
+Please let me know your decision in writing.
+Kind regards,
+[Your name]
+
+=== banque.attestation_assurance
+titre: Demande d'attestation d'assurance | Insurance certificate request
+fr: Rédige une demande d'attestation d'assurance.
+fr: J'ai besoin d'une attestation d'assurance habitation, écris à {destinataire}.
+fr: Prépare-moi un courrier pour demander mon attestation d'assurance auto
+fr: Écris à mon assureur pour obtenir un justificatif d'assurance
+fr: attestation d'assurance stp
+fr: Mon propriétaire me réclame une attestation, peux-tu écrire à l'assurance ?
+fr: Modèle de lettre pour demander une attestation d'assurance
+fr: Écris à mon assurance pour recevoir l'attestation du contrat {reference} avant le {date}
+fr: Courrier pour demander une preuve d'assurance de mon logement
+fr: Je dois fournir un certificat d'assurance, fais-moi la demande
+fr: Aide-moi à écrire pour obtenir une attestation de responsabilité civile
+fr: Lettre à l'assureur pour réclamer une attestation
+fr: Je n'ai pas reçu mon attestation d'assurance, rédige la relance
+fr: Peux-tu rédiger un mail pour demander une attestation à ma compagnie d'assurance ?
+fr: Demande d'attestation d'assurance pour mon bail
+fr: J'ai besoin de justifier mon assurance auprès de l'agence, écris le courrier
+fr: Fais-moi un message poli pour avoir mon certificat d'assurance
+fr: Besoin d'une attestation pour mon contrat d'assurance voiture
+fr: Je voudrais un papier prouvant que je suis assuré, rédige la demande
+fr: L'agence immobilière ne me donne pas les clés tant que je n'ai pas prouvé que je suis assuré
+fr: la creche de ma fille veut un papier de responsabilite civile, ecris a mon assureur
+fr: Comment je demande à ma compagnie un document qui montre que ma voiture est bien couverte ?
+fr: Pour l'inscription au club de rugby on me réclame un justificatif d'assurance, aide-moi à le demander
+fr: Il faut que j'envoie un mail à l'assurance pour avoir la preuve que mon logement est assuré pour le syndic
+fr: Mon fils part en voyage scolaire et l'école veut une attestation, écris à notre assureur
+fr: La préfecture me demande de prouver que mon véhicule est assuré, prépare le courrier à l'assureur
+fr: j'ai paumé le papier qui prouve que ma voiture est assurée, il m'en faut un autre
+fr: Écris à mon assureur pour qu'il m'envoie un justificatif pour le garage que je loue
+fr: Le loueur de matériel exige une preuve de responsabilité civile, rédige la demande à l'assurance
+fr: Aide-moi à demander à mon assurance un document attestant que je suis couvert pour mon activité de nounou
+fr: Rédige un message à {destinataire} pour obtenir le justificatif de mon assurance moto
+fr: La mairie veut une attestation d'assurance pour me prêter la salle, écris à mon assureur
+fr: Il me faut un papier de l'assureur prouvant que je suis couvert à l'étranger pour mon visa
+fr: Comment je demande à ma compagnie de me renvoyer le justificatif de mon contrat habitation ?
+fr: Il me faut un document officiel qui prouve ma couverture en cours, écris à la compagnie pour me l'envoyer
+en: Write a request for an insurance certificate.
+en: I need a home insurance certificate, write to {destinataire}.
+en: Prepare a letter asking for my car insurance certificate
+en: Write to my insurer to get a proof of insurance
+en: insurance certificate request please
+en: My landlord is asking for a certificate, can you write to the insurance company?
+en: Template letter requesting an insurance certificate, policy {reference}
+en: Write to my insurer to receive the certificate for my policy by {date}
+en: Draft a letter asking for proof of insurance for my flat
+en: Help me write to get a liability insurance certificate
+en: I never received my insurance certificate, write the reminder
+en: The letting agent won't hand over the keys until I prove I'm insured
+en: my daughter's nursery wants proof of liability cover, write to my insurer
+en: How do I ask my insurer for a document showing my car is covered?
+en: The rugby club wants proof of insurance for registration, help me request it
+en: The school wants an insurance certificate for my son's school trip, write to our insurer
+en: lost the paper proving my car is insured, need a new one
+en: The equipment hire company requires proof of liability insurance, write the request to the insurer
+en: Help me ask my insurer for a document confirming I'm covered for my childminding work
+en: I need a paper from my insurer proving I'm covered abroad for my visa
+en: How do I ask my insurance company to resend the proof for my home policy?
+en: I need an official paper showing my current cover, write to the company to send it to me
+--- fr
+Objet : Demande d'attestation d'assurance - contrat n° {reference}
+{destinataire|Madame, Monsieur},
+Je suis titulaire du contrat d'assurance n° {reference}, souscrit auprès de votre compagnie pour [nature du contrat : habitation, auto...].
+J'ai besoin d'une attestation d'assurance en cours de validité, à fournir à [organisme demandeur].
+Je vous remercie de bien vouloir me l'adresser par courrier ou par courriel avant le {date}.
+Je reste à votre disposition pour tout renseignement complémentaire.
+Je vous prie d'agréer, {destinataire|Madame, Monsieur}, l'expression de mes salutations distinguées.
+[Votre nom]
+--- en
+Subject: Request for an insurance certificate - policy no. {reference}
+{destinataire|Dear Sir or Madam},
+I hold insurance policy no. {reference} with your company, covering [type of policy: home, car...].
+I need a valid certificate of insurance to provide to [requesting body].
+Please send it to me by post or email before {date}.
+I remain at your disposal for any further information.
+Kind regards,
+[Your name]
+
+=== banque.remboursement_anticipe
+titre: Demande de remboursement anticipé de prêt | Early loan repayment request
+fr: Rédige une lettre pour demander le remboursement anticipé de mon prêt.
+fr: Je veux rembourser mon crédit par anticipation, écris à {destinataire}.
+fr: J'ai besoin d'un courrier pour solder mon prêt avant la fin
+fr: Prépare-moi une demande de remboursement anticipé total de mon crédit
+fr: remboursement anticipé prêt stp
+fr: Je viens de toucher de l'argent, peux-tu écrire à ma banque pour rembourser mon emprunt ?
+fr: Modèle de lettre de remboursement anticipé de crédit immobilier
+fr: Écris à la banque pour rembourser par anticipation le prêt n° {reference} le {date}
+fr: Courrier pour demander le décompte de remboursement anticipé
+fr: Je souhaite rembourser {montant} de mon crédit avant l'échéance, fais-moi la lettre
+fr: Aide-moi à écrire pour solder mon prêt auto
+fr: Lettre à l'établissement de crédit pour un remboursement anticipé partiel
+fr: Je vends mon bien et je veux clore mon prêt, rédige la demande
+fr: Peux-tu rédiger un mail pour demander les indemnités de remboursement anticipé ?
+fr: Demande de solde de mon crédit à la consommation
+fr: Je veux finir de payer mon emprunt plus tôt, écris le courrier
+fr: Fais-moi une lettre simple pour rembourser mon prêt d'un coup
+fr: Besoin d'une demande de remboursement anticipé avec le montant à payer
+fr: Remboursement par anticipation d'un crédit, rédige la demande
+fr: J'ai hérité d'un peu d'argent et je voudrais me débarrasser de mon crédit une bonne fois pour toutes
+fr: j'en ai marre de payer des mensualites, je veux tout rembourser maintenant
+fr: Comment je dis à la banque que je veux régler le reste de mon prêt immobilier cette année ?
+fr: On a vendu notre appartement, il faut solder l'emprunt qui est dessus, écris à la banque
+fr: Il faut que j'envoie une lettre à l'organisme de crédit pour payer d'un coup ce qu'il reste sur ma voiture
+fr: Ma prime de fin d'année me permet de rembourser une partie de mon prêt en avance, rédige le courrier
+fr: Une autre banque va racheter mon prêt, il faut prévenir l'ancienne que je rembourse tout
+fr: je voudrais savoir combien il me reste à payer pour finir mon credit avant la date, ecris leur
+fr: Aide-moi à demander à ma banque de réduire mes mensualités en remboursant une grosse somme maintenant
+fr: Écris à la société de crédit pour payer en une fois le reste de mon prêt travaux
+fr: Rédige une lettre à {destinataire} pour verser une somme et raccourcir la durée de mon prêt
+fr: Je ne veux plus avoir de dette, prépare la demande pour rembourser mon prêt perso avant la fin
+fr: Mes parents m'aident à rembourser mon crédit étudiant en une fois, écris à la banque
+fr: Comment je préviens la banque que je veux payer mon emprunt en avance et connaître les pénalités ?
+fr: J'ai les moyens de finir de payer ma maison maintenant, aide-moi à l'écrire au prêteur
+fr: Je désire m'acquitter de ce qu'il me reste à payer sur mon financement avant le terme prévu, écris la lettre à l'organisme prêteur
+en: Write a letter asking for early repayment of my loan.
+en: I want to repay my loan early, write to {destinataire}.
+en: I need a letter to pay off my loan before the end
+en: Prepare a request for full early repayment of my credit
+en: early loan repayment request please
+en: I just received some money, can you write to my bank to repay my loan?
+en: Template letter for early repayment of a mortgage
+en: Write to the bank to repay loan no. {reference} early on {date}
+en: Draft a letter asking for an early repayment statement
+en: I'd like to repay {montant} of my loan ahead of schedule, write the letter
+en: Help me write to settle my car loan
+en: I inherited some money and want to get rid of my loan once and for all
+en: sick of monthly payments, i want to pay it all off now
+en: How do I tell the bank I want to clear the rest of my mortgage this year?
+en: We sold our flat, the loan on it has to be paid off, write to the bank
+en: My year-end bonus lets me pay part of my loan back ahead of time, write the letter
+en: Another bank is buying out my loan, I need to tell the old one I'm repaying everything
+en: Help me ask my bank to lower my monthly payments by paying a big lump sum now
+en: My parents are helping me pay off my student loan in one go, write to the bank
+en: How do I let the lender know I want to repay early and find out the penalties?
+en: I can afford to finish paying for my house now, help me put it in writing to the lender
+en: I wish to clear what remains on my financing before the agreed term, write the letter to the lender
+--- fr
+Objet : Demande de remboursement anticipé - prêt n° {reference}
+{destinataire|Madame, Monsieur},
+Je souhaite procéder au remboursement anticipé [total / partiel] de mon prêt n° {reference}, pour un montant de {montant}.
+Ce remboursement interviendrait le {date}.
+Je vous remercie de bien vouloir m'indiquer le capital restant dû, ainsi que les éventuelles indemnités applicables.
+Merci de m'adresser un décompte détaillé et, après paiement, une attestation de remboursement.
+Je vous prie d'agréer, {destinataire|Madame, Monsieur}, l'expression de mes salutations distinguées.
+[Votre nom]
+--- en
+Subject: Early repayment request - loan no. {reference}
+{destinataire|Dear Sir or Madam},
+I wish to make an early [full / partial] repayment of my loan no. {reference}, for an amount of {montant}.
+This repayment would take place on {date}.
+Please tell me the outstanding principal and any applicable early repayment charges.
+Kindly send me a detailed statement and, once paid, a repayment certificate.
+Kind regards,
+[Your name]

@@ -1,0 +1,556 @@
+# © 2026 Tony dev web. Licence PolyForm Noncommercial 1.0.0 (voir LICENSE).
+# Modèles adaptés des modèles de lettres de service-public.gouv.fr (DILA), licence ouverte Etalab 2.0.
+
+# Source : service-public.gouv.fr, modèle R12472 (licence ouverte)
+=== off.salaire_virement
+titre: Demande de versement du salaire par virement | Request for salary payment by bank transfer
+fr: Rédige une lettre pour demander à mon employeur de me payer mon salaire par virement.
+fr: Mon patron me paie encore par chèque, écris à {destinataire} pour être payé par virement bancaire.
+fr: J'ai besoin d'un courrier pour que ma paie soit versée par virement et plus en espèces
+fr: Prépare-moi une demande de paiement du salaire par virement avec mon RIB joint
+fr: salaire par virement lettre stp
+fr: Je touche mon salaire en liquide, je voudrais un virement chaque mois, fais-moi la lettre
+fr: Modèle de lettre pour demander le versement du salaire par virement
+fr: Écris à {destinataire} : je veux que mon salaire me soit désormais viré sur mon compte
+fr: Aide-moi à demander à mon employeur de passer du chèque au virement pour ma paie
+fr: Courrier à l'employeur pour recevoir le salaire par virement bancaire
+fr: jveux etre paye par virement et plus par cheque, ecris a mon patron
+fr: Comment demander à être payé par virement ? Rédige le courrier
+fr: Lettre à {destinataire} pour changer le mode de paiement de mon salaire : virement au lieu du chèque
+fr: Peux-tu écrire une demande de virement du salaire à mon entreprise, RIB ci-joint ?
+fr: Je viens d'être embauché, je veux que la paie arrive par virement, écris la demande
+fr: Fais-moi un courrier simple pour obtenir le paiement de mon salaire par virement
+fr: Demande de mise en place du virement de salaire auprès de mon employeur
+fr: Mon employeur me remet ma paie en main propre, je préfère un virement, rédige la lettre
+fr: Écris pour demander le virement mensuel de ma rémunération sur mon compte bancaire
+fr: Mon patron me donne mes sous en liquide à la fin du mois, je préfère que ça arrive directement sur mon compte, écris-lui
+fr: je recois toujours un cheque pour ma paye et je dois aller a la banque a chaque fois, je veux que ca tombe tout seul sur mon compte
+fr: Comment je demande à la compta de verser ma rémunération directement sur mon compte bancaire au lieu de l'enveloppe ?
+fr: Il faut que j'écrive à mon employeur pour que mon salaire arrive sur mon compte, je joins mes coordonnées bancaires
+fr: Rédigez une lettre à la direction : je ne veux plus recevoir ma paie en espèces mais sur mon compte
+fr: Aide-moi à demander au patron du restaurant de me payer par virement, j'en ai marre du liquide
+fr: Prépare un courrier à ma gérante pour que ma paie soit envoyée sur mon compte chaque mois
+fr: Tu peux écrire au service paie que je souhaite être réglé par virement désormais ?
+fr: le cheque de salaire met une semaine a arriver, je voudrais etre paye directement sur mon compte, aide moi a l ecrire
+fr: Écris à l'entreprise qui m'emploie pour que ma rémunération soit versée sur le compte dont je fournis le RIB
+fr: J'ai perdu mon chèque de paie le mois dernier, je veux être payé autrement, sur mon compte, rédige la demande
+fr: Je suis employé à domicile chez un particulier qui me paie en liquide, je voudrais un virement, prépare le mot
+fr: Il me faut une lettre pour mon employeur : je voudrais toucher ma paie directement sur ma banque en ligne
+fr: Comment je leur dis que je préfère recevoir mon salaire sur mon compte et plus en main propre ?
+fr: Prépare la demande pour que mon patron arrête les chèques et me vire ma paie chaque mois
+fr: J'en ai marre d'aller encaisser ma fiche de paie au guichet, je veux que l'argent de mon boulot arrive directement sur mon compte, prépare le mot pour la direction
+en: Write a letter asking my employer to pay my salary by bank transfer.
+en: My boss still pays me by cheque, write to {destinataire} asking to be paid by transfer.
+en: I need a letter so my wages are paid by bank transfer instead of cash
+en: Prepare a request for salary payment by direct transfer with my bank details attached
+en: salary by bank transfer letter please
+en: Template letter asking for wages to be paid by transfer
+en: Write to {destinataire}: I want my salary transferred to my account from now on
+en: Help me ask my employer to switch my pay from cheque to bank transfer
+en: Can you draft a request to my company to receive my pay by transfer, bank details enclosed?
+en: I've just been hired and want my pay sent by transfer, write the request
+en: Draft a simple note asking for my monthly pay to be wired to my account
+en: My boss hands me cash at the end of the month, I'd rather it went straight into my account, write to him
+en: I always get a cheque for my wages and have to go to the bank every time, I want it to land in my account automatically
+en: How do I ask payroll to pay me straight into my bank account instead of an envelope of cash?
+en: Help me ask the restaurant owner to pay me by transfer, I'm fed up with cash
+en: Prepare a letter to my manager so my pay is sent to my account every month
+en: Can you write to the payroll department that I'd like to be paid by transfer from now on?
+en: the pay cheque takes a week to reach me, I'd like to be paid directly into my account, help me write it
+en: I lost my pay cheque last month, I want to be paid differently, into my account, draft the request
+en: I work in a private home and my employer pays me in cash, I'd like a transfer, prepare the note
+en: How do I tell them I'd rather receive my wages in my account and not by hand?
+en: I'm tired of cashing paper paychecks, I want my earnings to go straight into my account, write the note to management
+--- fr
+[Vos nom et prénom]
+[Votre adresse]
+[lieu], le [date du courrier]
+Objet : Demande de versement du salaire par virement
+{destinataire|Madame, Monsieur},
+Je demande à ce que mon salaire me soit désormais versé par virement.
+À cet effet, vous trouverez ci-joint mes coordonnées bancaires reprises sur le relevé d'identité bancaire (RIB) ci-joint.
+Cordialement,
+[Vos nom et prénom]
+Pièce jointe : relevé d'identité bancaire (RIB)
+--- en
+[Your full name]
+[Your address]
+[place], [date of letter]
+Subject: Request for payment of my salary by bank transfer
+{destinataire|Dear Sir or Madam},
+I would like my salary to be paid by bank transfer from now on.
+To that end, please find enclosed my bank details as shown on the attached bank account details form (RIB).
+Kind regards,
+[Your full name]
+Enclosure: bank account details form (RIB)
+
+# Source : service-public.gouv.fr, modèle R32166 (licence ouverte)
+=== off.conge_sabbatique
+titre: Demande de congé sabbatique | Sabbatical leave request
+fr: Rédige une demande de congé sabbatique pour {destinataire}.
+fr: Écris une lettre à mon employeur pour prendre un congé sabbatique à partir du {date}.
+fr: J'ai besoin d'un courrier pour demander un congé sabbatique de plusieurs mois stp
+fr: Prépare-moi une lettre recommandée de demande de congé sabbatique
+fr: congé sabbatique lettre stp
+fr: Je veux faire une pause dans ma carrière pendant un an, écris la demande de sabbatique
+fr: Modèle de lettre de demande de congé sabbatique
+fr: Je pars faire le tour du monde, il me faut une demande de congé sabbatique à {destinataire}
+fr: Aide-moi à demander un congé sabbatique avec retour dans l'entreprise ensuite
+fr: Courrier pour informer mon patron de mon intention de prendre un congé sabbatique
+fr: jveux une annee sabbatique sans demissionner, fais moi la lettre
+fr: Comment demander un congé sabbatique ? Rédige le courrier
+fr: Rédige ma demande de sabbatique débutant le {date} pour une durée de [durée]
+fr: Peux-tu écrire une lettre pour suspendre mon contrat le temps d'un congé sabbatique ?
+fr: J'ai un projet personnel, je veux m'absenter plusieurs mois en congé sabbatique, prépare la lettre
+fr: Fais-moi un courrier de demande de congé sabbatique à remettre en main propre contre décharge
+fr: Demande de congé sabbatique dans le secteur privé
+fr: Je voudrais prendre six mois de sabbatique et revenir à mon poste, écris à {destinataire}
+fr: Écris une lettre pour annoncer mon départ en sabbatique et ma date de retour
+fr: J'ai besoin de souffler, je voudrais partir un an et retrouver mon poste après, écris à mon employeur
+fr: je veux partir faire du benevolat a l etranger pendant 9 mois sans perdre mon boulot, aide moi a le demander
+fr: Comment demander à ma boîte de mettre mon contrat en pause plusieurs mois pour un projet perso ?
+fr: Prépare la lettre pour m'absenter onze mois et revenir ensuite, j'ai l'ancienneté nécessaire
+fr: Rédigez ma demande à la DRH pour une longue pause dans ma carrière, départ prévu le {date}
+fr: Il faut que j'écrive à mon patron que je veux prendre une année off pour écrire un livre, sans démissionner
+fr: Aide-moi à demander à mon entreprise de suspendre mon contrat pour faire un tour d'Amérique du Sud
+fr: Tu peux écrire à mon employeur que je souhaite m'arrêter plusieurs mois pour monter un projet, avec retour garanti ?
+fr: j ai envie de partir en van un an et de revenir apres dans la boite, fais la lettre pour mon chef
+fr: Je voudrais une coupure de plusieurs mois pour me ressourcer sans quitter mon emploi, rédige la demande
+fr: Écris à mon directeur que je veux faire une parenthèse de six mois dans mon travail à partir du {date}
+fr: Prépare un courrier pour demander une longue absence non rémunérée afin de reprendre des études, puis revenir
+fr: Je veux m'occuper de la maison que je retape pendant un an tout en gardant mon CDI, écris à mon employeur
+fr: Comment je leur dis que je veux mettre ma carrière entre parenthèses un moment et revenir ensuite ?
+fr: Rédige la lettre à mon entreprise pour partir longtemps à l'aventure, avec réintégration à mon retour
+fr: Je veux mettre mon boulot entre parenthèses quelques mois pour voyager puis reprendre ma place, rédige ce qu'il faut envoyer à la direction
+en: Write a sabbatical leave request to {destinataire}.
+en: Draft a letter to my employer to take a sabbatical starting {date}.
+en: I need a letter requesting a sabbatical of several months, please
+en: sabbatical leave letter please
+en: I want a one-year career break, write the sabbatical request
+en: Template letter for a sabbatical leave request
+en: I'm going travelling around the world, I need a sabbatical request for {destinataire}
+en: Help me request a sabbatical and come back to the company afterwards
+en: Can you write a letter to suspend my contract for a sabbatical?
+en: I have a personal project and want to take months off on sabbatical, prepare the letter
+en: Write a letter announcing my sabbatical and my return date
+en: I need a break, I'd like to leave for a year and get my job back afterwards, write to my employer
+en: I want to go volunteering abroad for nine months without losing my job, help me ask for it
+en: How do I ask my company to put my contract on hold for several months for a personal project?
+en: Draft my request to HR for a long career break, leaving on {date}
+en: I have to tell my boss I want a year off to write a book, without resigning
+en: Help me ask my company to suspend my contract so I can travel around South America
+en: i want to travel in a van for a year and come back to the company afterwards, write the letter for my boss
+en: I'd like several months off to recharge without quitting my job, draft the request
+en: Prepare a letter asking for a long unpaid absence to go back to studying, then return
+en: How do I tell them I want to put my career on hold for a while and come back later?
+en: I want to put my job on hold for a few months to travel and then get my position back, write what I should send to management
+--- fr
+[Vos nom et prénom]
+[Votre adresse personnelle]
+[Votre fonction]
+[Destinataire]
+[Adresse du destinataire]
+[lieu], le [date du courrier]
+Lettre recommandée avec AR ou remise en main propre contre décharge
+Objet : Demande de congé sabbatique
+{destinataire|Madame, Monsieur},
+Je vous informe de mon intention de prendre un congé sabbatique, dans le respect des dispositions légales en vigueur.
+Je souhaite bénéficier de ce congé à compter du {date}, pour une durée de [durée envisagée].
+En cas d'accord de votre part, mon retour dans l'entreprise aura lieu le [date de retour].
+Je vous prie d'agréer, {destinataire|Madame, Monsieur}, l'expression de mes salutations distinguées.
+[Signature]
+--- en
+[Your full name]
+[Your home address]
+[Your position]
+[Recipient]
+[Recipient's address]
+[place], [date of letter]
+Recorded delivery with acknowledgement of receipt, or hand-delivered against a receipt
+Subject: Sabbatical leave request
+{destinataire|Dear Sir or Madam},
+I hereby inform you of my intention to take sabbatical leave, in accordance with the applicable legal provisions.
+I would like this leave to begin on {date}, for a period of [intended duration].
+Should you agree, I will return to the company on [return date].
+Yours faithfully,
+[Signature]
+
+# Source : service-public.gouv.fr, modèle R33696 (licence ouverte)
+=== off.conge_solidarite_familiale
+titre: Demande de congé de solidarité familiale (proche en fin de vie) | Family solidarity leave request (relative at the end of life)
+fr: Rédige une demande de congé de solidarité familiale pour {destinataire}.
+fr: Mon père est en fin de vie, écris à mon employeur pour un congé de solidarité familiale à partir du {date}.
+fr: J'ai besoin d'un courrier pour accompagner un proche en fin de vie, congé de solidarité familiale stp
+fr: Prépare-moi une lettre pour assister ma mère en soins palliatifs, avec le certificat médical joint
+fr: congé solidarité familiale lettre stp
+fr: Ma femme est en phase terminale, je veux être auprès d'elle, rédige la demande de congé
+fr: Modèle de lettre de demande de congé de solidarité familiale
+fr: Écris à {destinataire} pour un congé fin de vie, articles L3142-6 et suivants du code du travail
+fr: Aide-moi à demander un congé pour rester près de mon frère mourant
+fr: Courrier pour prendre un congé afin d'accompagner un parent dans ses derniers moments
+fr: ma grand mere va mourir, je veux un conge pour l accompagner, ecris la lettre
+fr: Comment demander un congé de solidarité familiale ? Fais-moi le courrier
+fr: Demande de congé de solidarité familiale fractionné ou à temps partiel à partir du {date}
+fr: Peux-tu écrire une lettre recommandée pour assister un proche atteint d'une maladie incurable en phase avancée ?
+fr: Mon conjoint n'a plus que quelques semaines à vivre, prépare ma demande de congé à {destinataire}
+fr: Fais-moi la lettre de congé d'accompagnement de fin de vie pour mon enfant gravement malade
+fr: Lettre à l'employeur pour un congé de solidarité familiale, certificat médical ci-joint
+fr: Je veux m'absenter pour accompagner un proche en fin de vie, écris la demande
+fr: Prépare un courrier de congé pour être au chevet d'un parent en soins palliatifs
+fr: Les médecins disent que mon père n'en a plus que pour quelques semaines, je veux rester à ses côtés jusqu'au bout, écris à mon employeur
+fr: ma mere est en soins palliatifs, je veux etre la pour ses derniers jours, il faut prevenir mon patron par ecrit
+fr: Mon mari est condamné par sa maladie, je voudrais m'arrêter de travailler pour l'accompagner jusqu'à la fin, prépare la lettre
+fr: Comment demander à mon employeur de m'absenter pour être près de ma sœur qui va mourir ?
+fr: Rédigez une lettre pour que je puisse rester au chevet de mon grand-père en phase terminale à partir du {date}
+fr: Il faut que j'écrive à la DRH : mon fils est en fin de vie à l'hôpital et je veux être avec lui
+fr: Aide-moi à dire à mon patron que je dois accompagner ma mère dans ses derniers moments, certificat du médecin joint
+fr: Tu peux écrire à mon chef que je veux réduire mon temps de travail pour accompagner mon père mourant ?
+fr: mon frere a un cancer en phase terminale, je veux etre avec lui jusqu a la fin, fais moi la lettre pour le boulot
+fr: Prépare un courrier pour m'absenter du travail le temps d'accompagner ma femme qui n'a plus d'espoir de guérison
+fr: Ma tante qui m'a élevée est à l'unité de soins palliatifs, rédige ma demande pour être près d'elle
+fr: Écris à mon entreprise que je veux m'arrêter pour accompagner un proche dont la maladie est incurable et avancée
+fr: Je veux être présent pour la fin de vie de ma grand-mère, quelques jours par semaine, rédige la demande à mon employeur
+fr: Comment je leur dis au travail que je dois partir pour rester avec mon père qui s'éteint ?
+fr: Prépare la lettre : ma compagne vit ses dernières semaines à la maison, je veux l'accompagner jusqu'au bout
+fr: Les médecins disent que ma tante est condamnée, je voudrais quitter le travail un moment pour rester avec elle jusqu'au bout, rédige le papier pour mon patron
+en: Write a family solidarity leave request to {destinataire}.
+en: My father is at the end of life, write to my employer for family solidarity leave from {date}.
+en: I need a letter to accompany a relative at the end of life, please
+en: Prepare a letter to be with my mother in palliative care, medical certificate attached
+en: end of life care leave letter please
+en: My wife is terminally ill and I want to be with her, draft the leave request
+en: Template letter for family solidarity leave
+en: Help me ask for leave to stay with my dying brother
+en: Write to {destinataire} asking for part-time leave to support a relative in their final days
+en: Can you write a registered letter to assist a relative with an incurable illness at an advanced stage?
+en: I want time off to be at the bedside of a parent in a hospice, write the request
+en: The doctors say my father only has a few weeks left, I want to stay by his side until the end, write to my employer
+en: my mother is in palliative care, I want to be there for her last days, I need to tell my boss in writing
+en: My husband's illness is terminal, I'd like to stop working to be with him until the end, prepare the letter
+en: How do I ask my employer for time off to be near my sister who is dying?
+en: I have to write to HR: my son is at the end of his life in hospital and I want to be with him
+en: Help me tell my boss I must be with my mother in her final moments, doctor's certificate attached
+en: Can you write to my manager that I want to cut my hours to be with my dying father?
+en: my brother has terminal cancer, I want to be with him until the end, write the letter for work
+en: My aunt who raised me is in a hospice unit, draft my request to be near her from {date}
+en: Prepare the letter: my partner is living her last weeks at home, I want to be with her to the end
+en: The doctors say my aunt won't recover, I'd like to step away from work to stay with her until the end, write the note to my boss
+--- fr
+[Vos nom et prénom]
+[Votre adresse personnelle]
+[Votre fonction]
+[Destinataire]
+[Adresse du destinataire]
+[lieu], le [date du courrier]
+Lettre recommandée avec AR ou remise en main propre contre décharge
+Objet : Demande de congé de solidarité familiale
+{destinataire|Madame, Monsieur},
+Je vous informe de mon intention de prendre un congé de solidarité familiale, prévu par les articles L3142-6 à L3142-13 du code du travail, pour assister un proche en fin de vie.
+Je souhaite bénéficier de ce congé à compter du {date}, sous la forme [d'une période continue / d'une période fractionnée / d'une activité à temps partiel (à préciser)].
+Vous trouverez ci-joint à cette demande le certificat médical attestant de l'état de santé de la personne en fin de vie que je souhaite assister.
+Je vous prie d'agréer, {destinataire|Madame, Monsieur}, l'expression de mes salutations distinguées.
+[Signature]
+Pièce jointe : certificat médical
+--- en
+[Your full name]
+[Your home address]
+[Your position]
+[Recipient]
+[Recipient's address]
+[place], [date of letter]
+Recorded delivery with acknowledgement of receipt, or hand-delivered against a receipt
+Subject: Request for family solidarity leave
+{destinataire|Dear Sir or Madam},
+I hereby inform you of my intention to take family solidarity leave, as provided for by Articles L3142-6 to L3142-13 of the French Labour Code, in order to assist a relative at the end of life.
+I would like this leave to begin on {date}, in the form of [a continuous period / split periods / part-time work (to be specified)].
+Please find enclosed with this request the medical certificate attesting to the state of health of the person at the end of life whom I wish to assist.
+Yours faithfully,
+[Signature]
+Enclosure: medical certificate
+
+# Source : service-public.gouv.fr, modèle R46971 (licence ouverte)
+=== off.conge_proche_aidant
+titre: Demande de congé de proche aidant | Carer's leave request
+fr: Rédige une demande de congé de proche aidant pour {destinataire}.
+fr: Ma mère a perdu son autonomie, écris à mon employeur pour un congé de proche aidant à partir du {date}.
+fr: J'ai besoin d'un courrier pour un congé de proche aidant, mon fils est handicapé stp
+fr: Prépare-moi une lettre pour m'occuper de mon père dépendant au quotidien
+fr: congé proche aidant lettre stp
+fr: Je suis aidant familial de mon conjoint invalide, rédige la demande de congé
+fr: Modèle de lettre de demande de congé de proche aidant
+fr: Écris à {destinataire} : je veux un congé de proche aidant à temps partiel pour aider ma grand-mère âgée
+fr: Aide-moi à demander un congé pour aider un parent en perte d'autonomie
+fr: Courrier pour prendre un congé de proche aidant fractionné selon un calendrier prévisionnel
+fr: mon pere a besoin d aide tous les jours depuis son AVC, je veux un conge d aidant, ecris la lettre
+fr: Comment demander un congé de proche aidant ? Rédige le courrier
+fr: Demande de congé de proche aidant débutant le {date} pour une durée de [durée]
+fr: Peux-tu écrire une lettre recommandée pour un congé d'aidant avec les justificatifs du handicap ?
+fr: Ma fille handicapée a besoin de moi à la maison, prépare la demande de congé à {destinataire}
+fr: Fais-moi la lettre pour m'absenter afin d'aider ma sœur atteinte d'une perte d'autonomie grave
+fr: Lettre à l'employeur pour un congé de proche aidant en continu
+fr: Je dois m'occuper d'un proche âgé dépendant, écris la demande de congé aidant
+fr: Prépare un courrier de congé pour soutenir un membre de ma famille handicapé
+fr: Depuis sa chute, ma mère ne peut plus rien faire seule et je dois m'occuper d'elle tous les jours, écris à mon employeur pour m'absenter
+fr: mon pere a alzheimer et peut plus vivre seul, je dois l aider au quotidien, il faut demander un conge a mon patron
+fr: Mon fils handicapé n'a plus de place en structure, je dois rester à la maison pour m'en occuper, prépare la lettre
+fr: Comment demander du temps à mon employeur pour aider mon mari devenu dépendant après son accident ?
+fr: Rédigez ma demande pour m'arrêter quelques mois afin de m'occuper de ma grand-mère qui perd son autonomie, à partir du {date}
+fr: Il faut que j'écrive à la DRH : je dois aider ma sœur lourdement handicapée, je voudrais m'absenter par périodes
+fr: Aide-moi à dire à mon chef que je dois réduire mes heures pour gérer le quotidien de mon père dépendant
+fr: Tu peux écrire à mon employeur que je dois m'occuper de mon enfant reconnu handicapé pendant un moment ?
+fr: ma belle mere vit chez nous et a besoin d aide pour tout, je veux un conge pour m en occuper, ecris la lettre
+fr: Prépare un courrier pour obtenir des jours afin d'accompagner mon oncle dépendant à ses rendez-vous et chez lui
+fr: Mon conjoint est en fauteuil depuis peu et a besoin de moi le temps de s'organiser, rédige ma demande d'absence
+fr: Écris à mon entreprise que je veux m'absenter pour aider au quotidien un parent âgé qui ne s'en sort plus seul
+fr: Je suis le seul à pouvoir aider ma voisine âgée dont je m'occupe depuis des années, rédige la demande de congé
+fr: Comment je leur dis au travail que je dois prendre du temps pour m'occuper de ma mère qui a perdu son autonomie ?
+fr: Prépare la lettre pour alterner travail et absences afin de soutenir mon père handicapé au quotidien
+fr: Ma maman ne peut plus se débrouiller seule chez elle, je veux réduire ou arrêter le travail un temps pour l'épauler, rédige le papier pour ma boîte
+en: Write a carer's leave request to {destinataire}.
+en: My mother has lost her independence, write to my employer for carer's leave from {date}.
+en: I need a letter for caregiver leave, my son is disabled, please
+en: Prepare a letter so I can look after my dependent father day to day
+en: carer leave letter please
+en: I'm the family caregiver for my disabled husband, draft the leave request
+en: Template letter for a family carer's leave request
+en: Write to {destinataire}: I want part-time carer's leave to help my elderly grandmother
+en: Help me request split caregiver leave following a provisional schedule
+en: Can you write a registered letter for carer's leave with the disability supporting documents?
+en: I have to take care of an elderly relative who can no longer manage alone, write the request
+en: Since her fall my mother can't do anything alone and I have to look after her every day, write to my employer for time off
+en: my father has Alzheimer's and can't live alone, I need to help him daily, I have to ask my boss for leave
+en: My disabled son lost his place in a care centre, I must stay home to look after him, prepare the letter
+en: How do I ask my employer for time to help my husband who became dependent after his accident?
+en: Draft my request to stop for a few months to look after my grandmother who is losing her independence, from {date}
+en: Help me tell my manager I need to cut my hours to manage my dependent father's daily life
+en: my mother-in-law lives with us and needs help with everything, I want leave to take care of her, write the letter
+en: My partner has recently been in a wheelchair and needs me while he gets organised, draft my request for leave
+en: Write to my company that I want time off to help an elderly parent who can no longer cope alone every day
+en: Prepare the letter to alternate work and absences so I can support my disabled father day to day
+en: My mum can't cope on her own at home anymore, I want to cut back or pause work for a while to support her, write the note for my company
+--- fr
+[Vos nom et prénom]
+[Votre adresse personnelle]
+[Votre fonction]
+[Destinataire]
+[Adresse du destinataire]
+[lieu], le [date du courrier]
+Lettre recommandée avec AR ou remise en main propre contre décharge
+Objet : Demande de congé de proche aidant
+{destinataire|Madame, Monsieur},
+Je vous informe de mon intention de prendre un congé de proche aidant afin d'accompagner mon [proche concerné].
+Je souhaite bénéficier de ce congé à compter du {date}, pour une durée de [durée envisagée].
+Je souhaite prendre mon congé [en continu / de manière fractionnée selon le calendrier prévisionnel ci-joint / sous forme de temps partiel à (quotité)].
+Vous trouverez ci-joint les justificatifs me permettant de bénéficier du congé de proche aidant.
+Je vous prie d'agréer, {destinataire|Madame, Monsieur}, l'expression de mes salutations distinguées.
+[Signature]
+Pièces jointes : [justificatifs]
+--- en
+[Your full name]
+[Your home address]
+[Your position]
+[Recipient]
+[Recipient's address]
+[place], [date of letter]
+Recorded delivery with acknowledgement of receipt, or hand-delivered against a receipt
+Subject: Request for carer's leave
+{destinataire|Dear Sir or Madam},
+I hereby inform you of my intention to take carer's leave (congé de proche aidant) in order to support my [relative concerned].
+I would like this leave to begin on {date}, for a period of [intended duration].
+I wish to take this leave [continuously / in split periods according to the attached provisional schedule / as part-time work at (percentage)].
+Please find enclosed the supporting documents entitling me to carer's leave.
+Yours faithfully,
+[Signature]
+Enclosures: [supporting documents]
+
+# Source : service-public.gouv.fr, modèle R38486 (licence ouverte)
+=== off.usage_entreprise
+titre: Réclamation du maintien d'un usage d'entreprise supprimé | Claim for the continuation of a withdrawn company custom
+fr: Rédige une lettre pour réclamer le maintien d'un usage d'entreprise supprimé.
+fr: Mon employeur a supprimé le 13e mois cette année, écris-lui pour réclamer {montant}.
+fr: J'ai besoin d'un courrier pour exiger le versement de la prime habituelle qu'on ne nous a pas donnée stp
+fr: Prépare-moi une lettre au directeur : la prime de pénibilité versée depuis des années a disparu
+fr: usage d'entreprise supprimé lettre stp
+fr: Le patron dit qu'il peut retirer la prime quand il veut, rédige une réclamation sur l'usage
+fr: Modèle de lettre de réclamation pour un avantage d'entreprise supprimé sans dénonciation
+fr: Écris au directeur pour réclamer la somme de {montant} au titre de l'usage supprimé
+fr: Aide-moi à contester la suppression d'une prime accordée chaque année par l'entreprise
+fr: Courrier pour rappeler que l'usage est devenu obligatoire : généralité, constance et fixité
+fr: on a pas eu la prime de fin d annee alors qu on l a toujours eue, ecris au directeur
+fr: Comment réclamer un avantage que l'employeur a supprimé sans respecter le délai de prévenance ? Fais la lettre
+fr: Réclamation de {montant} pour le 13e mois non versé contrairement à l'usage
+fr: Peux-tu écrire une lettre recommandée pour exiger le rétablissement d'une prime d'usage ?
+fr: L'entreprise a arrêté la prime de vacances sans informer les représentants du personnel, prépare le courrier
+fr: Fais-moi une lettre pour réclamer le paiement de la gratification habituelle supprimée
+fr: Lettre au directeur pour non-respect des règles de dénonciation d'un usage
+fr: Je veux récupérer la prime annuelle que l'employeur a supprimée, écris la réclamation
+fr: Prépare un courrier pour demander, comme par le passé, le versement d'un avantage supprimé
+fr: Tous les ans on avait une prime en décembre et cette année rien du tout, sans aucune explication, écris au directeur
+fr: la boite nous donnait toujours une prime pour la rentree, cette annee elle a saute sans prevenir, aide moi a reclamer
+fr: Notre patron a décidé tout seul d'arrêter le bonus qu'on touchait chaque été depuis dix ans, prépare la lettre pour le réclamer
+fr: Comment exiger de mon employeur qu'il continue à verser l'avantage qu'il donnait à tout le monde depuis des années ?
+fr: Rédigez une réclamation : la prime de fin d'année que tous les salariés touchaient a été retirée sans prévenir personne
+fr: Il faut que j'écrive à la direction pour récupérer les {montant} de prime habituelle qu'on ne nous a pas versés
+fr: Aide-moi à dire à mon employeur qu'il ne peut pas supprimer comme ça la prime que l'entreprise verse depuis toujours
+fr: Tu peux écrire au DRH que le cadeau de Noël en argent, donné chaque année, ne peut pas disparaître sans procédure ?
+fr: on touchait tous un bonus a chaque bilan depuis des annees et la ca s arrete, sans rien dire aux delegues, fais la lettre
+fr: Prépare un courrier pour rappeler à la direction que la gratification versée chaque année à tous est devenue un droit
+fr: L'entreprise a supprimé du jour au lendemain le jour de congé offert à chaque anniversaire, je veux qu'on le rétablisse, écris
+fr: Écris à mon employeur que l'avantage accordé régulièrement à tous les salariés doit continuer tant qu'il n'est pas dénoncé correctement
+fr: Je veux réclamer la prime de vacances qu'on recevait chaque juin et qui a disparu sans prévenir, rédige la lettre
+fr: Comment je leur dis que la prime qu'ils donnaient chaque année ne peut pas être supprimée sur un simple coup de tête ?
+fr: Prépare la lettre pour exiger le retour de la prime d'ancienneté maison que la direction a arrêté de payer sans prévenir
+fr: Depuis toujours la boîte nous donnait un bonus en décembre et là plus rien sans prévenir, je veux protester par écrit et qu'on me le paie
+en: Write a letter claiming the continuation of a withdrawn company custom.
+en: My employer scrapped the 13th-month bonus this year, write to claim {montant}.
+en: I need a letter demanding the usual bonus we didn't get this year, please
+en: Prepare a letter to the director: the hardship bonus paid for years has disappeared
+en: withdrawn company custom letter please
+en: Template letter to claim a company benefit removed without proper notice
+en: Write to the director claiming {montant} under the withdrawn custom
+en: Help me dispute the removal of a bonus the company granted every year
+en: The company stopped the holiday bonus without informing staff representatives, draft the letter
+en: Can you write a registered letter demanding the reinstatement of a customary bonus?
+en: Draft a claim for the 13th-month pay not paid contrary to company practice
+en: Every year we got a bonus in December and this year nothing at all, with no explanation, write to the director
+en: the company always gave us a back-to-school bonus, this year it was dropped without warning, help me claim it
+en: Our boss decided on his own to stop the bonus we've had every summer for ten years, prepare the letter to claim it
+en: How do I demand that my employer keeps paying the perk he's given everyone for years?
+en: I need to write to management to recover the {montant} usual bonus we weren't paid
+en: Help me tell my employer he can't just scrap the bonus the company has always paid
+en: we all got a bonus with each year-end result for years and now it's stopped, without telling the staff reps, write the letter
+en: Prepare a letter reminding management that the bonus paid every year to everyone has become a right
+en: The company suddenly removed the day off we got on our birthday, I want it reinstated, write
+en: How do I tell them the bonus they gave every year can't be scrapped on a whim?
+en: For as long as I can remember the firm gave us extra money in December and now nothing without warning, I want to protest in writing and get paid
+--- fr
+[Vos nom et prénom]
+[Vos coordonnées]
+[lieu], le [date du courrier]
+À l'attention de [Madame ou Monsieur nom], [directrice ou directeur] de l'entreprise [nom de l'entreprise]
+Lettre recommandée avec AR
+Objet : Demande de respect de l'usage d'entreprise concernant [avantage concerné]
+Madame / Monsieur le directeur,
+Cette année, vous ne nous avez pas accordé : [nature de l'usage supprimé, par exemple prime de pénibilité ou 13e mois]
+que vous aviez l'habitude de nous accorder depuis [date ou nombre d'années].
+D'après vous, vous pouvez supprimer librement et à tout moment un usage que vous aviez accordé. Or, vous devez savoir que le versement de cet avantage est devenu obligatoire par ses caractères de généralité, de constance et de fixité. Ce caractère obligatoire a été fixé par la jurisprudence des tribunaux.
+Pour supprimer cet avantage, l'employeur doit respecter certaines règles de dénonciation.
+Dans la mesure où vous n'avez pas respecté les règles de dénonciation concernant [le délai de prévenance / l'information par écrit du personnel / l'information des représentants du personnel], je vous demande donc de me verser, comme par le passé, la somme de {montant}.
+Je vous prie d'agréer, Madame / Monsieur le directeur, l'expression de mes salutations distinguées.
+[Signature]
+--- en
+[Your full name]
+[Your contact details]
+[place], [date of letter]
+For the attention of [Ms or Mr name], [director] of [company name]
+Recorded delivery with acknowledgement of receipt
+Subject: Request that the company custom regarding [benefit concerned] be respected
+Dear Director,
+This year, you did not grant us: [nature of the withdrawn custom, for example hardship bonus or 13th-month pay]
+which you had been granting us since [date or number of years].
+In your view, you may freely withdraw at any time a custom you had granted. However, you should be aware that payment of this benefit has become mandatory owing to its general, constant and fixed nature. This mandatory character has been established by French case law.
+To withdraw this benefit, an employer must comply with certain rules for terminating a custom (dénonciation).
+Since you have not complied with the rules for terminating the custom regarding [the notice period / written notification of staff / notification of staff representatives], I therefore ask you to pay me, as in the past, the sum of {montant}.
+Yours faithfully,
+[Signature]
+
+# Source : service-public.gouv.fr, modèle R56828 (licence ouverte)
+=== off.frais_changement_residence
+titre: Prise en charge des frais de changement de résidence (fonction publique) | Reimbursement of relocation costs (civil service)
+fr: Rédige une demande de prise en charge des frais de changement de résidence après ma mutation.
+fr: Je suis fonctionnaire muté, affecté le {date}, écris à {destinataire} pour le remboursement de mes frais de déménagement.
+fr: J'ai besoin d'un courrier pour que l'administration paie mes frais de changement de résidence stp
+fr: Prépare-moi une lettre d'agent public pour la prise en charge du déménagement suite à ma nouvelle affectation
+fr: frais de changement de résidence fonction publique lettre stp
+fr: J'ai été muté dans un autre service avec toute ma famille, rédige la demande de prise en charge des frais
+fr: Modèle de demande de prise en charge des frais de changement de résidence administrative
+fr: Écris à l'autorité de nomination pour mes frais de déménagement, nouvelle affectation à partir du {date}
+fr: Aide-moi à demander l'indemnisation de mon changement de résidence administrative après mutation
+fr: Courrier sous couvert de la hiérarchie pour le remboursement des frais de mutation
+fr: je suis prof mute dans une autre academie, comment me faire rembourser le demenagement ? ecris la lettre
+fr: Comment obtenir la prise en charge des frais de changement de résidence ? Fais-moi le courrier
+fr: Demande à {destinataire} : frais de déménagement de mon foyer suite à mon affectation du {date}
+fr: Peux-tu écrire la lettre de demande de frais de changement de résidence avec la liste des pièces jointes ?
+fr: Mon conjoint ne bénéficie d'aucune prise en charge, je demande celle de mon administration pour la mutation, prépare la lettre
+fr: Fais-moi un courrier de fonctionnaire pour faire payer le changement de résidence par l'administration d'accueil
+fr: Lettre pour la prise en charge des frais de mutation dans la fonction publique hospitalière
+fr: Je suis agent territorial muté, rédige ma demande de remboursement des frais de changement de résidence
+fr: Prépare la demande de frais de déménagement pour un agent de l'État après changement de poste
+fr: Je suis fonctionnaire et on m'envoie travailler à l'autre bout de la France, je veux que l'État paie mon déménagement, écris la demande
+fr: je suis gendarme mute dans une nouvelle brigade, comment me faire rembourser le camion et le voyage ? redige
+fr: Je suis agente hospitalière et j'ai changé d'établissement avec ma famille, aide-moi à faire payer les frais du déménagement par l'administration
+fr: Comment demander à mon administration de rembourser mon installation dans ma nouvelle ville après mon affectation ?
+fr: Rédigez ma demande à l'autorité de nomination : nouvelle affectation le {date}, je veux le remboursement du transport de mes meubles
+fr: Il faut que j'écrive à ma hiérarchie pour que l'administration prenne en charge notre déménagement suite à ma mutation
+fr: Aide-moi à demander l'indemnité de déménagement à laquelle j'ai droit comme agent public muté
+fr: Tu peux écrire à mon administration que je souhaite être indemnisé des frais liés à ma nouvelle résidence administrative ?
+fr: je suis policier, j ai change de commissariat et de ville, l administration doit payer le demenagement, fais la lettre
+fr: Prépare un courrier d'agent de l'État pour obtenir le remboursement du voyage de ma famille et du déménagement après ma nomination ailleurs
+fr: Je suis professeure affectée dans un nouveau département à la rentrée, rédige la demande pour que le rectorat paie mon déménagement
+fr: Écris à mon employeur public pour la prise en charge du transport de mon mobilier après mon changement d'affectation
+fr: Je travaille à la mairie et j'ai été muté dans une autre collectivité loin d'ici, comment récupérer mes frais de déménagement ?
+fr: Comment je leur dis que, muté par l'administration, j'ai droit à ce qu'elle paie mon installation ?
+fr: Prépare la lettre pour me faire indemniser du déménagement et du trajet de mes enfants après ma mutation de fonctionnaire
+fr: On m'a envoyé travailler dans une autre ville pour l'État et on a dû tout déménager en famille, je veux que mon ministère me rembourse les coûts, écris la demande
+en: Write a request for reimbursement of relocation costs after my transfer in the civil service.
+en: I'm a civil servant transferred as of {date}, write to {destinataire} for my moving costs to be covered.
+en: I need a letter so the administration pays my change of residence costs, please
+en: Prepare a public employee's letter asking for moving expenses after my new posting
+en: civil service relocation costs letter please
+en: I was transferred to another department with my whole family, draft the reimbursement request
+en: Template request for coverage of change of administrative residence costs
+en: Write to the appointing authority about my moving costs, new posting from {date}
+en: Help me claim my relocation expenses after a civil service transfer, through my line managers
+en: My spouse gets no coverage, I'm asking my administration to pay for the move after my transfer, write the letter
+en: Can you write a teacher's request for moving costs after being posted to another region?
+en: I'm a civil servant being sent to work across the country, I want the state to pay for my move, write the request
+en: I'm a police officer moved to another station and city, the administration should pay for the move, write the letter
+en: I'm a hospital employee who changed facility with my family, help me get the administration to cover the moving costs
+en: How do I ask my administration to reimburse settling into my new town after my posting?
+en: Draft my request to the appointing authority: new posting on {date}, I want my furniture removal refunded
+en: I need to write to my superiors so the administration pays for our move after my transfer
+en: Help me claim the relocation allowance I'm entitled to as a transferred public servant
+en: I'm a teacher posted to a new region next term, draft the request for the education authority to pay my move
+en: I work at the town hall and was transferred to another local authority far away, how do I recover my moving costs?
+en: Prepare the letter to be compensated for the move and my children's travel after my civil service transfer
+en: The state sent me to work in another city and we had to move the whole household, I want my ministry to pay us back, write the request
+--- fr
+[Vos nom et prénom]
+[Votre adresse personnelle]
+[Votre service d'affectation]
+[Votre grade]
+[lieu], le [date du courrier]
+À l'attention de [autorité ayant pouvoir de nomination dans l'administration d'accueil]
+S/c de [vos responsables hiérarchiques]
+Objet : Demande de prise en charge des frais de changement de résidence
+{destinataire|Madame, Monsieur},
+Suite à mon affectation au service [nom du nouveau service d'affectation] à partir du {date}, je sollicite la prise en charge de mes frais de changement de résidence administrative entre [précédente résidence administrative] et [résidence administrative actuelle].
+Mon foyer se compose de [mon époux(se) / partenaire de Pacs / concubin(e)], de mes enfants [noms des enfants], de [mes parents / les parents de mon conjoint]. Les membres de ma famille m'ont accompagné dans mon changement de résidence.
+[Mon époux(se) / partenaire de Pacs / concubin(e)] est [agent public / salarié(e) du secteur privé] et ne justifie pas d'une prise en charge des frais de changement de résidence de notre foyer.
+Je vous prie d'agréer, {destinataire|Madame, Monsieur}, l'expression de mes salutations distinguées.
+[Signature]
+Pièces jointes :
+- Copie de mon 1er arrêté de nomination dans ma précédente résidence administrative
+- Justificatif de l'employeur de mon conjoint attestant qu'il ne bénéficie pas d'une prise en charge des frais de changement de résidence de notre foyer
+- [Bulletin de salaire ou justificatif de ressources de mon conjoint s'il n'est pas agent public]
+- Justificatif(s) attestant que les membres de ma famille m'ont accompagné dans mon changement de résidence [attestation de l'employeur de mon conjoint, attestation scolaire de mes enfants, etc.]
+--- en
+[Your full name]
+[Your home address]
+[Your department of assignment]
+[Your grade]
+[place], [date of letter]
+For the attention of [appointing authority in the receiving administration]
+Through [your line managers]
+Subject: Request for coverage of change of residence costs
+{destinataire|Dear Sir or Madam},
+Following my assignment to the [name of new department] department as of {date}, I request that my costs for changing administrative residence between [previous administrative residence] and [current administrative residence] be covered.
+My household consists of [my spouse / civil partner (Pacs) / partner], my children [children's names], and [my parents / my spouse's parents]. My family members accompanied me in my change of residence.
+[My spouse / civil partner / partner] is [a public employee / a private-sector employee] and is not entitled to coverage of our household's change of residence costs.
+Yours faithfully,
+[Signature]
+Enclosures:
+- Copy of my first appointment order (arrêté de nomination) at my previous administrative residence
+- Statement from my spouse's employer certifying that they do not receive coverage of our household's change of residence costs
+- [Payslip or proof of income of my spouse if not a public employee]
+- Document(s) proving that my family members accompanied me in my change of residence [statement from my spouse's employer, school certificates for my children, etc.]

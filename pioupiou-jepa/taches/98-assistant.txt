@@ -1,0 +1,518 @@
+# © 2026 Tony dev web. Licence PolyForm Noncommercial 1.0.0 (voir LICENSE).
+# Famille « assistant » : L'assistant lui-même : modèle d'IA, conversations, capacités, préférences, hors ligne.
+# Format : voir taches/LISEZMOI.txt. « disponible: non » = reconnue mais pas encore faisable.
+
+groupe: Pioupiou
+
+tache: ia.changer_modele
+disponible: non
+prevu: court
+fr: Passe sur {modele_ia}.
+fr: Utilise un autre modèle.
+fr: Change de modèle.
+fr: Je veux parler à {modele_ia}.
+fr: Tu peux basculer sur {modele_ia} ?
+fr: Peux-tu changer de modèle d'IA ?
+fr: Prends le modèle {modele_ia} pour la suite.
+fr: J'aimerais essayer un autre modèle d'IA.
+fr: Modèle {modele_ia}, s'il te plaît.
+fr: Remets le modèle par défaut.
+fr: Bascule vers un modèle plus rapide.
+fr: Quel modèle tu utilises ? Change-le.
+fr: Choisis un modèle plus puissant.
+fr: Mets {modele_ia} à la place.
+fr: Je préfère que ce soit {modele_ia} qui réponde.
+fr: Autre modèle.
+fr: Sélectionne le modèle {modele_ia}.
+fr: Change le modèle d'IA de l'assistant.
+fr: Lance {modele_ia} au lieu de celui-ci.
+fr: Reviens au modèle précédent.
+fr: Ce modèle est trop lent, passe sur un autre moteur d'IA.
+fr: Dis-moi quels modèles d'IA sont disponibles et prends {modele_ia}.
+fr: Change le moteur de l'assistant pour {modele_ia}.
+fr: Les réponses de cette IA ne me conviennent pas, essaie un autre modèle.
+fr: J'ai une question de code, mets plutôt le modèle {modele_ia}.
+fr: Je voudrais que l'assistant tourne avec {modele_ia}.
+fr: Remplace le moteur d'intelligence artificielle actuel.
+fr: Fais répondre {modele_ia} à la place de ce modèle.
+fr: Bascule l'assistant sur le modèle local.
+fr: Moteur d'IA : {modele_ia}.
+fr: Ce modèle n'est pas terrible, t'en as pas un meilleur ?
+fr: Est-ce qu'on peut utiliser un autre modèle de langage ?
+test fr: Est-ce que tu peux passer au modèle {modele_ia} maintenant ?
+en: Switch to {modele_ia}.
+en: Use a different model.
+en: Change model.
+en: I want to talk to {modele_ia}.
+en: Can you switch over to {modele_ia}?
+en: Could you change the AI model?
+en: Use {modele_ia} from now on.
+en: I'd like to try another AI model.
+en: Go back to the default model.
+en: Pick a faster model.
+en: Swap the model for {modele_ia}.
+en: Select the {modele_ia} model.
+en: Move the assistant onto {modele_ia}.
+en: Tell me which AI models you have and put {modele_ia} on.
+en: This model is too slow, swap to another AI engine.
+en: I'd like the assistant to run on {modele_ia}.
+en: Please change the language model you're using.
+en: Have {modele_ia} answer instead of this model.
+en: Can we use a different AI engine for this chat?
+en: Let me pick another model for the assistant.
+test en: Please switch the assistant over to {modele_ia}.
+
+tache: conversation.effacer
+disponible: non
+prevu: court
+fr: Efface cette conversation.
+fr: Supprime l'historique des discussions.
+fr: Supprime cette discussion.
+fr: Je veux effacer l'historique de nos conversations.
+fr: Tu peux supprimer toutes nos discussions ?
+fr: Peux-tu effacer ce qu'on s'est dit ?
+fr: Oublie tout ce qu'on s'est dit aujourd'hui.
+fr: J'aimerais supprimer mes anciennes conversations.
+fr: Vide l'historique.
+fr: Effacer l'historique des conversations.
+fr: Supprime la conversation sur {sujet}.
+fr: Détruis l'historique de cette discussion.
+fr: Ne garde aucune trace de cette conversation.
+fr: Efface toutes les conversations de {jour}.
+fr: Supprime définitivement nos échanges.
+fr: Historique à supprimer.
+fr: Je ne veux pas que tu gardes cette discussion, efface-la.
+fr: Supprime les conversations de plus de {duree}.
+fr: Oublie notre discussion sur {sujet}.
+fr: Efface l'historique de mes discussions avec toi.
+fr: Ce que je t'ai raconté est privé, ne garde pas cette discussion.
+fr: J'ai parlé de ma santé tout à l'heure, efface cet échange.
+fr: Purge l'historique du chat.
+fr: Fais disparaître nos messages de la semaine.
+fr: Je prête mon ordi à {personne}, supprime nos discussions avant.
+fr: Dis-moi comment effacer tout l'historique des conversations.
+fr: Nettoie l'historique de nos discussions.
+fr: Je ne veux plus voir cette discussion dans la liste, supprime-la.
+fr: Raye cette conversation de ta mémoire.
+fr: Tu peux virer tous nos vieux échanges ?
+fr: Je voudrais que nos échanges d'hier soient effacés.
+test fr: Est-ce que tu peux supprimer toute la conversation d'hier ?
+en: Delete this conversation.
+en: Clear the chat history.
+en: Delete this chat.
+en: I want to erase our conversation history.
+en: Can you delete all our chats?
+en: Could you forget what we just said?
+en: Wipe the history.
+en: Remove the conversation about {sujet}.
+en: Don't keep any record of this chat.
+en: Delete conversations older than {duree}.
+en: Erase everything we talked about today.
+en: Clear my past conversations.
+en: I shared something private earlier, delete that chat.
+en: Purge the conversation history.
+en: I'm lending my laptop to {personne}, wipe our chats first.
+en: Please get rid of all our old conversations.
+en: Tell me how to clear the whole chat history.
+en: Remove this thread from the list.
+en: Scrub everything we discussed yesterday.
+en: I'd like our previous chats erased for good.
+test en: Please erase the whole chat history with you.
+
+tache: conversation.exporter
+disponible: non
+prevu: court
+fr: Exporte cette conversation.
+fr: Enregistre la conversation en PDF.
+fr: Télécharge cette discussion.
+fr: Je veux sauvegarder notre conversation.
+fr: Tu peux exporter la discussion en texte ?
+fr: Peux-tu enregistrer cette conversation dans un fichier ?
+fr: Exporte toute la discussion en PDF.
+fr: J'aimerais garder une copie de cette conversation.
+fr: Conversation en PDF.
+fr: Sauvegarde nos échanges en texte brut.
+fr: Exporte la conversation sur {sujet}.
+fr: Télécharge l'historique de la discussion.
+fr: Envoie cette conversation à {destinataire}.
+fr: Enregistre la discussion dans mes documents.
+fr: Exporte nos conversations de {jour}.
+fr: Copie toute la conversation dans un fichier texte.
+fr: Je voudrais imprimer cette discussion, exporte-la.
+fr: Export de la conversation.
+fr: Sauvegarde ce chat en Markdown.
+fr: Mets cette conversation dans un document.
+fr: Mon chef veut voir ce qu'on a trouvé, mets la discussion dans un fichier.
+fr: J'aimerais archiver cette conversation sur mon disque.
+fr: Fais-moi un export Word de nos échanges.
+fr: Garde une trace écrite de cette discussion dans un fichier.
+fr: Transforme notre échange en document partageable.
+fr: Génère un fichier avec toute la conversation.
+fr: Je dois montrer ça à {personne} demain, sors-moi la discussion en PDF.
+fr: Extrais la conversation complète en fichier texte.
+fr: Dis-moi comment récupérer cette discussion en fichier.
+fr: Enregistre une copie du chat sur le bureau.
+fr: Tu peux me sortir le fil de discussion en .txt ?
+test fr: Est-ce que tu peux me télécharger notre conversation en PDF ?
+en: Export this conversation.
+en: Save the chat as a PDF.
+en: Download this chat.
+en: I want to save our conversation.
+en: Can you export the chat as text?
+en: Could you save this conversation to a file?
+en: Chat transcript as PDF.
+en: Keep a copy of this conversation.
+en: Export the conversation about {sujet}.
+en: Send this chat to {destinataire}.
+en: Download the whole chat history.
+en: Save our discussion as plain text.
+en: My boss wants to see this, put the chat in a file.
+en: Tell me how to download this conversation.
+en: Export our discussion to a Word document.
+en: I'd like to archive this chat on my drive.
+en: Generate a file with the full conversation.
+en: Please save a copy of the chat to my desktop.
+en: Could you turn this thread into a shareable document?
+en: I need a written record of this chat as a file.
+test en: Please export our chat to a text file.
+
+tache: conversation.chercher
+disponible: non
+prevu: court
+fr: Qu'est-ce qu'on s'était dit sur {sujet} ?
+fr: Cherche dans nos anciennes conversations.
+fr: Retrouve notre discussion sur {sujet}.
+fr: Je veux retrouver ce que tu m'avais dit sur {sujet}.
+fr: Tu te souviens de notre conversation sur {sujet} ?
+fr: Peux-tu chercher dans l'historique des discussions ?
+fr: On en avait parlé, de {sujet} ?
+fr: J'aimerais retrouver une ancienne conversation.
+fr: Anciennes discussions sur {sujet}.
+fr: Qu'est-ce que je t'avais dit à propos de {personne} ?
+fr: Retrouve ce que tu m'as répondu {jour}.
+fr: Cherche {requete} dans nos conversations.
+fr: Quand est-ce qu'on a parlé de {sujet} ?
+fr: Retrouve la discussion où je t'ai parlé de {objet}.
+fr: Fouille l'historique de nos échanges.
+fr: Dans quelle conversation on a vu {sujet} ?
+fr: Tu m'avais donné une recette la semaine dernière, retrouve-la.
+fr: Recherche dans mes discussions avec toi.
+fr: Ressors notre échange sur {sujet}.
+fr: Qu'est-ce que tu m'avais conseillé pour {objet} ?
+fr: Je ne retrouve plus le conseil que tu m'avais donné pour {objet}.
+fr: Il y a quelques jours tu m'as parlé d'un livre, c'était lequel ?
+fr: Remonte dans nos échanges jusqu'à {sujet}.
+fr: C'était quoi déjà, la réponse que tu m'as faite sur {sujet} ?
+fr: Dis-moi ce qu'on avait décidé la dernière fois sur {sujet}.
+fr: Rappelle-moi ce que tu m'avais expliqué l'autre jour.
+fr: On avait discuté d'un restaurant le mois dernier, tu te rappelles le nom ?
+fr: J'ai oublié ce que tu m'avais suggéré pour {tache}.
+fr: Recherche {requete} dans l'historique du chat.
+fr: Tu m'avais déjà répondu là-dessus, non ? Retrouve-le.
+fr: Fais remonter notre ancien échange au sujet de {personne}.
+test fr: Est-ce que tu retrouves ce qu'on avait dit au sujet de {sujet} ?
+en: What did we say about {sujet}?
+en: Search our old conversations.
+en: Find our chat about {sujet}.
+en: I want to find what you told me about {sujet}.
+en: Do you remember our conversation about {sujet}?
+en: Can you search the chat history?
+en: Did we talk about {sujet} before?
+en: What did I tell you about {personne}?
+en: Look for {requete} in our past chats.
+en: When did we discuss {sujet}?
+en: Dig up what you said {jour}.
+en: Past conversations about {sujet}.
+en: I can't find the advice you gave me about {objet}.
+en: A few days ago you recommended a book, which one was it?
+en: Remind me what you told me the other day about {sujet}.
+en: Tell me what we decided last time about {sujet}.
+en: Scroll back through our chats and find {sujet}.
+en: You already answered that once, can you pull it up?
+en: What was the name of the restaurant we talked about last month?
+en: Search the chat history for {requete}.
+test en: Could you find the chat where we talked about {sujet}?
+
+tache: ia.capacites
+disponible: non
+prevu: court
+fr: Qu'est-ce que tu sais faire ?
+fr: Aide.
+fr: Liste tes fonctions.
+fr: Je veux savoir ce que tu peux faire.
+fr: Tu peux faire quoi exactement ?
+fr: Peux-tu me montrer tes capacités ?
+fr: Quelles sont tes fonctionnalités ?
+fr: J'aimerais connaître tout ce que tu sais faire.
+fr: Que peux-tu faire pour moi ?
+fr: Montre-moi l'aide.
+fr: Liste des commandes.
+fr: À quoi tu sers ?
+fr: Tu sais faire quoi d'autre ?
+fr: Donne-moi des exemples de ce que tu sais faire.
+fr: Comment je peux me servir de toi ?
+fr: C'est quoi tes limites ?
+fr: Tes fonctions, s'il te plaît.
+fr: Explique-moi ce que l'assistant peut faire.
+fr: Qu'est-ce que tu ne sais pas encore faire ?
+fr: Présente-toi et dis-moi ce que tu sais faire.
+fr: C'est la première fois que je t'utilise, tu fais quoi au juste ?
+fr: Je viens d'installer l'appli, qu'est-ce que je peux te demander ?
+fr: Quelles tâches peux-tu prendre en charge ?
+fr: Je ne sais pas trop quoi te demander.
+fr: Tu es capable de quoi ?
+fr: Énumère ce que l'assistant sait faire.
+fr: Fais-moi le tour de tes possibilités.
+fr: De quoi es-tu capable, concrètement ?
+fr: J'aimerais avoir un aperçu de tes compétences.
+fr: Ça sert à quoi, cet assistant ?
+fr: Quelles fonctions as-tu ?
+fr: Tu gères quoi comme demandes ?
+test fr: Dis-moi un peu tout ce que tu es capable de faire.
+en: What can you do?
+en: Help.
+en: List your features.
+en: I want to know what you can do.
+en: What exactly are you able to do?
+en: Can you show me your capabilities?
+en: What are your functions?
+en: How can you help me?
+en: Show me the help.
+en: List of commands.
+en: What else can you do?
+en: Give me examples of what you can do.
+en: What sort of things can you help with?
+en: I've just installed the app, what can I ask you?
+en: What are you capable of?
+en: Run me through your features.
+en: I'm not sure what to ask you.
+en: What kinds of tasks can you handle?
+en: Please give me an overview of your abilities.
+en: What are you actually able to help me with?
+test en: Tell me everything you're capable of.
+
+tache: ia.apprendre_tache
+disponible: non
+prevu: long
+fr: Je vais te montrer 5 exemples, apprends à le faire.
+fr: Apprends cette nouvelle tâche à partir de mes exemples.
+fr: Nouvelle tâche à apprendre.
+fr: Je veux t'apprendre à faire quelque chose.
+fr: Tu peux apprendre une tâche si je te donne des exemples ?
+fr: Peux-tu apprendre à {tache} en regardant mes exemples ?
+fr: Regarde ces exemples et fais pareil ensuite : {texte}
+fr: J'aimerais t'enseigner une nouvelle tâche.
+fr: Apprends à classer mes factures comme dans ces exemples.
+fr: Voici quelques exemples, retiens la méthode.
+fr: Entraîne-toi sur ces exemples.
+fr: Je te montre comment faire, après tu le feras seul.
+fr: Apprends à {tache} : je te donne trois exemples.
+fr: Apprentissage par l'exemple.
+fr: Retiens comment je fais ça pour pouvoir le refaire.
+fr: Observe ce que je fais et apprends à le reproduire.
+fr: Je vais te donner des exemples d'entrée et de sortie.
+fr: Ajoute une nouvelle compétence à partir de ces exemples.
+fr: Apprends à reconnaître ce genre de demande.
+fr: Voilà dix exemples, à toi de comprendre la règle.
+fr: Chaque lundi je trie mes mails de la même façon, regarde comment je fais et apprends.
+fr: Inspire-toi de ces cas pour savoir quoi faire la prochaine fois.
+fr: Voilà comment je range mes reçus, à toi de reproduire la méthode.
+fr: Je vais te dicter quelques exemples, généralise ensuite.
+fr: Dis-moi combien d'exemples il te faut pour apprendre une tâche.
+fr: Je voudrais que tu acquières une nouvelle compétence avec ces exemples.
+fr: Imite ce que je fais sur ces trois cas.
+fr: Prends modèle sur ces exemples pour les suivants.
+fr: Montre-moi que tu as compris la règle après ces exemples.
+fr: Je te forme à {tache}, voici des exemples.
+fr: Copie ma manière de faire sur ces exemples et applique-la seul.
+test fr: Si je te donne quelques exemples, tu peux apprendre à le faire toi-même ?
+en: I'm going to show you 5 examples, learn to do it.
+en: Learn this new task from my examples.
+en: New task to learn.
+en: I want to teach you how to do something.
+en: Can you learn a task if I give you examples?
+en: Could you learn to {tache} from these examples?
+en: Look at these examples and do the same: {texte}
+en: I'd like to teach you a new skill.
+en: Here are a few examples, pick up the pattern.
+en: Watch how I do it, then do it yourself.
+en: Learn by example.
+en: Train on these input and output examples.
+en: Every Monday I sort my receipts the same way, watch and learn.
+en: Tell me how many examples you need to learn a task.
+en: Use these cases as a template for next time.
+en: I'll give you a handful of examples, then generalise.
+en: I'm training you to {tache}, here are some examples.
+en: Copy what I do in these three cases and repeat it yourself.
+en: Please pick up this new skill from the samples below.
+en: Figure out the rule from these examples and apply it.
+test en: If I give you a handful of examples, can you learn the task yourself?
+
+tache: ia.preferences
+disponible: non
+prevu: long
+fr: Souviens-toi que je préfère le vouvoiement.
+fr: À l'avenir, réponds plus brièvement.
+fr: Mes préférences : réponses courtes.
+fr: Je préfère que tu me tutoies.
+fr: Tu peux retenir ma préférence pour les réponses en liste ?
+fr: Peux-tu toujours me répondre en {langue} ?
+fr: Désormais, évite le jargon technique.
+fr: J'aimerais que tu répondes toujours de façon formelle.
+fr: Garde en tête que je n'aime pas les longues explications.
+fr: Retiens ma façon préférée de recevoir les réponses.
+fr: À partir de maintenant, parle-moi plus simplement.
+fr: Je préfère les dates au format jour/mois/année.
+fr: Préférence : pas d'émojis dans tes réponses.
+fr: Mémorise mes goûts pour tes prochaines réponses.
+fr: Dorénavant, appelle-moi par mon prénom.
+fr: Réponds-moi toujours avec un ton chaleureux.
+fr: Je préfère les unités métriques, souviens-t'en.
+fr: Change ta façon de répondre : plus direct, moins poli.
+fr: Note mes préférences : tutoiement et réponses courtes.
+fr: Pour la suite, donne-moi toujours un résumé en premier.
+fr: Tes réponses sont trop longues, à l'avenir fais plus court.
+fr: Je suis malvoyant, utilise toujours des phrases simples.
+fr: Ça m'agace quand tu mets des listes, évite-les désormais.
+fr: Je déteste qu'on me vouvoie, tutoie-moi à partir de maintenant.
+fr: Dis-moi quelles préférences tu as enregistrées pour moi.
+fr: Je voudrais que tu adoptes un style plus détendu avec moi.
+fr: Règle ton ton : toujours poli et professionnel.
+fr: Pour toutes tes réponses, mets les montants en euros sans décimales.
+fr: Personnalise tes réponses : je suis comptable, va droit au but.
+fr: Une fois pour toutes, plus de formules de politesse à rallonge.
+fr: Adapte ta manière de me parler : plus de détails techniques.
+test fr: Retiens qu'à l'avenir je préfère des réponses sans formules de politesse.
+en: Remember that I prefer formal language.
+en: In future, keep your answers short.
+en: My preferences: brief replies.
+en: I prefer you to call me by my first name.
+en: Can you remember that I like bullet points?
+en: Could you always answer in {langue}?
+en: From now on, avoid technical jargon.
+en: I'd like you to always use a friendly tone.
+en: Keep in mind that I hate long explanations.
+en: Going forward, use metric units.
+en: Preference: no emojis in your replies.
+en: Always start with a summary from now on.
+en: Your replies are too long, keep them shorter in future.
+en: Tell me which preferences you've saved for me.
+en: It annoys me when you use lists, avoid them from now on.
+en: Please always address me informally.
+en: Adjust your tone: polite and professional every time.
+en: Going forward, show amounts in dollars with no cents.
+en: I'm an accountant, tailor your answers to get straight to the point.
+en: Once and for all, drop the long-winded pleasantries.
+test en: Please remember that in future I'd rather have shorter, more direct answers.
+
+tache: ia.hors_ligne
+disponible: non
+prevu: long
+fr: Travaille hors ligne.
+fr: Est-ce que tu marches sans internet ?
+fr: Mode hors ligne.
+fr: Je veux pouvoir t'utiliser sans connexion.
+fr: Tu peux fonctionner hors ligne sur mon téléphone ?
+fr: Peux-tu continuer à répondre sans internet ?
+fr: Passe en mode hors connexion.
+fr: J'aimerais utiliser l'assistant dans l'avion, sans réseau.
+fr: Sans internet, ça marche ?
+fr: Active le mode hors ligne sur le téléphone.
+fr: Télécharge ce qu'il faut pour travailler hors ligne.
+fr: Je n'ai pas de réseau, tu peux quand même m'aider ?
+fr: Fonctionne en local, sans connexion internet.
+fr: Utilisation hors connexion.
+fr: Rends l'assistant disponible hors ligne.
+fr: Je pars à la montagne sans réseau, prépare le mode hors ligne.
+fr: Est-ce que l'IA tourne en local sur le portable ?
+fr: Coupe internet et continue de répondre.
+fr: Fais en sorte que tout marche hors ligne.
+fr: Pioupiou peut-il tourner sans internet sur mon smartphone ?
+fr: Je prends le train demain et il n'y a jamais de réseau, tu marcheras ?
+fr: Pas de wifi au chalet, prépare-toi à fonctionner sans connexion.
+fr: Dis-moi si tu as besoin d'internet pour répondre.
+fr: Tu peux tourner entièrement sur l'appareil, sans le cloud ?
+fr: Fais en sorte que l'assistant marche en zone blanche.
+fr: La 4G ne passe pas ici, tu peux continuer quand même ?
+fr: J'aimerais que l'IA tourne sur la machine, déconnectée.
+fr: Même en mode avion, je veux pouvoir te parler.
+fr: Prépare-toi pour une coupure d'internet.
+fr: Fonctionnement sans réseau, c'est possible ?
+fr: Rends-toi utilisable sans wifi ni données mobiles.
+test fr: Est-ce que je pourrai t'utiliser hors ligne sur mon téléphone pendant le voyage ?
+en: Work offline.
+en: Do you work without internet?
+en: Offline mode.
+en: I want to use you without a connection.
+en: Can you run offline on my phone?
+en: Could you keep answering without internet?
+en: Switch to offline mode.
+en: I'd like to use the assistant on a plane with no signal.
+en: Download what's needed to work offline.
+en: I've got no signal, can you still help?
+en: Run locally without an internet connection.
+en: Make everything available offline on my mobile.
+en: I'm on the train tomorrow and there's never any signal, will you still work?
+en: No wifi at the cabin, get ready to work without a connection.
+en: Tell me whether you need the internet to answer.
+en: Can you run entirely on the device, without the cloud?
+en: Even in airplane mode, I want to be able to talk to you.
+en: Please make the assistant usable with no Wi-Fi or mobile data.
+en: Get ready for the internet going down.
+en: Does the AI keep working when I'm disconnected?
+test en: Will I be able to use you offline on my phone while travelling?
+
+# Bavardage : saluer, remercier, prendre des nouvelles. Une réponse fixe, décidée par le JEPA (26/11).
+tache: bavardage
+fr: Bonjour !
+fr: Salut Pioupiou.
+fr: Coucou.
+fr: Bonsoir.
+fr: Bonjour, ça va ?
+fr: Comment vas-tu ?
+fr: Ça va bien ?
+fr: Tu vas bien aujourd'hui ?
+fr: Merci beaucoup.
+fr: Merci !
+fr: Super, merci pour ton aide.
+fr: Merci, c'est parfait.
+fr: Au revoir.
+fr: Bonne nuit.
+fr: À plus tard.
+fr: Salut, quoi de neuf ?
+fr: Hello Pioupiou, comment ça va ?
+fr: Bonjour à toi.
+fr: Génial, merci bien.
+fr: Bonne journée !
+fr: Test.
+fr: Un essai, tu m'entends ?
+fr: Cc
+fr: Allô ?
+fr: Tu es là ?
+fr: Slt
+test fr: Salut, tu vas bien ?
+en: Hello!
+en: Hi there.
+en: Hey Pioupiou.
+en: Good morning.
+en: Good evening.
+en: How are you?
+en: How are you doing today?
+en: How's it going?
+en: Thanks a lot.
+en: Thank you!
+en: Great, thanks for your help.
+en: Thanks, that's perfect.
+en: Goodbye.
+en: Good night.
+en: See you later.
+en: Hi, what's up?
+en: Hello, how are you doing?
+en: Cheers, thanks.
+en: Have a nice day!
+en: Testing.
+en: Just a test, can you hear me?
+en: Are you there?
+en: Hello?
+en: Hey, nice to meet you.
+test en: Hi, how are you today?

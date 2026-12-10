@@ -1,0 +1,479 @@
+# © 2026 Tony dev web. Licence PolyForm Noncommercial 1.0.0 (voir LICENSE).
+# Famille « outils » : les outils de Pioupiou que le JEPA doit déclencher lui-même (brouillon, copie).
+# Format : voir taches/LISEZMOI.txt. Tournures écrites à la main, jamais tirées d'un banc.
+
+groupe: Outils
+
+tache: code.ecrire
+fr: Écris une fonction Python qui inverse une chaîne.
+fr: Donne-moi le code JavaScript pour trier un tableau.
+fr: Écris un programme Rust qui lit un fichier ligne par ligne.
+fr: Code une fonction qui calcule la factorielle d'un nombre.
+fr: Écris une requête SQL qui compte les clients par ville.
+fr: Écris un script Bash qui renomme tous les fichiers .txt.
+fr: Donne le code HTML d'un formulaire de contact.
+fr: Écris du CSS pour centrer une boîte.
+fr: Écris une fonction PHP qui vérifie une adresse e-mail.
+fr: Comment lire un fichier JSON en Python ? Donne le code.
+fr: Écris une fonction qui dit si un nombre est premier.
+fr: Programme une boucle qui affiche les nombres de 1 à 10.
+fr: Calcule la somme des carrés de 1 à 20 en Python.
+fr: Affiche les nombres pairs de 2 à 30 en Rust.
+fr: Trie la liste 12, 5, 40, 7 dans l'ordre croissant en JavaScript.
+fr: Compte les voyelles du mot « bibliothèque » en PHP.
+fr: Inverse la phrase « le chat dort » en Python.
+fr: Donne le plus grand nombre parmi 8, 23, 15 et 4 en Rust.
+fr: Affiche la table de multiplication de 7 en JavaScript.
+fr: Calcule le PGCD de 48 et 36 en PHP.
+fr: Vérifie si 97 est un nombre premier en Python.
+fr: Convertis 25 degrés Celsius en Fahrenheit en Rust.
+fr: Fais la moyenne de 12, 15 et 18 en JavaScript.
+fr: Mets en majuscules le mot « bonjour » en PHP.
+fr: Affiche les 10 premiers termes de Fibonacci en Python.
+fr: Supprime les doublons de la liste 3, 3, 8, 1, 8 en Rust.
+fr: fizzbuzz jusqu'à 30 en python
+test fr: Écris une fonction JavaScript qui supprime les doublons d'une liste.
+en: Write a Python function that reverses a string.
+en: Give me JavaScript code to sort an array.
+en: Write a Rust program that reads a file line by line.
+en: Write a function that computes the factorial of a number.
+en: Write an SQL query that counts customers by city.
+en: Write a Bash script that renames every .txt file.
+en: Give me the HTML for a contact form.
+en: Write a function that checks whether a number is prime.
+en: How do I read a JSON file in Python? Show the code.
+en: Write a loop that prints the numbers from 1 to 10.
+en: Compute the sum of the squares from 1 to 20 in Python.
+en: Print the even numbers from 2 to 30 in Rust.
+en: Sort the list 12, 5, 40, 7 in ascending order in JavaScript.
+en: Count the vowels in the word "banana" in PHP.
+en: Reverse the sentence "the cat sleeps" in Python.
+en: Find the largest of 8, 23, 15 and 4 in Rust.
+en: Print the 7 times table in JavaScript.
+en: Compute the GCD of 48 and 36 in PHP.
+en: Check whether 97 is prime in Python.
+en: Convert 25 degrees Celsius to Fahrenheit in Rust.
+en: Average 12, 15 and 18 in JavaScript.
+en: Uppercase the word "hello" in PHP.
+en: Print the first 10 Fibonacci numbers in Python.
+en: Remove duplicates from the list 3, 3, 8, 1, 8 in Rust.
+en: fizzbuzz up to 30 in javascript
+test en: Write a JavaScript function that removes duplicates from a list.
+
+tache: texte.classer
+fr: Catégories : travail, famille, loisirs. Texte à classer : {texte}
+fr: Catégories : urgent, normal, sans importance. Texte à classer : {texte}
+fr: Catégories : cuisine, jardin, bricolage, voyage. Texte à classer : {texte}
+fr: Catégories : content, fâché, inquiet. Texte à classer : {texte}
+fr: Catégories : client, fournisseur, collègue. Texte à classer : {texte}
+fr: Catégories : film, livre, série. Texte à classer : {texte}
+fr: Range ce message dans une de ces catégories : banque, impôts, assurance. Texte à classer : {texte}
+fr: Catégories : chien, chat, oiseau. Texte à classer : {texte}
+fr: Catégories : matin, midi, soir. Texte à classer : {texte}
+fr: Catégories : vêtements, chaussures, accessoires. Texte à classer : {texte}
+fr: Catégories : demande d'information, plainte, compliment. Texte à classer : {texte}
+fr: Catégories : école, travail, maison. Texte à classer : {texte}
+fr: Catégories : espagnol, italien, allemand. Texte à classer : {texte}
+fr: Catégories : français, anglais, portugais, néerlandais. Texte à classer : {texte}
+fr: Dans quelle langue est ce texte : russe, polonais, tchèque ? Texte à classer : {texte}
+fr: Catégories : arabe, turc, persan. Texte à classer : {texte}
+fr: Range ce texte selon sa langue : suédois, danois, norvégien. Texte à classer : {texte}
+fr: Catégories : japonais, chinois, coréen, vietnamien. Texte à classer : {texte}
+fr: Quelle langue parmi : grec, roumain, hongrois ? Texte à classer : {texte}
+test fr: Catégories : transport, logement, nourriture. Texte à classer : {texte}
+en: Categories: work, family, hobbies. Text to classify: {texte}
+en: Categories: urgent, normal, low priority. Text to classify: {texte}
+en: Categories: cooking, gardening, travel. Text to classify: {texte}
+en: Categories: happy, angry, worried. Text to classify: {texte}
+en: Categories: customer, supplier, colleague. Text to classify: {texte}
+en: Categories: movie, book, series. Text to classify: {texte}
+en: Categories: bank, taxes, insurance. Text to classify: {texte}
+en: Categories: dog, cat, bird. Text to classify: {texte}
+en: Categories: morning, noon, evening. Text to classify: {texte}
+en: Categories: clothes, shoes, accessories. Text to classify: {texte}
+en: Categories: complaint, compliment, information request. Text to classify: {texte}
+en: Put this text in one category: school, work, home. Text to classify: {texte}
+en: Categories: Spanish, Italian, German. Text to classify: {texte}
+en: Categories: French, English, Portuguese, Dutch. Text to classify: {texte}
+en: Which language is this text: Russian, Polish or Czech? Text to classify: {texte}
+en: Categories: Arabic, Turkish, Persian. Text to classify: {texte}
+en: Sort this text by its language: Swedish, Danish, Norwegian. Text to classify: {texte}
+en: Categories: Japanese, Chinese, Korean, Vietnamese. Text to classify: {texte}
+en: Which language among Greek, Romanian, Hungarian? Text to classify: {texte}
+test en: Categories: transport, housing, food. Text to classify: {texte}
+
+tache: commande.shell
+fr: Quelle commande pour compter les lignes de data.txt ?
+fr: Donne la commande pour lister les fichiers du dossier.
+fr: Comment chercher le mot erreur dans app.log en ligne de commande ?
+fr: Commande pour copier notes.txt dans sauvegarde/.
+fr: Quelle commande crée un dossier projets ?
+fr: Commande pour déplacer rapport.pdf dans archives/.
+fr: Comment afficher la fin du fichier journal.log dans le terminal ?
+test fr: Quelle commande supprime le fichier vieux.txt ?
+en: What command counts the lines in data.txt?
+en: Give me the command to list the files in this folder.
+en: How do I search for the word error in app.log from the terminal?
+en: Command to copy notes.txt into backup/.
+en: Which command creates a folder named projects?
+en: How do I show the end of server.log in the shell?
+test en: Which command deletes the file old.txt?
+
+tache: calcul.symbolique
+fr: Quelle est la dérivée de x^2 + 3x ?
+fr: Dérive 5x^3 - 2x.
+fr: Donne la primitive de 3x^2 + 1.
+fr: Résous 2x + 3 = 7.
+fr: Résous l'équation x^2 - 5x + 6 = 0.
+fr: Calcule la dérivée de 4x^2 - x + 9.
+fr: Trouve x tel que 3x - 4 = 11.
+test fr: Quelle est la primitive de 6x + 2 ?
+en: What is the derivative of x^2 + 3x?
+en: Differentiate 5x^3 - 2x.
+en: Find the antiderivative of 3x^2 + 1.
+en: Solve 2x + 3 = 7.
+en: Solve x^2 - 5x + 6 = 0.
+en: Find x such that 3x - 4 = 11.
+test en: What is the integral of 6x + 2?
+
+tache: calcul.probleme
+fr: J'ai 12 pommes, j'en mange 3 puis j'en achète 5. Combien en ai-je ?
+fr: Un livre coûte 8 € et j'en achète 4. Combien je paie en tout ?
+fr: Paul a 30 billes et en donne 12 à Léa. Combien lui en reste-t-il ?
+fr: Une salle a 6 rangées de 9 chaises. Combien de chaises en tout ?
+fr: Marie a 3 ans de plus que Tom, qui a 7 ans. Quel âge a Marie ?
+fr: Un train roule à 80 km/h pendant 3 heures. Quelle distance parcourt-il ?
+fr: Une boulangère vend 45 croissants le matin à 1,20 € pièce et 30 l'après-midi. Combien gagne-t-elle dans la journée ?
+fr: Un abonnement coûte 18 € par mois et l'inscription 25 €. Calcule le total payé sur une année.
+fr: Julie lit 12 pages par jour. Son livre en compte 300 et elle en a déjà lu 84. Combien de jours lui faut-il pour finir ?
+fr: Un fermier a 8 vaches qui donnent chacune 20 litres de lait par jour. Il vend le litre 0,90 €. Combien gagne-t-il par semaine ?
+fr: Marc achète 3 cahiers à 2,50 € et un stylo à 1,80 €. Il paie avec un billet de 20 €. Combien lui rend-on ?
+fr: Une piscine contient 12 000 litres et se remplit de 400 litres par heure. Détermine le temps de remplissage.
+fr: Trois amis se partagent une note de 87 € et laissent 9 € de pourboire. Combien paie chacun ?
+fr: Un magasin fait 25 % de remise sur une veste à 80 €. Trouve le prix après la remise.
+fr: Sophie gagne 15 € de l'heure et travaille 6 heures par jour, 5 jours par semaine. Combien gagne-t-elle en 4 semaines ?
+fr: Un car transporte 52 passagers et il faut emmener 300 élèves. Combien de cars faut-il au minimum ?
+fr: Nora a 4 ans de plus que le double de l'âge de Sam, qui a 9 ans. Quel âge a Nora ?
+fr: Léo mange deux fois plus de biscuits qu'Inès, qui en mange 7. Combien en mangent-ils ensemble ?
+fr: Une équipe marque 18 points en première mi-temps et deux fois plus en seconde. Combien de points en tout ?
+fr: Karim achète 6 masques à 3 € et les revend 5 € pièce. Quel est son bénéfice ?
+fr: Un parking compte 5 voitures et 4 vélos. Combien de roues y a-t-il en tout ?
+fr: Cinq amis se serrent tous la main une fois. Combien de poignées de main en tout ?
+fr: Un escargot monte de 3 m le jour et redescend de 2 m la nuit. En combien de jours sort-il d'un puits de 10 m ?
+fr: Un stylo et une gomme coûtent 3 € ensemble, le stylo coûte 2 € de plus que la gomme. Combien coûte la gomme ?
+fr: Combien de nombres pairs y a-t-il entre 1 et 50 ?
+fr: Combien de fois le chiffre 3 s'écrit-il entre 1 et 40 ?
+test fr: Il y a 24 élèves répartis en 4 groupes égaux. Combien par groupe ?
+en: I have 12 apples, eat 3 and buy 5 more. How many do I have?
+en: A book costs 8 dollars and I buy 4. How much do I pay in total?
+en: Paul has 30 marbles and gives 12 to Lea. How many are left?
+en: Tim has 30 fewer apples than Martha, who has 68. How many does Tim have?
+en: A car drives at 60 km/h for 2 hours. How far does it go?
+en: A bakery sells 45 muffins in the morning at $2 each and 30 more in the afternoon. How much money does it make that day?
+en: A membership costs $18 a month plus a $25 sign-up fee. Calculate the total amount paid in the first year.
+en: Nina reads 12 pages a day. Her book has 300 pages and she has already read 84. How many more days does she need?
+en: A farmer has 8 cows and each gives 20 liters of milk a day. He sells milk at $0.90 per liter. How much does he earn in a week?
+en: Mark buys 3 notebooks at $2.50 each and a pen for $1.80. He pays with a $20 bill. How much change does he get?
+en: A tank holds 12,000 liters and fills at 400 liters per hour. Determine how long it takes to fill.
+en: Three friends split a bill of $87 and add a $9 tip. How much does each one pay?
+en: A store takes 25% off a jacket that costs $80. Find the price after the discount.
+en: Sam earns $15 an hour and works 6 hours a day, 5 days a week. How much does he earn in 4 weeks?
+en: A bus seats 52 people and 300 students need a ride. How many buses are needed at least?
+en: Ella has twice as many stickers as Ben. Ben has 14 stickers. How many stickers do they have together?
+en: A garden is 12 meters long and 7 meters wide. Fencing costs $6 per meter. Compute the cost of fencing the whole garden.
+en: Each box holds 24 pens. A school orders 15 boxes and gives out 290 pens. How many pens are left?
+en: Leo saves $35 every week. How many weeks will it take him to save $420?
+en: A recipe needs 3 eggs for 4 people. Find how many eggs are needed for 20 people.
+en: Tom drove 150 miles on Monday and 90 miles more on Tuesday than on Monday. What is the total distance he drove?
+en: Nora is 4 years more than twice the age of Sam. Sam is 9. How old is Nora?
+en: Zack is 6 less than half the age of his aunt, who is 52. How old is Zack?
+en: In three years, Ivy will be twice as old as her brother, who is 5 now. How old is Ivy now?
+en: Lily eats twice as many cookies as Max. Max eats 7 cookies. How many cookies do they eat together?
+en: A jar holds 60 cookies. Ava bakes 3 batches of 24 cookies and puts them in jars. How many jars does she fill?
+en: Owen ate 4 slices of pizza and his sister ate 3 times as many. How many slices did they eat in all?
+en: Ruth scored 312 points in a game and her teammate scored 45 fewer. What was their combined score?
+en: A team scored 18 points in the first half and twice as many in the second half. How many points did it score in total?
+en: Kai bought 6 face masks at $3 each and sold them for $5 each. How much profit did he make?
+en: Jade buys 4 packs of stickers with 12 stickers each and gives away 15. How many stickers does she keep?
+en: I have 40 gift cards and each one holds 25 dollars. How much money is that in total?
+en: Each of my 15 jars has 120 dollars in coins. How much do I have altogether?
+en: A shop has 80 vouchers worth 12 dollars each. What is their total value?
+en: I own 6 savings accounts with 450 dollars in each. How much is in all of them?
+en: There are 250 tickets and each costs 9 dollars. How much do they bring in?
+en: My 30 envelopes each contain 50 dollars. How much money do I have?
+en: Each of the 18 workers is paid 140 dollars a day. What is the daily total?
+en: I have 75 coupons of 4 dollars each. How much can I save with all of them?
+fr: J'ai 40 cartes cadeaux de 25 euros chacune. Combien cela fait-il en tout ?
+fr: Chacune de mes 15 tirelires contient 120 euros. Combien ai-je au total ?
+fr: Un magasin a 80 bons d'achat de 12 euros. Quelle est leur valeur totale ?
+fr: J'ai 6 livrets avec 450 euros sur chacun. Combien y a-t-il en tout ?
+fr: 250 billets à 9 dollars chacun : combien cela rapporte-t-il ?
+fr: Mes 30 enveloppes contiennent chacune 50 dollars. Combien d'argent ai-je ?
+en: A car park holds 6 cars and 3 bikes. How many wheels are there in total?
+en: Six people each shake hands once with everyone else. How many handshakes are there?
+en: A snail climbs 4 m by day and slips back 3 m at night. How many days to leave a 9 m well?
+en: A notebook and a pen cost 5 dollars together, and the notebook costs 3 dollars more than the pen. How much is the pen?
+en: How many odd numbers are there between 1 and 30?
+en: How many times is the digit 5 written from 1 to 60?
+test en: There are 24 pupils in 4 equal groups. How many in each group?
+
+tache: choix
+fr: Quelle est la cause ? A) il pleuvait B) il faisait beau
+fr: Quelle suite est la plus plausible ? A) … B) … C) … D) …
+fr: Choisis la bonne réponse : A, B ou C.
+fr: Réponds par la lettre : A) oui B) non
+test fr: Quelle conséquence est la plus probable ? A) … B) …
+en: What was the cause? A) it rained B) it was sunny
+en: Which ending is most plausible? A) … B) … C) … D) …
+en: Pick the right answer: A, B or C.
+en: Answer with the letter only: A) yes B) no
+test en: What is the most likely effect? A) … B) …
+
+tache: plan.monde
+fr: Les cubes A, B et C sont sur la table. Le but est d'empiler A sur B. Donne le plan.
+fr: Vérifie ce plan : prendre A, poser A sur B. Le but est atteint ?
+fr: Quel est l'état après ce plan : prendre le colis, aller à la gare, poser le colis ?
+test fr: Écris le plan le plus court pour mettre C sur A.
+en: Blocks A, B and C are on the table. The goal is to stack A on B. Give the plan.
+en: Check this plan: pick up A, stack A on B. Is the goal reached?
+en: What is the state after this plan: pick up the package, drive to the station, drop the package?
+test en: Write the shortest plan to put C on A.
+
+# « aucune » : une demande sur un texte qui n'est aucune des tâches de Pioupiou (question sur le
+# texte, classement, avis…). L'aiguilleur choisit « aucune », et Pioupiou s'abstient.
+tache: aucune
+fr: D'après ce texte, qui est responsable du projet ?
+fr: Quel est le ton de ce message ?
+fr: Classe ce message dans une de ces catégories : travail, famille, achats.
+fr: Ce texte est-il plutôt positif ou négatif ?
+fr: Réponds à la question à partir du document ci-dessous.
+fr: Qu'est-ce que l'auteur reproche au service client ?
+fr: Selon cet article, pourquoi le projet a-t-il été reporté ?
+fr: Transforme ces informations en tableau.
+fr: Quel argument de ce texte est le plus faible ?
+fr: Donne un titre à ce passage.
+fr: Pour qui ce message est-il écrit ?
+fr: Dans quelle ville se passe l'histoire racontée ici ?
+fr: Ce courriel est-il une arnaque ?
+fr: Range ces avis du meilleur au pire.
+fr: Que faut-il retenir de cette consigne pour demain ?
+fr: Réécris ce texte en 30 mots environ.
+fr: Écris une réponse de cinquante mots à ce message.
+fr: Reformule ce paragraphe pour un enfant de dix ans.
+fr: À quelle heure ouvre la boutique d'après cette affiche ?
+fr: Combien coûte l'abonnement annuel selon ce document ?
+fr: Quand a lieu la prochaine réunion d'après ce compte rendu ?
+fr: Quelle date limite est indiquée dans ce règlement ?
+fr: Ce contrat autorise-t-il la résiliation anticipée ?
+fr: Liste les étapes décrites dans cette notice.
+fr: Quels produits sont en rupture selon ce tableau ?
+fr: Écris la suite de cette histoire.
+fr: Rédige un tweet à partir de ce communiqué.
+fr: Mets ce texte au passé.
+fr: Quelles sont les conditions pour obtenir le remboursement ?
+fr: Combien de personnes sont inscrites d'après cette liste ?
+fr: Lequel de ces deux devis est le moins cher ?
+fr: Ce message est-il urgent ?
+fr: Trouve la phrase qui contredit le reste du texte.
+fr: Mets ce texte en forme JSON avec les champs nom et date.
+fr: Écris trois questions de quiz sur ce texte.
+fr: Quel est le sujet principal de cette conversation ?
+fr: Qu'a décidé l'équipe à la fin de cette discussion ?
+fr: Quel jour la piscine est-elle fermée d'après ces horaires ?
+fr: Écris une présentation de notre boulangerie en moins de 60 mots.
+fr: Écris exactement trois phrases sur la mer, sans le mot bleu.
+fr: Écris un slogan de 6 mots au plus pour un garage.
+fr: Rédige un message de 40 mots maximum pour annoncer la fermeture du magasin.
+fr: Écris un poème de quatre vers sur l'automne.
+fr: Rédige une annonce en deux phrases pour vendre un vélo.
+fr: Écris une fonction `somme_paire(liste)` qui renvoie la somme des nombres pairs.
+fr: Écris une fonction qui compte les voyelles d'un mot.
+fr: Renvoie un objet JSON avec les clés nom et ville pour ce client.
+fr: Donne la réponse au format JSON avec les champs date et lieu.
+fr: Réponds avec un objet JSON contenant les clés titre et auteur.
+fr: Mets ces informations dans un JSON avec nom, âge et ville.
+fr: Donne-moi un tableau JSON des trois produits avec leur prix.
+fr: Rends le résultat en JSON : clé "total" et clé "devise".
+fr: Écris uniquement du JSON avec les champs prenom et email.
+fr: Transforme cette liste en objet JSON.
+fr: Donne un JSON valide avec la clé "reponse".
+fr: Formate la réponse en JSON avec les clés jour et heure.
+fr: Réponds uniquement par oui ou par non.
+fr: Réponds en une seule phrase, sans majuscule.
+fr: À quelle date le colis doit-il arriver d'après ce message ?
+fr: Jusqu'à quand peut-on rendre le formulaire ?
+fr: Combien coûte la livraison selon ces conditions ?
+fr: Quel est le montant des frais si le paiement échoue ?
+fr: Combien de jours faut-il attendre avant le remboursement ?
+fr: Quand le contrat prend-il fin selon ce document ?
+test fr: D'après ce passage, que veut le client ?
+en: Return a JSON object with the keys name and city.
+en: Answer in JSON with the fields date and place.
+en: Give me a JSON array of the three products with their prices.
+en: Output only JSON with the keys title and author.
+en: Put this information into a JSON object with name, age and city.
+en: Respond with valid JSON containing the key "answer".
+en: Format the result as JSON: key "total" and key "currency".
+en: Turn this list into a JSON object.
+en: According to this text, who is in charge of the project?
+en: What is the tone of this message?
+en: Put this message in one of these categories: work, family, shopping.
+en: Is this review rather positive or negative?
+en: Answer the question using the document below.
+en: What does the author blame the support team for?
+en: Based on this article, why was the launch delayed?
+en: Turn this information into a table.
+en: Which argument in this text is the weakest?
+en: Give this passage a title.
+en: Who is this message written for?
+en: Is this email a scam?
+en: Rank these reviews from best to worst.
+en: Rewrite this text in about 30 words.
+en: Write a fifty-word reply to this message.
+en: Rephrase this paragraph for a ten-year-old.
+en: What time does the shop open according to this notice?
+en: How much is the yearly plan according to this document?
+en: When is the next meeting according to these minutes?
+en: What is the total amount due on this invoice?
+en: Which deadline does this policy give?
+en: Does this contract allow early termination?
+en: List the steps described in these instructions.
+en: Which items are out of stock according to this table?
+en: Write the next part of this story.
+en: Write a tweet from this press release.
+en: Put this text in the past tense.
+en: What are the conditions for getting a refund?
+en: How many people signed up according to this list?
+en: Which of these two quotes is cheaper?
+en: Is this message urgent?
+en: Find the sentence that contradicts the rest of the text.
+en: Format this text as JSON with name and date fields.
+en: Write three quiz questions about this text.
+en: What did the team decide at the end of this thread?
+en: Which day is the pool closed according to these hours?
+en: Write a description of our bakery in under 60 words.
+en: Write exactly three sentences about the sea without the word blue.
+en: Write a slogan of 6 words or fewer for a garage.
+en: Write a message of at most 40 words announcing the shop closure.
+en: Write a four-line poem about autumn.
+en: Write a two-sentence ad to sell a bike.
+en: Write a function `sum_even(numbers)` that returns the sum of the even numbers.
+en: Write a function that counts the vowels in a word.
+en: Return a JSON object with keys name and city for this customer.
+en: Answer in JSON with the fields date and place.
+en: Answer only yes or no.
+en: Reply in one sentence, all in lowercase.
+en: By what date must the parcel arrive according to this message?
+en: Until when can the form be returned?
+en: How much is delivery according to these terms?
+en: What is the fee if the payment fails?
+en: How many days until the refund according to this policy?
+en: When does the contract end according to this document?
+test en: Based on this passage, what does the customer want?
+
+tache: raisonnement.suite
+disponible: non
+prevu: long
+fr: Quel nombre vient après 2, 4, 6, 8 ?
+fr: Quel est le nombre suivant dans la suite 1, 3, 5, 7 ?
+fr: Continue la suite : 10, 20, 30, 40.
+fr: Complète : 4, 8, 16, 32, ...
+fr: Trouve le prochain terme de 11, 22, 33, 44.
+fr: Quelle est la suite logique après 100, 90, 80, 70 ?
+fr: Dans la série 2, 6, 18, 54, quel nombre vient ensuite ?
+fr: Que mettre après 1, 4, 9, 16 ?
+fr: Devine le nombre manquant : 5, 10, 15, ?
+fr: Suite de nombres 3, 7, 11, 15 : quel est le suivant ?
+fr: Prolonge la série 81, 27, 9, 3.
+fr: Quel chiffre suit 1, 1, 2, 3, 5, 8 ?
+fr: Complète la suite numérique 6, 12, 18, 24.
+test fr: Quel nombre vient ensuite : 2, 5, 8, 11 ?
+fr: Continue la série 50, 45, 40, 35.
+en: What comes after 2, 4, 6, 8?
+en: What is the next number in the sequence 1, 3, 5, 7?
+en: Continue the sequence: 10, 20, 30, 40.
+en: Complete the series 4, 8, 16, 32, ...
+en: Find the next term of 11, 22, 33, 44.
+en: What number follows 100, 90, 80, 70?
+en: In the series 2, 6, 18, 54, which number comes next?
+en: What goes after 1, 4, 9, 16?
+en: Guess the missing number: 5, 10, 15, ?
+en: Number sequence 3, 7, 11, 15: what is next?
+en: Extend the pattern 81, 27, 9, 3.
+en: Which number follows 1, 1, 2, 3, 5, 8?
+en: Fill in the next value: 6, 12, 18, 24.
+test en: What number comes next: 2, 5, 8, 11?
+en: Continue the pattern 50, 45, 40, 35.
+
+tache: raisonnement.logique
+disponible: non
+prevu: long
+fr: Tous les chats sont des mammifères. Minou est un chat. Minou est-il un mammifère ?
+fr: Tous les poissons vivent dans l'eau. Nemo est un poisson. Nemo vit-il dans l'eau ?
+fr: Tous les médecins ont un diplôme. Claire est médecin. Claire a-t-elle un diplôme ? Réponds par oui ou par non.
+fr: Aucun reptile n'a de poils. Le lézard est un reptile. Le lézard a-t-il des poils ?
+fr: Toutes les tulipes sont des fleurs. Cette plante est une tulipe. Est-ce une fleur ?
+fr: Tous les élèves de la classe portent un uniforme. Léo est élève de la classe. Léo porte-t-il un uniforme ?
+fr: Si tous les A sont des B et que X est un A, X est-il un B ?
+fr: Tous les métaux conduisent l'électricité. Le cuivre est un métal. Le cuivre conduit-il l'électricité ? Oui ou non ?
+fr: Tous les chiens aboient. Rex est un chien. Est-ce que Rex aboie ?
+fr: Aucun oiseau n'est un poisson. Titi est un oiseau. Titi est-il un poisson ?
+fr: Tous les pilotes savent voler. Marc est pilote. Marc sait-il voler ?
+fr: Toutes les pommes sont des fruits. Cette golden est une pomme. Est-ce un fruit ? Réponds par oui ou non.
+fr: Tous les carrés sont des rectangles. Cette figure est un carré. Est-ce un rectangle ?
+test fr: Tous les lions sont des félins. Simba est un lion. Simba est-il un félin ?
+fr: Aucun insecte n'a huit pattes. La fourmi est un insecte. La fourmi a-t-elle huit pattes ? Réponds par oui ou par non.
+en: All cats are mammals. Tom is a cat. Is Tom a mammal?
+en: All fish live in water. Nemo is a fish. Does Nemo live in water?
+en: All doctors have a degree. Claire is a doctor. Does Claire have a degree? Answer yes or no.
+en: No reptile has fur. The lizard is a reptile. Does the lizard have fur?
+en: All tulips are flowers. This plant is a tulip. Is it a flower?
+en: Every student in the class wears a uniform. Leo is a student in the class. Does Leo wear a uniform?
+en: If all A are B and X is an A, is X a B?
+en: All metals conduct electricity. Copper is a metal. Does copper conduct electricity? Yes or no?
+en: All dogs bark. Rex is a dog. Does Rex bark?
+en: No bird is a fish. Tweety is a bird. Is Tweety a fish?
+en: All pilots can fly. Mark is a pilot. Can Mark fly?
+en: All apples are fruit. This one is an apple. Is it a fruit? Answer with yes or no.
+en: All squares are rectangles. This shape is a square. Is it a rectangle?
+test en: All lions are felines. Simba is a lion. Is Simba a feline?
+en: No insect has eight legs. An ant is an insect. Does an ant have eight legs? Answer yes or no.
+
+tache: texte.question
+fr: Texte : Le pont de Normandie, ouvert en 1995, relie Le Havre à Honfleur au-dessus de l'estuaire de la Seine. Question : Quelles villes le pont relie-t-il ?
+fr: Texte : La tour mesure 324 mètres et fut construite pour l'Exposition universelle de 1889. Question : Pour quel événement la tour a-t-elle été construite ?
+fr: Quel est le numéro de dossier ? Objet : votre demande de remboursement. Dossier n° RB-20931. Merci de rappeler ce numéro dans toute correspondance.
+test fr: Texte : Marie Curie reçut le prix Nobel de chimie en 1911 pour la découverte du radium et du polonium. Question : En quelle année reçut-elle le prix Nobel de chimie ?
+en: Text: The Golden Gate Bridge opened in 1937 and spans the strait between San Francisco Bay and the Pacific Ocean. Question: When did the Golden Gate Bridge open?
+en: Text: Penicillin was discovered by Alexander Fleming in 1928 at St Mary's Hospital in London. Question: Who discovered penicillin?
+en: How much is the late fee? Rent is due on the 1st of each month. Payments received after the 5th incur a late fee of $35.
+test en: Text: The Amazon river flows through Peru, Colombia and Brazil before reaching the Atlantic Ocean. Question: Which ocean does the Amazon reach?
+
+# Deux phrases à comparer (l'une découle-t-elle de l'autre, la contredit-elle, disent-elles la même chose ?).
+# Pas encore d'outil : Pioupiou se tait plutôt que de chercher sur le web (session aiguilleur, 02/12).
+# Exemples écrits à la main, aucun tiré d'un banc.
+tache: texte.deux_phrases
+disponible: non
+prevu: long
+fr: Prémisse : Le boulanger ouvre sa boutique à six heures chaque matin. Hypothèse : La boulangerie est ouverte tôt. La première phrase implique-t-elle la seconde ?
+fr: Phrase 1 : Léa a raté son train ce matin. Phrase 2 : Léa est arrivée à l'heure au travail. Est-ce une contradiction ?
+fr: Ces deux phrases veulent-elles dire la même chose ? 1 : Le musée ferme le lundi. 2 : Le lundi, le musée est fermé.
+fr: Est-ce que « Tous les invités sont partis avant minuit » implique « Plus personne n'était là à une heure » ?
+fr: Implication, contradiction ou neutre ? Prémisse : Il pleut depuis trois jours sur la Bretagne. Hypothèse : Les routes bretonnes sont sèches.
+fr: Les deux phrases suivantes sont-elles des paraphrases ? « Marc a prêté son vélo à Sophie. » et « Sophie a prêté son vélo à Marc. »
+fr: 1 : La réunion a été repoussée à jeudi. 2 : La réunion aura lieu jeudi. Ont-elles le même sens ? Réponds par oui ou non.
+fr: Prémisse : Mon voisin joue du piano tous les soirs. Hypothèse : Mon voisin est musicien professionnel. Réponds par implication, neutre ou contradiction.
+fr: La phrase « Le magasin a fermé ses portes en 2019 » contredit-elle « Le magasin est encore ouvert aujourd'hui » ?
+fr: Compare ces deux phrases : « Le chien a mordu le facteur » et « Le facteur a été mordu par le chien ». Disent-elles la même chose ?
+fr: Si l'on sait que « Julien parle couramment l'espagnol », peut-on en déduire que « Julien a vécu en Espagne » ?
+fr: Première phrase : Le concert est complet depuis une semaine. Seconde phrase : Il reste beaucoup de places pour le concert. Contradiction ?
+test fr: Prémisse : La piscine municipale est fermée pour travaux. Hypothèse : On ne peut pas nager à la piscine municipale en ce moment. Que conclure ?
+en: Premise: The bakery opens at six every morning. Hypothesis: The bakery is closed in the morning. Entailment, neutral or contradiction?
+en: Do these two sentences mean the same thing? 1: The train left before noon. 2: Before noon, the train had already left.
+en: Sentence 1: Anna adopted a cat last spring. Sentence 2: Anna has a pet. Does the first sentence entail the second?
+en: Are these paraphrases? "Tom sold his car to Lucy." and "Lucy sold her car to Tom." Answer yes or no.
+en: Premise: My uncle runs every morning. Hypothesis: My uncle is training for a marathon. Answer with entailment, neutral or contradiction.
+en: Does "All the shops were closed on Sunday" contradict "I bought bread at the shop on Sunday"?
+en: 1: The meeting was moved to Friday. 2: The meeting will take place on Friday. Same meaning? Answer with one word.
+en: Compare these sentences: "The bridge was built in 1890" and "The bridge is more than a century old". Does one follow from the other?
+test en: Premise: The library is closed for the holidays. Hypothesis: You cannot borrow books from the library right now. What is the relation?

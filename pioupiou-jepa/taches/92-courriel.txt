@@ -1,0 +1,736 @@
+# © 2026 Tony dev web. Licence PolyForm Noncommercial 1.0.0 (voir LICENSE).
+# Famille « courriel » : La messagerie : nouveau message, non lus, transférer, archiver, absence, signature, tri.
+# Format : voir taches/LISEZMOI.txt. « disponible: non » = reconnue mais pas encore faisable.
+
+groupe: E-mails
+
+tache: courriel.nouveau
+disponible: non
+prevu: court
+fr: Nouveau message.
+fr: Ouvre un nouveau message.
+fr: Ouvre-moi un mail vierge.
+fr: Nouveau mail vide.
+fr: Lance la fenêtre de rédaction d'un nouveau mail.
+fr: Tu peux ouvrir un nouveau message vide ?
+fr: Peux-tu m'ouvrir une fenêtre « nouveau message » ?
+fr: Je veux commencer un nouveau mail, ouvre-le juste.
+fr: J'aimerais un brouillon vierge dans ma messagerie.
+fr: Crée un brouillon vide.
+fr: Ouvre un message vierge, je l'écrirai moi-même.
+fr: Affiche un nouveau courriel vide.
+fr: Clique sur « nouveau message » pour moi.
+fr: Ouvre la composition d'un mail.
+fr: Un mail vierge stp.
+fr: Démarre un nouveau message dans la messagerie.
+fr: Prépare-moi une page blanche de mail, sans rien dedans.
+fr: Ouvre un nouveau courriel, je tape le texte après.
+fr: Ouvre une fenêtre de mail vide, s'il te plaît.
+fr: Nouveau courriel.
+fr: J'ai un truc à écrire, ouvre-moi juste une fenêtre de mail vide.
+fr: Donne-moi un formulaire de mail vierge, je m'occupe du reste.
+fr: Je ne sais pas encore à qui j'écris, ouvre juste un message vide.
+fr: Lance-moi la fenêtre de rédaction.
+fr: Il me faut une fenêtre de composition vide.
+fr: Dis-moi quand le message vierge est ouvert, je dicterai ensuite.
+fr: Fenêtre de rédaction vide, s'il vous plaît.
+fr: Avant la réunion, ouvre-moi un courriel vierge que je remplirai.
+fr: Fais apparaître un nouveau message, tous les champs vides.
+fr: Ouvre l'éditeur de mail sans destinataire ni texte.
+fr: Je veux juste l'écran « écrire un message », vide.
+fr: Prépare-moi un courriel neuf sans rien remplir.
+test fr: Je voudrais un nouveau mail vierge à l'écran.
+en: New message.
+en: Open a new email.
+en: Open a blank email.
+en: Start a new message in my mail app.
+en: Can you open a blank compose window?
+en: Could you start an empty draft for me?
+en: I need a blank email, I'll write it myself.
+en: Hit compose for me.
+en: Bring up a new empty message.
+en: Compose window, please.
+en: New blank draft.
+en: Pop open a fresh email.
+en: I've got something to write, just open a blank message for me.
+en: Bring up the compose screen, I'll type it myself.
+en: I'd like an empty email window with nothing filled in.
+en: Please open a fresh compose window.
+en: Tell me when the blank draft is up, I'll dictate it.
+en: Before my meeting, pull up an empty email I can fill in later.
+en: Fire up a new blank mail.
+test en: Open an empty email so I can type it.
+
+tache: courriel.non_lus
+disponible: non
+prevu: court
+fr: Mails non lus.
+fr: Montre-moi mes mails non lus.
+fr: Lis-moi mes messages non lus.
+fr: J'ai des mails non lus ?
+fr: Combien de courriels non lus ?
+fr: Affiche les e-mails que je n'ai pas encore lus.
+fr: Tu peux me lire les nouveaux mails ?
+fr: Peux-tu m'afficher les messages pas encore ouverts ?
+fr: Je veux voir mes non lus.
+fr: J'aimerais qu'on passe en revue mes mails non lus.
+fr: Quels mails je n'ai pas lus ?
+fr: Liste les courriels non lus de ma boîte.
+fr: Lis à voix haute mes derniers mails non lus.
+fr: Y a des nouveaux messages dans ma boîte ?
+fr: Mes non lus stp.
+fr: Ouvre les mails pas encore lus.
+fr: Montre seulement les messages non ouverts.
+fr: Fais défiler mes courriels non lus.
+fr: Les mails non lus, s'il te plaît.
+fr: Filtre ma boîte sur les non lus.
+fr: J'ai l'impression d'avoir raté des messages, qu'est-ce que je n'ai pas encore ouvert ?
+fr: Il reste du courrier pas lu dans ma boîte ?
+fr: Dis-moi s'il y a des mails que je n'ai pas encore vus.
+fr: Je rentre de vacances, montre-moi tout ce que je n'ai pas encore lu.
+fr: Combien de messages en gras dans ma boîte ?
+fr: J'aimerais connaître le nombre de courriels pas encore consultés.
+fr: Fais-moi la lecture des messages que je n'ai pas ouverts.
+fr: Quels courriels attendent encore d'être lus ?
+fr: Masque les mails déjà lus, garde les autres.
+fr: Le compteur de non lus, il en est où ?
+fr: Ma pastille de mails non lus affiche combien ?
+test fr: Tu me montres les e-mails que j'ai pas encore ouverts ?
+en: Unread emails.
+en: Show me my unread emails.
+en: Read me my unread messages.
+en: Do I have any unread mail?
+en: How many unread emails have I got?
+en: Can you list the emails I haven't opened yet?
+en: Could you read out my new messages?
+en: I want to see my unread mail.
+en: Filter my inbox to unread only.
+en: What's still unread in my inbox?
+en: Go through my unread emails with me.
+en: Just the unread ones, please.
+en: I think I've missed some messages, what haven't I opened yet?
+en: Is there any mail I haven't looked at?
+en: Tell me how many emails are sitting unread.
+en: I'm back from holiday, show me everything I haven't read.
+en: Hide the read ones and keep the rest.
+en: What's my unread count?
+en: Read out anything I haven't seen yet, please.
+test en: Show me the emails I haven't read yet.
+
+tache: courriel.resume_jour
+disponible: non
+prevu: court
+fr: Quoi de neuf dans mes mails aujourd'hui ?
+fr: Résume ma boîte de réception du jour.
+fr: Fais-moi le point sur mes mails d'aujourd'hui.
+fr: Résumé des mails du jour.
+fr: Qu'est-ce que j'ai reçu aujourd'hui comme courriels ?
+fr: Tu peux résumer les messages arrivés aujourd'hui ?
+fr: Peux-tu me faire un récap de ma messagerie de la journée ?
+fr: Je veux un résumé de ma boîte mail du jour.
+fr: J'aimerais savoir en bref ce qui est arrivé dans mes mails aujourd'hui.
+fr: Récap de la boîte de réception.
+fr: Ça dit quoi, mes mails de ce matin ?
+fr: Résume-moi tout ce que j'ai reçu depuis ce matin.
+fr: Point mails du jour stp.
+fr: Fais la synthèse des courriels reçus aujourd'hui.
+fr: Donne-moi les grandes lignes de ma boîte de réception aujourd'hui.
+fr: Il s'est passé quoi dans ma messagerie aujourd'hui ?
+fr: En deux mots, quels mails importants aujourd'hui ?
+fr: Résume les messages reçus le {jour}.
+fr: Revue rapide de mes e-mails du jour.
+fr: Fais le tour de ma boîte de réception d'aujourd'hui.
+fr: J'ai pas eu le temps d'ouvrir ma messagerie de la journée, raconte-moi l'essentiel.
+fr: Dis-moi en gros ce qui est tombé dans ma boîte aujourd'hui.
+fr: Je sors d'une journée de réunions, qu'est-ce que j'ai manqué côté mails ?
+fr: Fais-moi un bulletin de ma boîte mail du jour.
+fr: Brief de mes courriels d'aujourd'hui.
+fr: J'aimerais un condensé des messages de la journée.
+fr: Raconte-moi ma journée côté courrier électronique.
+fr: Le topo de mes mails du jour, s'il te plaît.
+fr: Avant de partir ce soir, fais-moi la synthèse de ma messagerie.
+fr: Qu'est-ce qui est arrivé d'important par mail depuis ce matin ?
+fr: Résume en trois points ce que j'ai reçu aujourd'hui.
+test fr: Raconte-moi en bref les mails reçus aujourd'hui.
+en: What's new in my inbox today?
+en: Summarise today's emails.
+en: Give me a rundown of my inbox for today.
+en: Today's email summary.
+en: What did I get by email today?
+en: Can you sum up the messages that came in today?
+en: Could you give me a quick recap of my mail this morning?
+en: I want a digest of today's inbox.
+en: Brief me on my emails from today.
+en: Anything important in my mail today?
+en: Inbox recap, please.
+en: Summarize what landed in my inbox since this morning.
+en: I've been in meetings all day, what did I miss in my inbox?
+en: Tell me the gist of today's emails.
+en: Give me a daily digest of my mail.
+en: Before I log off, run me through today's inbox.
+en: What came in by email today, in a nutshell?
+en: I'd like a quick overview of the mail I got today.
+en: Catch me up on today's emails.
+test en: Give me a short overview of the emails I got today.
+
+tache: courriel.repondre_tous
+disponible: non
+prevu: court
+fr: Réponds à tous.
+fr: Répondre à tous.
+fr: Fais une réponse à tous sur ce mail.
+fr: Réponds à tout le monde dans le fil.
+fr: Réponds à tous les destinataires.
+fr: Tu peux répondre à tous ?
+fr: Peux-tu faire « répondre à tous » sur ce message ?
+fr: Je veux répondre à toutes les personnes en copie.
+fr: J'aimerais répondre à tous au sujet de {objet}.
+fr: Réponds à tous : {texte}
+fr: Réponse à tous stp.
+fr: Mets tout le monde dans la réponse.
+fr: Réponds à l'ensemble des destinataires du mail de {personne}.
+fr: Garde tout le monde en copie et réponds.
+fr: Réponds à tous en remerciant pour {objet}.
+fr: Une réponse groupée à tout le monde.
+fr: Réponds au fil en entier, pas juste à l'expéditeur.
+fr: Clique sur « répondre à tous ».
+fr: Réponds à toute la liste, s'il te plaît.
+fr: Fais un reply all.
+fr: Il y a six personnes en copie, je veux que ma réponse parte à toutes.
+fr: N'oublie personne dans la réponse, tout le monde doit la recevoir.
+fr: Réponds en incluant tous ceux qui étaient en copie.
+fr: Ma réponse doit aller à l'expéditeur et à toutes les personnes en copie.
+fr: J'aimerais que toute l'équipe en copie reçoive ma réponse.
+fr: Réponds à la cantonade sur ce mail.
+fr: Réponse collective à ce message.
+fr: Réponds en gardant la liste complète des destinataires.
+fr: Ne réponds pas qu'à l'expéditeur, mets aussi les autres.
+fr: Réponds à tous ceux qui sont dans la boucle.
+test fr: Envoie une réponse à tout le monde sur ce fil.
+en: Reply all.
+en: Reply to all on this email.
+en: Reply to everyone in the thread.
+en: Can you reply all?
+en: Could you hit reply all on this message?
+en: I want to reply to everyone who's copied in.
+en: Reply all about {objet}.
+en: Reply all: {texte}
+en: Keep everyone in the loop and reply.
+en: Respond to all the recipients of {personne}'s email.
+en: Answer the whole thread, not just the sender.
+en: Reply-all, please.
+en: There are six people copied in, my reply needs to reach all of them.
+en: Don't drop anyone from the reply.
+en: Reply to the sender and everyone on cc.
+en: Tell everyone on this thread: {texte}
+en: Please reply to the whole group.
+en: Answer everybody on the chain, not just the sender.
+en: Hit reply-all and keep the cc list.
+test en: Send a reply to everybody on this thread.
+
+tache: courriel.transferer
+disponible: non
+prevu: court
+fr: Transfère ce mail à {personne}.
+fr: Fais suivre ce message à {personne}.
+fr: Transfère-le à {destinataire}.
+fr: Transférer à {personne}.
+fr: Tu peux transférer ce courriel à {personne} ?
+fr: Peux-tu faire suivre le mail de {personne} à {destinataire} ?
+fr: Je veux transférer ce message à {destinataire}.
+fr: J'aimerais faire suivre ce mail à mon collègue.
+fr: Transfère le mail sur {objet} à {personne}.
+fr: Fais passer ce mail à {personne}.
+fr: Transfert à {destinataire} stp.
+fr: Renvoie ce courriel tel quel à {personne}.
+fr: Transfère-moi ça à {personne} avec la pièce jointe.
+fr: Fais suivre à {destinataire} en ajoutant : {texte}
+fr: Transfère ce message.
+fr: Transfère le dernier mail reçu à {personne}.
+fr: Fais suivre la conversation à {destinataire}.
+fr: Fais-le suivre à toute l'équipe.
+fr: Transfère ce message à {personne}, s'il te plaît.
+fr: Ce mail, transfère-le à {destinataire}.
+fr: {personne} a besoin de voir ce mail, envoie-le-lui.
+fr: Ce message concerne plutôt {personne}, fais-le-lui parvenir.
+fr: Réexpédie ce courriel à {destinataire}.
+fr: Mets {personne} au courant en lui transmettant ce mail.
+fr: Transmets ce message à {destinataire}.
+fr: J'aimerais que {personne} reçoive aussi ce mail tel quel.
+fr: Fais passer cette conversation à la compta.
+fr: Ce mail n'est pas pour moi, redirige-le vers {destinataire}.
+fr: Renvoie le message de {personne} à {destinataire}.
+fr: Partage ce courriel avec {personne} par mail.
+fr: Fais un transfert de ce message à {personne}, avec un petit mot : {texte}
+test fr: Fais suivre ce courriel à {personne} sans rien changer.
+en: Forward this email to {personne}.
+en: Forward it to {destinataire}.
+en: Can you forward this message to {personne}?
+en: Could you pass this email on to {destinataire}?
+en: I want to forward the email about {objet} to {personne}.
+en: Forward to {personne}.
+en: Send this on to {personne} with the attachment.
+en: Forward the last email I got to {destinataire}.
+en: Fwd this to the whole team.
+en: Forward this to {personne} and add: {texte}
+en: Forward the thread to {destinataire}, please.
+en: Pass this message along to {personne}.
+en: {personne} needs to see this email, send it over to them.
+en: This one's really for {personne}, pass it on.
+en: Redirect this email to {destinataire}.
+en: Bring {personne} up to speed by forwarding this message.
+en: I'd like {destinataire} to get a copy of this email as is.
+en: Re-send {personne}'s message to {destinataire}.
+test en: Please forward that mail on to {personne}.
+
+tache: courriel.archiver
+disponible: non
+prevu: court
+fr: Archive ce mail.
+fr: Archive ce message.
+fr: Archiver.
+fr: Mets ce courriel aux archives.
+fr: Archive tous les mails lus.
+fr: Tu peux archiver ce message ?
+fr: Peux-tu archiver les mails de {personne} ?
+fr: Je veux archiver les vieux mails.
+fr: J'aimerais archiver tout ce qui date d'avant {date}.
+fr: Archive les messages sur {objet}.
+fr: Range ce mail dans les archives.
+fr: Archivage de ce courriel stp.
+fr: Sors ce mail de la boîte de réception sans le supprimer.
+fr: Archive la conversation avec {personne}.
+fr: Archive les mails de plus d'un mois.
+fr: Vide ma boîte de réception en archivant tout.
+fr: Archive celui-là.
+fr: Mets les mails traités aux archives.
+fr: Archive les e-mails de la semaine dernière.
+fr: Archive ces messages, s'il te plaît.
+fr: Ma boîte de réception déborde, range ce qui est traité sans rien effacer.
+fr: Je ne veux pas supprimer ce mail, juste qu'il disparaisse de la boîte de réception.
+fr: Classe ce message dans « Tous les messages ».
+fr: Mets de côté ce courriel, je n'en ai plus besoin dans la boîte.
+fr: Fais disparaître ce fil de ma boîte de réception, mais garde-le.
+fr: J'ai fini avec ce mail, range-le aux archives.
+fr: Envoie aux archives les conversations terminées.
+fr: Boîte de réception à zéro : archive le reste.
+fr: Archive les échanges avec {client}.
+fr: Dis-moi comment archiver ce message, ou fais-le pour moi.
+fr: Conserve ce mail mais sors-le de ma vue.
+test fr: Envoie ce mail aux archives, je n'en ai plus besoin.
+en: Archive this email.
+en: Archive this message.
+en: Archive.
+en: Can you archive all read emails?
+en: Could you archive the emails from {personne}?
+en: I want to archive my old emails.
+en: Archive everything from before {date}.
+en: Archive the thread with {personne}.
+en: Move this out of my inbox without deleting it.
+en: Archive the messages about {objet}.
+en: Archive anything older than a month.
+en: Archive that one, please.
+en: My inbox is overflowing, tidy away what's done without deleting anything.
+en: I don't want to delete this email, just get it out of my inbox.
+en: Inbox zero: archive the rest.
+en: Archive my conversations with {client}.
+en: Keep this email but get it out of sight.
+en: Please stash these threads in the archive.
+test en: Send this email to the archive, I'm done with it.
+
+tache: courriel.trier_pubs
+disponible: non
+prevu: court
+fr: Trie les pubs dans mes mails.
+fr: Supprime les newsletters de ma boîte.
+fr: Vire les spams.
+fr: Fais le ménage dans les pubs de ma messagerie.
+fr: Mails publicitaires à la corbeille.
+fr: Tu peux trier les mails de pub ?
+fr: Peux-tu enlever les newsletters de ma boîte de réception ?
+fr: Je veux me débarrasser des spams.
+fr: J'aimerais que les pubs n'encombrent plus ma boîte mail.
+fr: Range les newsletters dans un dossier à part.
+fr: Supprime tous les mails promotionnels.
+fr: Nettoie ma boîte des courriels indésirables.
+fr: Fais le tri entre les vrais mails et la pub.
+fr: Les spams, à la poubelle stp.
+fr: Isole les lettres d'information et les promos.
+fr: Débarrasse-moi des mails commerciaux.
+fr: Trie les indésirables.
+fr: Mets les pubs de {site} en spam.
+fr: Efface les newsletters que je ne lis jamais.
+fr: Ménage dans les pubs.
+fr: Ma boîte est envahie de promos, fais le ménage.
+fr: Je reçois trop de pub des magasins, débarrasse-m'en.
+fr: Désabonne-moi des newsletters que je n'ouvre jamais.
+fr: Il y a plein de mails de démarchage, mets-les aux indésirables.
+fr: J'en ai marre des offres commerciales dans mes mails.
+fr: Filtre les mails publicitaires vers le dossier promotions.
+fr: Envoie les courriels de marketing dans le dossier spam.
+fr: Les lettres d'info de {site}, je n'en veux plus dans ma boîte.
+fr: Fais un tri pour enlever le courrier indésirable.
+fr: Repère les pourriels dans ma messagerie et vire-les.
+fr: Nettoie les réclames de ma boîte de réception.
+fr: Écarte les mails de soldes et de promotions.
+test fr: Enlève toutes les promos et les spams de mes mails.
+en: Sort out the ads in my inbox.
+en: Delete the newsletters from my inbox.
+en: Get rid of the spam.
+en: Clean up promotional emails.
+en: Can you sort the marketing emails?
+en: Could you bin all the newsletters?
+en: I want to clear out the junk mail.
+en: Move the newsletters to a separate folder.
+en: Mark emails from {site} as spam.
+en: Separate real emails from the promos.
+en: Junk mail cleanup, please.
+en: Trash the promo emails I never read.
+en: My inbox is flooded with promos, clean it up.
+en: I get far too many shop adverts by email, get rid of them.
+en: Unsubscribe me from the newsletters I never open.
+en: Send the marketing emails to the junk folder.
+en: I'm sick of sales offers clogging up my mail.
+en: Filter out the spammy stuff.
+en: Bin the mailing-list clutter, please.
+test en: Remove all the spam and promotions from my mail.
+
+tache: courriel.message_absence
+disponible: non
+prevu: court
+fr: Active mon message d'absence.
+fr: Mets une réponse automatique.
+fr: Message d'absence.
+fr: Active la réponse automatique, je suis en congés.
+fr: Tu peux mettre un message d'absence jusqu'au {jour} ?
+fr: Peux-tu activer le répondeur de ma messagerie ?
+fr: Je veux une réponse automatique pendant mes vacances.
+fr: J'aimerais un message d'absence du {date} au {jour}.
+fr: Mets un mot d'absence sur mes mails : {texte}
+fr: Je pars en vacances, active l'absence sur ma boîte mail.
+fr: Réponse auto pour mes congés stp.
+fr: Programme un message d'absence pour {duree}.
+fr: Préviens automatiquement ceux qui m'écrivent que je suis absent.
+fr: Active le gestionnaire d'absence.
+fr: Mets en place une réponse automatique « absent du bureau ».
+fr: Je suis en arrêt, active un message d'absence.
+fr: Configure une réponse automatique qui renvoie vers {personne}.
+fr: Désactive mon message d'absence.
+fr: Message de congés automatique, s'il te plaît.
+fr: Réponds automatiquement à tous ceux qui m'écrivent que je suis en congé.
+fr: Je serai en déplacement toute la semaine prochaine, que les gens le sachent quand ils m'écrivent.
+fr: Je pars en congé maternité, mets un message automatique.
+fr: Mets un répondeur sur ma boîte mail pendant mon séminaire.
+fr: Je ne lirai pas mes mails jusqu'au {jour}, préviens les expéditeurs.
+fr: Configure l'absence du bureau sur ma messagerie.
+fr: Fais en sorte que chaque mail reçu ait une réponse « je suis absent ».
+fr: J'aimerais un message de congé qui donne le contact de {personne}.
+fr: C'est les vacances d'été, active l'autoréponse.
+fr: Coupe la réponse automatique, je suis de retour.
+fr: Je suis malade demain, mets un message d'indisponibilité.
+fr: Absence du {date} au {jour}, mets le message.
+test fr: Je serai absent {duree}, mets une réponse automatique sur mes mails.
+en: Turn on my out-of-office.
+en: Set up an automatic reply.
+en: Out of office message.
+en: Switch on the auto-reply, I'm on holiday.
+en: Can you set an out-of-office until {jour}?
+en: Could you turn on my vacation responder?
+en: I want an auto-reply while I'm away.
+en: Set an away message from {date} to {jour}.
+en: Set an out-of-office that points people to {personne}.
+en: Turn off my out-of-office.
+en: Auto-reply for my leave, please.
+en: Let anyone who emails me know I'm away for {duree}.
+en: I'll be travelling all next week, let people know when they email me.
+en: I'm off on leave, put an automatic message on my inbox.
+en: I won't be checking email until {jour}, tell the senders.
+en: Mark me as out of the office on email.
+en: I'm back now, switch off the auto-reply.
+en: I'm off sick tomorrow, set an unavailable message.
+en: Summer holidays: turn on the autoresponder.
+test en: I'm off for {duree}, put an automatic reply on my email.
+
+tache: courriel.signature
+disponible: non
+prevu: court
+fr: Change ma signature de mail.
+fr: Crée une signature pour mes e-mails.
+fr: Signature de mail.
+fr: Modifie la signature en bas de mes courriels.
+fr: Tu peux me faire une nouvelle signature mail ?
+fr: Peux-tu mettre à jour ma signature électronique ?
+fr: Je veux une signature avec mon numéro de téléphone.
+fr: J'aimerais une signature plus pro pour mes mails.
+fr: Mets cette signature dans mes mails : {texte}
+fr: Ajoute mon nouveau poste à ma signature.
+fr: Nouvelle signature stp.
+fr: Remplace la signature de mes e-mails.
+fr: Enlève la signature automatique de mes mails.
+fr: Ajoute le logo à ma signature mail.
+fr: Fais une signature avec mon nom, mon poste et le site {site}.
+fr: Ma signature de courriel est périmée, change-la.
+fr: Configure une signature différente pour les réponses.
+fr: Corrige l'adresse dans ma signature.
+fr: Signature des mails à changer, s'il te plaît.
+fr: Mets une signature en bas de chaque mail que j'envoie.
+fr: J'ai changé de numéro, il faut le mettre à jour en bas de mes mails.
+fr: J'ai été promu, change le titre sous mon nom dans mes courriels.
+fr: Mon pied de mail est daté, refais-le.
+fr: Le bloc de coordonnées sous mes messages est faux.
+fr: Ajoute un lien vers {site} sous chaque mail.
+fr: Mets mes réseaux sociaux dans ma signature de messagerie.
+fr: J'aimerais une signature courte pour les mails envoyés depuis le téléphone.
+fr: Retire le « Envoyé depuis mon iPhone » de mes mails.
+fr: Formule de fin automatique : « Cordialement, » puis mon nom.
+fr: La mention sous mon nom dans les e-mails doit changer : {texte}
+fr: Personnalise le bas de mes courriels avec mes coordonnées.
+test fr: Refais la signature qui s'ajoute à la fin de mes mails.
+en: Change my email signature.
+en: Create a signature for my emails.
+en: Email signature.
+en: Can you make me a new email signature?
+en: Could you update the signature at the bottom of my emails?
+en: I want a signature with my phone number.
+en: Use this as my email signature: {texte}
+en: Add my new job title to my signature.
+en: Remove the auto signature from my emails.
+en: Put the company logo in my email signature.
+en: Make a signature with my name, role and {site}.
+en: New signature, please.
+en: I've got a new phone number, update it at the bottom of my emails.
+en: I've been promoted, change the title under my name in my emails.
+en: My email footer is out of date, redo it.
+en: Add a link to {site} under every email.
+en: Get rid of "Sent from my iPhone" at the end of my emails.
+en: I'd like a shorter sign-off block for emails sent from my phone.
+en: Put my social links in my mail signature.
+test en: Redo the signature that goes at the end of my emails.
+
+tache: courriel.reponses_proposees
+disponible: non
+prevu: long
+fr: Propose-moi des réponses toutes faites à ce mail.
+fr: Suggère quelques réponses rapides à ce message.
+fr: Donne-moi trois réponses possibles à ce courriel.
+fr: Réponses suggérées.
+fr: Tu peux me proposer des réponses rapides pour ce mail ?
+fr: Peux-tu suggérer plusieurs façons de répondre au mail de {personne} ?
+fr: Je veux des propositions de réponse à choisir.
+fr: J'aimerais des boutons de réponse rapide sous chaque mail.
+fr: Quelles réponses courtes je pourrais envoyer ?
+fr: Fais-moi des suggestions de réponse : une oui, une non, une peut-être.
+fr: Propose des réponses en un clic.
+fr: Donne-moi des idées de réponse à ce message : {texte}
+fr: Suggestions de réponse stp.
+fr: Prépare des réponses types pour ce mail.
+fr: Quelques propositions de réponse pour {personne}, que je choisisse.
+fr: Offre-moi plusieurs réponses express à ce courriel.
+fr: Des réponses prêtes à envoyer pour ce mail ?
+fr: Propose-moi des réponses éclair, je clique sur la bonne.
+fr: Montre des suggestions de réponse sous ce message.
+fr: Plusieurs choix de réponse, s'il te plaît.
+fr: J'ai pas le temps de rédiger, montre-moi deux ou trois réponses toutes prêtes et je choisis.
+fr: Mets-moi des réponses rapides au choix, genre « Merci ! » ou « Je regarde ça ».
+fr: Quelles options de réponse express tu me proposes pour ce message ?
+fr: Active les suggestions de réponse automatiques sous les mails.
+fr: Donne-moi un éventail de réponses courtes, je prends celle qui me plaît.
+fr: Affiche les petites bulles de réponse rapide comme sur Gmail.
+fr: J'aimerais choisir parmi quelques réponses pré-écrites.
+fr: Sors-moi trois variantes de réponse : une polie, une brève, une enthousiaste.
+fr: Je suis en réunion, dis-moi quelles réponses éclair je pourrais renvoyer d'un tap.
+fr: Des propositions de réponse en un ou deux mots pour ce courriel.
+fr: Plutôt que d'écrire, propose-moi un menu de réponses à piocher.
+fr: Quels choix de réponse instantanée pour le mail de {personne} ?
+test fr: Suggère-moi deux ou trois réponses rapides que je n'ai plus qu'à envoyer.
+en: Suggest some quick replies to this email.
+en: Give me three possible replies to this message.
+en: Smart replies.
+en: Can you suggest ready-made responses for this email?
+en: Could you offer a few reply options for {personne}'s email?
+en: I want reply suggestions to pick from.
+en: Show one-click reply options under each email.
+en: Give me a yes, a no and a maybe reply.
+en: Suggested replies, please.
+en: What short replies could I send to this: {texte}
+en: Propose some canned responses for this email.
+en: Offer me a few instant replies to choose from.
+en: No time to write, show me two or three ready-made replies and I'll pick one.
+en: Give me some one-tap replies like "Thanks!" or "I'll look into it".
+en: What quick-reply options have you got for this message?
+en: Turn on suggested replies under my emails.
+en: I'd like to choose from a handful of pre-written answers.
+en: Offer me a menu of short responses, I'll pick the best one.
+en: I'm in a meeting, what instant replies could I fire back with one click?
+en: Give me three reply variants: polite, brief and upbeat.
+test en: Suggest a couple of quick responses I can just send.
+
+tache: courriel.tri_importance
+disponible: non
+prevu: long
+fr: Trie mes mails par importance.
+fr: Classe mes courriels par priorité.
+fr: Mets les mails importants en premier.
+fr: Mails par ordre de priorité.
+fr: Tu peux trier ma boîte par urgence ?
+fr: Peux-tu repérer les mails prioritaires ?
+fr: Je veux voir d'abord les messages importants.
+fr: J'aimerais que ma boîte de réception soit classée par importance.
+fr: Quels mails sont les plus urgents ?
+fr: Fais remonter les messages importants en haut.
+fr: Sépare les mails urgents des autres.
+fr: Priorise mes e-mails.
+fr: Classe ma messagerie : urgent, important, plus tard.
+fr: Mets en avant les mails de {personne} et des clients.
+fr: Tri par priorité stp.
+fr: Marque les messages importants.
+fr: Range mes mails selon leur importance.
+fr: Lesquels de mes mails dois-je traiter en premier ?
+fr: Un classement de mes courriels par importance, s'il te plaît.
+fr: Fais une boîte prioritaire.
+fr: J'ai trois cents mails, montre-moi seulement ceux qui comptent vraiment.
+fr: Mets en haut de la liste les messages qui ne peuvent pas attendre.
+fr: Dis-moi quels courriels sont vraiment importants aujourd'hui.
+fr: C'est lundi matin, aide-moi à savoir par quels mails commencer.
+fr: Classe ma boîte du plus pressant au moins pressant.
+fr: Quels sont les mails à traiter en priorité absolue ?
+fr: Remonte les messages de mes clients et de mon chef tout en haut.
+fr: Distingue l'essentiel de l'accessoire dans mes courriels.
+fr: Les mails urgents d'abord, le reste après.
+fr: J'aimerais que les messages critiques sautent aux yeux.
+fr: Hiérarchise ma boîte de réception.
+fr: Fais-moi une sélection des mails qui méritent mon attention.
+test fr: Dis-moi quels messages sont prioritaires et mets-les devant.
+en: Sort my emails by importance.
+en: Rank my inbox by priority.
+en: Put the important emails first.
+en: Priority inbox.
+en: Can you sort my mail by urgency?
+en: Could you flag the high-priority emails?
+en: I want to see the important messages first.
+en: Which emails are the most urgent?
+en: Prioritise my emails.
+en: Bump emails from {personne} and clients to the top.
+en: Split my inbox into urgent, important and later.
+en: Which of my emails should I deal with first?
+en: I've got three hundred emails, just show me the ones that matter.
+en: Put the messages that can't wait at the top of the list.
+en: Tell me which emails really count today.
+en: It's Monday morning, where should I start in my inbox?
+en: Order my inbox from most pressing to least.
+en: Pull my boss's and clients' emails to the top.
+en: I'd like the critical messages to stand out.
+en: Triage my inbox for me.
+test en: Tell me which emails matter most and move them to the top.
+
+tache: courriel.sans_reponse
+disponible: non
+prevu: long
+fr: À qui je n'ai pas répondu ?
+fr: Montre-moi les mails restés sans réponse.
+fr: Rappelle-moi si je n'ai pas répondu à {personne}.
+fr: Mails sans réponse.
+fr: Tu peux me signaler les messages auxquels je n'ai pas répondu ?
+fr: Peux-tu repérer les mails que j'ai oubliés ?
+fr: Je veux la liste des courriels en attente de ma réponse.
+fr: J'aimerais être prévenu quand un mail reste sans réponse plus de {duree}.
+fr: Quels messages attendent encore une réponse de ma part ?
+fr: J'ai oublié de répondre à quelqu'un ?
+fr: Signale les mails non répondus depuis {duree}.
+fr: Préviens-moi si un client attend une réponse.
+fr: Les mails auxquels je dois encore répondre stp.
+fr: Fais la liste de ceux qui attendent un retour de moi.
+fr: Alerte-moi si je laisse un mail de {personne} sans réponse.
+fr: Il me reste des réponses en souffrance ?
+fr: Repère les conversations où j'ai pas répondu.
+fr: Mails en attente de réponse.
+fr: Rappelle-moi les messages auxquels je dois répondre, s'il te plaît.
+fr: Qui attend encore une réponse de ma part ?
+fr: J'ai l'impression d'avoir laissé tomber des gens, qui attend de mes nouvelles ?
+fr: Dis-moi quels courriels restent en suspens de mon côté.
+fr: Je dois des réponses à qui ?
+fr: Avant les vacances, vérifie que je n'ai laissé personne sans réponse.
+fr: Liste les fils où la balle est dans mon camp.
+fr: Montre les messages que j'ai lus mais jamais traités.
+fr: J'aimerais savoir quels clients n'ont pas eu de retour de ma part.
+fr: Y a-t-il des mails auxquels j'aurais dû répondre ?
+fr: Mes réponses en retard, s'il te plaît.
+fr: Quels messages de {personne} ai-je laissés en plan ?
+fr: Fais le point sur les mails restés sans suite de mon côté.
+test fr: Dis-moi quels mails j'ai laissés sans réponse cette semaine.
+en: Who haven't I replied to?
+en: Show me the emails I never answered.
+en: Remind me if I haven't replied to {personne}.
+en: Unanswered emails.
+en: Can you flag messages I haven't responded to?
+en: Could you spot the emails I forgot to answer?
+en: I want a list of emails still waiting on my reply.
+en: Let me know when an email goes unanswered for {duree}.
+en: Did I forget to get back to anyone?
+en: Which messages are still waiting for a response from me?
+en: Alert me if a client is waiting on a reply.
+en: Emails awaiting my reply, please.
+en: I feel like I've left people hanging, who's waiting to hear from me?
+en: Which threads have the ball in my court?
+en: Who do I owe a reply to?
+en: Before I go on holiday, check I haven't left anyone without an answer.
+en: Tell me which clients haven't heard back from me.
+en: What emails have I read but never answered?
+en: My overdue replies, please.
+test en: Tell me which emails I left without a reply this week.
+
+tache: courriel.relance_auto
+disponible: non
+prevu: long
+fr: Relance automatiquement si on ne me répond pas.
+fr: Envoie une relance si {personne} ne répond pas d'ici {jour}.
+fr: Relance auto.
+fr: Programme une relance pour ce mail.
+fr: Tu peux relancer {personne} tout seul s'il ne répond pas ?
+fr: Peux-tu envoyer un rappel automatique si je n'ai pas de réponse sous {duree} ?
+fr: Je veux des relances automatiques pour mes devis.
+fr: J'aimerais que tu relances les clients qui ne répondent pas.
+fr: Si pas de réponse dans {duree}, relance.
+fr: Mets une relance automatique sur ce message.
+fr: Relance {client} automatiquement pour {objet}.
+fr: Fais une relance toute seule si mon mail reste sans retour.
+fr: Relance programmée stp.
+fr: Renvoie un petit rappel si {personne} n'a pas répondu {jour}.
+fr: Active les relances sur les mails envoyés sans réponse.
+fr: Programme un suivi automatique si personne ne me répond.
+fr: Relance pour moi les gens qui ne m'ont pas répondu.
+fr: Rappel automatique au destinataire s'il ne répond pas.
+fr: Relance {destinataire} dans {duree} si rien ne bouge.
+fr: Une relance automatique, s'il te plaît.
+fr: J'ai écrit à {client}, s'il ne réagit pas sous {duree}, renvoie-lui un mot tout seul.
+fr: Ne me laisse pas oublier de rattraper {personne} : relance-le automatiquement.
+fr: Programme un mail de rappel automatique pour {destinataire} en cas de silence radio.
+fr: Mets les relances en pilote automatique sur mes mails envoyés.
+fr: Si {personne} ne m'a pas répondu {jour}, renvoie-lui un petit mot de suivi.
+fr: J'aimerais un suivi automatique de mes candidatures sans réponse.
+fr: Relance {client} en douceur, automatiquement, dans une semaine.
+fr: Après {duree} sans nouvelles, envoie un rappel tout seul.
+fr: Automatise les relances de mes mails restés sans retour.
+fr: Tu peux renvoyer un rappel par mail à {destinataire} sans que j'y pense ?
+fr: Relance automatique tous les {duree} jusqu'à ce qu'on me réponde.
+test fr: S'il ne m'a pas répondu d'ici {jour}, renvoie-lui un rappel tout seul.
+en: Follow up automatically if nobody replies.
+en: Send a follow-up if {personne} hasn't answered by {jour}.
+en: Auto follow-up.
+en: Schedule a follow-up for this email.
+en: Can you chase {personne} automatically if they don't reply?
+en: Could you send an automatic nudge if I get no reply within {duree}?
+en: I want automatic reminders on my quotes.
+en: If there's no answer in {duree}, follow up.
+en: Set an automatic follow-up on this message.
+en: Chase {client} about {objet} automatically.
+en: Nudge people who haven't got back to me.
+en: Automatic follow-up, please.
+en: I emailed {client}; if they don't respond within {duree}, send them a nudge on your own.
+en: Don't let me forget to chase {personne}, follow up automatically.
+en: Put follow-ups on autopilot for my sent emails.
+en: If {personne} hasn't answered by {jour}, send a gentle reminder automatically.
+en: I'd like automatic follow-ups on my job applications.
+en: Keep chasing every {duree} until someone replies.
+en: Please set up auto-reminders for emails that go unanswered.
+test en: If they haven't written back by {jour}, send them a reminder on its own.

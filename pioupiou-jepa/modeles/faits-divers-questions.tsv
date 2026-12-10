@@ -1,0 +1,185 @@
+# © 2026 Tony dev web. Licence PolyForm Noncommercial 1.0.0 (voir LICENSE).
+# Une question type par fiche de faits-divers.tsv (même ordre, mêmes mots-clés) : mots-clés | question.
+# Le JEPA compare le sens de la question posée à ces questions types (faits.rs, fait_par_le_sens).
+gaz+plantes+absorb	Quel gaz les plantes absorbent-elles ?
+gas+plants+absorb	Which gas do plants absorb?
+gaz+plantes+rejet	Quel gaz les plantes rejettent-elles ?
+gas+plants+release	Which gas do plants release?
+plus+grande+planete	Quelle est la plus grande planète ?
+largest+planet	What is the largest planet?
+plus+petite+planete	Quelle est la plus petite planète ?
+smallest+planet	What is the smallest planet?
+planete+plus+proche+soleil	Quelle est la planète la plus proche du Soleil ?
+planet+closest+sun	Which planet is closest to the Sun?
+planete+rouge	Quelle est la planète rouge ?
+red+planet	Which planet is the red planet?
+formule+chimique+eau	Quelle est la formule chimique de l'eau ?
+chemical+formula+water	What is the chemical formula of water?
+formule+chimique+sel	Quelle est la formule chimique du sel ?
+chemical+formula+table+salt	What is the chemical formula of table salt?
+plus+haute+montagne	Quelle est la plus haute montagne du monde ?
+highest+mountain	What is the highest mountain in the world?
+tallest+mountain	What is the tallest mountain in the world?
+plus+grand+ocean	Quel est le plus grand océan ?
+largest+ocean	What is the largest ocean?
+plus+grand+desert+chaud	Quel est le plus grand désert chaud ?
+largest+hot+desert	What is the largest hot desert?
+peint+joconde	Qui a peint la Joconde ?
+painted+mona+lisa	Who painted the Mona Lisa?
+peint+nuit+etoilee	Qui a peint La Nuit étoilée ?
+painted+starry+night	Who painted The Starry Night?
+peint+guernica	Qui a peint Guernica ?
+painted+guernica	Who painted Guernica?
+decouvert+penicilline	Qui a découvert la pénicilline ?
+discovered+penicillin	Who discovered penicillin?
+theorie+relativite	Qui a formulé la théorie de la relativité ?
+theory+relativity	Who developed the theory of relativity?
+lois+mouvement+newton	Qui a énoncé les lois du mouvement de Newton ?
+gravitation+universelle	Qui a découvert la gravitation universelle ?
+invente+telephone	Qui a inventé le téléphone ?
+invented+telephone	Who invented the telephone?
+invente+ampoule	Qui a inventé l'ampoule ?
+invented+light+bulb	Who invented the light bulb?
+invente+imprimerie	Qui a inventé l'imprimerie ?
+invented+printing+press	Who invented the printing press?
+premier+homme+lune	Qui est le premier homme sur la Lune ?
+first+person+moon	Who was the first person on the Moon?
+first+man+moon	Who was the first man on the Moon?
+premier+homme+espace	Qui est le premier homme dans l'espace ?
+first+human+space	Who was the first human in space?
+first+person+space	Who was the first person in space?
+ebullition+eau	Quelle est la température d'ébullition de l'eau ?
+boiling+point+water	What is the boiling point of water?
+congelation+eau	Quelle est la température de congélation de l'eau ?
+freezing+point+water	What is the freezing point of water?
+vitesse+lumiere	Quelle est la vitesse de la lumière ?
+speed+light	What is the speed of light?
+combien+os+corps+humain+adulte	Combien d'os compte le corps humain adulte ?
+how+many+bones+adult+human	How many bones are in the adult human body?
+combien+cotes+hexagone	Combien de côtés a un hexagone ?
+how+many+sides+hexagon	How many sides does a hexagon have?
+combien+cotes+octogone	Combien de côtés a un octogone ?
+how+many+sides+octagon	How many sides does an octagon have?
+combien+jours+annee+bissextile	Combien de jours compte une année bissextile ?
+how+many+days+leap+year	How many days are in a leap year?
+combien+minutes+heure	Combien de minutes dans une heure ?
+how+many+minutes+hour	How many minutes are in an hour?
+combien+secondes+heure	Combien de secondes dans une heure ?
+how+many+seconds+hour	How many seconds are in an hour?
+combien+planetes+systeme+solaire	Combien de planètes compte le système solaire ?
+how+many+planets+solar+system	How many planets are in the solar system?
+satellite+naturel+terre	Quel est le satellite naturel de la Terre ?
+natural+satellite+earth	What is Earth's natural satellite?
+plus+grand+mammifere	Quel est le plus grand mammifère ?
+largest+mammal	What is the largest mammal?
+plus+grand+organe+corps+humain	Quel est le plus grand organe du corps humain ?
+largest+organ+human+body	What is the largest organ of the human body?
+monnaie+japon	Quelle est la monnaie du Japon ?
+currency+japan	What is the currency of Japan?
+monnaie+royaume+uni	Quelle est la monnaie du Royaume-Uni ?
+currency+united+kingdom	What is the currency of the United Kingdom?
+langue+officielle+bresil	Quelle est la langue officielle du Brésil ?
+official+language+brazil	What is the official language of Brazil?
+racine+carree+144	Quelle est la racine carrée de 144 ?
+square+root+144	What is the square root of 144?
+valeur+pi+approchee	Quelle est la valeur approchée de pi ?
+revolution+francaise+commen	Quand a commencé la Révolution française ?
+quelle annee+revolution+francaise	En quelle année a eu lieu la Révolution française ?
+french+revolution+begin	When did the French Revolution begin?
+french+revolution+start	When did the French Revolution start?
+prise+bastille	Quelle est la date de la prise de la Bastille ?
+seconde+guerre+mondiale+commen	Quand a commencé la Seconde Guerre mondiale ?
+seconde+guerre+mondiale+fini	Quand a fini la Seconde Guerre mondiale ?
+seconde+guerre+mondiale+termin	Quand s'est terminée la Seconde Guerre mondiale ?
+world war ii+end	When did World War II end?
+second world war+end	When did the Second World War end?
+premiere+guerre+mondiale+commen	Quand a commencé la Première Guerre mondiale ?
+premiere+guerre+mondiale+fini	Quand a fini la Première Guerre mondiale ?
+premiere+guerre+mondiale+termin	Quand s'est terminée la Première Guerre mondiale ?
+world war i+end	When did World War I end?
+first world war+end	When did the First World War end?
+mur+berlin+tomb	Quand le mur de Berlin est-il tombé ?
+chute+mur+berlin	Quelle est la date de la chute du mur de Berlin ?
+berlin wall+fall	When did the Berlin Wall fall?
+homme+march+lune+annee	En quelle année l'homme a-t-il marché sur la Lune ?
+quand+homme+march+lune	Quand l'homme a-t-il marché sur la Lune ?
+plus+long+fleuve+france	Quel est le plus long fleuve de France ?
+longest+river+france	What is the longest river in France?
+plus+haut+sommet+monde	Quel est le plus haut sommet du monde ?
+plus+haut+sommet+france	Quel est le plus haut sommet de France ?
+plus+haute+montagne+france	Quelle est la plus haute montagne de France ?
+highest+mountain+france	What is the highest mountain in France?
+combien+departements+france	Combien y a-t-il de départements en France ?
+combien+regions+france	Combien y a-t-il de régions en France ?
+combien+lettres+alphabet	Combien y a-t-il de lettres dans l'alphabet ?
+combien+os+corps+humain	Combien d'os a le corps humain ?
+how+many+bones+human+body	How many bones are in the human body?
+temperature+eau+bout	À quelle température l'eau bout-elle ?
+temperature+water+boil	At what temperature does water boil?
+temperature+eau+gel	À quelle température l'eau gèle-t-elle ?
+temperature+water+freez	At what temperature does water freeze?
+langue+parle+bresil	Quelle langue parle-t-on au Brésil ?
+language+spoken+brazil	What language is spoken in Brazil?
+compos+quatre+saisons	Qui a composé Les Quatre Saisons ?
+composed+four+seasons	Who composed The Four Seasons?
+compos+flute+enchantee	Qui a composé La Flûte enchantée ?
+composed+magic+flute	Who composed The Magic Flute?
+compos+carmen	Qui a composé Carmen ?
+composed+carmen	Who composed Carmen?
+compos+bolero	Qui a composé le Boléro ?
+peint+chapelle+sixtine+plafond	Qui a peint le plafond de la chapelle Sixtine ?
+painted+sistine+chapel+ceiling	Who painted the Sistine Chapel ceiling?
+peint+nympheas	Qui a peint Les Nymphéas ?
+painted+scream	Who painted The Scream?
+sculpt+penseur	Qui a sculpté Le Penseur ?
+decouvert+radium	Qui a découvert le radium ?
+discovered+radium	Who discovered radium?
+invente+vaccin+rage	Qui a inventé le vaccin contre la rage ?
+invented+world wide web	Who invented the World Wide Web?
+invente+braille	Qui a inventé le braille ?
+indicatif+telephonique+belgique	Quel est l'indicatif téléphonique de la Belgique ?
+indicatif+telephonique+suisse	Quel est l'indicatif téléphonique de la Suisse ?
+indicatif+telephonique+france	Quel est l'indicatif téléphonique de la France ?
+monnaie+suisse	Quelle est la monnaie de la Suisse ?
+currency+switzerland	What is the currency of Switzerland?
+monnaie+etats+unis	Quelle est la monnaie des États-Unis ?
+currency+united+states	What is the currency of the United States?
+monnaie+chine	Quelle est la monnaie de la Chine ?
+currency+china	What is the currency of China?
+monnaie+inde	Quelle est la monnaie de l'Inde ?
+currency+india	What is the currency of India?
+monnaie+maroc	Quelle est la monnaie du Maroc ?
+monnaie+tunisie	Quelle est la monnaie de la Tunisie ?
+monnaie+algerie	Quelle est la monnaie de l'Algérie ?
+monnaie+canada	Quelle est la monnaie du Canada ?
+currency+canada	What is the currency of Canada?
+monnaie+mexique	Quelle est la monnaie du Mexique ?
+monnaie+bresil	Quelle est la monnaie du Brésil ?
+monnaie+suede	Quelle est la monnaie de la Suède ?
+monnaie+turquie	Quelle est la monnaie de la Turquie ?
+storming+bastille	What is the date of the storming of the Bastille?
+world war ii+start	When did World War II start?
+second world war+start	When did the Second World War start?
+world war i+start	When did World War I start?
+first world war+start	When did the First World War start?
+man+land+moon+year	What year did man land on the Moon?
+when+man+walk+moon	When did man walk on the Moon?
+how+many+departments+france	How many departments are there in France?
+how+many+regions+france	How many regions are there in France?
+how+many+letters+alphabet	How many letters are in the alphabet?
+highest+peak+world	What is the highest peak in the world?
+composed+bolero	Who composed Boléro?
+painted+water lilies	Who painted Water Lilies?
+sculpted+thinker	Who sculpted The Thinker?
+invented+rabies+vaccine	Who invented the rabies vaccine?
+invented+braille	Who invented braille?
+calling+code+belgium	What is the calling code for Belgium?
+calling+code+switzerland	What is the calling code for Switzerland?
+calling+code+france	What is the calling code for France?
+currency+morocco	What is the currency of Morocco?
+currency+tunisia	What is the currency of Tunisia?
+currency+algeria	What is the currency of Algeria?
+currency+mexico	What is the currency of Mexico?
+currency+brazil	What is the currency of Brazil?
+currency+sweden	What is the currency of Sweden?
+currency+turkey	What is the currency of Turkey?

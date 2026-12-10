@@ -1,0 +1,959 @@
+# © 2026 Tony dev web. Licence PolyForm Noncommercial 1.0.0 (voir LICENSE).
+# Famille « navigateur » : onglets, navigation, zoom, partage de la page ouverte.
+# Format : voir taches/LISEZMOI.txt. « test » = phrase réservée au test (jamais vue à l'entraînement).
+
+groupe: Navigateur
+
+tache: onglet.nouveau
+fr: Ouvre un nouvel onglet.
+fr: Nouvel onglet.
+fr: Crée un nouvel onglet.
+fr: Ajoute un onglet.
+fr: Il me faut un onglet vide.
+fr: Ouvre-moi un onglet vierge.
+fr: Lance un nouvel onglet.
+fr: Encore un onglet stp.
+fr: Fais un nouvel onglet.
+fr: Ouvre un autre onglet.
+fr: Tu peux ouvrir un nouvel onglet ?
+fr: Peux-tu ajouter un onglet ?
+fr: Ouvre un onglet supplémentaire.
+fr: Un onglet de plus stp.
+fr: Ouvre-moi un onglet.
+test fr: Tu peux m'ouvrir un onglet de plus ?
+en: Open a new tab.
+en: New tab.
+en: Create a new tab.
+en: Add a tab.
+en: Give me an empty tab.
+en: Open another tab.
+en: I need a blank tab.
+en: Can you open a new tab?
+en: Could you add a tab for me?
+en: Open one more tab.
+en: Open an extra tab.
+test en: Could you open one more tab?
+
+tache: onglet.fermer
+fr: Ferme cet onglet.
+fr: Ferme l'onglet.
+fr: Ferme l'onglet en cours.
+fr: Supprime cet onglet.
+fr: Fermer l'onglet actuel.
+fr: Ferme-moi cet onglet.
+fr: Je n'ai plus besoin de cet onglet, ferme-le.
+fr: Ferme l'onglet ouvert.
+fr: Retire cet onglet.
+fr: Clôt cet onglet.
+fr: Tu peux fermer cet onglet ?
+fr: Peux-tu fermer l'onglet ?
+test fr: Tu peux fermer l'onglet où je suis ?
+en: Close this tab.
+en: Close the tab.
+en: Close the current tab.
+en: Shut this tab.
+en: Get rid of this tab.
+en: I'm done with this tab, close it.
+en: Close the open tab.
+en: Can you close this tab?
+en: Could you shut the current tab?
+test en: Could you close the tab I'm on?
+
+tache: onglet.rouvrir
+fr: Rouvre l'onglet fermé.
+fr: Rouvre le dernier onglet fermé.
+fr: Remets l'onglet que je viens de fermer.
+fr: J'ai fermé un onglet par erreur, rouvre-le.
+fr: Restaure l'onglet fermé.
+fr: Récupère l'onglet que j'ai fermé.
+fr: Fais revenir le dernier onglet.
+fr: Rouvre ce que je viens de fermer.
+fr: Annule la fermeture de l'onglet.
+fr: Ramène l'onglet fermé.
+fr: Tu peux rouvrir l'onglet fermé ?
+fr: Peux-tu remettre le dernier onglet ?
+test fr: Oups, j'ai fermé le mauvais onglet, tu peux le rouvrir ?
+en: Reopen the closed tab.
+en: Reopen the last closed tab.
+en: Bring back the tab I just closed.
+en: I closed a tab by mistake, reopen it.
+en: Restore the closed tab.
+en: Undo closing the tab.
+en: Get back the tab I closed.
+en: Can you reopen the tab I closed?
+en: Could you restore the last tab?
+test en: Oops, I closed the wrong tab, can you bring it back?
+
+tache: page.recharger
+fr: Recharge la page.
+fr: Actualise la page.
+fr: Rafraîchis la page.
+fr: Recharge cette page.
+fr: Actualise.
+fr: Relance le chargement de la page.
+fr: La page ne s'affiche pas bien, recharge-la.
+fr: Rafraîchis l'affichage de la page.
+fr: Recharge le site.
+fr: Mets la page à jour.
+fr: Tu peux recharger la page ?
+fr: Peux-tu rafraîchir le site ?
+test fr: Tu peux actualiser cette page ?
+en: Reload the page.
+en: Refresh the page.
+en: Refresh.
+en: Reload this page.
+en: Reload the site.
+en: The page looks broken, reload it.
+en: Refresh this website.
+en: Can you reload the page?
+en: Could you reload this site?
+test en: Could you refresh this page?
+
+tache: page.precedente
+fr: Reviens à la page précédente.
+fr: Page précédente.
+fr: Retour en arrière.
+fr: Reviens en arrière.
+fr: Retourne à la page d'avant.
+fr: Va à la page précédente.
+fr: Recule d'une page.
+fr: Remets la page d'avant.
+fr: Retour.
+fr: Ramène-moi à la page précédente.
+fr: Tu peux revenir en arrière ?
+fr: Peux-tu retourner à la page précédente ?
+test fr: Tu peux revenir à la page d'avant ?
+en: Go back.
+en: Previous page.
+en: Go to the previous page.
+en: Back to the last page.
+en: Take me back a page.
+en: Go back one page.
+en: Back.
+en: Can you go back?
+en: Could you take me to the previous page?
+test en: Can you go back to the page before?
+
+tache: page.suivante
+fr: Page suivante.
+fr: Va à la page suivante.
+fr: Avance d'une page.
+fr: Reviens en avant.
+fr: Retourne à la page suivante.
+fr: Va en avant.
+fr: Passe à la page d'après.
+fr: Refais avancer la page.
+fr: Avance.
+fr: Ramène-moi à la page suivante.
+fr: Tu peux avancer d'une page ?
+fr: Peux-tu aller à la page suivante ?
+test fr: Tu peux repasser à la page d'après ?
+en: Go forward.
+en: Next page.
+en: Go to the next page.
+en: Forward one page.
+en: Move forward a page.
+en: Forward.
+en: Take me forward a page.
+en: Can you go forward?
+en: Could you take me to the next page?
+test en: Can you go forward to the page after?
+
+tache: zoom.agrandir
+fr: Zoome.
+fr: Agrandis le texte.
+fr: Zoom avant.
+fr: Écris plus gros.
+fr: Agrandis l'affichage.
+fr: Je n'arrive pas à lire, grossis le texte.
+fr: Augmente le zoom.
+fr: Fais un zoom avant sur la page.
+fr: Grossis la page.
+fr: Mets les caractères plus gros.
+fr: Augmente la taille du texte.
+fr: Tu peux zoomer ?
+fr: Peux-tu grossir le texte ?
+fr: Agrandis l'écriture.
+fr: Mets l'écriture plus grande.
+fr: Augmente la taille de la police.
+fr: Police plus grande stp.
+test fr: Tu peux agrandir un peu les caractères ?
+en: Zoom in.
+en: Make the text bigger.
+en: Increase the zoom.
+en: Bigger text please.
+en: Enlarge the page.
+en: I can't read this, make the font larger.
+en: Increase the text size.
+en: Can you zoom in?
+en: Could you enlarge the text?
+en: Make the writing bigger.
+en: Make the characters larger.
+en: Can you make everything bigger on the screen?
+en: Increase the font size.
+en: Bigger font please.
+en: Enlarge the font.
+test en: Could you make the letters a bit bigger?
+
+tache: zoom.reduire
+fr: Dézoome.
+fr: Réduis le texte.
+fr: Zoom arrière.
+fr: Écris plus petit.
+fr: Réduis l'affichage.
+fr: Le texte est trop gros, rapetisse-le.
+fr: Diminue le zoom.
+fr: Fais un zoom arrière sur la page.
+fr: Rapetisse la page.
+fr: Mets les caractères plus petits.
+fr: Diminue la taille du texte.
+fr: Tu peux dézoomer ?
+fr: Peux-tu rapetisser le texte ?
+fr: Réduis l'écriture.
+fr: Mets l'écriture plus petite.
+fr: Diminue la taille de la police.
+fr: Police plus petite stp.
+test fr: Tu peux réduire un peu les caractères ?
+en: Zoom out.
+en: Make the text smaller.
+en: Decrease the zoom.
+en: Smaller text please.
+en: Shrink the page.
+en: The text is too big, make the font smaller.
+en: Decrease the text size.
+en: Can you zoom out?
+en: Could you shrink the text?
+en: Make the writing smaller.
+en: Make the characters smaller.
+en: Can you make everything smaller on the screen?
+en: Reduce the font size.
+en: Smaller font please.
+en: Shrink the font.
+test en: Could you make the letters a bit smaller?
+
+tache: navigation.privee
+fr: Ouvre une fenêtre de navigation privée.
+fr: Passe en navigation privée.
+fr: Mode privé.
+fr: Ouvre un onglet privé.
+fr: Je veux naviguer sans laisser de traces.
+fr: Lance la navigation privée.
+fr: Nouvelle fenêtre privée.
+fr: Active le mode incognito.
+fr: Ouvre une fenêtre incognito.
+fr: Navigation privée stp.
+fr: Tu peux passer en navigation privée ?
+fr: Peux-tu ouvrir un onglet incognito ?
+test fr: Tu peux m'ouvrir une fenêtre privée ?
+en: Open a private window.
+en: Go incognito.
+en: Private browsing mode.
+en: Open an incognito tab.
+en: I want to browse without leaving traces.
+en: Start private browsing.
+en: New private window.
+en: Can you go incognito?
+en: Could you start private browsing?
+test en: Could you open a private browsing window?
+
+tache: capture.ecran
+fr: Fais une capture d'écran.
+fr: Prends une capture de la page.
+fr: Capture l'écran.
+fr: Fais une copie d'écran de cette page.
+fr: Enregistre une image de la page.
+fr: Prends une photo de l'écran.
+fr: Capture d'écran stp.
+fr: Fais-moi une capture de ce site.
+fr: Garde une image de ce qui est affiché.
+fr: Fais un instantané de la page.
+fr: Tu peux faire une capture d'écran ?
+fr: Peux-tu prendre une capture de la page ?
+test fr: Tu peux capturer ce qui est à l'écran ?
+en: Take a screenshot.
+en: Capture the page.
+en: Screenshot this page.
+en: Grab a picture of the screen.
+en: Save an image of the page.
+en: Take a screen capture.
+en: Snap the screen.
+en: Can you take a screenshot?
+en: Could you screenshot this page?
+test en: Could you capture what's on the screen?
+
+tache: page.partager
+fr: Partage cette page avec {personne}.
+fr: Envoie le lien de cette page à {personne}.
+fr: Partage le site avec {personne}.
+fr: Fais suivre cette page à {personne}.
+fr: Transmets la page à {personne}.
+fr: Envoie cette page à {personne}.
+fr: Partage la page ouverte avec {personne}.
+fr: Montre cette page à {personne}, envoie-lui le lien.
+fr: Partage {site} avec {personne}.
+fr: Fais passer le lien de la page à {personne}.
+fr: Peux-tu envoyer cette page à {personne} ?
+fr: Tu veux bien partager le site avec {personne} ?
+fr: Tu veux bien partager cette page avec {personne} ?
+fr: Partage la page avec {personne} stp.
+test fr: Tu peux partager cette page avec {personne} ?
+en: Share this page with {personne}.
+en: Send the link of this page to {personne}.
+en: Share the site with {personne}.
+en: Forward this page to {personne}.
+en: Share {site} with {personne}.
+en: Pass this page on to {personne}.
+en: Send this page to {personne}.
+en: Can you send this page to {personne}?
+en: Could you forward the link of this page to {personne}?
+en: Can you share this page with {personne}?
+test en: Could you share this page with {personne}?
+
+tache: lien.copier
+fr: Copie le lien de la page.
+fr: Copie l'adresse de cette page.
+fr: Copie l'URL.
+fr: Mets l'adresse de la page dans le presse-papiers.
+fr: Copie le lien.
+fr: Donne-moi l'adresse de la page, copiée.
+fr: Copie l'adresse du site.
+fr: Je veux le lien de cette page dans le presse-papiers.
+fr: Copie l'URL de la page ouverte.
+fr: Garde le lien de la page dans le presse-papiers.
+fr: Tu peux copier le lien ?
+fr: Peux-tu copier l'URL de la page ?
+test fr: Tu peux copier l'adresse de cette page ?
+en: Copy the page link.
+en: Copy the URL.
+en: Copy this page's address.
+en: Put the page address on the clipboard.
+en: Copy the link.
+en: Copy the site's address.
+en: I want this page's link on my clipboard.
+en: Can you copy the link?
+en: Could you copy the URL of this page?
+test en: Could you copy the address of this page?
+
+tache: onglet.suivant
+disponible: non
+prevu: court
+fr: Passe à l'onglet suivant.
+fr: Onglet suivant.
+fr: Va à l'onglet de droite.
+fr: Onglet d'à côté, à droite.
+fr: Montre-moi l'onglet suivant.
+fr: Tu peux passer à l'onglet d'après ?
+fr: Peux-tu aller sur l'onglet suivant ?
+fr: Je veux voir l'onglet de droite.
+fr: J'aimerais basculer sur l'onglet suivant.
+fr: Bascule vers l'onglet de droite.
+fr: Change d'onglet, celui de droite.
+fr: L'onglet d'après, stp.
+fr: Saute à l'onglet suivant.
+fr: Affiche l'onglet qui est à droite.
+fr: Décale-toi d'un onglet vers la droite.
+fr: Avance d'un onglet.
+fr: Prochain onglet.
+fr: Je voudrais passer à l'onglet d'à côté, celui de droite.
+fr: Mets-moi sur l'onglet suivant s'il te plaît.
+fr: Onglet de droite stp.
+fr: J'ai fini avec cette page, passe à l'onglet d'après.
+fr: L'onglet juste à droite de celui-ci, stp.
+fr: Glisse sur l'onglet voisin de droite.
+fr: Dis, tu me mets sur l'onglet suivant ?
+fr: J'aimerais que tu avances d'un cran dans les onglets.
+fr: S'il te plaît, onglet suivant.
+fr: Fais un Ctrl+Tab.
+fr: Celui d'après dans la barre d'onglets.
+fr: Passe au suivant dans mes onglets.
+fr: Je veux voir ce qu'il y a dans l'onglet à droite.
+fr: Défile vers l'onglet suivant.
+test fr: Tu peux me montrer l'onglet juste à droite ?
+en: Next tab.
+en: Go to the next tab.
+en: Switch to the tab on the right.
+en: Move one tab to the right.
+en: Could you switch to the next tab?
+en: Can you go to the tab on the right?
+en: I need the next tab.
+en: Show me the next tab, please.
+en: Jump to the tab after this one.
+en: Tab to the right, please.
+en: Cycle to the next tab.
+en: Take me to the following tab.
+en: I'm done with this one, go to the next tab.
+en: Ctrl+Tab for me.
+en: Hop over to the tab on the right.
+en: Please move to the next tab along.
+en: I'd like to see what's in the tab to the right.
+en: Next one over in the tab bar.
+en: Shift one tab forward.
+test en: Could you move me to the tab on the right?
+
+tache: onglet.precedent
+disponible: non
+prevu: court
+fr: Reviens à l'onglet précédent.
+fr: Onglet précédent.
+fr: Va à l'onglet de gauche.
+fr: Onglet d'avant.
+fr: Retourne sur l'onglet précédent.
+fr: Tu peux revenir à l'onglet de gauche ?
+fr: Peux-tu repasser à l'onglet d'avant ?
+fr: Je veux revoir l'onglet de gauche.
+fr: J'aimerais retourner à l'onglet précédent.
+fr: Bascule vers l'onglet de gauche.
+fr: Change d'onglet, celui de gauche.
+fr: L'onglet d'avant, stp.
+fr: Recule d'un onglet.
+fr: Affiche l'onglet qui est à gauche.
+fr: Décale-toi d'un onglet vers la gauche.
+fr: Onglet de gauche stp.
+fr: Remets-moi sur l'onglet précédent.
+fr: Je voudrais repasser sur l'onglet juste avant celui-ci.
+fr: Saute à l'onglet de gauche.
+fr: Retour à l'onglet d'avant s'il te plaît.
+fr: J'étais sur l'onglet d'avant, ramène-moi dessus.
+fr: L'onglet juste à gauche de celui-ci, stp.
+fr: Retour d'un cran dans les onglets.
+fr: Dis, tu me remets sur l'onglet de gauche ?
+fr: J'aimerais revenir à l'onglet que je regardais juste avant, à gauche.
+fr: Fais un Ctrl+Maj+Tab.
+fr: Celui d'avant dans la barre d'onglets.
+fr: Repasse au précédent dans mes onglets.
+fr: Je veux revoir ce qu'il y avait dans l'onglet à gauche.
+fr: Glisse sur l'onglet voisin de gauche.
+fr: S'il te plaît, onglet précédent.
+fr: Oups, je suis allé trop loin, recule d'un onglet.
+test fr: Tu peux me remettre sur l'onglet juste à gauche ?
+en: Previous tab.
+en: Go to the previous tab.
+en: Switch to the tab on the left.
+en: Move one tab to the left.
+en: Could you go back to the previous tab?
+en: Can you switch to the tab on the left?
+en: I need the previous tab.
+en: Take me back one tab.
+en: Tab to the left, please.
+en: Jump to the tab before this one.
+en: Back to the last tab on the left.
+en: Show me the tab on the left.
+en: Ctrl+Shift+Tab for me.
+en: Hop back to the tab on the left.
+en: I'd like to see the tab to the left again.
+en: One over to the left in the tab bar.
+en: Oops, too far, go back a tab.
+test en: Could you move me back to the tab before?
+
+tache: onglet.liste
+disponible: non
+prevu: court
+fr: Liste les onglets ouverts.
+fr: Onglets ouverts.
+fr: Quels onglets sont ouverts ?
+fr: Montre-moi tous mes onglets.
+fr: Combien d'onglets j'ai d'ouverts ?
+fr: Tu peux me lister mes onglets ?
+fr: Peux-tu afficher la liste des onglets ?
+fr: Je veux voir tous les onglets ouverts.
+fr: J'aimerais la liste de mes onglets.
+fr: Affiche tous les onglets.
+fr: Récapitule les onglets ouverts.
+fr: Liste des onglets stp.
+fr: C'est quoi, tous ces onglets ouverts ?
+fr: Donne-moi un aperçu de mes onglets.
+fr: Fais-moi la liste des onglets actuellement ouverts.
+fr: Quels sites j'ai en onglet en ce moment ?
+fr: Vue d'ensemble des onglets.
+fr: J'ai trop d'onglets, montre-les-moi tous.
+fr: Énumère mes onglets.
+fr: Tous mes onglets, s'il te plaît.
+fr: Je m'y perds dans mes onglets, lesquels sont ouverts ?
+fr: Dis-moi ce que j'ai comme onglets.
+fr: J'aimerais savoir ce qui est ouvert dans mon navigateur.
+fr: Inventaire des onglets.
+fr: Mon navigateur déborde, fais-moi la liste de ce qui est ouvert.
+fr: Quelles pages sont ouvertes là, maintenant ?
+fr: Rappelle-moi les onglets que j'ai ouverts.
+fr: Liste-moi les titres de tous mes onglets.
+fr: Il y a combien de pages ouvertes en ce moment ?
+fr: Passe en revue mes onglets ouverts.
+fr: Je cherche un onglet que j'ai ouvert, montre-moi la liste.
+fr: Qu'est-ce qui est ouvert dans mes onglets ?
+test fr: Tu peux me dire quels onglets sont ouverts en ce moment ?
+en: List my open tabs.
+en: Open tabs.
+en: Which tabs are open?
+en: Show me all my tabs.
+en: How many tabs do I have open?
+en: Could you list my tabs?
+en: Can you show the list of open tabs?
+en: I need to see all my open tabs.
+en: Give me an overview of my tabs.
+en: What have I got open in tabs right now?
+en: All my tabs, please.
+en: Tab list.
+en: I've lost track of my tabs, what's open?
+en: Tell me which tabs I've got open.
+en: I'd like a rundown of my open tabs.
+en: How many pages are open in the browser right now?
+en: Please list the titles of all my tabs.
+en: My browser is a mess, list everything that's open.
+en: What tabs are currently open?
+test en: Could you tell me which tabs I have open at the moment?
+
+tache: historique.chercher
+disponible: non
+prevu: court
+fr: Cherche dans mon historique.
+fr: Quel site j'ai visité hier sur {sujet} ?
+fr: Retrouve dans l'historique la page sur {sujet}.
+fr: Fouille mon historique de navigation.
+fr: Recherche {requete} dans l'historique.
+fr: Tu peux retrouver le site que j'ai consulté sur {sujet} ?
+fr: Peux-tu chercher dans l'historique une page sur {sujet} ?
+fr: Je veux retrouver un site que j'ai vu la semaine dernière.
+fr: J'aimerais retrouver une page consultée {jour}.
+fr: Dans mon historique, cherche {site}.
+fr: Quand est-ce que je suis allé sur {site} ?
+fr: Historique : pages sur {sujet}.
+fr: C'était quoi le site que j'ai regardé ce matin ?
+fr: Retrouve-moi l'article que j'ai lu hier soir sur {sujet}.
+fr: J'ai visité une page sur {sujet} il y a quelques jours, retrouve-la.
+fr: Est-ce que j'ai déjà visité {site} ?
+fr: Pages visitées {date} sur {sujet} ?
+fr: Recherche dans les sites que j'ai déjà visités.
+fr: Fouille l'historique pour {requete}.
+fr: Quelles pages j'ai consultées sur {sujet} récemment ?
+fr: J'ai fermé une page sur {sujet} la semaine dernière et je ne retrouve plus l'adresse.
+fr: Dis-moi quels sites j'ai visités hier.
+fr: Remonte mon historique jusqu'à {jour}.
+fr: J'avais trouvé une super recette lundi, je ne sais plus sur quel site.
+fr: Retrace mes visites sur {site} ce mois-ci.
+fr: J'aimerais retrouver une page que j'ai parcourue il y a un moment, sur {sujet}.
+fr: Quels sites ai-je consultés {date} ?
+fr: Dans mes pages déjà vues, trouve celle qui parlait de {sujet}.
+fr: Fouille ma navigation récente pour {requete}.
+fr: Je suis passé sur un site de {sujet}, impossible de remettre la main dessus.
+fr: Pages vues récemment sur {site}.
+fr: Mes visites d'hier sur internet, stp.
+test fr: Tu peux fouiller l'historique pour retrouver la page sur {sujet} que j'ai vue hier ?
+en: Search my browsing history.
+en: Which site did I visit yesterday about {sujet}?
+en: Find the page on {sujet} in my history.
+en: Look through my history for {requete}.
+en: Could you find the site I looked at about {sujet}?
+en: Can you search my history for {site}?
+en: I need to find a page I visited last week.
+en: When did I last visit {site}?
+en: Have I been on {site} before?
+en: What was that article I read last night on {sujet}?
+en: History search: {requete}.
+en: Dig through my history for that page about {sujet}.
+en: I closed a page on {sujet} last week and can't find the address.
+en: Tell me which sites I visited yesterday.
+en: Go back through my browsing history to {jour}.
+en: I found a great recipe on Monday but can't remember the website.
+en: I'd like to find a page I browsed a while ago about {sujet}.
+en: Which websites did I go to on {date}?
+en: Please dig up that site I was on about {sujet}.
+test en: Could you look through my browsing history for the page about {sujet} I saw yesterday?
+
+tache: page.lecture
+disponible: non
+prevu: court
+fr: Mode lecture.
+fr: Active le mode lecture.
+fr: Passe en mode lecture.
+fr: Affiche la page en mode lecture.
+fr: Épure la page.
+fr: Enlève les pubs et garde juste le texte.
+fr: Tu peux mettre la page en mode lecture ?
+fr: Peux-tu afficher seulement l'article, sans pubs ?
+fr: Je veux lire cet article sans les pubs.
+fr: J'aimerais une version épurée de la page.
+fr: Version lecture de la page, stp.
+fr: Retire tout le superflu de la page.
+fr: Juste le texte de l'article.
+fr: Mets cette page en vue lecture.
+fr: Il y a trop de pubs, passe en lecture épurée.
+fr: Affiche l'article sans les bannières ni les menus.
+fr: Lecture épurée.
+fr: Nettoie la page pour que je puisse lire tranquillement.
+fr: Simplifie l'affichage de {site} pour la lecture.
+fr: Vue lecteur s'il te plaît.
+fr: Je n'arrive pas à lire, la page est pleine de pubs qui clignotent.
+fr: Il y a des fenêtres partout, je veux juste lire l'article.
+fr: Dis, tu peux virer tout le fouillis autour du texte ?
+fr: J'aimerais lire ce texte au calme, sans les encarts.
+fr: Affichage lecteur.
+fr: La mise en page est illisible, montre-moi seulement le contenu.
+fr: Enlève la barre latérale, les vidéos et les pubs de cet article.
+fr: Je veux juste le texte et les images de l'article, rien d'autre.
+fr: S'il te plaît, affichage simplifié pour lire.
+fr: Ce blog est trop chargé, passe-le en mode lecteur.
+fr: Article seul, sans distractions.
+fr: Masque tout ce qui n'est pas l'article.
+test fr: Tu peux m'afficher juste le texte, sans pubs ni menus ?
+en: Reader mode.
+en: Turn on reader mode.
+en: Switch to reading view.
+en: Show this page in reader view.
+en: Strip out the ads and just show the text.
+en: Could you put the page in reader mode?
+en: Can you show just the article, without the ads?
+en: I want to read this without the clutter.
+en: Give me a clean version of this page.
+en: Declutter this page.
+en: Just the article text, please.
+en: Too many ads here, switch to reading mode.
+en: I can't read this, the page is full of flashing ads.
+en: There are pop-ups everywhere, I just want the article.
+en: I'd like to read this in peace, without the sidebars.
+en: This layout is unreadable, show me only the content.
+en: Please switch to the simplified view.
+en: Hide everything except the article.
+en: Distraction-free view, please.
+test en: Could you show me just the article text without all the clutter?
+
+tache: page.enregistrer
+disponible: non
+prevu: court
+fr: Enregistre la page pour plus tard.
+fr: Garde cette page pour la lire plus tard.
+fr: Télécharge la page pour la lire hors ligne.
+fr: Lire plus tard.
+fr: Mets cette page de côté pour plus tard.
+fr: Enregistre cette page hors ligne.
+fr: Tu peux sauvegarder la page pour la lire hors connexion ?
+fr: Peux-tu télécharger cette page sur l'ordinateur ?
+fr: Je veux garder une copie de cette page hors ligne.
+fr: J'aimerais lire cet article plus tard, sans internet.
+fr: Sauvegarde la page complète.
+fr: Page à lire plus tard.
+fr: Enregistre {site} pour le consulter hors ligne.
+fr: Ajoute cet article à ma liste de lecture.
+fr: Garde une copie locale de la page.
+fr: Je pars en train, enregistre cette page pour la lire sans réseau.
+fr: Sauvegarde hors ligne stp.
+fr: Mets l'article dans ma liste « à lire ».
+fr: Télécharge cet article pour le lire dans l'avion.
+fr: Copie de la page en local, s'il te plaît.
+fr: Je n'ai pas le temps maintenant, garde-moi cette page pour ce soir.
+fr: Demain je serai sans réseau, mets cet article hors ligne.
+fr: Dis, tu me gardes cette page sous le coude ?
+fr: J'aimerais pouvoir relire cet article même sans connexion.
+fr: Garde-la pour moi, je la lirai plus tard.
+fr: Sauvegarde cette page sur mon disque.
+fr: Archive cette page pour que je la retrouve hors connexion.
+fr: Je pars en vacances dans un coin sans internet, télécharge-moi cet article.
+fr: Pas maintenant : mets cet article de côté, je le lirai à tête reposée.
+fr: Fais une copie hors ligne de cet article pour moi.
+fr: Range cet article dans mes lectures en attente.
+fr: Enregistre une copie de la page, je veux la relire dans le métro.
+fr: Télécharge ce tuto pour l'avoir même sans wifi.
+test fr: Tu peux garder cet article pour que je le lise plus tard sans connexion ?
+en: Save this page for later.
+en: Read it later.
+en: Download this page for offline reading.
+en: Keep a copy of this page offline.
+en: Add this article to my reading list.
+en: Could you save the page so I can read it offline?
+en: Can you download this page to my computer?
+en: I need this article offline for the flight.
+en: Save the whole page locally.
+en: Stash this page to read later.
+en: Save {site} for offline viewing.
+en: Offline copy of this page, please.
+en: No time now, keep this page for tonight.
+en: I'll have no signal tomorrow, make this article available offline.
+en: I'd like to reread this later, even without a connection.
+en: Download this tutorial so I have it without wifi.
+en: Save this for me to read on the Tube.
+en: Keep this one for me, I'll read it later.
+test en: Could you keep this article so I can read it later without internet?
+
+tache: page.comparer
+disponible: non
+prevu: court
+fr: Compare ces deux pages.
+fr: Compare {site} avec un autre site.
+fr: Compare cette page et l'onglet d'à côté.
+fr: Quelle différence entre ces deux sites ?
+fr: Tu peux comparer {site} et son concurrent ?
+fr: Peux-tu mettre ces deux pages côte à côte ?
+fr: Je veux comparer deux sites web.
+fr: J'aimerais savoir lequel de ces deux sites est le mieux.
+fr: Mets en parallèle {site} et l'autre page ouverte.
+fr: Comparaison de deux pages.
+fr: Ces deux pages disent-elles la même chose ?
+fr: Compare le contenu des deux onglets ouverts.
+fr: {site} ou l'autre site, lequel est le plus complet ?
+fr: Fais le point sur les différences entre ces deux pages web.
+fr: Compare les deux articles ouverts.
+fr: Deux sites à comparer : {site} et celui-ci.
+fr: En quoi cette page diffère de {site} ?
+fr: Confronte ces deux pages.
+fr: Montre-moi ce qui change entre ces deux pages.
+fr: Lequel est le meilleur site, {site} ou celui d'à côté ?
+fr: J'hésite entre ces deux pages, laquelle dit vrai ?
+fr: Dis-moi ce qui distingue cette page de celle de l'autre onglet.
+fr: J'aimerais voir les points communs et les différences entre ces deux articles.
+fr: Deux articles sur le même sujet, lequel est le plus fiable ?
+fr: Mets ces deux pages face à face.
+fr: Analyse comparée de {site} et de cette page.
+fr: Les deux onglets ouverts racontent-ils des choses différentes ?
+fr: Je lis deux versions de la même info, compare-les.
+fr: Fais-moi un tableau des différences entre ces deux pages web.
+fr: Parallèle entre cet article et celui de {site}.
+fr: S'il te plaît, compare cette page avec celle de l'onglet voisin.
+fr: Avant de choisir mon fournisseur, compare la page de {site} et celle-ci.
+test fr: Tu peux me dire en quoi ces deux sites sont différents ?
+en: Compare these two pages.
+en: Compare {site} with another site.
+en: What's the difference between these two websites?
+en: Could you compare {site} and this page?
+en: Can you put these two pages side by side?
+en: I need to compare two sites.
+en: Which of these two sites is better?
+en: Compare the two open tabs.
+en: Do these two pages say the same thing?
+en: How does this page differ from {site}?
+en: Two pages to compare: {site} and this one.
+en: Compare the two articles I have open.
+en: I'm torn between these two pages, which one is right?
+en: Tell me what sets this page apart from the one in the other tab.
+en: I'd like the similarities and differences between these two articles.
+en: Put these two pages head to head.
+en: Do the two open tabs contradict each other?
+en: Please make a table of differences between these two web pages.
+en: Before I pick a provider, compare {site} with this page.
+test en: Could you tell me how these two websites differ?
+
+tache: page.surveiller
+disponible: non
+prevu: long
+fr: Surveille cette page.
+fr: Préviens-moi si le prix baisse.
+fr: Surveille le prix de {produit} sur {site}.
+fr: Alerte-moi quand cette page change.
+fr: Tu peux garder un œil sur cette page ?
+fr: Peux-tu me prévenir si {site} est mis à jour ?
+fr: Je veux être averti dès que le prix de {produit} descend.
+fr: J'aimerais savoir quand cette page sera modifiée.
+fr: Surveillance de la page stp.
+fr: Dis-moi si cette page bouge.
+fr: Préviens-moi quand {produit} repasse en stock.
+fr: Garde un œil sur le prix de {produit} et alerte-moi sous {montant}.
+fr: Vérifie cette page tous les jours et préviens-moi en cas de changement.
+fr: Suivi de prix sur {site}.
+fr: Envoie-moi une alerte si quelque chose change sur {site}.
+fr: Je guette une baisse de prix sur cette page, surveille-la pour moi.
+fr: Préviens-moi si le tarif de {produit} change.
+fr: Alerte prix pour {produit}.
+fr: Observe cette page et signale-moi la moindre modification.
+fr: Quand le prix baissera, fais-moi signe.
+fr: Je veux acheter {produit} mais c'est trop cher, préviens-moi quand ça baisse.
+fr: {produit} est en rupture, dis-moi dès qu'il revient.
+fr: Dis-moi quand les places seront en vente sur cette page.
+fr: J'aimerais être prévenu si cette annonce est modifiée.
+fr: Guette cette page pour moi.
+fr: Repasse sur cette page chaque heure et signale-moi les changements.
+fr: Si le prix de {produit} passe sous {montant}, fais-moi signe.
+fr: Les résultats doivent être publiés sur cette page, alerte-moi dès qu'ils sortent.
+fr: Ne quitte pas cette page des yeux et préviens-moi au moindre changement.
+fr: Mets une alerte sur cette annonce.
+fr: S'il te plaît, sonne-moi quand cette page est mise à jour.
+fr: Notifie-moi si le contenu de {site} change.
+test fr: Tu peux me faire signe si le prix de {produit} baisse sur {site} ?
+en: Watch this page.
+en: Let me know if the price drops.
+en: Monitor the price of {produit} on {site}.
+en: Alert me when this page changes.
+en: Could you keep an eye on this page?
+en: Can you notify me if {site} gets updated?
+en: I need an alert when {produit} goes below {montant}.
+en: Tell me when {produit} is back in stock.
+en: Price alert for {produit}.
+en: Check this page daily and ping me if anything changes.
+en: Track changes on {site}.
+en: Keep watching this page and warn me about any update.
+en: I want {produit} but it's too pricey, ping me when it drops.
+en: {produit} is sold out, tell me as soon as it's restocked.
+en: Let me know when tickets go on sale on this page.
+en: The results will be posted on this page, alert me the moment they're up.
+en: I'd like a heads-up if this listing changes.
+en: Please keep checking this page every hour.
+en: Notify me if anything on {site} changes.
+test en: Could you ping me if the price of {produit} goes down on {site}?
+
+tache: formulaire.remplir
+disponible: non
+prevu: long
+fr: Remplis ce formulaire à ma place.
+fr: Remplis le formulaire.
+fr: Complète ce formulaire pour moi.
+fr: Formulaire à remplir.
+fr: Tu peux remplir les champs de ce formulaire ?
+fr: Peux-tu compléter ce formulaire et me montrer avant d'envoyer ?
+fr: Je veux que tu remplisses ce formulaire à ma place.
+fr: J'aimerais que tu remplisses le formulaire d'inscription sur {site}.
+fr: Remplis les champs avec mes infos, mais demande-moi avant de valider.
+fr: Pré-remplis ce formulaire.
+fr: Remplissage automatique du formulaire stp.
+fr: Saisis mes coordonnées dans ce formulaire.
+fr: Complète le formulaire de contact de {site}.
+fr: Remplis le formulaire de réclamation pour {objet}.
+fr: Ce formulaire est long, tu peux le remplir pour moi ?
+fr: Remplis tout, je vérifierai avant l'envoi.
+fr: Fais le formulaire à ma place sans l'envoyer.
+fr: Mets mon nom et mon adresse dans les cases du formulaire.
+fr: Rédige les réponses du formulaire et attends mon accord.
+fr: Remplis ce questionnaire en ligne pour moi.
+fr: J'ai un dossier d'inscription en ligne, tous ces champs me découragent.
+fr: Dis, tu peux remplir les cases à ma place ?
+fr: J'aimerais que tu saisisses mes infos dans ce formulaire.
+fr: Renseigne les champs de cette page avec mes coordonnées.
+fr: C'est la rentrée, il faut remplir la fiche d'inscription de la cantine sur {site}.
+fr: Coche et remplis ce qu'il faut dans ce formulaire, sans valider.
+fr: Tape mon adresse, mon téléphone et mon mail dans ces champs.
+fr: Remplis ce bon de commande en ligne pour moi.
+fr: Ça me prend la tête, toutes ces cases à remplir.
+fr: Fais la saisie de ce formulaire.
+fr: S'il te plaît, complète les champs vides.
+fr: Remplis la demande en ligne, je cliquerai moi-même sur envoyer.
+test fr: Tu peux compléter les champs de ce formulaire et attendre mon accord avant de l'envoyer ?
+en: Fill in this form for me.
+en: Fill out the form.
+en: Complete this form on my behalf.
+en: Could you fill in the fields on this form?
+en: Can you complete this form and show me before submitting?
+en: I need you to fill out the sign-up form on {site}.
+en: Autofill this form.
+en: Fill it in with my details but ask me before sending.
+en: Pre-fill this form.
+en: Put my name and address into this form.
+en: Complete the contact form on {site}.
+en: Fill out this online questionnaire for me.
+en: There are way too many boxes on this form, can you handle it?
+en: Please fill in the blanks on this form.
+en: I'd like you to enter my details into this form.
+en: Type my address, phone and email into these fields.
+en: Fill out this online order form for me.
+en: Complete the application on {site}, I'll hit submit myself.
+en: Populate the empty fields with my info.
+test en: Could you fill in this form and check with me before you submit it?
+
+tache: prix.comparer
+disponible: non
+prevu: long
+fr: Compare les prix de {produit}.
+fr: Où acheter {produit} le moins cher ?
+fr: Trouve le meilleur prix pour {produit}.
+fr: Compare les prix de {produit} sur plusieurs sites.
+fr: Tu peux comparer le prix de {produit} chez différents marchands ?
+fr: Peux-tu trouver où {produit} est le moins cher ?
+fr: Je veux le meilleur tarif pour {produit}.
+fr: J'aimerais comparer les prix avant d'acheter {produit}.
+fr: Comparatif de prix pour {produit}.
+fr: {produit} : qui le vend le moins cher ?
+fr: Combien coûte {produit} sur les différents sites ?
+fr: Cherche {produit} moins cher ailleurs.
+fr: Est-ce que {produit} est moins cher sur un autre site que {site} ?
+fr: Fais un tableau des prix de {produit} chez plusieurs vendeurs.
+fr: Le moins cher pour {produit} ?
+fr: Je cherche la meilleure affaire pour {produit}.
+fr: Regarde les prix de {produit} sur plusieurs boutiques en ligne.
+fr: Prix de {produit} chez les différents marchands.
+fr: Trouve-moi {produit} au prix le plus bas, livraison comprise.
+fr: C'est cher ici, compare avec les autres sites.
+fr: Avant d'acheter {produit}, je veux être sûr de ne pas payer trop cher.
+fr: Dis-moi si on trouve {produit} moins cher ailleurs.
+fr: J'aimerais savoir quel marchand propose {produit} au meilleur prix.
+fr: Ça vaut combien {produit} ailleurs que sur {site} ?
+fr: Bon plan pour {produit} ?
+fr: Je trouve {produit} hors de prix ici, il y a mieux ailleurs ?
+fr: Épluche les boutiques en ligne pour {produit}.
+fr: Fais le tour des sites marchands pour le prix de {produit}.
+fr: Quel site fait le meilleur prix sur {produit} ?
+fr: S'il te plaît, déniche-moi {produit} au tarif le plus bas.
+fr: C'est bientôt les soldes, compare les prix de {produit}.
+fr: Je ne veux pas me faire avoir sur le prix de {produit}, compare pour moi.
+test fr: Tu peux regarder sur plusieurs sites où {produit} coûte le moins cher ?
+en: Compare prices for {produit}.
+en: Where can I buy {produit} cheapest?
+en: Find the best price for {produit}.
+en: Could you compare prices for {produit} across several sites?
+en: Can you find who sells {produit} for less?
+en: I need the best deal on {produit}.
+en: Price comparison for {produit}.
+en: Is {produit} cheaper anywhere other than {site}?
+en: How much is {produit} on different sites?
+en: Check several shops for the lowest price on {produit}.
+en: Cheapest {produit}, shipping included.
+en: Make a table of {produit} prices from different sellers.
+en: Before I buy {produit}, I want to make sure I'm not overpaying.
+en: Tell me if {produit} is cheaper somewhere else.
+en: I'd like to know which retailer has the best price on {produit}.
+en: Any good deals on {produit}?
+en: This seems pricey, is {produit} cheaper elsewhere?
+en: Shop around for {produit} for me.
+en: Which store has {produit} for the lowest price?
+test en: Could you check a few websites to see where {produit} is cheapest?
+
+tache: veille.sujet
+disponible: non
+prevu: long
+fr: Fais une veille sur {sujet}.
+fr: Tiens-moi au courant de {sujet}.
+fr: Envoie-moi les nouveautés sur {sujet} chaque semaine.
+fr: Veille sur {sujet}.
+fr: Suis l'actualité de {sujet} pour moi.
+fr: Tu peux me tenir informé régulièrement sur {sujet} ?
+fr: Peux-tu suivre {sujet} et m'envoyer un résumé tous les matins ?
+fr: Je veux être tenu au courant de tout ce qui sort sur {sujet}.
+fr: J'aimerais une veille régulière sur {sujet}.
+fr: Surveille l'actu sur {sujet} dans le temps.
+fr: Chaque lundi, envoie-moi les dernières nouvelles sur {sujet}.
+fr: Mets en place une veille sur {sujet}.
+fr: Nouveautés sur {sujet} tous les jours stp.
+fr: Préviens-moi dès qu'il y a du nouveau sur {sujet}.
+fr: Suis l'évolution de {sujet} et fais-moi un point chaque semaine.
+fr: Veille concurrentielle sur {client}.
+fr: Abonne-moi aux nouvelles sur {sujet}.
+fr: Je veux suivre {sujet} sur la durée.
+fr: Envoie-moi régulièrement ce qui se dit sur {sujet}.
+fr: Fais-moi un récap hebdo de l'actu sur {sujet}.
+fr: Je travaille sur {sujet} cette année, tiens-moi au parfum de ce qui sort.
+fr: Je ne veux rien rater des nouveautés sur {sujet}.
+fr: Dis-moi régulièrement ce qui se passe du côté de {sujet}.
+fr: J'aimerais recevoir chaque vendredi les dernières infos sur {sujet}.
+fr: Fais-moi remonter les nouvelles publications sur {sujet} au fil des semaines.
+fr: Revue de presse hebdomadaire sur {sujet}.
+fr: Suis les annonces de {client} et préviens-moi à chaque nouveauté.
+fr: Mon secteur bouge vite, fais une veille sur {sujet} tous les mois.
+fr: S'il te plaît, signale-moi chaque nouvel article sur {sujet}.
+fr: Je veux rester à jour sur {sujet}, envoie-moi les nouveautés.
+fr: Alerte actu dès qu'on parle de {sujet}.
+fr: Tiens-moi informé chaque semaine de ce qui sort de neuf sur {sujet}.
+test fr: Tu peux suivre {sujet} pour moi et m'envoyer les nouveautés chaque semaine ?
+en: Keep me posted on {sujet}.
+en: Set up a news watch on {sujet}.
+en: Send me updates on {sujet} every week.
+en: Follow {sujet} for me.
+en: Could you keep me up to date on {sujet}?
+en: Can you track {sujet} and send me a summary every morning?
+en: I need regular updates on {sujet}.
+en: Let me know whenever there's news about {sujet}.
+en: Weekly digest on {sujet}, please.
+en: Keep tabs on {sujet} over time.
+en: Every Monday, send me the latest on {sujet}.
+en: Monitor what's being said about {client}.
+en: I'm working on {sujet} this year, keep me in the loop on anything new.
+en: I don't want to miss any news about {sujet}.
+en: I'd like the latest on {sujet} every Friday.
+en: Weekly press review on {sujet}.
+en: Please flag every new article about {sujet}.
+en: My industry moves fast, keep me up to speed on {sujet} each month.
+en: Follow {client}'s announcements and tell me about anything new.
+test en: Could you follow {sujet} and send me the latest news every week?

@@ -1,0 +1,397 @@
+# © 2026 Tony dev web. Licence PolyForm Noncommercial 1.0.0 (voir LICENSE).
+# Famille « documents » : Fichiers et PDF : fusionner, découper, signer, CSV, sauvegarde, numérisation, classement.
+# Format : voir taches/LISEZMOI.txt. « disponible: non » = reconnue mais pas encore faisable.
+
+groupe: Documents
+
+tache: document.pdf_fusionner
+disponible: non
+prevu: court
+fr: Fusionne ces PDF.
+fr: Assemble ces PDF en un seul.
+fr: Fusion de PDF.
+fr: Regroupe ces fichiers PDF dans un même document.
+fr: Tu peux fusionner ces deux PDF ?
+fr: Peux-tu combiner ces PDF en un seul fichier ?
+fr: Je veux fusionner {document} avec l'annexe.
+fr: J'aimerais rassembler tous ces PDF en un seul.
+fr: Colle ces PDF les uns après les autres.
+fr: Mets {document} et le devis dans un seul PDF.
+fr: Fais un seul PDF avec tous ces fichiers.
+fr: Fusionne les PDF du dossier.
+fr: Concatène ces PDF stp.
+fr: Joins ces trois PDF en un.
+fr: Fusionne {document} avec le bon de commande.
+fr: Assemble les scans en un PDF unique.
+fr: Un seul PDF avec tout ça, s'il te plaît.
+fr: Réunis ces PDF dans l'ordre.
+fr: Ajoute ce PDF à la fin de {document}.
+fr: Fusionner des PDF.
+fr: J'ai scanné le contrat en cinq morceaux, fais-en un seul fichier PDF.
+fr: Le dossier de candidature doit partir en un seul PDF, regroupe tout.
+fr: Mets bout à bout ces PDF.
+fr: Agrège ces PDF en un document unique.
+fr: Compile ces PDF dans un seul fichier.
+fr: J'ai le devis, les CGV et l'annexe en PDF séparés, réunis-les.
+fr: Dis-moi comment n'avoir qu'un PDF avec tous ces fichiers, ou fais-le.
+fr: Insère ce PDF au milieu de {document}.
+fr: Le site n'accepte qu'un fichier, combine mes PDF.
+fr: Raccorde ces deux PDF.
+fr: Empile ces PDF dans un seul document, dans l'ordre des dates.
+test fr: Tu peux réunir tous ces PDF dans un seul fichier ?
+en: Merge these PDFs.
+en: Combine these PDFs into one.
+en: PDF merge.
+en: Can you merge these two PDFs?
+en: Could you put all these PDFs into a single file?
+en: I want to merge {document} with the appendix.
+en: Join these three PDFs together.
+en: Make one PDF out of all these files.
+en: Merge the PDFs in this folder.
+en: Append this PDF to the end of {document}.
+en: Stitch these scans into one PDF.
+en: One single PDF with all of these, please.
+en: I scanned the contract in five parts, turn them into one PDF.
+en: The application has to go as a single PDF, bundle everything together.
+en: Put these PDFs end to end.
+en: The form only takes one file, combine my PDFs.
+en: Compile these PDFs into a single document.
+en: Insert this PDF into the middle of {document}.
+en: I'd like all these PDFs rolled into one.
+test en: Can you combine all these PDF files into one document?
+
+tache: document.pdf_decouper
+disponible: non
+prevu: court
+fr: Découpe ce PDF.
+fr: Sépare ce PDF en plusieurs fichiers.
+fr: Extrais les pages 3 à 5 de {document}.
+fr: Découpage de PDF.
+fr: Tu peux couper ce PDF en deux ?
+fr: Peux-tu extraire une seule page de {document} ?
+fr: Je veux séparer chaque page de ce PDF.
+fr: J'aimerais garder seulement les premières pages de ce PDF.
+fr: Coupe {document} page par page.
+fr: Sors la page 2 de ce PDF dans un fichier à part.
+fr: Scinde ce PDF en chapitres.
+fr: Enlève les dernières pages de {document}.
+fr: Divise ce PDF en morceaux.
+fr: Extraction de pages stp.
+fr: Fais un PDF par page.
+fr: Détache l'annexe de {document}.
+fr: Supprime la page blanche de ce PDF.
+fr: Découpe le PDF après la page 10.
+fr: Extrais des pages de ce PDF, s'il te plaît.
+fr: Isole les pages qui concernent {sujet} dans ce PDF.
+fr: Le fichier est trop lourd pour l'envoi, coupe-le en plusieurs PDF.
+fr: Je n'ai besoin que de la page de signature de {document}, sépare-la.
+fr: Ce PDF fait 200 pages, fais-en des petits fichiers de 20 pages.
+fr: Fractionne ce PDF.
+fr: Garde uniquement les pages 1 et 2 de ce PDF, jette le reste.
+fr: Retire les pages inutiles de {document}.
+fr: Tronçonne ce PDF par section.
+fr: Dis-moi comment n'envoyer qu'une partie de ce PDF.
+fr: Ôte la couverture de ce PDF.
+fr: Sépare chaque facture de ce gros PDF en fichier individuel.
+fr: Extrais le chapitre 4 de {document} dans un PDF séparé.
+test fr: Tu peux me sortir juste les pages 4 et 5 de ce PDF ?
+en: Split this PDF.
+en: Split this PDF into several files.
+en: Extract pages 3 to 5 from {document}.
+en: PDF splitter.
+en: Can you cut this PDF in two?
+en: Could you pull out a single page from {document}?
+en: I want every page of this PDF as a separate file.
+en: Keep only the first pages of this PDF.
+en: Remove the last pages from {document}.
+en: Break this PDF up into chapters.
+en: Delete the blank page from this PDF.
+en: Separate the appendix from {document}, please.
+en: The file's too big to send, chop it into several PDFs.
+en: I only need the signature page of {document}, pull it out.
+en: This PDF is 200 pages long, break it into chunks of 20.
+en: Keep pages 1 and 2 of this PDF and drop the rest.
+en: Strip the cover page off this PDF.
+en: Split each invoice in this big PDF into its own file.
+en: Extract chapter 4 of {document} as a separate PDF.
+test en: Can you take out just pages 4 and 5 of this PDF?
+
+tache: document.pdf_signer
+disponible: non
+prevu: court
+fr: Signe ce PDF.
+fr: Signe {document}.
+fr: Signature de PDF.
+fr: Ajoute ma signature sur ce PDF.
+fr: Tu peux signer {document} pour moi ?
+fr: Peux-tu apposer ma signature électronique sur ce contrat ?
+fr: Je veux signer ce PDF sans l'imprimer.
+fr: J'aimerais signer {document} électroniquement.
+fr: Mets ma signature en bas de ce PDF.
+fr: Signe le devis en PDF.
+fr: Signature électronique de {document} stp.
+fr: Paraphe chaque page de ce PDF.
+fr: Ajoute ma signature manuscrite sur {document}.
+fr: Fais-moi signer ce document PDF.
+fr: Signe le bon de commande et renvoie-le-moi.
+fr: Il faut signer ce PDF, tu t'en occupes ?
+fr: Insère ma signature et la date sur ce PDF.
+fr: Signer un PDF.
+fr: Appose ma signature sur la dernière page de {document}.
+fr: Signe électroniquement ce contrat, s'il te plaît.
+fr: Le notaire m'a envoyé un PDF à signer, fais-le sans que j'aie à l'imprimer.
+fr: Il faut mon autographe sur ce contrat en PDF.
+fr: Remplis la case signature de ce PDF.
+fr: Valide ce document PDF avec ma signature.
+fr: J'ai un bail à retourner signé, signe-le en PDF.
+fr: Paraphe et signe {document}.
+fr: Mets « lu et approuvé » et ma signature sur ce PDF.
+fr: Dis-moi où signer ce PDF, puis signe-le.
+fr: Ajoute mon tampon et ma signature sur {document}.
+fr: Fais une signature numérique sur ce fichier PDF.
+fr: Le propriétaire attend le bail signé, appose ma griffe sur le PDF.
+test fr: Tu peux mettre ma signature sur ce PDF sans passer par l'imprimante ?
+en: Sign this PDF.
+en: Sign {document}.
+en: PDF signature.
+en: Add my signature to this PDF.
+en: Can you sign {document} for me?
+en: Could you e-sign this contract?
+en: I want to sign this PDF without printing it.
+en: Put my signature at the bottom of this PDF.
+en: Initial every page of this PDF.
+en: Add my handwritten signature to {document}.
+en: Sign and date this PDF, please.
+en: Electronically sign the quote.
+en: The solicitor sent me a PDF to sign, do it without me printing it.
+en: Fill in the signature box on this PDF.
+en: I've got a lease to send back signed, sign the PDF.
+en: Write "read and approved" and add my signature to this PDF.
+en: Stamp and sign {document}.
+en: Add a digital signature to this PDF file.
+en: My landlord is waiting for the signed contract, put my John Hancock on the PDF.
+test en: Can you put my signature on this PDF without printing it out?
+
+tache: document.export_csv
+disponible: non
+prevu: court
+fr: Exporte ce tableau en CSV.
+fr: Exporte les données en CSV.
+fr: Export CSV.
+fr: Sors ce tableau au format Excel.
+fr: Tu peux exporter {document} en CSV ?
+fr: Peux-tu enregistrer ces données dans un fichier Excel ?
+fr: Je veux ce tableau en CSV.
+fr: J'aimerais récupérer la liste des clients dans un tableur.
+fr: Convertis ce tableau en fichier CSV.
+fr: Fais un CSV avec ces données.
+fr: Exporte les ventes du mois vers Excel.
+fr: Télécharge ce tableau en .csv.
+fr: Mets ces chiffres dans un fichier tableur.
+fr: Export Excel stp.
+fr: Génère un fichier CSV de {document}.
+fr: Exporte le tableau de cette page en CSV.
+fr: Sauve ces données au format tableur.
+fr: Transforme ce tableau en feuille Excel.
+fr: Un export CSV des contacts, s'il te plaît.
+fr: Exporte en xlsx.
+fr: Ma collègue veut ces chiffres dans un tableur, sors-moi ce tableau en CSV.
+fr: Je veux bidouiller ces données dans Excel, exporte-les.
+fr: Récupère les lignes de ce tableau dans un fichier à virgules.
+fr: Données séparées par des points-virgules, s'il te plaît.
+fr: Fais-moi un fichier .xlsx avec cette liste.
+fr: Ce tableau de la page, je le veux dans Numbers.
+fr: Extrais la liste de {document} vers un tableur.
+fr: Exportation au format CSV de ces résultats.
+fr: Dis-moi comment avoir ces données en fichier Excel, ou fais-le.
+fr: Enregistre ce tableau en valeurs séparées par des virgules.
+fr: J'ai besoin d'ouvrir ces données dans LibreOffice Calc, fais un fichier compatible.
+test fr: Tu peux me sortir ces données dans un fichier CSV ou Excel ?
+en: Export this table to CSV.
+en: Export the data as CSV.
+en: CSV export.
+en: Can you export {document} to Excel?
+en: Could you save this data as a spreadsheet?
+en: I want this table as a CSV file.
+en: Download this table as a .csv.
+en: Put these figures into a spreadsheet file.
+en: Export this month's sales to Excel.
+en: Generate a CSV of the client list.
+en: Export the table on this page as CSV.
+en: Excel export, please.
+en: My colleague wants these figures in a spreadsheet, export this table as CSV.
+en: I want to play around with this data in Excel, export it.
+en: Give me a comma-separated file of this table.
+en: Get this list into an .xlsx file.
+en: I'd like this table from the page in Google Sheets format.
+en: Dump these results to CSV, please.
+en: Pull the list from {document} into a spreadsheet.
+test en: Can you get this data out as a CSV or Excel file?
+
+tache: document.sauvegarder
+disponible: non
+prevu: court
+fr: Sauvegarde mes documents.
+fr: Fais une sauvegarde.
+fr: Backup.
+fr: Lance une sauvegarde de mes fichiers.
+fr: Tu peux sauvegarder mes documents sur le disque externe ?
+fr: Peux-tu faire une copie de sauvegarde de mes dossiers ?
+fr: Je veux sauvegarder tous mes fichiers.
+fr: J'aimerais une sauvegarde de mes documents chaque soir.
+fr: Fais un backup de mes documents.
+fr: Copie de sécurité de mes fichiers stp.
+fr: Sauvegarde le dossier Documents dans le cloud.
+fr: Mets mes fichiers en lieu sûr.
+fr: Programme une sauvegarde automatique.
+fr: Sauvegarde mes photos et mes documents.
+fr: C'est quand la dernière sauvegarde ?
+fr: Duplique mes documents sur une clé USB.
+fr: Sauvegarde complète, s'il te plaît.
+fr: Fais une sauvegarde avant la mise à jour.
+fr: Sécurise mes fichiers avec une sauvegarde.
+fr: Sauvegarde de mes documents.
+fr: Mon disque dur fait des bruits bizarres, mets mes fichiers à l'abri.
+fr: J'ai peur de perdre mon travail, fais une copie de tout.
+fr: Le portable part en réparation demain, sauvegarde mes documents avant.
+fr: Copie tous mes dossiers sur le NAS.
+fr: Fais une copie de secours de mes fichiers importants.
+fr: J'aimerais que mes documents soient dupliqués chaque semaine.
+fr: Lance Time Machine.
+fr: Ma sauvegarde date de quand ?
+fr: Sauvegarde incrémentale de mes dossiers stp.
+fr: Mets une copie de mes documents sur le disque dur externe.
+fr: Protège mes fichiers contre une panne en les copiant ailleurs.
+test fr: Tu peux faire une copie de secours de tous mes fichiers ?
+en: Back up my documents.
+en: Make a backup.
+en: Backup now.
+en: Run a backup of my files.
+en: Can you back up my documents to the external drive?
+en: Could you make a backup copy of my folders?
+en: I want to back up all my files.
+en: Back up my Documents folder to the cloud.
+en: Schedule an automatic backup.
+en: When was the last backup?
+en: Copy my documents onto a USB stick for safekeeping.
+en: Full backup, please.
+en: My hard drive is making strange noises, get my files somewhere safe.
+en: I'm scared of losing my work, copy everything.
+en: The laptop goes in for repair tomorrow, back up my documents first.
+en: Copy all my folders to the NAS.
+en: When did my files last get backed up?
+en: I'd like my documents duplicated every week.
+en: Kick off a Time Machine backup.
+test en: Can you make a safety copy of all my files?
+
+tache: document.numeriser
+disponible: non
+prevu: long
+fr: Numérise ce papier.
+fr: Scanne ce document et range-le.
+fr: Numérisation.
+fr: Scanne cette facture et classe-la.
+fr: Tu peux numériser ce courrier ?
+fr: Peux-tu scanner cette page et en lire le texte ?
+fr: Je veux numériser mes papiers administratifs.
+fr: J'aimerais scanner mes factures papier et les ranger.
+fr: Passe ce papier à la reconnaissance de texte.
+fr: Fais l'OCR de ce scan.
+fr: Scanne ce ticket de caisse avec l'appareil photo.
+fr: Numérise ce contrat et range-le dans le bon dossier.
+fr: Transforme cette photo de document en texte.
+fr: Scan de ce papier stp.
+fr: Numérise la lettre de {personne} et classe-la.
+fr: Récupère le texte de ce document scanné.
+fr: Scanne ces feuilles en un seul fichier.
+fr: Mets ce papier en version numérique.
+fr: Numérise et archive ce courrier, s'il te plaît.
+fr: Reconnaissance de texte sur cette image : {image}
+fr: J'ai une pile de courriers papier sur le bureau, fais-en des fichiers.
+fr: Le formulaire est en papier, je veux le garder en version électronique.
+fr: Photographie cette ordonnance et range-la dans mes documents.
+fr: Passe mes vieux papiers au scanner.
+fr: Dématérialise mes factures papier.
+fr: J'aimerais lire à l'écran le texte de cette feuille imprimée.
+fr: Fais une copie numérique de ma carte grise.
+fr: Prends ce document papier avec la caméra et rends le texte cherchable.
+fr: Dis-moi comment scanner ce reçu avec mon téléphone, ou fais-le.
+fr: Ce courrier papier, transforme-le en fichier où je peux chercher des mots.
+fr: Reconnais le texte de cette lettre manuscrite.
+test fr: Tu peux scanner cette feuille, lire ce qui est écrit et la ranger ?
+en: Scan this paper.
+en: Scan this document and file it.
+en: Digitise this letter.
+en: Can you scan this receipt and store it?
+en: Could you scan this page and read the text?
+en: I want to digitise my paperwork.
+en: Run OCR on this scan.
+en: Turn this photo of a document into text.
+en: Scan the letter from {personne} and file it away.
+en: Scan these sheets into one file.
+en: Text recognition on this image: {image}
+en: Scan and archive this mail, please.
+en: I've got a pile of paper letters on my desk, turn them into files.
+en: This form is on paper, I want an electronic copy.
+en: Go paperless with my old invoices.
+en: Snap this prescription and file it with my documents.
+en: Make a digital copy of my car registration.
+en: Read the text off this printed sheet for me.
+en: Make this handwritten note searchable.
+test en: Can you scan this sheet, read what it says and put it away?
+
+tache: document.classer_auto
+disponible: non
+prevu: long
+fr: Classe automatiquement mes fichiers.
+fr: Range mes fichiers par dossier.
+fr: Rangement automatique.
+fr: Trie mes documents dans les bons dossiers.
+fr: Tu peux ranger mon dossier Téléchargements ?
+fr: Peux-tu organiser mes fichiers par type ?
+fr: Je veux que mes documents se rangent tout seuls.
+fr: J'aimerais que les factures aillent toujours dans le même dossier.
+fr: Mets de l'ordre dans mes fichiers.
+fr: Classe mes PDF par année.
+fr: Range le bureau, il y a des fichiers partout.
+fr: Organise mes documents par client.
+fr: Tri automatique des fichiers stp.
+fr: Crée des dossiers et range mes fichiers dedans.
+fr: Déplace chaque fichier dans le dossier qui lui correspond.
+fr: Classe les fichiers de {client} dans son dossier.
+fr: Fais le ménage dans mes dossiers.
+fr: Range mes documents par sujet.
+fr: Classe mes fichiers selon leur contenu, s'il te plaît.
+fr: Range automatiquement chaque nouveau fichier téléchargé.
+fr: Mon dossier Téléchargements est un vrai foutoir, range tout ça.
+fr: Je ne m'y retrouve plus dans mes fichiers, organise-les.
+fr: Chaque fois que je télécharge un relevé, mets-le dans le dossier Banque.
+fr: Rangement des fichiers par date, s'il te plaît.
+fr: Crée une règle qui place les contrats dans le dossier Juridique.
+fr: Dispatche mes fichiers dans les bons répertoires.
+fr: J'aimerais que mes captures et mes PDF soient rangés séparément tout seuls.
+fr: Mets de l'ordre sur mon bureau, regroupe les fichiers par catégorie.
+fr: Classe mes photos par mois dans des dossiers.
+fr: Range les fichiers liés à {sujet} dans un même dossier.
+fr: C'est le bazar dans mes documents, trie-les par thème.
+test fr: Tu peux trier tous mes fichiers et les mettre dans des dossiers tout seul ?
+en: Sort my files automatically.
+en: Organise my files into folders.
+en: Auto-filing.
+en: Put my documents in the right folders.
+en: Can you tidy up my Downloads folder?
+en: Could you organise my files by type?
+en: I want my documents to file themselves.
+en: Always move invoices into the same folder.
+en: Sort my PDFs by year.
+en: Organise my documents by client.
+en: Clean up my desktop, there are files everywhere.
+en: File each new download automatically, please.
+en: My Downloads folder is a total mess, sort it all out.
+en: I've lost track of my files, organise them.
+en: Whenever I download a statement, drop it in the Bank folder.
+en: Set up a rule that puts contracts in the Legal folder.
+en: File my photos by month.
+en: Group the files about {sujet} into one folder.
+en: My documents are all over the place, tidy them by topic.
+test en: Can you sort all my files into folders on your own?
