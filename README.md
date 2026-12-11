@@ -1,8 +1,17 @@
 # Pioupiou JEPA 1.8
 
+> **⚠️ Moteur spécial obligatoire.** Pioupiou n'est pas un LLM : c'est un ensemble de modèles JEPA.
+> Il ne tourne **pas** avec llama.cpp, Ollama, LM Studio, vLLM ni transformers. Les fichiers `.gguf`
+> servent seulement de conteneur pour les poids : il faut compiler et lancer le moteur Rust fourni
+> dans `pioupiou-jepa/` (voir « Lancer »).
+>
+> **⚠️ Special engine required.** Pioupiou is not an LLM: it is a set of JEPA models. It does
+> **not** run with llama.cpp, Ollama, LM Studio, vLLM or transformers. The `.gguf` files are only a
+> container for the weights: build and run the Rust engine provided in `pioupiou-jepa/` (see "Run").
+
 *English below.*
 
-## Modele IA Locale
+## Ce que c'est
 
 Pioupiou JEPA est le modèle de langage maison de Ricuicui. C'est un **JEPA** : il prédit le *sens*
 d'une demande, pas le mot suivant. Il tourne **sur le processeur seul**, sans carte graphique et
