@@ -1,11 +1,11 @@
 # Pioupiou JEPA 1.8
 
-> **⚠️ Moteur spécial obligatoire.** Pioupiou n'est pas un LLM : c'est un ensemble de modèles JEPA.
+> **⚠️ Moteur spécial obligatoire.** Pioupiou n'est pas un LLM : c'est un ensemble de modèles JEPA, **sans transformeur** (pas d'attention, pas de prédiction mot à mot).
 > Il ne tourne **pas** avec llama.cpp, Ollama, LM Studio, vLLM ni transformers. Les fichiers `.gguf`
 > servent seulement de conteneur pour les poids : il faut compiler et lancer le moteur Rust fourni
 > dans `pioupiou-jepa/` (voir « Lancer »).
 >
-> **⚠️ Special engine required.** Pioupiou is not an LLM: it is a set of JEPA models. It does
+> **⚠️ Special engine required.** Pioupiou is not an LLM: it is a set of JEPA models, **with no transformer** (no attention, no next-token prediction). It does
 > **not** run with llama.cpp, Ollama, LM Studio, vLLM or transformers. The `.gguf` files are only a
 > container for the weights: build and run the Rust engine provided in `pioupiou-jepa/` (see "Run").
 
@@ -83,6 +83,24 @@ vers l'italien, l'espagnol, l'allemand) ; les 1 617 autres réponses sont identi
 Mesures de la machine : chargement 4,4 s au premier lancement (déballage du GGUF compris),
 mémoire maximale 2,5 Go, 9 réponses sur 10 en moins de 0,13 s.
 
+## Vitesse et consommation face à un LLM
+
+À score égal, Pioupiou va 94 fois plus vite et consomme 80 fois moins d'électricité.
+
+| Mesure | Pioupiou JEPA 1.8 | Mistral 7B Instruct Q4_K_M (llama.cpp, Metal) | Écart |
+|---|---|---|---|
+| Temps pour 1 700 questions | **56 s** | 5 284 s (1 h 28) | **94 × plus rapide** |
+| 9 réponses sur 10 en moins de | 0,13 s | 7,36 s | 57 × |
+| Énergie totale du banc | **646 J (0,18 Wh)** | 51 983 J (14,4 Wh) | **80 × moins** |
+| Énergie par question | 0,38 J | 30,6 J | 80 × |
+| Puissance moyenne pendant le banc | 11,6 W | 9,8 W | |
+| Mémoire maximale | 2,5 Go | 5,9 Go | |
+| Carte graphique | non | oui | |
+| Transformeur | non | oui | |
+| Indice au banc public | 64,7 / 100 | 64,4 / 100 | égal |
+
+Même banc public de benchmark-ai-local (1 700 questions, `--parallele 1`), même Mac (Apple M6, 16 Go), le 11/12/2026. Puissance lue avec `powermetrics` (processeur + carte graphique intégrée). Chiffres mesurés seulement. Détail : `mesures/energie.md`.
+
 ## Limites
 
 - Fausses réponses fréquentes en code (70 %), recherche, connaissances et maths (plus de 50 %) :
@@ -156,6 +174,24 @@ to Italian, Spanish, German); the other 1,617 answers are identical, apart from 
 
 Load time 4.4 s on first run (including unpacking), peak memory 2.5 GB, 9 answers out of 10 in
 under 0.13 s.
+
+## Speed and energy compared with an LLM
+
+At an equal score, Pioupiou is 94 times faster and uses 80 times less electricity.
+
+| Measure | Pioupiou JEPA 1.8 | Mistral 7B Instruct Q4_K_M (llama.cpp, Metal) | Ratio |
+|---|---|---|---|
+| Time for 1,700 questions | **56 s** | 5,284 s (1 h 28) | **94 × faster** |
+| 9 answers out of 10 under | 0.13 s | 7.36 s | 57 × |
+| Total bench energy | **646 J (0.18 Wh)** | 51,983 J (14.4 Wh) | **80 × less** |
+| Energy per question | 0.38 J | 30.6 J | 80 × |
+| Average power during bench | 11.6 W | 9.8 W | |
+| Peak memory | 2.5 GB | 5.9 GB | |
+| GPU | no | yes | |
+| Transformer | no | yes | |
+| Public bench index | 64.7 / 100 | 64.4 / 100 | equal |
+
+Same benchmark-ai-local public set (1,700 questions, `--parallele 1`), same Mac (Apple M6, 16 GB), 2026-12-11. Power read with `powermetrics` (CPU + integrated GPU). Measured figures only. Details: `mesures/energie.md`.
 
 ## Limits
 
