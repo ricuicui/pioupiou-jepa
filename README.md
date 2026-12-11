@@ -85,7 +85,7 @@ mémoire maximale 2,5 Go, 9 réponses sur 10 en moins de 0,13 s.
 
 ## Vitesse et consommation face à un LLM
 
-À score égal, Pioupiou va 94 fois plus vite et consomme 80 fois moins d'électricité.
+À score égal, Pioupiou va 94 fois plus vite et consomme 80 fois moins d'électricité, en local : vous gardez votre souveraineté numérique.
 
 | Mesure | Pioupiou JEPA 1.8 | Mistral 7B Instruct Q4_K_M (llama.cpp, Metal) | Écart |
 |---|---|---|---|
@@ -177,7 +177,7 @@ under 0.13 s.
 
 ## Speed and energy compared with an LLM
 
-At an equal score, Pioupiou is 94 times faster and uses 80 times less electricity.
+At an equal score, Pioupiou is 94 times faster and uses 80 times less electricity, running locally, so you keep your digital sovereignty.
 
 | Measure | Pioupiou JEPA 1.8 | Mistral 7B Instruct Q4_K_M (llama.cpp, Metal) | Ratio |
 |---|---|---|---|
