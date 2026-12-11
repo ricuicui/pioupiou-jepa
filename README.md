@@ -9,6 +9,10 @@
 > **not** run with llama.cpp, Ollama, LM Studio, vLLM or transformers. The `.gguf` files are only a
 > container for the weights: build and run the Rust engine provided in `pioupiou-jepa/` (see "Run").
 
+Page de Pioupiou sur le site / Pioupiou on the website :
+[ricuicui.com/modeles/pioupiou-jepa](https://ricuicui.com/modeles/pioupiou-jepa) ·
+[ricuicui.com/en/models/pioupiou-jepa](https://ricuicui.com/en/models/pioupiou-jepa)
+
 *English below.*
 
 ## Ce que c'est
