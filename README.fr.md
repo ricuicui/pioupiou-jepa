@@ -11,7 +11,7 @@
 
 Pioupiou JEPA est le modèle maison de [Ricuicui](https://ricuicui.com/), une plateforme d'IA locale. Il écrit des courriels et des lettres, résume, traduit entre le français et l'anglais, corrige l'orthographe, extrait des informations et répond à des questions de maths, de logique, de code et de culture générale.
 
-| | Pioupiou JEPA 1.8 | Mistral 7B Instruct Q4_K_M |
+| | Pioupiou JEPA 1.8 | llm 7B Instruct Q4_K_M |
 |---|---|---|
 | Temps pour 1 700 questions | **56 s** | 5 284 s |
 | Énergie pour tout le test | **0,18 Wh** | 14,4 Wh |
