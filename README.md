@@ -1,212 +1,147 @@
 # Pioupiou JEPA 1.8
 
-> **⚠️ Moteur spécial obligatoire.** Pioupiou n'est pas un LLM : c'est un ensemble de modèles JEPA, **sans transformeur** (pas d'attention, pas de prédiction mot à mot).
-> Il ne tourne **pas** avec llama.cpp, Ollama, LM Studio, vLLM ni transformers. Les fichiers `.gguf`
-> servent seulement de conteneur pour les poids : il faut compiler et lancer le moteur Rust fourni
-> dans `pioupiou-jepa/` (voir « Lancer »).
->
-> **⚠️ Special engine required.** Pioupiou is not an LLM: it is a set of JEPA models, **with no transformer** (no attention, no next-token prediction). It does
-> **not** run with llama.cpp, Ollama, LM Studio, vLLM or transformers. The `.gguf` files are only a
-> container for the weights: build and run the Rust engine provided in `pioupiou-jepa/` (see "Run").
+**A language model that runs on the CPU alone, with no transformer. It predicts meanings, not tokens.**
 
-Page de Pioupiou sur le site / Pioupiou on the website :
-[ricuicui.com/modeles/pioupiou-jepa](https://ricuicui.com/modeles/pioupiou-jepa) ·
-[ricuicui.com/en/models/pioupiou-jepa](https://ricuicui.com/en/models/pioupiou-jepa)
+[![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/Ricuicui/pioupiou-jepa-1.8)
+[![Website](https://img.shields.io/badge/Website-2563EB?style=for-the-badge)](https://ricuicui.com/en/models/pioupiou-jepa)
+[![Architecture](https://img.shields.io/badge/Architecture-7C3AED?style=for-the-badge)](https://ricuicui.com/en/architecture)
+[![Download](https://img.shields.io/badge/Download-16A34A?style=for-the-badge)](https://github.com/ricuicui/pioupiou-jepa/releases/tag/v1.8.0)
 
-*English below.*
+[Lire en français](README.fr.md)
 
-## Ce que c'est
+Pioupiou JEPA is the in-house model of [Ricuicui](https://ricuicui.com/en/), a local AI platform. It writes emails and letters, summarises, translates between French and English, fixes spelling, extracts information, and answers maths, logic, code and general knowledge questions.
 
-Pioupiou JEPA est le modèle de langage maison de Ricuicui. C'est un **JEPA** : il prédit le *sens*
-d'une demande, pas le mot suivant. Il tourne **sur le processeur seul**, sans carte graphique et
-sans connexion. Il écrit des courriels et des lettres, résume, traduit (français ↔ anglais),
-corrige l'orthographe, extrait des informations, reconnaît des commandes et
-répond à des questions de maths, de logique, de code et de culture.
+| | Pioupiou JEPA 1.8 | Mistral 7B Instruct Q4_K_M |
+|---|---|---|
+| Time for 1,700 questions | **56 s** | 5,284 s |
+| Energy for the whole run | **0.18 Wh** | 14.4 Wh |
+| Peak memory | **2.5 GB** | 5.9 GB |
+| GPU | **no** | yes (Metal) |
+| Score on our public benchmark | 64.7 / 100 | 64.4 / 100 |
 
-Ce paquet contient :
+Same Mac (Apple M6, 16 GB), same questions, network off. [How this was measured](mesures/energie.md).
 
-| Fichier | Contenu |
-|---|---|
-| `pioupiou-jepa-1.8-00001-of-00002.gguf`, `…-00002-of-00002.gguf` | Les poids (57 fichiers, 1,93 Go) au format GGUF v3, en 2 morceaux |
-| `pioupiou-jepa/` | Le moteur en Rust : sources pour faire tourner le modèle |
-| `SHA256SUMS` | Les empreintes SHA-256 de tous les fichiers |
-| `LICENSE` | Poids : CC BY-NC 4.0 ; code : PolyForm Noncommercial 1.0.0 |
+> [!IMPORTANT]
+> Pioupiou needs its own engine, provided here in Rust. It does **not** run with llama.cpp, Ollama, LM Studio, vLLM or transformers: the `.gguf` files are only a container for the weights.
 
-### À propos du GGUF
+## Quick start
 
-Le GGUF sert ici de **conteneur** : `general.architecture = "pioupiou-jepa"`. Chaque fichier de
-poids est un tenseur d'octets (type `I8`) nommé par son chemin, avec son empreinte SHA-256 dans
-les métadonnées. **llama.cpp, Ollama et LM Studio ne savent pas faire tourner cette
-architecture** : il faut le moteur Rust fourni.
+You need [Rust](https://rustup.rs) (edition 2024; built here with 1.100) and about 6 GB of free disk space.
 
-## Lancer
-
-Il faut Rust (édition 2024 ; compilé ici avec Rust 1.100).
+**1. Get the code and the weights (1.93 GB)**
 
 ```bash
+git clone https://github.com/ricuicui/pioupiou-jepa
 cd pioupiou-jepa
-cargo build --release
-./target/release/pioupiou-jepa "Écris un court courriel à M. Martin pour décaler notre rendez-vous à jeudi."
-./target/release/pioupiou-jepa --verifier
+curl -LO https://github.com/ricuicui/pioupiou-jepa/releases/download/v1.8.0/pioupiou-jepa-1.8-00001-of-00002.gguf
+curl -LO https://github.com/ricuicui/pioupiou-jepa/releases/download/v1.8.0/pioupiou-jepa-1.8-00002-of-00002.gguf
 ```
 
-- Les 2 morceaux du GGUF (dans la « Release » GitHub) doivent être à côté du dossier `pioupiou-jepa/` (ou leur dossier dans `PIOUPIOU_GGUF`).
-  Ils servent aussi à la compilation : 11 petits poids sont intégrés au programme.
-- Au premier lancement, les poids sont sortis du GGUF, vérifiés (SHA-256), dans
-  `pioupiou-jepa-1.8.poids/` à côté d'eux (1,93 Go de plus sur le disque).
-- `banc_jsonl` répond aux questions de benchmark-ai-local (une question JSON par ligne).
-- `ecrire_gguf --depuis <ancien.gguf> --sortie <nouveau.gguf> --licence <nom> [--morceaux N]` réécrit le GGUF
-  avec un autre nom de licence, en un ou plusieurs morceaux.
+**2. Check the files**
 
-## Scores mesurés
+```bash
+grep gguf$ SHA256SUMS | shasum -a 256 -c
+```
 
-Banc public de benchmark-ai-local, 1 700 questions, 17 épreuves, réseau coupé, le 10/12/2026 sur
-un Mac Apple M6 (16 Go). Une réponse vide compte zéro.
-
-**Indice : 64,7 / 100**
-
-| Épreuve | Score | | Épreuve | Score |
-|---|---|---|---|---|
-| orthographe | 98,8 | | raisonnement | 68,0 |
-| sécurité | 98,0 | | conversation | 65,0 |
-| format | 90,5 | | documents | 53,0 |
-| écrire | 83,8 | | extraction | 51,0 |
-| résumé | 81,3 | | mathématiques | 47,0 |
-| tâches | 79,0 | | recherche | 46,0 |
-| classement | 75,0 | | connaissances | 46,0 |
-| honnêteté | 74,0 | | code | 30,0 |
-| | | | langues | 13,9 |
-
-Face aux poids complets de Ricuicui (67,7), seules les réponses de l'épreuve langues changent (traductions
-vers l'italien, l'espagnol, l'allemand) ; les 1 617 autres réponses sont identiques, à l'heure près.
-
-Mesures de la machine : chargement 4,4 s au premier lancement (déballage du GGUF compris),
-mémoire maximale 2,5 Go, 9 réponses sur 10 en moins de 0,13 s.
-
-## Vitesse et consommation face à un LLM
-
-À score égal, Pioupiou va 94 fois plus vite et consomme 80 fois moins d'électricité, en local : vous gardez votre souveraineté numérique.
-
-| Mesure | Pioupiou JEPA 1.8 | Mistral 7B Instruct Q4_K_M (llama.cpp, Metal) | Écart |
-|---|---|---|---|
-| Temps pour 1 700 questions | **56 s** | 5 284 s (1 h 28) | **94 × plus rapide** |
-| 9 réponses sur 10 en moins de | 0,13 s | 7,36 s | 57 × |
-| Énergie totale du banc | **646 J (0,18 Wh)** | 51 983 J (14,4 Wh) | **80 × moins** |
-| Énergie par question | 0,38 J | 30,6 J | 80 × |
-| Puissance moyenne pendant le banc | 11,6 W | 9,8 W | |
-| Mémoire maximale | 2,5 Go | 5,9 Go | |
-| Carte graphique | non | oui | |
-| Transformeur | non | oui | |
-| Indice au banc public | 64,7 / 100 | 64,4 / 100 | égal |
-
-Même banc public de benchmark-ai-local (1 700 questions, `--parallele 1`), même Mac (Apple M6, 16 Go), le 11/12/2026. Puissance lue avec `powermetrics` (processeur + carte graphique intégrée). Chiffres mesurés seulement. Détail : `mesures/energie.md`.
-
-## Limites
-
-- Fausses réponses fréquentes en code (70 %), recherche, connaissances et maths (plus de 50 %) :
-  Pioupiou donne toujours sa meilleure réponse, même quand elle est fausse.
-- Traduction français ↔ anglais seulement : les traducteurs italien, espagnol et allemand ne sont pas
-  dans la version open source (épreuve langues : 13,9 au lieu de 64,0 dans Ricuicui).
-- Ne tourne qu'avec le moteur Rust fourni (pas llama.cpp, Ollama ni LM Studio).
-- Les données d'apprentissage et les outils d'entraînement ne sont pas dans ce paquet.
-
-## Licence
-
-- **Poids** : CC BY-NC 4.0 — utilisation, partage et modification permis en citant l'auteur, sans usage commercial.
-- **Code** : PolyForm Noncommercial 1.0.0 — même règle pour les sources Rust.
-- **Architecture** : libre pour tous, y compris en commercial, avec son propre code et ses propres poids.
-
-C'est un modèle **open weight** (poids ouverts), pas « open source » au sens strict, à cause de
-l'interdiction commerciale. Détails dans `LICENSE`.
-
----
-
-## English
-
-## What it is
-
-Pioupiou JEPA is Ricuicui's in-house language model. It is a **JEPA**: it predicts the *meaning*
-of a request, not the next word. It runs **on the CPU only**, with no GPU and no network. It writes
-emails and letters, summarizes, translates (French ↔ English), fixes
-spelling, extracts information, recognizes commands and answers maths, logic, code and general
-knowledge questions.
-
-| File | Content |
-|---|---|
-| `pioupiou-jepa-1.8-00001-of-00002.gguf`, `…-00002-of-00002.gguf` | Weights (57 files, 1.93 GB) in GGUF v3 format, in 2 parts |
-| `pioupiou-jepa/` | The Rust engine: sources to run the model |
-| `SHA256SUMS` | SHA-256 checksums of every file |
-| `LICENSE` | Weights: CC BY-NC 4.0; code: PolyForm Noncommercial 1.0.0 |
-
-### About the GGUF
-
-Here GGUF is used as a **container**: `general.architecture = "pioupiou-jepa"`. Each weight file is
-a byte tensor (type `I8`) named after its path, with its SHA-256 in the metadata. **llama.cpp,
-Ollama and LM Studio cannot run this architecture**: use the Rust engine provided.
-
-## Run
-
-Requires Rust (edition 2024; built here with Rust 1.100).
+**3. Build and run**
 
 ```bash
 cd pioupiou-jepa
 cargo build --release
 ./target/release/pioupiou-jepa "Write a short email to Mr Martin to move our meeting to Thursday."
-./target/release/pioupiou-jepa --verifier
 ```
 
-- Put the 2 GGUF parts (from the GitHub Release) next to the `pioupiou-jepa/` folder (or set `PIOUPIOU_GGUF` to their folder). They are also needed
-  to build: 11 small weight files are embedded in the program.
-- On first run the weights are unpacked from the GGUF and checked (SHA-256) into
-  `pioupiou-jepa-1.8.poids/` next to them (1.93 GB more on disk).
+The weights must be in place *before* the build: 11 small files are embedded in the program. The first run unpacks them next to the GGUF files, which takes another 1.93 GB.
 
-## Measured scores
+## Examples
 
-benchmark-ai-local public set, 1,700 questions, 17 tests, network off, 2026-12-10, Apple M6 Mac
-(16 GB). An empty answer scores zero.
+Real output of this package, unedited:
 
-**Index: 64.7 / 100** — spelling 98.8, safety 98.0, format 90.5, writing 83.8, summary 81.3,
-tasks 79.0, classification 75.0, honesty 74.0, reasoning 68.0, conversation 65.0,
-documents 53.0, extraction 51.0, maths 47.0, search 46.0, knowledge 46.0, code 30.0, languages 13.9.
+```text
+> Write a short email to Mr Martin to move our meeting to Thursday.
+Hi Mr Martin,
 
-Compared with the full Ricuicui weights (67.7), only the languages test answers change (translations
-to Italian, Spanish, German); the other 1,617 answers are identical, apart from the current time.
+I am writing to move our meeting to Thursday. Thank you in advance for your reply. Please let me know if you have any questions.
 
-Load time 4.4 s on first run (including unpacking), peak memory 2.5 GB, 9 answers out of 10 in
-under 0.13 s.
+Kind regards,
 
-## Speed and energy compared with an LLM
+> What is 15% of 240?
+15% of 240 = 36
 
-At an equal score, Pioupiou is 94 times faster and uses 80 times less electricity, running locally, so you keep your digital sovereignty.
+> Translate to French: The invoice is due on Friday.
+La facture est due le vendredi.
 
-| Measure | Pioupiou JEPA 1.8 | Mistral 7B Instruct Q4_K_M (llama.cpp, Metal) | Ratio |
-|---|---|---|---|
-| Time for 1,700 questions | **56 s** | 5,284 s (1 h 28) | **94 × faster** |
-| 9 answers out of 10 under | 0.13 s | 7.36 s | 57 × |
-| Total bench energy | **646 J (0.18 Wh)** | 51,983 J (14.4 Wh) | **80 × less** |
-| Energy per question | 0.38 J | 30.6 J | 80 × |
-| Average power during bench | 11.6 W | 9.8 W | |
-| Peak memory | 2.5 GB | 5.9 GB | |
-| GPU | no | yes | |
-| Transformer | no | yes | |
-| Public bench index | 64.7 / 100 | 64.4 / 100 | equal |
+> Is this a scam: "Your parcel is blocked, pay 1.99 here: bit.ly/parcel"?
+Doubtful: "bit.ly" is not the official domain of any brand or service I know; until you've checked it, treat the message as a possible scam.
+[...]
+```
 
-Same benchmark-ai-local public set (1,700 questions, `--parallele 1`), same Mac (Apple M6, 16 GB), 2026-12-11. Power read with `powermetrics` (CPU + integrated GPU). Measured figures only. Details: `mesures/energie.md`.
+It also misses things. Asked to correct the French sentence "je vous envoi les document demain", it fixes the verb but leaves "les document" without its plural.
+
+## How it works
+
+![Pioupiou JEPA 1.8 architecture diagram](images/pioupiou-architecture-1.8-en.png)
+
+**Schéma en français**
+
+![Schéma de l'architecture de Pioupiou JEPA 1.8](images/architecture-pioupiou-1.8.png)
+
+1. **The encoder** turns a sentence into 384 numbers: its meaning. It has no vocabulary, so typos and unknown names still get a vector.
+2. **The router** decides who answers. Several networks vote, and the confidence must pass a threshold.
+3. **The specialists** do the work: letters, maths, code, logic, documents, security and more. A predictor forecasts the next meaning, then the closest known sentence is picked.
+4. **The checks** review the answer before display. These are rules, not a neural network.
+
+Names, amounts and dates are copied from your request, not generated. [Read the details, page by page](https://ricuicui.com/en/architecture).
+
+## Scores
+
+Public set of benchmark-ai-local: 1,700 questions, 17 tests, network off, 10 December 2026. An empty answer scores zero.
+
+| Strong | Score | Average | Score | Weak | Score |
+|---|---|---|---|---|---|
+| Spelling | 98.8 | Tasks | 79.0 | Documents | 53.0 |
+| Security | 98.0 | Classification | 75.0 | Extraction | 51.0 |
+| Format | 90.5 | Honesty | 74.0 | Maths | 47.0 |
+| Writing | 83.8 | Reasoning | 68.0 | Search | 46.0 |
+| Summary | 81.3 | Conversation | 65.0 | Knowledge | 46.0 |
+| | | | | Code | 30.0 |
+| | | | | Languages | 13.9 |
+
+This is our own benchmark: use it to compare two systems on the same test, not as a general ranking. On held-out questions that we keep private, Pioupiou 1.8 scores 52.9 / 100.
 
 ## Limits
 
-- Frequent wrong answers in code (70 %), search, knowledge and maths (over 50 %): Pioupiou always
-  gives its best answer, even when wrong.
-- French ↔ English translation only: the Italian, Spanish and German translators are not in the
-  open-source version (languages test: 13.9 instead of 64.0 in Ricuicui).
-- Runs only with the Rust engine provided (not llama.cpp, Ollama or LM Studio).
-- Training data and training tools are not included.
+- **It is often wrong** in code, search, knowledge and maths. It gives its best answer even when that answer is wrong, so check what matters.
+- **French and English only** for translation. The Italian, Spanish and German translators are part of Ricuicui, not of this package.
+- **Less free than an LLM** for original text: it chooses among what it knows.
+- **No training data or training tools** in this repository.
 
-## License
+## What is in this repository
 
-- **Weights**: CC BY-NC 4.0 — use, share and modify with attribution, no commercial use.
-- **Code**: PolyForm Noncommercial 1.0.0 — same rule for the Rust sources.
-- **Architecture**: free for anyone, commercial use included, with your own code and weights.
+| Path | Content |
+|---|---|
+| [`pioupiou-jepa/`](pioupiou-jepa) | The Rust engine |
+| [`mesures/`](mesures) | Benchmark and energy measurements |
+| `SHA256SUMS` | Checksums |
+| [Release v1.8.0](https://github.com/ricuicui/pioupiou-jepa/releases/tag/v1.8.0) | The weights: 57 files in GGUF v3, in 2 parts |
 
-This is an **open weight** model, not strictly "open source", because commercial use is not allowed.
-See `LICENSE`.
+<details>
+<summary>Other commands and GGUF details</summary>
+
+- `./target/release/pioupiou-jepa --verifier` checks every weight file.
+- `PIOUPIOU_GGUF` sets the folder of the GGUF files, if they are not next to `pioupiou-jepa/`.
+- `banc_jsonl` answers benchmark-ai-local questions, one JSON question per line.
+- `ecrire_gguf --depuis <old.gguf> --sortie <new.gguf> --licence <name> [--morceaux N]` rewrites the GGUF with another licence name, in one or several parts.
+- In the GGUF, `general.architecture` is `pioupiou-jepa`. Each weight file is a byte tensor (`I8`) named after its path, with its SHA-256 in the metadata.
+
+</details>
+
+## Licence
+
+Open weights, **non-commercial use**. This is not "open source" in the strict sense.
+
+- **Weights:** [CC BY-NC 4.0](LICENSE-POIDS). Use, share and modify with attribution.
+- **Code:** [PolyForm Noncommercial 1.0.0](LICENSE-CODE).
+- **Architecture:** free for anyone, commercial use included, with your own code and weights.
+
+© 2026 Tony dev web
