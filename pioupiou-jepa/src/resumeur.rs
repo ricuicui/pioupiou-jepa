@@ -179,7 +179,9 @@ impl Resumeur {
         let mut gardees: Vec<usize> = Vec::new();
         let presentation = (0..phrases.len())
             .filter(|&i| matches!(r[i], Some(0) | Some(1)) && notes[i] >= SEUIL_PRESENTATION && ancree(i) && !bruit_de_page(&phrases[i]))
-            .max_by(|&a, &b| notes[a].total_cmp(&notes[b]));
+            // À notes presque égales, la première l'emporte : elle présente le texte (15/12, « La réunion de lundi a
+            // fixé le budget 2027 à 120 000 euros » perdait d'un millième contre la phrase suivante).
+            .min_by(|&a, &b| (notes[b] - notes[a] > ECART_PRESENTATION).cmp(&(notes[a] - notes[b] > ECART_PRESENTATION)).then(a.cmp(&b)));
         if let Some(i) = presentation {
             gardees.push(i);
         }
@@ -317,6 +319,9 @@ fn ancrage(phrase: &str, titre: &[String]) -> bool {
 /// Note minimale d'une phrase de présentation (sans chiffres, elle est moins bien notée
 /// qu'une information ; une phrase creuse reste en dessous).
 const SEUIL_PRESENTATION: f32 = 0.15;
+
+/// La deuxième phrase ne passe devant la première comme présentation que si elle est nettement mieux notée.
+const ECART_PRESENTATION: f32 = 0.05;
 
 /// Mesures sur des pages : (part des phrases du résumé qui sont des informations utiles,
 /// part des informations utiles retrouvées parmi les `k` premières, pages parfaites,

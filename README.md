@@ -23,6 +23,7 @@ Same Mac (Apple M6, 16 GB), same questions, network off. [How this was measured]
 
 > [!IMPORTANT]
 > Pioupiou needs its own engine, provided here in Rust. It does **not** run with llama.cpp, Ollama, LM Studio, vLLM or transformers: the `.gguf` files are only a container for the weights.
+> The MIT engine [pioupiou-moteur-jepa](https://github.com/ricuicui/pioupiou-moteur-jepa) is for single JEPA encoders: it does not run this full model.
 
 ## Quick start
 

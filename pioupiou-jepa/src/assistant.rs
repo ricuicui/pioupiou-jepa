@@ -1817,7 +1817,9 @@ impl Assistant {
         }
         // Chaque phrase gardée, raccourcie (sans parenthèses, tournures courtes, style de notes si elle recopie encore
         // 12 mots du texte) : un résumé avec ses mots, qui laisse la place à plus de faits (banc, 03/12).
-        let resume: Vec<String> = resume.iter().map(|p| crate::resumeur::raccourcir(p, texte, 12)).collect();
+        // 15/12 : en ligne de commande, des phrases entières (`PHRASES_ENTIERES`).
+        let entieres = crate::PHRASES_ENTIERES.load(std::sync::atomic::Ordering::Relaxed);
+        let resume: Vec<String> = resume.iter().map(|p| crate::resumeur::raccourcir(p, texte, if entieres { usize::MAX } else { 12 })).collect();
         let mut resume = resume;
         let mots = |v: &[String]| v.iter().map(|p| p.split_whitespace().count()).sum::<usize>();
         let total = texte.split_whitespace().count();
@@ -1832,7 +1834,7 @@ impl Assistant {
         }
         // Une suite de 12 mots recopiée à cheval sur deux phrases (fin de l'une, début de la suivante) : cassée aussi (08/12).
         let ensemble = resume.join(" ¶ ");
-        let resume: Vec<String> = if crate::resumeur::recopie(&ensemble, texte, 12) {
+        let resume: Vec<String> = if !entieres && crate::resumeur::recopie(&ensemble, texte, 12) {
             crate::resumeur::casser_recopies(&ensemble, texte, 12).split('¶').map(|p| p.trim().to_string()).filter(|p| !p.is_empty()).collect()
         } else {
             resume

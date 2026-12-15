@@ -23,6 +23,7 @@ Même Mac (Apple M6, 16 Go), mêmes questions, réseau coupé. [Comment c'est me
 
 > [!IMPORTANT]
 > Pioupiou a besoin de son propre moteur, fourni ici en Rust. Il ne tourne **pas** avec llama.cpp, Ollama, LM Studio, vLLM ni transformers : les fichiers `.gguf` servent seulement de conteneur pour les poids.
+> Le moteur MIT [pioupiou-moteur-jepa](https://github.com/ricuicui/pioupiou-moteur-jepa) sert aux encodeurs JEPA seuls : il ne fait pas tourner ce modèle complet.
 
 ## Démarrer
 

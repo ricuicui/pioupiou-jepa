@@ -27,6 +27,7 @@ fn main() -> ExitCode {
         },
         Some(_) => {
             let demande = args.join(" ");
+            pioupiou_jepa::PHRASES_ENTIERES.store(true, std::sync::atomic::Ordering::Relaxed);
             let d = pioupiou_jepa::dossier_poids();
             let lire = |r: &str| std::fs::read(d.join(r)).map_err(|e| format!("{r} : {e}"));
             let charge = (|| -> Result<_, String> {

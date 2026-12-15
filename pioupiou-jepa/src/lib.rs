@@ -170,10 +170,10 @@ pub fn verifier_poids() -> Result<String, String> {
     }
     if tout_bon {
         match assistant_depuis_disque(|_| None) {
-            Ok(_) => r += "assistant Pioupiou : chargé\n",
+            Ok(_) => r += "modèle Pioupiou : chargé\n",
             Err(e) => {
                 tout_bon = false;
-                r += &format!("assistant Pioupiou : REFUSÉ ({e})\n");
+                r += &format!("modèle Pioupiou : REFUSÉ ({e})\n");
             }
         }
     }
@@ -259,6 +259,10 @@ pub const VERSION: &str = env!("CARGO_PKG_VERSION");
 
 /// Nom affiché du modèle.
 pub const NOM_MODELE: &str = "Pioupiou JEPA v1.8";
+
+/// Résumés en phrases entières, sans le style de notes (« Équipes ont validé calendrier ») qui évite au banc de
+/// recopier 12 mots de suite : la ligne de commande le met, `banc_jsonl` non (15/12).
+pub static PHRASES_ENTIERES: std::sync::atomic::AtomicBool = std::sync::atomic::AtomicBool::new(false);
 
 /// Nom envoyé dans `model` quand rien d'autre n'est indiqué.
 /// À confirmer : `cargo run -- --modeles` donne les noms que l'API accepte.
